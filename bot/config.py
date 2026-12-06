@@ -23,7 +23,9 @@ CANDIDATE_MAX_DAYS = 28      # research list: settles within 28 days (2 days' sl
 CANDIDATE_MIN_HOURS = 6      # research list: skip markets closing within 6 hours
 EXCLUDED_CATEGORIES = {"Sports"}
 MIN_MARKET_VOLUME = 100      # contracts traded so far; skips dead markets
-MAX_CANDIDATE_EVENTS = 200   # size cap on the list handed to research
+MAX_CANDIDATE_EVENTS = 300   # size cap on the list handed to research
+CANDIDATE_LOOKAHEAD_EVENTS = 900  # soonest events considered before mixing categories
+MAX_MARKET_PAGES = 300       # 1,000 markets per page
 MAX_MARKETS_PER_EVENT = 40
 CANDIDATE_REFRESH_HOURS = 3
 

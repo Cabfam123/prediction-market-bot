@@ -58,6 +58,25 @@ def paged(path, key, params, max_pages=40):
     return out
 
 
+def scan(path, key, params, keep, max_pages=300):
+    """Page through a list, keeping only items where keep(item) is true.
+    Returns (kept, scanned_count, finished)."""
+    kept, scanned, cursor = [], 0, None
+    for _ in range(max_pages):
+        p = dict(params)
+        if cursor:
+            p["cursor"] = cursor
+        data = get(path, p)
+        items = data.get(key) or []
+        scanned += len(items)
+        kept.extend(i for i in items if keep(i))
+        cursor = data.get("cursor")
+        if not cursor:
+            return kept, scanned, True
+        time.sleep(0.1)
+    return kept, scanned, False
+
+
 def market(ticker):
     return get(f"/markets/{ticker}")["market"]
 

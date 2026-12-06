@@ -7,9 +7,9 @@ import os
 from datetime import timedelta
 
 from . import kalshi
-from .config import (CANDIDATE_MAX_DAYS, CANDIDATE_MIN_HOURS, CANDIDATE_REFRESH_HOURS,
-                     EXCLUDED_CATEGORIES, MAX_CANDIDATE_EVENTS, MAX_MARKETS_PER_EVENT,
-                     MIN_MARKET_VOLUME, VERSION)
+from .config import (CANDIDATE_LOOKAHEAD_EVENTS, CANDIDATE_MAX_DAYS, CANDIDATE_MIN_HOURS,
+                     CANDIDATE_REFRESH_HOURS, EXCLUDED_CATEGORIES, MAX_CANDIDATE_EVENTS,
+                     MAX_MARKET_PAGES, MAX_MARKETS_PER_EVENT, MIN_MARKET_VOLUME, VERSION)
 from .info import Info
 from .store import (BETS, CANDIDATES, CANDIDATES_INDEX, STATE, iso, log, parse_time, read_json,
                     read_jsonl, write_json)
@@ -24,52 +24,56 @@ def _clip(text, n):
     return text if len(text) <= n else text[: n - 3] + "..."
 
 
+LIST_FORMAT = 2  # bump to force a rebuild after changing how the list is made
+
+
 def maybe_build(now):
     state = read_json(STATE, {})
     last = parse_time(state.get("candidates_built_at"))
     fresh = last and now - last < timedelta(hours=CANDIDATE_REFRESH_HOURS)
-    if fresh and os.path.exists(CANDIDATES_INDEX):
+    if fresh and os.path.exists(CANDIDATES_INDEX) and state.get("candidates_format") == LIST_FORMAT:
         return
     build(now)
     state = read_json(STATE, {})
     state["candidates_built_at"] = iso(now)
+    state["candidates_format"] = LIST_FORMAT
     write_json(STATE, state)
 
 
 def build(now):
     min_ts = int((now + timedelta(hours=CANDIDATE_MIN_HOURS)).timestamp())
     max_ts = int((now + timedelta(days=CANDIDATE_MAX_DAYS)).timestamp())
-    max_pages = 120
-    markets = kalshi.paged("/markets", "markets", {
-        "limit": 1000, "min_close_ts": min_ts, "max_close_ts": max_ts, "mve_filter": "exclude",
-    }, max_pages=max_pages)
-    if len(markets) >= max_pages * 1000:
-        log(f"candidates: WARNING hit the {max_pages}-page limit; some markets were not scanned")
     latest = now + timedelta(days=CANDIDATE_MAX_DAYS)
     bet_events = {b["event_ticker"] for b in read_jsonl(BETS)}
 
-    by_event = {}
-    for m in markets:
+    def keep(m):
         if m.get("status") != "active" or m.get("market_type") != "binary":
-            continue
+            return False
         if m.get("mve_collection_ticker") or str(m.get("ticker", "")).startswith("KXMVE"):
-            continue
+            return False
         st = settle_time(m)
         if not st or st > latest:
-            continue
+            return False
         if (kalshi.dollars(m.get("volume_fp")) or 0) < MIN_MARKET_VOLUME:
-            continue
-        if m.get("event_ticker") in bet_events:
-            continue
+            return False
+        return m.get("event_ticker") not in bet_events
+
+    markets, scanned, finished = kalshi.scan("/markets", "markets", {
+        "limit": 1000, "min_close_ts": min_ts, "max_close_ts": max_ts, "mve_filter": "exclude",
+    }, keep, max_pages=MAX_MARKET_PAGES)
+    if not finished:
+        log(f"candidates: WARNING stopped after {MAX_MARKET_PAGES} pages; some markets were not scanned")
+
+    by_event = {}
+    for m in markets:
         by_event.setdefault(m["event_ticker"], []).append(m)
 
-    # soonest-settling events first
+    # Look at the soonest-settling events, sort them into categories, then
+    # take one event from each category in turn so the list stays varied.
     order = sorted(by_event, key=lambda e: min(settle_time(m) for m in by_event[e]))
     info = Info()
-    events_out, skipped_cat = [], 0
-    for et in order:
-        if len(events_out) >= MAX_CANDIDATE_EVENTS:
-            break
+    buckets, skipped_cat = {}, 0
+    for et in order[:CANDIDATE_LOOKAHEAD_EVENTS]:
         try:
             ev = info.event(et)
         except kalshi.KalshiError as e:
@@ -78,6 +82,16 @@ def build(now):
         if ev.get("category") in EXCLUDED_CATEGORIES:
             skipped_cat += 1
             continue
+        buckets.setdefault(ev.get("category") or "Other", []).append((et, ev))
+    chosen = []
+    while len(chosen) < MAX_CANDIDATE_EVENTS and any(buckets.values()):
+        for cat in sorted(buckets):
+            if buckets[cat] and len(chosen) < MAX_CANDIDATE_EVENTS:
+                chosen.append(buckets[cat].pop(0))
+    chosen.sort(key=lambda x: min(settle_time(m) for m in by_event[x[0]]))
+
+    events_out = []
+    for et, ev in chosen:
         ms = sorted(by_event[et], key=lambda m: m.get("ticker", ""))[:MAX_MARKETS_PER_EVENT]
         events_out.append({
             "event_ticker": et,
@@ -116,5 +130,6 @@ def build(now):
                      f"{len(e['markets'])} | {settles}")
     with open(CANDIDATES_INDEX, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
-    log(f"candidates: {len(markets)} markets fetched, {len(by_event)} eligible events, "
-        f"{skipped_cat} skipped as excluded category, {len(events_out)} written")
+    log(f"candidates: scanned {scanned} markets ({'complete' if finished else 'INCOMPLETE'}), "
+        f"{len(by_event)} eligible events, {skipped_cat} sports skipped among the soonest "
+        f"{CANDIDATE_LOOKAHEAD_EVENTS}, {len(events_out)} written")
