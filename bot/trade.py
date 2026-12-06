@@ -125,7 +125,9 @@ def run(now):
                     continue
                 mid_yes = pricing.midpoint(book, "yes")
                 if mid_yes is None:
-                    append_jsonl(DECISIONS, {**rec, "prob_yes": p, "outcome": "skipped: no two-sided market"})
+                    append_jsonl(DECISIONS, {**rec, "prob_yes": p, "outcome": "skipped: no two-sided market",
+                                             "best_yes_bid": pricing.best_bid(book, "yes"),
+                                             "best_no_bid": pricing.best_bid(book, "no")})
                     continue
                 best = evaluate_market(m, book, p_used, fee_mult)
                 if best is None:

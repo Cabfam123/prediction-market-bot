@@ -1,0 +1,13 @@
+{
+  "made_at": "2026-12-06T01:40:35Z",
+  "instructions_version": "v1",
+  "dry_run": true,
+  "note": "PLUMBING TEST ONLY - arbitrary 50% probabilities, not research. Checks pricing on busy markets. Dry run: cannot create bets.",
+  "forecasts": [
+    {"event_ticker": "KXCBDECISIONCANADA-26DEC", "market_ticker": "KXCBDECISIONCANADA-26DEC-H0", "prob_yes": 0.5, "confidence": "low", "reasoning": "plumbing test"},
+    {"event_ticker": "KXDOTPLOTPUB-DEC26", "market_ticker": "KXDOTPLOTPUB-DEC26-26DEC10", "prob_yes": 0.5, "confidence": "low", "reasoning": "plumbing test"},
+    {"event_ticker": "KXNETFLIXRANKMOVIEGLOBAL-26DEC07", "market_ticker": "KXNETFLIXRANKMOVIEGLOBAL-26DEC07-SPI", "prob_yes": 0.5, "confidence": "low", "reasoning": "plumbing test"},
+    {"event_ticker": "KXTSAW-26DEC06", "market_ticker": "KXTSAW-26DEC06-A2.35", "prob_yes": 0.5, "confidence": "low", "reasoning": "plumbing test"},
+    {"event_ticker": "KXGOVTFULLFUND-26DEC", "market_ticker": "KXGOVTFULLFUND-26DEC-26DEC12", "prob_yes": 0.5, "confidence": "low", "reasoning": "plumbing test"}
+  ]
+}

@@ -25,7 +25,9 @@ program in `bot/` compares your numbers with live prices and decides.
    that settle soonest. Skip events that are mostly unresearchable noise.
 3. **Do not look up prediction-market prices or betting odds** for these events
    (Kalshi, Polymarket, PredictIt, sportsbooks, odds sites). If you come across
-   them anyway, set `"saw_market_odds": true` on that forecast.
+   them anyway, set `"saw_market_odds": true` on that forecast. In this
+   repository, do not open `data/decisions.jsonl`, `data/bets.jsonl` or
+   `data/scoreboard.*`: they contain market prices.
 4. Research each chosen event with web search. Read `rules_primary` and
    `rules_secondary` exactly as written: the exact threshold, data source, time
    zone and settlement time decide the answer, not the headline.
