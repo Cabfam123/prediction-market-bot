@@ -140,9 +140,10 @@ def write_dashboard(now, summary, bets, sett, in_test, decisions):
         rows.append({
             "bet": b["id"], "placed": b["placed_at"], "category": b.get("category") or "Other",
             "market": (b.get("market_title") or "")[:120], "outcome_bet_on": (b.get("yes_means") or "")[:60],
-            "side": b["side"].upper(), "contracts": b["contracts"], "avg_price": b["avg_price"],
-            "cost": round(b["cost"] + b["fee"], 2), "bot_chance": b["prob_side"],
-            "price_all_in": b["all_in_per_contract"], "edge": b["edge"], "status": status,
+            "side": b["side"].upper(), "contracts": b["contracts"],
+            "cost": round(b["cost"] + b["fee"], 2), "bot_chance_pct": round(100 * b["prob_side"], 1),
+            "price_paid_cents": round(100 * b["all_in_per_contract"], 1),
+            "edge_pts": round(100 * b["edge"], 1), "status": status,
             "profit": round(s["pnl"], 2) if s else None, "settled": s["settled_at"] if s else None,
             "settles": (b.get("expected_settlement_time") or b.get("close_time") or "")[:10],
             "test_no": test_no.get(b["id"]),
