@@ -1,0 +1,33 @@
+{
+  "dashboard_format": 1,
+  "updated_at": "2026-12-06T01:52:25Z",
+  "summary": [
+    {
+      "updated_at": "2026-12-06T01:52:25Z",
+      "bot_version": "v1",
+      "settled_in_test": 0,
+      "test_size": 150,
+      "net_profit": 0,
+      "money_bet": 0,
+      "return_pct": null,
+      "wins": 0,
+      "losses": 0,
+      "win_rate_pct": null,
+      "open_bets": 0,
+      "open_money": 0,
+      "bets_placed": 0,
+      "level1": "IN PROGRESS - 0 of 150 settled bets so far",
+      "level2": "not enough settled bets yet",
+      "level1_status": "in_progress",
+      "level2_status": "waiting",
+      "luck_bar": null,
+      "luck_rank_pct": null,
+      "error_bot": null,
+      "error_market": null,
+      "forecasts_checked": 0,
+      "research_runs": 0
+    }
+  ],
+  "bets": [],
+  "activity": []
+}
