@@ -1,0 +1,859 @@
+{
+  "ran_at_utc": "2026-12-06T00:58:37.416930+00:00",
+  "checks": {
+    "markets": {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?status=open&limit=100",
+      "status": 200,
+      "seconds": 0.31,
+      "error": null,
+      "count_returned": 100,
+      "first_market_keys": [
+        "allowed_leg_misses",
+        "can_close_early",
+        "close_time",
+        "created_time",
+        "custom_strike",
+        "event_ticker",
+        "exchange_index",
+        "expected_expiration_time",
+        "expiration_value",
+        "is_provisional",
+        "last_price_dollars",
+        "latest_expiration_time",
+        "market_type",
+        "mve_collection_ticker",
+        "mve_selected_legs",
+        "no_ask_dollars",
+        "no_bid_dollars",
+        "no_sub_title",
+        "notional_value_dollars",
+        "open_interest_fp",
+        "open_time",
+        "previous_price_dollars",
+        "previous_yes_ask_dollars",
+        "previous_yes_bid_dollars",
+        "price_level_structure",
+        "price_ranges",
+        "result",
+        "rules_primary",
+        "rules_secondary",
+        "settlement_bounds_type",
+        "settlement_timer_seconds",
+        "status",
+        "strike_type",
+        "ticker",
+        "title",
+        "updated_time",
+        "volume_24h_fp",
+        "volume_fp",
+        "yes_ask_dollars",
+        "yes_ask_size_fp",
+        "yes_bid_dollars",
+        "yes_bid_size_fp",
+        "yes_sub_title"
+      ]
+    },
+    "events": {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events?status=open&limit=200&with_nested_markets=true",
+      "status": 200,
+      "seconds": 0.08,
+      "error": null
+    },
+    "series": {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXMILLENNIUMALL",
+      "status": 200,
+      "seconds": 0.08,
+      "error": null
+    },
+    "orderbook": {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXMILLENNIUMALL-40-28JAN01/orderbook",
+      "status": 200,
+      "seconds": 0.08,
+      "error": null
+    },
+    "settled": {
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets?status=settled&limit=5",
+      "status": 200,
+      "seconds": 0.16,
+      "error": null
+    }
+  },
+  "first_event_keys": [
+    "category",
+    "collateral_return_type",
+    "event_ticker",
+    "exchange_index",
+    "last_updated_ts",
+    "markets",
+    "mutually_exclusive",
+    "series_ticker",
+    "settlement_sources",
+    "strike_period",
+    "sub_title",
+    "title"
+  ],
+  "events_scan": {
+    "pages": 10,
+    "events_seen": 2000,
+    "categories": [
+      [
+        "Elections",
+        1714
+      ],
+      [
+        "Sports",
+        81
+      ],
+      [
+        "Economics",
+        63
+      ],
+      [
+        "Politics",
+        56
+      ],
+      [
+        "Science and Technology",
+        28
+      ],
+      [
+        "Entertainment",
+        27
+      ],
+      [
+        "Financials",
+        12
+      ],
+      [
+        "Climate and Weather",
+        9
+      ],
+      [
+        "Companies",
+        5
+      ],
+      [
+        "World",
+        3
+      ],
+      [
+        "Health",
+        2
+      ]
+    ],
+    "markets_closing_within_30d": 53,
+    "markets_closing_within_30d_by_category": [
+      [
+        "Sports",
+        23
+      ],
+      [
+        "Politics",
+        11
+      ],
+      [
+        "Entertainment",
+        6
+      ],
+      [
+        "Science and Technology",
+        5
+      ],
+      [
+        "Companies",
+        3
+      ],
+      [
+        "Economics",
+        2
+      ],
+      [
+        "Financials",
+        2
+      ],
+      [
+        "Elections",
+        1
+      ]
+    ]
+  },
+  "sample_event": {
+    "category": "Science and Technology",
+    "collateral_return_type": "",
+    "event_ticker": "KXMILLENNIUMALL-40",
+    "exchange_index": 0,
+    "last_updated_ts": "2026-11-30T23:22:12.553233Z",
+    "markets": [
+      {
+        "can_close_early": true,
+        "close_time": "2028-01-07T15:00:00Z",
+        "created_time": "2026-09-12T21:45:03.92168Z",
+        "custom_strike": {
+          "Date": "Jan 1, 2028"
+        },
+        "early_close_condition": "If an event described in the Payout Criterion occurs, expiration will be moved to an earlier date and time in accordance with Rule 7.2.",
+        "event_ticker": "KXMILLENNIUMALL-40",
+        "exchange_index": 0,
+        "expected_expiration_time": "2028-01-07T15:00:00Z",
+        "expiration_value": "",
+        "last_price_dollars": "0.2000",
+        "latest_expiration_time": "2028-01-07T15:00:00Z",
+        "market_type": "binary",
+        "no_ask_dollars": "0.8100",
+        "no_bid_dollars": "0.7700",
+        "no_sub_title": "Before 2028",
+        "notional_value_dollars": "1.0000",
+        "occurrence_datetime": "2028-01-01T05:00:00Z",
+        "open_interest_fp": "19192.05",
+        "open_time": "2026-09-12T22:00:00Z",
+        "previous_price_dollars": "0.1300",
+        "previous_yes_ask_dollars": "0.1300",
+        "previous_yes_bid_dollars": "0.1100",
+        "price_level_structure": "linear_cent",
+        "price_ranges": [
+          {
+            "end": "1.0000",
+            "start": "0.0000",
+            "step": "0.0100"
+          }
+        ],
+        "result": "",
+        "rules_primary": "If all remaining Millennium Prize Problems are independently resolved before Jan 1, 2028 under the Payout Criterion and each resolution remains qualifying through expiration, then the market resolves to Yes.",
+        "rules_secondary": "For purposes of this Contract, Birch and Swinnerton-Dyer Conjecture, Hodge Conjecture, P versus NP Problem, Riemann Hypothesis, and Yang\u2013Mills Existence and Mass Gap Problem is considered resolved if at least one of the following occurs and has not been retracted, withdrawn, repudiated, or rescinded prior to the Expiration time:\n\nA peer-reviewed article presenting a complete proof, a complete disproof, or a counterexample establishing the falsity of the conjecture, in the conjecture's original form as specified by the Exchange at Issuance, has been published in one or more Source Agency peer-reviewed journals.\n\nA recognized authoritative body for the academic field of the conjecture, including but not limited to Annals of Mathematics, the American Mathematical Society, the International Mathematical Union, a national academy of sciences, the Nobel Foundation, or an equivalent governing or recognition body for the relevant academic field, has officially recognized in a written communication that the conjecture, in its original form as specified by the Exchange at Issuance, has been resolved by reference to a specific written work.\n\nAt least two Source Agencies have published reporting describing the conjecture, in its original form as specified by the Exchange at Issuance, as having been proven, disproven, or otherwise resolved by reference to a specific publicly available written work, and no Source Agency has, prior to the Expiration time, published reporting that such written work has been formally retracted by its author(s) or by any publishing journal, has been formally withdrawn or repudiated by its author(s), or contains an identified error that has not been publicly corrected or addressed by the author(s) in a subsequent publication or amendment.",
+        "settlement_bounds_type": "default",
+        "settlement_timer_seconds": 1800,
+        "status": "active",
+        "strike_type": "custom",
+        "ticker": "KXMILLENNIUMALL-40-28JAN01",
+        "title": "Will all remaining Millennium Prize Problems be solved before 2028?",
+        "updated_time": "2026-11-30T23:22:12.583018Z",
+        "volume_24h_fp": "16458.66",
+        "volume_fp": "22357.99",
+        "yes_ask_dollars": "0.2300",
+        "yes_ask_size_fp": "6.00",
+        "yes_bid_dollars": "0.1900",
+        "yes_bid_size_fp": "19.00",
+        "yes_sub_title": "Before 2028"
+      },
+      {
+        "can_close_early": true,
+        "close_time": "2029-01-07T15:00:00Z",
+        "created_time": "2026-09-12T21:45:03.92168Z",
+        "custom_strike": {
+          "Date": "Jan 1, 2029"
+        },
+        "early_close_condition": "If an event described in the Payout Criterion occurs, expiration will be moved to an earlier date and time in accordance with Rule 7.2.",
+        "event_ticker": "KXMILLENNIUMALL-40",
+        "exchange_index": 0,
+        "expected_expiration_time": "2029-01-07T15:00:00Z",
+        "expiration_value": "",
+        "last_price_dollars": "0.4300",
+        "latest_expiration_time": "2029-01-07T15:00:00Z",
+        "market_type": "binary",
+        "no_ask_dollars": "0.5800",
+        "no_bid_dollars": "0.5400",
+        "no_sub_title": "Before 2029",
+        "notional_value_dollars": "1.0000",
+        "occurrence_datetime": "2029-01-01T05:00:00Z",
+        "open_interest_fp": "5532.07",
+        "open_time": "2026-09-12T22:00:00Z",
+        "previous_price_dollars": "0.4000",
+        "previous_yes_ask_dollars": "0.4400",
+        "previous_yes_bid_dollars": "0.4000",
+        "price_level_structure": "linear_cent",
+        "price_ranges": [
+          {
+            "end": "1.0000",
+            "start": "0.0000",
+            "step": "0.0100"
+          }
+        ],
+        "result": "",
+        "rules_primary": "If all remaining Millennium Prize Problems are independently resolved before Jan 1, 2029 under the Payout Criterion and each resolution remains qualifying through expiration, then the market resolves to Yes.",
+        "rules_secondary": "For purposes of this Contract, Birch and Swinnerton-Dyer Conjecture, Hodge Conjecture, P versus NP Problem, Riemann Hypothesis, and Yang\u2013Mills Existence and Mass Gap Problem is considered resolved if at least one of the following occurs and has not been retracted, withdrawn, repudiated, or rescinded prior to the Expiration time:\n\nA peer-reviewed article presenting a complete proof, a complete disproof, or a counterexample establishing the falsity of the conjecture, in the conjecture's original form as specified by the Exchange at Issuance, has been published in one or more Source Agency peer-reviewed journals.\n\nA recognized authoritative body for the academic field of the conjecture, including but not limited to Annals of Mathematics, the American Mathematical Society, the International Mathematical Union, a national academy of sciences, the Nobel Foundation, or an equivalent governing or recognition body for the relevant academic field, has officially recognized in a written communication that the conjecture, in its original form as specified by the Exchange at Issuance, has been resolved by reference to a specific written work.\n\nAt least two Source Agencies have published reporting describing the conjecture, in its original form as specified by the Exchange at Issuance, as having been proven, disproven, or otherwise resolved by reference to a specific publicly available written work, and no Source Agency has, prior to the Expiration time, published reporting that such written work has been formally retracted by its author(s) or by any publishing journal, has been formally withdrawn or repudiated by its author(s), or contains an identified error that has not been publicly corrected or addressed by the author(s) in a subsequent publication or amendment.",
+        "settlement_bounds_type": "default",
+        "settlement_timer_seconds": 1800,
+        "status": "active",
+        "strike_type": "custom",
+        "ticker": "KXMILLENNIUMALL-40-29JAN01",
+        "title": "Will all remaining Millennium Prize Problems be solved before 2029?",
+        "updated_time": "2026-11-30T23:22:12.583018Z",
+        "volume_24h_fp": "212.00",
+        "volume_fp": "10550.33",
+        "yes_ask_dollars": "0.4600",
+        "yes_ask_size_fp": "5.00",
+        "yes_bid_dollars": "0.4200",
+        "yes_bid_size_fp": "200.00",
+        "yes_sub_title": "Before 2029"
+      },
+      {
+        "can_close_early": true,
+        "close_time": "2030-01-07T15:00:00Z",
+        "created_time": "2026-09-12T21:45:03.92168Z",
+        "custom_strike": {
+          "Date": "Jan 1, 2030"
+        },
+        "early_close_condition": "If an event described in the Payout Criterion occurs, expiration will be moved to an earlier date and time in accordance with Rule 7.2.",
+        "event_ticker": "KXMILLENNIUMALL-40",
+        "exchange_index": 0,
+        "expected_expiration_time": "2030-01-07T15:00:00Z",
+        "expiration_value": "",
+        "last_price_dollars": "0.6900",
+        "latest_expiration_time": "2030-01-07T15:00:00Z",
+        "market_type": "binary",
+        "no_ask_dollars": "0.3100",
+        "no_bid_dollars": "0.2600",
+        "no_sub_title": "Before 2030",
+        "notional_value_dollars": "1.0000",
+        "occurrence_datetime": "2030-01-01T05:00:00Z",
+        "open_interest_fp": "1707.65",
+        "open_time": "2026-09-12T22:00:00Z",
+        "previous_price_dollars": "0.6000",
+        "previous_yes_ask_dollars": "0.6700",
+        "previous_yes_bid_dollars": "0.6000",
+        "price_level_structure": "linear_cent",
+        "price_ranges": [
+          {
+            "end": "1.0000",
+            "start": "0.0000",
+            "step": "0.0100"
+          }
+        ],
+        "result": "",
+        "rules_primary": "If all remaining Millennium Prize Problems are independently resolved before Jan 1, 2030 under the Payout Criterion and each resolution remains qualifying through expiration, then the market resolves to Yes.",
+        "rules_secondary": "For purposes of this Contract, Birch and Swinnerton-Dyer Conjecture, Hodge Conjecture, P versus NP Problem, Riemann Hypothesis, and Yang\u2013Mills Existence and Mass Gap Problem is considered resolved if at least one of the following occurs and has not been retracted, withdrawn, repudiated, or rescinded prior to the Expiration time:\n\nA peer-reviewed article presenting a complete proof, a complete disproof, or a counterexample establishing the falsity of the conjecture, in the conjecture's original form as specified by the Exchange at Issuance, has been published in one or more Source Agency peer-reviewed journals.\n\nA recognized authoritative body for the academic field of the conjecture, including but not limited to Annals of Mathematics, the American Mathematical Society, the International Mathematical Union, a national academy of sciences, the Nobel Foundation, or an equivalent governing or recognition body for the relevant academic field, has officially recognized in a written communication that the conjecture, in its original form as specified by the Exchange at Issuance, has been resolved by reference to a specific written work.\n\nAt least two Source Agencies have published reporting describing the conjecture, in its original form as specified by the Exchange at Issuance, as having been proven, disproven, or otherwise resolved by reference to a specific publicly available written work, and no Source Agency has, prior to the Expiration time, published reporting that such written work has been formally retracted by its author(s) or by any publishing journal, has been formally withdrawn or repudiated by its author(s), or contains an identified error that has not been publicly corrected or addressed by the author(s) in a subsequent publication or amendment.",
+        "settlement_bounds_type": "default",
+        "settlement_timer_seconds": 1800,
+        "status": "active",
+        "strike_type": "custom",
+        "ticker": "KXMILLENNIUMALL-40-30JAN01",
+        "title": "Will all remaining Millennium Prize Problems be solved before 2030?",
+        "updated_time": "2026-11-30T23:22:12.583018Z",
+        "volume_24h_fp": "206.76",
+        "volume_fp": "1750.30",
+        "yes_ask_dollars": "0.7400",
+        "yes_ask_size_fp": "200.00",
+        "yes_bid_dollars": "0.6900",
+        "yes_bid_size_fp": "3698.24",
+        "yes_sub_title": "Before 2030"
+      }
+    ],
+    "mutually_exclusive": false,
+    "series_ticker": "KXMILLENNIUMALL",
+    "settlement_sources": [
+      {
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com/"
+      },
+      {
+        "name": "The Economist",
+        "url": "https://www.economist.com/"
+      },
+      {
+        "name": "Science",
+        "url": "https://www.science.org/"
+      },
+      {
+        "name": "the Clay Mathematics Institute",
+        "url": "https://www.claymath.org"
+      },
+      {
+        "name": "the New York Times",
+        "url": "https://www.nytimes.com"
+      },
+      {
+        "name": "Bloomberg News",
+        "url": "https://www.bloomberg.com/news"
+      },
+      {
+        "name": "The Wall Street Journal",
+        "url": "https://www.wsj.com/"
+      },
+      {
+        "name": "the American Mathematical Society",
+        "url": "http://www.ams.org/"
+      },
+      {
+        "name": "the International Mathematical Union",
+        "url": "https://www.mathunion.org"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com"
+      },
+      {
+        "name": "the Associated Press",
+        "url": "https://apnews.com/"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/"
+      },
+      {
+        "name": "Scientific American",
+        "url": "https://www.scientificamerican.com/"
+      }
+    ],
+    "strike_period": "custom",
+    "sub_title": "Before 2040",
+    "title": "When will all Millennium Prize Problems be solved?"
+  },
+  "sample_market": {
+    "can_close_early": true,
+    "close_time": "2028-01-07T15:00:00Z",
+    "created_time": "2026-09-12T21:45:03.92168Z",
+    "custom_strike": {
+      "Date": "Jan 1, 2028"
+    },
+    "early_close_condition": "If an event described in the Payout Criterion occurs, expiration will be moved to an earlier date and time in accordance with Rule 7.2.",
+    "event_ticker": "KXMILLENNIUMALL-40",
+    "exchange_index": 0,
+    "expected_expiration_time": "2028-01-07T15:00:00Z",
+    "expiration_value": "",
+    "last_price_dollars": "0.2000",
+    "latest_expiration_time": "2028-01-07T15:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.8100",
+    "no_bid_dollars": "0.7700",
+    "no_sub_title": "Before 2028",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2028-01-01T05:00:00Z",
+    "open_interest_fp": "19192.05",
+    "open_time": "2026-09-12T22:00:00Z",
+    "previous_price_dollars": "0.1300",
+    "previous_yes_ask_dollars": "0.1300",
+    "previous_yes_bid_dollars": "0.1100",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If all remaining Millennium Prize Problems are independently resolved before Jan 1, 2028 under the Payout Criterion and each resolution remains qualifying through expiration, then the market resolves to Yes.",
+    "rules_secondary": "For purposes of this Contract, Birch and Swinnerton-Dyer Conjecture, Hodge Conjecture, P versus NP Problem, Riemann Hypothesis, and Yang\u2013Mills Existence and Mass Gap Problem is considered resolved if at least one of the following occurs and has not been retracted, withdrawn, repudiated, or rescinded prior to the Expiration time:\n\nA peer-reviewed article presenting a complete proof, a complete disproof, or a counterexample establishing the falsity of the conjecture, in the conjecture's original form as specified by the Exchange at Issuance, has been published in one or more Source Agency peer-reviewed journals.\n\nA recognized authoritative body for the academic field of the conjecture, including but not limited to Annals of Mathematics, the American Mathematical Society, the International Mathematical Union, a national academy of sciences, the Nobel Foundation, or an equivalent governing or recognition body for the relevant academic field, has officially recognized in a written communication that the conjecture, in its original form as specified by the Exchange at Issuance, has been resolved by reference to a specific written work.\n\nAt least two Source Agencies have published reporting describing the conjecture, in its original form as specified by the Exchange at Issuance, as having been proven, disproven, or otherwise resolved by reference to a specific publicly available written work, and no Source Agency has, prior to the Expiration time, published reporting that such written work has been formally retracted by its author(s) or by any publishing journal, has been formally withdrawn or repudiated by its author(s), or contains an identified error that has not been publicly corrected or addressed by the author(s) in a subsequent publication or amendment.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 1800,
+    "status": "active",
+    "strike_type": "custom",
+    "ticker": "KXMILLENNIUMALL-40-28JAN01",
+    "title": "Will all remaining Millennium Prize Problems be solved before 2028?",
+    "updated_time": "2026-11-30T23:22:12.583018Z",
+    "volume_24h_fp": "16458.66",
+    "volume_fp": "22357.99",
+    "yes_ask_dollars": "0.2300",
+    "yes_ask_size_fp": "6.00",
+    "yes_bid_dollars": "0.1900",
+    "yes_bid_size_fp": "19.00",
+    "yes_sub_title": "Before 2028"
+  },
+  "sample_series": {
+    "series": {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Science and Technology"
+      ],
+      "category": "Science and Technology",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/CONJECTURE.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/CONJECTURE.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "one_off",
+      "last_updated_ts": "2026-12-04T23:41:21.626889Z",
+      "settlement_sources": [
+        {
+          "name": "The Economist",
+          "url": "https://www.economist.com/"
+        },
+        {
+          "name": "Science",
+          "url": "https://www.science.org/"
+        },
+        {
+          "name": "The Source Agencies are",
+          "url": "https://kalshi.com/"
+        },
+        {
+          "name": "the Clay Mathematics Institute",
+          "url": "https://www.claymath.org"
+        },
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/"
+        },
+        {
+          "name": "in hierarchical order",
+          "url": "https://kalshi.com/"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com"
+        },
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news"
+        },
+        {
+          "name": "the American Mathematical Society",
+          "url": "http://www.ams.org/"
+        },
+        {
+          "name": "the International Mathematical Union",
+          "url": "https://www.mathunion.org"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/"
+        },
+        {
+          "name": "the Associated Press",
+          "url": "https://apnews.com/"
+        },
+        {
+          "name": "the New York Times",
+          "url": "https://www.nytimes.com"
+        },
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/"
+        }
+      ],
+      "tags": null,
+      "ticker": "KXMILLENNIUMALL",
+      "title": "All Millennium Prize Problems solved"
+    }
+  },
+  "sample_orderbook": {
+    "orderbook_fp": {
+      "no_dollars": [
+        [
+          "0.0100",
+          "30000.00"
+        ],
+        [
+          "0.0300",
+          "1010.00"
+        ],
+        [
+          "0.0700",
+          "525.00"
+        ],
+        [
+          "0.0800",
+          "368.00"
+        ],
+        [
+          "0.2000",
+          "500.00"
+        ],
+        [
+          "0.2700",
+          "1.00"
+        ],
+        [
+          "0.3500",
+          "1381.00"
+        ],
+        [
+          "0.3600",
+          "250.00"
+        ],
+        [
+          "0.3700",
+          "525.00"
+        ],
+        [
+          "0.3800",
+          "43.00"
+        ],
+        [
+          "0.5000",
+          "500.00"
+        ],
+        [
+          "0.5100",
+          "115.00"
+        ],
+        [
+          "0.5200",
+          "203.00"
+        ],
+        [
+          "0.5700",
+          "201.00"
+        ],
+        [
+          "0.6000",
+          "13.00"
+        ],
+        [
+          "0.7300",
+          "240.00"
+        ],
+        [
+          "0.7700",
+          "6.00"
+        ]
+      ],
+      "yes_dollars": [
+        [
+          "0.0100",
+          "12000.00"
+        ],
+        [
+          "0.0200",
+          "3032.00"
+        ],
+        [
+          "0.0300",
+          "1875.95"
+        ],
+        [
+          "0.0400",
+          "500.00"
+        ],
+        [
+          "0.0500",
+          "1950.00"
+        ],
+        [
+          "0.0600",
+          "833.00"
+        ],
+        [
+          "0.0700",
+          "290.00"
+        ],
+        [
+          "0.0800",
+          "9839.59"
+        ],
+        [
+          "0.0900",
+          "747.00"
+        ],
+        [
+          "0.1000",
+          "220.00"
+        ],
+        [
+          "0.1100",
+          "2.00"
+        ],
+        [
+          "0.1500",
+          "10000.00"
+        ],
+        [
+          "0.1600",
+          "207.00"
+        ],
+        [
+          "0.1700",
+          "125.36"
+        ],
+        [
+          "0.1800",
+          "205.00"
+        ],
+        [
+          "0.1900",
+          "19.00"
+        ]
+      ]
+    }
+  },
+  "sample_settled_market": {
+    "allowed_leg_misses": 0,
+    "can_close_early": true,
+    "close_time": "2026-12-06T00:58:11Z",
+    "created_time": "2026-12-06T00:51:11.263089Z",
+    "custom_strike": {
+      "Associated Events": "KXNBA3PT-26DEC05BOSDET,KXNBA3PT-26DEC05BOSDET,KXNBA3PT-26DEC05BOSDET,KXNBA3PT-26DEC05BOSDET,KXNBA3PT-26DEC05MEMPOR,KXNBA3PT-26DEC05MEMPOR,KXNBA3PT-26DEC05MEMPOR,KXNBARACE-26DEC05BOSDET-10,KXNBARACE-26DEC05MEMPOR-10,KXNBAREB-26DEC05MEMPOR,KXNBAREB-26DEC05MEMPOR,KXNBAREB-26DEC05MEMPOR,KXNBAREB-26DEC05MEMPOR,KXNBATEAMTOTAL-26DEC05BOSDET,KXNBATEAMTOTAL-26DEC05MEMPOR,KXNBATEAMTOTAL-26DEC05MEMPOR,KXNBATOTAL-26DEC05BOSDET,KXNCAAMBGAME-26DEC05BSUWICH,KXNCAAMBGAME-26DEC05KENTTOL,KXNCAAMBGAME-26DEC05MASSLBC,KXNCAAMBGAME-26DEC05SDSTAC,KXNCAAMBGAME-26DEC05UTRGVUNO,KXNCAAMBGAME-26DEC05VALPUNCW",
+      "Associated Market Sides": "no,no,no,no,no,yes,yes,yes,yes,yes,no,yes,yes,no,yes,yes,no,yes,yes,yes,yes,yes,yes",
+      "Associated Markets": "KXNBA3PT-26DEC05BOSDET-BOSJTATUM0-4,KXNBA3PT-26DEC05BOSDET-BOSSHAUSER30-2,KXNBA3PT-26DEC05BOSDET-DETJCOLLINS20-2,KXNBA3PT-26DEC05BOSDET-DETPREED7-3,KXNBA3PT-26DEC05MEMPOR-MEMISTEWART28-2,KXNBA3PT-26DEC05MEMPOR-MEMTJEROME2-1,KXNBA3PT-26DEC05MEMPOR-PORTCAMARA33-1,KXNBARACE-26DEC05BOSDET-10-DET,KXNBARACE-26DEC05MEMPOR-10-POR,KXNBAREB-26DEC05MEMPOR-MEMCCOWARD23-6,KXNBAREB-26DEC05MEMPOR-MEMKMURRAY24-6,KXNBAREB-26DEC05MEMPOR-PORDAVDIJA8-6,KXNBAREB-26DEC05MEMPOR-PORDCLINGAN23-8,KXNBATEAMTOTAL-26DEC05BOSDET-BOS117,KXNBATEAMTOTAL-26DEC05MEMPOR-MEM102,KXNBATEAMTOTAL-26DEC05MEMPOR-POR109,KXNBATOTAL-26DEC05BOSDET-221,KXNCAAMBGAME-26DEC05BSUWICH-WICH,KXNCAAMBGAME-26DEC05KENTTOL-KENT,KXNCAAMBGAME-26DEC05MASSLBC-BC,KXNCAAMBGAME-26DEC05SDSTAC-SDST,KXNCAAMBGAME-26DEC05UTRGVUNO-UTRGV,KXNCAAMBGAME-26DEC05VALPUNCW-UNCW",
+      "Multivariate Event Ticker": "KXMVECROSSCATEGORY-S2026DRMS6DXA5H5LR3DX"
+    },
+    "event_ticker": "KXMVECROSSCATEGORY-S2026DRMS6DXA5H5LR3DX",
+    "exchange_index": 1,
+    "expected_expiration_time": "2026-12-06T09:00:00Z",
+    "expiration_value": "",
+    "last_price_dollars": "0.0005",
+    "latest_expiration_time": "2026-12-08T03:00:00Z",
+    "market_type": "binary",
+    "mve_collection_ticker": "KXMVECROSSCATEGORY-R",
+    "mve_selected_legs": [
+      {
+        "event_ticker": "KXNBA3PT-26DEC05BOSDET",
+        "market_ticker": "KXNBA3PT-26DEC05BOSDET-BOSJTATUM0-4",
+        "side": "no"
+      },
+      {
+        "event_ticker": "KXNBA3PT-26DEC05BOSDET",
+        "market_ticker": "KXNBA3PT-26DEC05BOSDET-BOSSHAUSER30-2",
+        "side": "no"
+      },
+      {
+        "event_ticker": "KXNBA3PT-26DEC05BOSDET",
+        "market_ticker": "KXNBA3PT-26DEC05BOSDET-DETJCOLLINS20-2",
+        "side": "no"
+      },
+      {
+        "event_ticker": "KXNBA3PT-26DEC05BOSDET",
+        "market_ticker": "KXNBA3PT-26DEC05BOSDET-DETPREED7-3",
+        "side": "no"
+      },
+      {
+        "event_ticker": "KXNBA3PT-26DEC05MEMPOR",
+        "market_ticker": "KXNBA3PT-26DEC05MEMPOR-MEMISTEWART28-2",
+        "side": "no"
+      },
+      {
+        "event_ticker": "KXNBA3PT-26DEC05MEMPOR",
+        "market_ticker": "KXNBA3PT-26DEC05MEMPOR-MEMTJEROME2-1",
+        "side": "yes"
+      },
+      {
+        "event_ticker": "KXNBA3PT-26DEC05MEMPOR",
+        "market_ticker": "KXNBA3PT-26DEC05MEMPOR-PORTCAMARA33-1",
+        "side": "yes"
+      },
+      {
+        "event_ticker": "KXNBARACE-26DEC05BOSDET-10",
+        "market_ticker": "KXNBARACE-26DEC05BOSDET-10-DET",
+        "side": "yes"
+      },
+      {
+        "event_ticker": "KXNBARACE-26DEC05MEMPOR-10",
+        "market_ticker": "KXNBARACE-26DEC05MEMPOR-10-POR",
+        "side": "yes"
+      },
+      {
+        "event_ticker": "KXNBAREB-26DEC05MEMPOR",
+        "market_ticker": "KXNBAREB-26DEC05MEMPOR-MEMCCOWARD23-6",
+        "side": "yes"
+      },
+      {
+        "event_ticker": "KXNBAREB-26DEC05MEMPOR",
+        "market_ticker": "KXNBAREB-26DEC05MEMPOR-MEMKMURRAY24-6",
+        "side": "no"
+      },
+      {
+        "event_ticker": "KXNBAREB-26DEC05MEMPOR",
+        "market_ticker": "KXNBAREB-26DEC05MEMPOR-PORDAVDIJA8-6",
+        "side": "yes"
+      },
+      {
+        "event_ticker": "KXNBAREB-26DEC05MEMPOR",
+        "market_ticker": "KXNBAREB-26DEC05MEMPOR-PORDCLINGAN23-8",
+        "side": "yes"
+      },
+      {
+        "event_ticker": "KXNBATEAMTOTAL-26DEC05BOSDET",
+        "market_ticker": "KXNBATEAMTOTAL-26DEC05BOSDET-BOS117",
+        "side": "no"
+      },
+      {
+        "event_ticker": "KXNBATEAMTOTAL-26DEC05MEMPOR",
+        "market_ticker": "KXNBATEAMTOTAL-26DEC05MEMPOR-MEM102",
+        "side": "yes"
+      },
+      {
+        "event_ticker": "KXNBATEAMTOTAL-26DEC05MEMPOR",
+        "market_ticker": "KXNBATEAMTOTAL-26DEC05MEMPOR-POR109",
+        "side": "yes"
+      },
+      {
+        "event_ticker": "KXNBATOTAL-26DEC05BOSDET",
+        "market_ticker": "KXNBATOTAL-26DEC05BOSDET-221",
+        "side": "no"
+      },
+      {
+        "event_ticker": "KXNCAAMBGAME-26DEC05BSUWICH",
+        "market_ticker": "KXNCAAMBGAME-26DEC05BSUWICH-WICH",
+        "side": "yes"
+      },
+      {
+        "event_ticker": "KXNCAAMBGAME-26DEC05KENTTOL",
+        "market_ticker": "KXNCAAMBGAME-26DEC05KENTTOL-KENT",
+        "side": "yes"
+      },
+      {
+        "event_ticker": "KXNCAAMBGAME-26DEC05MASSLBC",
+        "market_ticker": "KXNCAAMBGAME-26DEC05MASSLBC-BC",
+        "side": "yes"
+      },
+      {
+        "event_ticker": "KXNCAAMBGAME-26DEC05SDSTAC",
+        "market_ticker": "KXNCAAMBGAME-26DEC05SDSTAC-SDST",
+        "side": "yes"
+      },
+      {
+        "event_ticker": "KXNCAAMBGAME-26DEC05UTRGVUNO",
+        "market_ticker": "KXNCAAMBGAME-26DEC05UTRGVUNO-UTRGV",
+        "side": "yes"
+      },
+      {
+        "event_ticker": "KXNCAAMBGAME-26DEC05VALPUNCW",
+        "market_ticker": "KXNCAAMBGAME-26DEC05VALPUNCW-UNCW",
+        "side": "yes"
+      }
+    ],
+    "no_ask_dollars": "1.0000",
+    "no_bid_dollars": "0.0000",
+    "no_sub_title": "no Jayson Tatum: 4+,no Sam Hauser: 2+,no John Collins: 2+,no Paul Reed: 3+,no Isaiah Stewart: 2+,yes Ty Jerome: 1+,yes Toumani Camara: 1+,yes Detroit,yes Portland,yes Cedric Coward: 6+,no Kris Murray: 6+,yes Deni Avdija: 6+,yes Donovan Clingan: 8+,no Boston over 116.5 points,yes Memphis over 101.5 points,yes Portland over 108.5 points,no Over 220.5 points,yes Wichita St.,yes Kent St.,yes Boston College,yes South Dakota St.,yes UT Rio Grande Valley,yes UNC Wilmington",
+    "notional_value_dollars": "1.0000",
+    "open_interest_fp": "1666.66",
+    "open_time": "2026-12-06T00:51:11Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "center_deci_edge_centi_cent",
+    "price_ranges": [
+      {
+        "end": "0.0100",
+        "start": "0.0000",
+        "step": "0.0001"
+      },
+      {
+        "end": "0.9900",
+        "start": "0.0100",
+        "step": "0.0010"
+      },
+      {
+        "end": "1.0000",
+        "start": "0.9900",
+        "step": "0.0001"
+      }
+    ],
+    "result": "no",
+    "rules_primary": "",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 5,
+    "settlement_ts": "2026-12-06T00:58:19.063641Z",
+    "settlement_value_dollars": "0.0000",
+    "status": "finalized",
+    "strike_type": "custom",
+    "ticker": "KXMVECROSSCATEGORY-S2026DRMS6DXA5H5LR3DX-3OSMRMLD7",
+    "title": "no Jayson Tatum: 4+,no Sam Hauser: 2+,no John Collins: 2+,no Paul Reed: 3+,no Isaiah Stewart: 2+,yes Ty Jerome: 1+,yes Toumani Camara: 1+,yes Detroit,yes Portland,yes Cedric Coward: 6+,no Kris Murray: 6+,yes Deni Avdija: 6+,yes Donovan Clingan: 8+,no Boston over 116.5 points,yes Memphis over 101.5 points,yes Portland over 108.5 points,no Over 220.5 points,yes Wichita St.,yes Kent St.,yes Boston College,yes South Dakota St.,yes UT Rio Grande Valley,yes UNC Wilmington",
+    "updated_time": "2026-12-06T00:58:19.769266Z",
+    "volume_24h_fp": "0.00",
+    "volume_fp": "1666.66",
+    "yes_ask_dollars": "1.0000",
+    "yes_ask_size_fp": "0.00",
+    "yes_bid_dollars": "0.0000",
+    "yes_bid_size_fp": "0.00",
+    "yes_sub_title": "no Jayson Tatum: 4+,no Sam Hauser: 2+,no John Collins: 2+,no Paul Reed: 3+,no Isaiah Stewart: 2+,yes Ty Jerome: 1+,yes Toumani Camara: 1+,yes Detroit,yes Portland,yes Cedric Coward: 6+,no Kris Murray: 6+,yes Deni Avdija: 6+,yes Donovan Clingan: 8+,no Boston over 116.5 points,yes Memphis over 101.5 points,yes Portland over 108.5 points,no Over 220.5 points,yes Wichita St.,yes Kent St.,yes Boston College,yes South Dakota St.,yes UT Rio Grande Valley,yes UNC Wilmington"
+  }
+}

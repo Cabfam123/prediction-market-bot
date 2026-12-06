@@ -1,0 +1,10 @@
+Kalshi connection test - 2026-12-06 00:58 UTC
+
+1. Open markets list: OK (status 200, 100 returned, 0.31s)
+2. Events scan: OK (10 pages, 2000 open events, 53 markets closing within 30 days)
+   categories: Elections 1714, Sports 81, Economics 63, Politics 56, Science and Technology 28, Entertainment 27, Financials 12, Climate and Weather 9, Companies 5, World 3, Health 2
+3. Series info (KXMILLENNIUMALL): OK (status 200)
+4. Order book (KXMILLENNIUMALL-40-28JAN01): OK (status 200)
+5. Settled markets: OK (status 200, 5 returned)
+
+VERDICT: GitHub can read Kalshi data.
