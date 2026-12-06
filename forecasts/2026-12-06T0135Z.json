@@ -1,0 +1,94 @@
+{
+  "made_at": "2026-12-06T01:35:37Z",
+  "instructions_version": "v1",
+  "candidates_generated_at": "2026-12-06T01:20:16Z",
+  "dry_run": true,
+  "note": "test run",
+  "forecasts": [
+    {
+      "event_ticker": "KXRAINDSAN-05DEC26",
+      "market_ticker": "KXRAINDSAN-05DEC26-0",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "NWS preliminary CLI for San Diego Intl (KSAN) valid 4pm PST Dec 5 shows 0.00 in. KSAN METARs through 5:10pm PST show no RA/DZ codes and no precip groups; sky clear at 3:51pm. NWS San Diego AFD (Dec 4 pm) forecast dry, clear Saturday with only a 10-15% drizzle chance late Sunday-Monday. Under 7 hours left in the local day; trace counts as 0. Small residual for data error.",
+      "key_sources": [
+        "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CLISAN&limit=2",
+        "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=SAN&data=metar&year1=2026&month1=12&day1=5&hour1=8&year2=2026&month2=12&day2=6&hour2=3&tz=Etc/UTC&format=onlycomma",
+        "https://forecast.weather.gov/product.php?site=SGX&issuedby=SGX&product=AFD"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC05",
+      "market_ticker": "KXHIGHLAX-26DEC05-B65.5",
+      "prob_yes": 0.95,
+      "confidence": "high",
+      "reasoning": "KLAX METARs Dec 5: 6-hr max group 10189 (18.9C = 66F) at 2353Z; hourly peak 66F at 1:53pm PST; temps falling to 62F by 4:53pm, and early-morning readings were 57F or lower. 18.9C maps to exactly 66F, so the CLI max should be 66F. Residual risk: Weather Company value differing from NWS CLI or a data correction.",
+      "key_sources": [
+        "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=LAX&data=metar&year1=2026&month1=12&day1=5&hour1=17&year2=2026&month2=12&day2=6&hour2=3&tz=Etc/UTC&format=onlycomma",
+        "https://forecast.weather.gov/product.php?site=LOX&issuedby=LOX&product=AFD"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC05",
+      "market_ticker": "KXHIGHLAX-26DEC05-B67.5",
+      "prob_yes": 0.025,
+      "confidence": "high",
+      "reasoning": "Would need the official max to be 67F+; METAR 6-hr max 18.9C (66F) rules this out barring a data discrepancy. ",
+      "key_sources": [
+        "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=LAX&data=metar&year1=2026&month1=12&day1=5&hour1=17&year2=2026&month2=12&day2=6&hour2=3&tz=Etc/UTC&format=onlycomma",
+        "https://forecast.weather.gov/product.php?site=LOX&issuedby=LOX&product=AFD"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC05",
+      "market_ticker": "KXHIGHLAX-26DEC05-B63.5",
+      "prob_yes": 0.015,
+      "confidence": "high",
+      "reasoning": "Would need the official max to be 63-64F; observed hourly 66F and 6-hr max 18.9C (66F) make this unlikely barring a data error.",
+      "key_sources": [
+        "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=LAX&data=metar&year1=2026&month1=12&day1=5&hour1=17&year2=2026&month2=12&day2=6&hour2=3&tz=Etc/UTC&format=onlycomma",
+        "https://forecast.weather.gov/product.php?site=LOX&issuedby=LOX&product=AFD"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC05",
+      "market_ticker": "KXHIGHLAX-26DEC05-T63",
+      "prob_yes": 0.004,
+      "confidence": "high",
+      "reasoning": "Observed max 66F at KLAX on Dec 5; below 63F essentially impossible barring data error.",
+      "key_sources": [
+        "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=LAX&data=metar&year1=2026&month1=12&day1=5&hour1=17&year2=2026&month2=12&day2=6&hour2=3&tz=Etc/UTC&format=onlycomma",
+        "https://forecast.weather.gov/product.php?site=LOX&issuedby=LOX&product=AFD"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC05",
+      "market_ticker": "KXHIGHLAX-26DEC05-B69.5",
+      "prob_yes": 0.003,
+      "confidence": "high",
+      "reasoning": "Observed max 66F at KLAX on Dec 5; temps already falling in the evening.",
+      "key_sources": [
+        "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=LAX&data=metar&year1=2026&month1=12&day1=5&hour1=17&year2=2026&month2=12&day2=6&hour2=3&tz=Etc/UTC&format=onlycomma",
+        "https://forecast.weather.gov/product.php?site=LOX&issuedby=LOX&product=AFD"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXHIGHLAX-26DEC05",
+      "market_ticker": "KXHIGHLAX-26DEC05-T70",
+      "prob_yes": 0.003,
+      "confidence": "high",
+      "reasoning": "Observed max 66F at KLAX on Dec 5; temps already falling in the evening.",
+      "key_sources": [
+        "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=LAX&data=metar&year1=2026&month1=12&day1=5&hour1=17&year2=2026&month2=12&day2=6&hour2=3&tz=Etc/UTC&format=onlycomma",
+        "https://forecast.weather.gov/product.php?site=LOX&issuedby=LOX&product=AFD"
+      ],
+      "saw_market_odds": false
+    }
+  ]
+}
