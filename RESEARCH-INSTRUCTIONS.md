@@ -10,10 +10,14 @@ program in `bot/` compares your numbers with live prices and decides.
 
 ## Steps
 
-1. Read `data/candidates.json` from the GitHub repository
-   `Cabfam123/prediction-market-bot` (branch `main`). It lists open, non-sports
-   markets that settle within about 28 days. It deliberately contains **no
-   prices**.
+1. Get the candidate list from the public GitHub repository
+   `Cabfam123/prediction-market-bot` (branch `main`). Start with
+   `data/candidates_index.md`: one short line per event (open, non-sports,
+   settling within about 28 days). Full market rules are in
+   `data/candidates.json`, which is large (about 1 MB): do not load it whole
+   into the conversation. Clone the repository with git and extract only the
+   events you choose with a short script. Neither file contains prices, on
+   purpose.
 2. Choose **up to 8 events** where careful research can plausibly beat the
    crowd. Good fits: scheduled economic data releases, weather, government or
    agency decisions with public schedules, company announcements, science and
@@ -34,7 +38,7 @@ program in `bot/` compares your numbers with live prices and decides.
    Avoid 0 and 1 (the program clamps everything to 0.02-0.98 anyway).
 7. Write **one new file** named `forecasts/YYYY-MM-DDTHHMMZ.json` (current UTC
    time) and commit it to `main`. Do not edit or delete any other file.
-   Copy every ticker exactly from `data/candidates.json`.
+   Copy every ticker exactly from the candidate files.
 
 If nothing is worth forecasting, still write the file with an empty
 `"forecasts"` list and a `"note"` saying why.

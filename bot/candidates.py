@@ -3,6 +3,7 @@
 On purpose this file contains NO prices, bids, offers or volumes (rule 8: the
 bot writes its own probability before it sees the market price).
 """
+import os
 from datetime import timedelta
 
 from . import kalshi
@@ -10,8 +11,8 @@ from .config import (CANDIDATE_MAX_DAYS, CANDIDATE_MIN_HOURS, CANDIDATE_REFRESH_
                      EXCLUDED_CATEGORIES, MAX_CANDIDATE_EVENTS, MAX_MARKETS_PER_EVENT,
                      MIN_MARKET_VOLUME, VERSION)
 from .info import Info
-from .store import (BETS, CANDIDATES, STATE, iso, log, parse_time, read_json, read_jsonl,
-                    write_json)
+from .store import (BETS, CANDIDATES, CANDIDATES_INDEX, STATE, iso, log, parse_time, read_json,
+                    read_jsonl, write_json)
 
 
 def settle_time(m):
@@ -26,7 +27,8 @@ def _clip(text, n):
 def maybe_build(now):
     state = read_json(STATE, {})
     last = parse_time(state.get("candidates_built_at"))
-    if last and now - last < timedelta(hours=CANDIDATE_REFRESH_HOURS):
+    fresh = last and now - last < timedelta(hours=CANDIDATE_REFRESH_HOURS)
+    if fresh and os.path.exists(CANDIDATES_INDEX):
         return
     build(now)
     state = read_json(STATE, {})
@@ -104,5 +106,15 @@ def build(now):
         "event_count": len(events_out),
         "events": events_out,
     })
+    lines = [f"# Research candidates - {iso(now)}", "",
+             "One line per event: category | event ticker | title | markets | expected settlement (UTC).",
+             "Full rules for each market are in data/candidates.json. No prices here on purpose (rule 8).", ""]
+    for e in events_out:
+        settles = min((m["expected_settlement_time"] or m["close_time"] or "") for m in e["markets"])[:16]
+        lines.append(f"- {e['category']} | {e['event_ticker']} | {e['event_title']} "
+                     f"{('- ' + e['event_sub_title']) if e['event_sub_title'] else ''}| "
+                     f"{len(e['markets'])} | {settles}")
+    with open(CANDIDATES_INDEX, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
     log(f"candidates: {len(markets)} markets fetched, {len(by_event)} eligible events, "
         f"{skipped_cat} skipped as excluded category, {len(events_out)} written")
