@@ -1,0 +1,37 @@
+"""Bot 1 settings.
+
+FROZEN once the first real (non-dry-run) bet is placed. Changing anything here
+that affects which markets are chosen, how probabilities are used, or when a
+bet is placed means a new VERSION, and the 150-bet count restarts at zero
+(SUCCESS-RULES.md, rule 10).
+"""
+
+VERSION = "v1"
+
+# --- Money (rules 2 and 3) --------------------------------------------------
+STAKE_DOLLARS = 10.00        # paper money spent on contracts per bet (fee is on top)
+TAKER_FEE_RATE = 0.07        # Kalshi general fee: roundup(0.07 x M x C x P x (1-P))
+
+# --- When to bet (rule 9) ---------------------------------------------------
+SAFETY_MARGIN = 0.05         # bot's chance must beat the all-in price per contract by 5 points
+PROB_FLOOR = 0.02            # research probabilities are clamped to 2%..98%,
+PROB_CEIL = 0.98             # so a careless "0%" or "100%" can't fake a huge edge
+
+# --- Which markets (rules 4, 6, 7) ------------------------------------------
+MAX_DAYS_TO_SETTLE = 30      # checked again at the moment of betting
+CANDIDATE_MAX_DAYS = 28      # research list: settles within 28 days (2 days' slack)
+CANDIDATE_MIN_HOURS = 6      # research list: skip markets closing within 6 hours
+EXCLUDED_CATEGORIES = {"Sports"}
+MIN_MARKET_VOLUME = 100      # contracts traded so far; skips dead markets
+MAX_CANDIDATE_EVENTS = 200   # size cap on the list handed to research
+MAX_MARKETS_PER_EVENT = 40
+CANDIDATE_REFRESH_HOURS = 3
+
+# --- Forecasts ---------------------------------------------------------------
+FORECAST_MAX_AGE_HOURS = 24  # forecasts older than this are not bet on
+
+# --- Scoring (SUCCESS-RULES.md) ---------------------------------------------
+TEST_SIZE = 150
+LUCK_REPLAYS = 10000
+LUCK_PERCENTILE = 95
+LUCK_SEED = 20261205
