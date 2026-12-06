@@ -24,7 +24,7 @@ def _clip(text, n):
     return text if len(text) <= n else text[: n - 3] + "..."
 
 
-LIST_FORMAT = 2  # bump to force a rebuild after changing how the list is made
+LIST_FORMAT = 3  # bump to force a rebuild after changing how the list is made
 
 
 def maybe_build(now):
@@ -131,5 +131,5 @@ def build(now):
     with open(CANDIDATES_INDEX, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
     log(f"candidates: scanned {scanned} markets ({'complete' if finished else 'INCOMPLETE'}), "
-        f"{len(by_event)} eligible events, {skipped_cat} sports skipped among the soonest "
+        f"{len(by_event)} eligible events, {skipped_cat} sports skipped among the first "
         f"{CANDIDATE_LOOKAHEAD_EVENTS}, {len(events_out)} written")
