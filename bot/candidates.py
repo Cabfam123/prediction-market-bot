@@ -37,9 +37,12 @@ def maybe_build(now):
 def build(now):
     min_ts = int((now + timedelta(hours=CANDIDATE_MIN_HOURS)).timestamp())
     max_ts = int((now + timedelta(days=CANDIDATE_MAX_DAYS)).timestamp())
+    max_pages = 120
     markets = kalshi.paged("/markets", "markets", {
         "limit": 1000, "min_close_ts": min_ts, "max_close_ts": max_ts, "mve_filter": "exclude",
-    })
+    }, max_pages=max_pages)
+    if len(markets) >= max_pages * 1000:
+        log(f"candidates: WARNING hit the {max_pages}-page limit; some markets were not scanned")
     latest = now + timedelta(days=CANDIDATE_MAX_DAYS)
     bet_events = {b["event_ticker"] for b in read_jsonl(BETS)}
 
