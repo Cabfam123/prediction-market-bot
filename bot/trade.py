@@ -6,7 +6,7 @@ from datetime import timedelta
 
 from . import kalshi, pricing
 from .config import (EXCLUDED_CATEGORIES, FORECAST_MAX_AGE_HOURS, MAX_DAYS_TO_SETTLE,
-                     PROB_CEIL, PROB_FLOOR, SAFETY_MARGIN, VERSION)
+                     MIN_CONTRACT_PRICE, PROB_CEIL, PROB_FLOOR, SAFETY_MARGIN, VERSION)
 from .candidates import settle_time
 from .info import Info
 from .store import (BETS, DECISIONS, FORECASTS, STATE, append_jsonl, iso, log, parse_time,
@@ -18,8 +18,9 @@ def _clamp(p):
 
 
 def evaluate_market(m, book, prob_yes, fee_multiplier):
-    """Best side (YES or NO) for this market, with the all-in price and edge."""
-    best = None
+    """Best allowed side (YES or NO) for this market, with the all-in price and
+    edge. Also returns the best long-shot side that rule 13 ruled out, if any."""
+    best, best_longshot = None, None
     for side in ("yes", "no"):
         q = prob_yes if side == "yes" else 1 - prob_yes
         fills, n, cost = pricing.simulate_buy(book, side)
@@ -35,9 +36,13 @@ def evaluate_market(m, book, prob_yes, fee_multiplier):
             "midpoint_side": pricing.midpoint(book, side),
             "best_offer_side": pricing.asks(book, side)[0][0] if pricing.asks(book, side) else None,
         }
+        if option["avg_price"] < MIN_CONTRACT_PRICE:
+            if best_longshot is None or option["edge"] > best_longshot["edge"]:
+                best_longshot = option
+            continue
         if best is None or option["edge"] > best["edge"]:
             best = option
-    return best
+    return best, best_longshot
 
 
 def _eligible(m, ev, now):
@@ -129,9 +134,17 @@ def run(now):
                                              "best_yes_bid": pricing.best_bid(book, "yes"),
                                              "best_no_bid": pricing.best_bid(book, "no")})
                     continue
-                best = evaluate_market(m, book, p_used, fee_mult)
+                best, longshot = evaluate_market(m, book, p_used, fee_mult)
+                if longshot is not None and longshot["edge"] >= SAFETY_MARGIN and (
+                        best is None or longshot["edge"] > best["edge"]):
+                    append_jsonl(DECISIONS, {
+                        **rec, "prob_yes": p, "prob_yes_used": p_used, "market_midpoint_yes": mid_yes,
+                        "longshot_side": longshot["side"], "longshot_avg_price": longshot["avg_price"],
+                        "longshot_edge": longshot["edge"],
+                        "note": "best edge was a long shot under 10 cents - not allowed (rule 13)"})
                 if best is None:
-                    append_jsonl(DECISIONS, {**rec, "prob_yes": p, "outcome": "skipped: nothing on offer"})
+                    append_jsonl(DECISIONS, {**rec, "prob_yes": p,
+                                             "outcome": "skipped: only long shots or nothing on offer"})
                     continue
                 qualifies = best["edge"] >= SAFETY_MARGIN
                 append_jsonl(DECISIONS, {

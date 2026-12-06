@@ -16,6 +16,7 @@ TAKER_FEE_RATE = 0.07        # Kalshi general fee: roundup(0.07 x M x C x P x (1
 SAFETY_MARGIN = 0.05         # bot's chance must beat the all-in price per contract by 5 points
 PROB_FLOOR = 0.02            # research probabilities are clamped to 2%..98%,
 PROB_CEIL = 0.98             # so a careless "0%" or "100%" can't fake a huge edge
+MIN_CONTRACT_PRICE = 0.10    # rule 13: never buy a side whose average price is under 10 cents
 
 # --- Which markets (rules 4, 6, 7) ------------------------------------------
 MAX_DAYS_TO_SETTLE = 30      # checked again at the moment of betting

@@ -13,7 +13,7 @@ Kalshi account, no API key, no real orders.
    - settles finished bets,
    - turns new research forecasts into $10 paper bets at the real prices on
      offer, plus Kalshi's fee - only when the bot's chance beats the all-in
-     price by at least 5 points,
+     price by at least 5 points, and never on a side priced under 10 cents,
    - refreshes `data/candidates.json`, the list of markets research may look
      at (no prices in it, on purpose),
    - updates the scoreboard.

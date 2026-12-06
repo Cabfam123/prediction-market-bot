@@ -65,6 +65,10 @@ those 10,000 replays, luck is an unlikely explanation.
 11. **Settled means settled.** Only markets that resolve YES or NO count toward the 150.
     Markets Kalshi cancels or voids are logged but don't count.
 12. **No real money until Level 1 passes**, and none worth discussing until Level 2.
+13. **No long shots.** The bot never buys a contract side whose average price is under
+    10¢. Research on over 300,000 Kalshi contracts found cheap long shots are where the
+    average trader loses the most. Betting *against* a long shot (buying the expensive
+    side) is allowed.
 
 ## Planned for later — not part of this test
 
@@ -76,4 +80,5 @@ written and locked before its first bet. Bot 2 does not change Bot 1's test in a
 
 ## Change log
 
-*(empty — no changes since locking)*
+- **5 December 2026** — Added rule 13 (no long shots), agreed with Anthony before the
+  first bet was placed. The bet count was 0, so nothing restarted.
