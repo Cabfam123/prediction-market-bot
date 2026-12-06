@@ -8,5 +8,30 @@
     "fee_type": "quadratic",
     "fee_multiplier": 1.0,
     "category": "Climate and Weather"
+  },
+  "KXCBDECISIONCANADA": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXDOTPLOTPUB": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXNETFLIXRANKMOVIEGLOBAL": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Entertainment"
+  },
+  "KXTSAW": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXGOVTFULLFUND": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Politics"
   }
 }
