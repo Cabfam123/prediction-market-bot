@@ -23452,5 +23452,274 @@
     "settlement_sources": [
       "YouTube Charts"
     ]
+  },
+  "KXMYSLGAME-26DEC04KELNEG": {
+    "title": "Kelantan Red Warrior FC vs Negeri Sembilan",
+    "sub_title": "KEL vs NEG (Dec 4)",
+    "category": "Sports",
+    "series_ticker": "KXMYSLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Fox Sports"
+    ]
+  },
+  "KXMYSLTOTAL-26DEC04KELNEG": {
+    "title": "Kelantan Red Warrior FC vs Negeri Sembilan: Total Goals",
+    "sub_title": "KEL vs NEG (Dec 4)",
+    "category": "Sports",
+    "series_ticker": "KXMYSLTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Fox Sports",
+      "ESPN"
+    ]
+  },
+  "KXMYSLSPREAD-26DEC04KELNEG": {
+    "title": "Kelantan Red Warrior FC vs Negeri Sembilan: Spread",
+    "sub_title": "KEL vs NEG (Dec 4)",
+    "category": "Sports",
+    "series_ticker": "KXMYSLSPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Fox Sports",
+      "ESPN"
+    ]
+  },
+  "KXNBASTOCKPROT-26DEC05BOSDET": {
+    "title": "Boston vs Detroit: Steals + Blocks",
+    "sub_title": "BOS vs DET (Dec 5)",
+    "category": "Sports",
+    "series_ticker": "KXNBASTOCKPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League",
+      "ESPN"
+    ]
+  },
+  "KXNBABLKPROT-26DEC05BOSDET": {
+    "title": "Boston vs Detroit: Blocks",
+    "sub_title": "BOS vs DET (Dec 5)",
+    "category": "Sports",
+    "series_ticker": "KXNBABLKPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League",
+      "ESPN"
+    ]
+  },
+  "KXESOCCERGAME-26DEC052022OLIVMIA": {
+    "title": "eSoccer: Paris Saint-Germain (Olive) vs OL Lyonnes (Mia)",
+    "sub_title": "OLIV vs MIA (Dec 5)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC052024MEIANNI": {
+    "title": "eSoccer: Montpellier (Mei) vs Olympique de Marseille (Annie)",
+    "sub_title": "MEI vs ANNI (Dec 5)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC052030DZENELMA": {
+    "title": "eSoccer: Real Betis (Dzen) vs RCD Mallorca (Elmatador)",
+    "sub_title": "DZEN vs ELMA (Dec 5)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "DRAFTED.GG"
+    ]
+  },
+  "KXITFWMATCH-26DEC05SHAKUZ": {
+    "title": "Shan vs Kuznetsova",
+    "sub_title": "Shan vs Kuznetsova (Dec 5)",
+    "category": "Sports",
+    "series_ticker": "KXITFWMATCH",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "ITF",
+      "Fox Sports",
+      "Flashscore"
+    ]
+  },
+  "KXJLEAGUETOTAL-26DEC06GAMMAR": {
+    "title": "Gamba vs Marinos: Total Goals",
+    "sub_title": "GAM vs MAR (Dec 6)",
+    "category": "Sports",
+    "series_ticker": "KXJLEAGUETOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "FIFA"
+    ]
+  },
+  "KXTRUTHSOCIAL-26DEC05": {
+    "title": "Trump Truth Social posts this week? (11/29-12/5)",
+    "sub_title": "Nov 29, 2026 to Dec 5, 2026",
+    "category": "Politics",
+    "series_ticker": "KXTRUTHSOCIAL",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Roll Call"
+    ]
+  },
+  "KXRAINDSAN-05DEC26": {
+    "title": "Rain in San Diego on Dec 5, 2026?",
+    "sub_title": "On Dec 5, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXRAINDSAN",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXLALIGACORNERS-26DEC06OSAELC": {
+    "title": "Osasuna vs Elche: Total Corners",
+    "sub_title": "OSA vs ELC (Dec 6)",
+    "category": "Sports",
+    "series_ticker": "KXLALIGACORNERS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN"
+    ]
+  },
+  "KXLALIGA2GAME-26DEC06RCCMAL": {
+    "title": "Celta Fortuna vs Mallorca",
+    "sub_title": "RCC vs MAL (Dec 6)",
+    "category": "Sports",
+    "series_ticker": "KXLALIGA2GAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "BBC Sport",
+      "ESPN"
+    ]
+  },
+  "KXLOWTSFO-26DEC05": {
+    "title": "Lowest temperature in San Francisco on Dec 5, 2026?",
+    "sub_title": "On Dec 5, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXLOWTSFO",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXLOWTSEA-26DEC05": {
+    "title": "Lowest temperature in Seattle on Dec 5, 2026?",
+    "sub_title": "On Dec 5, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXLOWTSEA",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXLOWTSAN-26DEC05": {
+    "title": "Lowest temperature in San Diego on Dec 5, 2026?",
+    "sub_title": "On Dec 5, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXLOWTSAN",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXLOWTLV-26DEC05": {
+    "title": "Lowest temperature in Las Vegas on Dec 5, 2026?",
+    "sub_title": "On Dec 5, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXLOWTLV",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXLOWTLAX-26DEC05": {
+    "title": "Lowest temperature in Los Angeles on Dec 5, 2026?",
+    "sub_title": "On Dec 5, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXLOWTLAX",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXHIGHTSFO-26DEC05": {
+    "title": "Highest temperature in San Francisco on Dec 5, 2026?",
+    "sub_title": "On Dec 5, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXHIGHTSFO",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXHIGHTSEA-26DEC05": {
+    "title": "Highest temperature in Seattle on Dec 5, 2026?",
+    "sub_title": "On Dec 5, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXHIGHTSEA",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXHIGHTSAN-26DEC05": {
+    "title": "Highest temperature in San Diego on Dec 5, 2026?",
+    "sub_title": "On Dec 5, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXHIGHTSAN",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXHIGHTLV-26DEC05": {
+    "title": "Highest temperature in Las Vegas on Dec 5, 2026?",
+    "sub_title": "On Dec 5, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXHIGHTLV",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXHIGHLAX-26DEC05": {
+    "title": "Highest temperature in Los Angeles on Dec 5, 2026?",
+    "sub_title": "On Dec 5, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXHIGHLAX",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXLOWTDEN-26DEC05": {
+    "title": "Lowest temperature in Denver on Dec 5, 2026?",
+    "sub_title": "On Dec 5, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXLOWTDEN",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXHIGHDEN-26DEC05": {
+    "title": "Highest temperature in Denver on Dec 5, 2026?",
+    "sub_title": "On Dec 5, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXHIGHDEN",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
   }
 }
