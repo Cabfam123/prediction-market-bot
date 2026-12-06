@@ -2,8 +2,8 @@
 import random
 
 from .config import LUCK_PERCENTILE, LUCK_REPLAYS, LUCK_SEED, TEST_SIZE, VERSION
-from .store import (BETS, DECISIONS, SCOREBOARD_JSON, SCOREBOARD_MD, SETTLEMENTS, iso,
-                    read_jsonl, write_json)
+from .store import (BETS, DASHBOARD_JSON, DECISIONS, FORECASTS, SCOREBOARD_JSON, SCOREBOARD_MD,
+                    SETTLEMENTS, iso, read_jsonl, write_json)
 
 
 def luck_check(rows, replays=LUCK_REPLAYS, seed=LUCK_SEED):
@@ -119,4 +119,81 @@ def build(now):
           f"(see data/decisions.jsonl). Most do not become bets.*", ""]
     with open(SCOREBOARD_MD, "w", encoding="utf-8") as f:
         f.write("\n".join(L))
+    write_dashboard(now, summary, bets, sett, in_test, decisions)
     return summary
+
+
+def _status(text, table):
+    for prefix, code in table.items():
+        if text.startswith(prefix):
+            return code
+    return "unknown"
+
+
+def write_dashboard(now, summary, bets, sett, in_test, decisions):
+    """data/dashboard.json: everything the dashboard page shows, in one small file."""
+    test_no = {b["id"]: i + 1 for i, (b, _) in enumerate(in_test)}
+    rows = []
+    for b in sorted(bets, key=lambda b: b["placed_at"], reverse=True):
+        s = sett.get(b["id"])
+        status = "open" if not s else ("void" if not s.get("counts") else ("won" if s.get("won") else "lost"))
+        rows.append({
+            "bet": b["id"], "placed": b["placed_at"], "category": b.get("category") or "Other",
+            "market": (b.get("market_title") or "")[:120], "outcome_bet_on": (b.get("yes_means") or "")[:60],
+            "side": b["side"].upper(), "contracts": b["contracts"], "avg_price": b["avg_price"],
+            "cost": round(b["cost"] + b["fee"], 2), "bot_chance": b["prob_side"],
+            "price_all_in": b["all_in_per_contract"], "edge": b["edge"], "status": status,
+            "profit": round(s["pnl"], 2) if s else None, "settled": s["settled_at"] if s else None,
+            "settles": (b.get("expected_settlement_time") or b.get("close_time") or "")[:10],
+            "test_no": test_no.get(b["id"]),
+        })
+    real = [d for d in decisions if not d.get("dry_run")]
+    days = {}
+
+    def bump(day, key):
+        if day:
+            days.setdefault(day, {"date": day, "forecasts_checked": 0, "bets_placed": 0, "bets_settled": 0})
+            days[day][key] += 1
+    for d in real:
+        if d.get("market_ticker") and "prob_yes" in d:
+            bump(d["t"][:10], "forecasts_checked")
+    for b in bets:
+        bump(b["placed_at"][:10], "bets_placed")
+    for b, s in in_test:
+        bump(s["settled_at"][:10], "bets_settled")
+    research_runs = 0
+    try:
+        import glob, json, os
+        for path in glob.glob(os.path.join(FORECASTS, "*.json")):
+            with open(path, encoding="utf-8") as f:
+                if not json.load(f).get("dry_run"):
+                    research_runs += 1
+    except Exception:
+        pass
+    open_rows = [r for r in rows if r["status"] == "open"]
+    dash = {
+        "dashboard_format": 1,
+        "updated_at": iso(now),
+        "summary": [{
+            "updated_at": iso(now), "bot_version": summary["bot_version"],
+            "settled_in_test": summary["settled_in_test"], "test_size": summary["test_size"],
+            "net_profit": summary["net_pnl"], "money_bet": summary["staked"],
+            "return_pct": round(100 * summary["net_pnl"] / summary["staked"], 1) if summary["staked"] else None,
+            "wins": summary["wins"], "losses": summary["losses"],
+            "win_rate_pct": round(100 * summary["wins"] / summary["settled_in_test"], 1) if summary["settled_in_test"] else None,
+            "open_bets": len(open_rows), "open_money": round(sum(r["cost"] for r in open_rows), 2),
+            "bets_placed": len(bets), "level1": summary["level1"], "level2": summary["level2"],
+            "level1_status": _status(summary["level1"], {"IN PROGRESS": "in_progress", "PASSED": "passed",
+                                                         "FAILED": "failed"}),
+            "level2_status": _status(summary["level2"], {"not enough": "waiting", "on track": "on_track",
+                                                         "not there yet": "behind", "PASSED": "passed",
+                                                         "FAILED": "failed"}),
+            "luck_bar": summary["luck_bar"], "luck_rank_pct": summary["luck_percentile_rank"],
+            "error_bot": summary["brier_bot"], "error_market": summary["brier_market"],
+            "forecasts_checked": sum(v["forecasts_checked"] for v in days.values()),
+            "research_runs": research_runs,
+        }],
+        "bets": rows,
+        "activity": [days[k] for k in sorted(days)][-60:],
+    }
+    write_json(DASHBOARD_JSON, dash)

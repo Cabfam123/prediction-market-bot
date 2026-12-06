@@ -18,6 +18,7 @@ SERIES_CACHE = os.path.join(DATA, "series_cache.json")
 RUN_LOG = os.path.join(DATA, "run_log.txt")
 SCOREBOARD_MD = os.path.join(DATA, "scoreboard.md")
 SCOREBOARD_JSON = os.path.join(DATA, "scoreboard.json")
+DASHBOARD_JSON = os.path.join(DATA, "dashboard.json")
 
 
 def utcnow():
