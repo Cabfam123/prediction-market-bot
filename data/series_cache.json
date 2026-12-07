@@ -33,5 +33,45 @@
     "fee_type": "quadratic",
     "fee_multiplier": 1.0,
     "category": "Politics"
+  },
+  "KXCLOSERMETXSEN": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Elections"
+  },
+  "KXCLOSERAKTXSEN": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Elections"
+  },
+  "KXCAPROP42V40": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Elections"
+  },
+  "KXVICTORIA3RD": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Elections"
+  },
+  "KXSPAINTURNOUT": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Elections"
+  },
+  "KXRT": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Entertainment"
+  },
+  "KXEOWEEK": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Politics"
+  },
+  "KXMSSENRECOUNT": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Elections"
   }
 }

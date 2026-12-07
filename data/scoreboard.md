@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-06T17:57:52Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-07T00:20:30Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -18,4 +18,4 @@ None yet.
 
 None yet.
 
-*16 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
+*43 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
