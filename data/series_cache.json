@@ -73,5 +73,40 @@
     "fee_type": "quadratic",
     "fee_multiplier": 1.0,
     "category": "Elections"
+  },
+  "KXFEDDECISION": {
+    "fee_type": "quadratic_with_maker_fees",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXCPI": {
+    "fee_type": "quadratic_with_maker_fees",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXCPICORE": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXJOBLESSCLAIMS": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXCBDSWISS": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXCBDECISIONNZ": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXGOVTSHUTDOWN": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Politics"
   }
 }

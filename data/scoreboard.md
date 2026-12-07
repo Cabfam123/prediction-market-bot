@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-07T17:02:57Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-07T18:55:15Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -10,12 +10,16 @@
 - **Level 1 - net ahead:** IN PROGRESS - 0 of 150 settled bets so far
 - **Level 2 - luck check:** not enough settled bets yet
 
-## Open bets (0)
+## Open bets (3)
 
-None yet.
+| Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
+|---|---|---|---|---|---|---|---|---|
+| v1-0001 | 2026-12-07 | Will CPI rise more than -0.1% in November 2026? Above -0.1% | YES | 34 | 0.29 | $10.36 | 46% | 2026-12-10 |
+| v1-0002 | 2026-12-07 | How many initial jobless claims will there be the week endin At least 205,000 | YES | 47 | 0.21 | $10.48 | 56% | 2026-12-10 |
+| v1-0003 | 2026-12-07 | Will the Swiss National Bank hike 1-25bps at the December mo Hike 1-25bps | NO | 11 | 0.87 | $9.66 | 93% | 2026-12-10 |
 
 ## Most recent settled bets
 
 None yet.
 
-*43 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
+*89 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*

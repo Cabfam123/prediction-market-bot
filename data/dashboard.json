@@ -1,9 +1,9 @@
 {
   "dashboard_format": 1,
-  "updated_at": "2026-12-07T17:02:57Z",
+  "updated_at": "2026-12-07T18:55:15Z",
   "summary": [
     {
-      "updated_at": "2026-12-07T17:02:57Z",
+      "updated_at": "2026-12-07T18:55:15Z",
       "bot_version": "v1",
       "settled_in_test": 0,
       "test_size": 150,
@@ -13,9 +13,9 @@
       "wins": 0,
       "losses": 0,
       "win_rate_pct": null,
-      "open_bets": 0,
-      "open_money": 0,
-      "bets_placed": 0,
+      "open_bets": 3,
+      "open_money": 30.5,
+      "bets_placed": 3,
       "level1": "IN PROGRESS - 0 of 150 settled bets so far",
       "level2": "not enough settled bets yet",
       "level1_status": "in_progress",
@@ -24,16 +24,71 @@
       "luck_rank_pct": null,
       "error_bot": null,
       "error_market": null,
-      "forecasts_checked": 27,
-      "research_runs": 1
+      "forecasts_checked": 73,
+      "research_runs": 2
     }
   ],
-  "bets": [],
+  "bets": [
+    {
+      "bet": "v1-0001",
+      "placed": "2026-12-07T18:55:15Z",
+      "category": "Economics",
+      "market": "Will CPI rise more than -0.1% in November 2026?",
+      "outcome_bet_on": "Above -0.1%",
+      "side": "YES",
+      "contracts": 34,
+      "cost": 10.36,
+      "bot_chance_pct": 46.0,
+      "price_paid_cents": 30.5,
+      "edge_pts": 15.5,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-10",
+      "test_no": null
+    },
+    {
+      "bet": "v1-0002",
+      "placed": "2026-12-07T18:55:15Z",
+      "category": "Economics",
+      "market": "How many initial jobless claims will there be the week ending Dec 5, 2026?",
+      "outcome_bet_on": "At least 205,000",
+      "side": "YES",
+      "contracts": 47,
+      "cost": 10.48,
+      "bot_chance_pct": 56.0,
+      "price_paid_cents": 22.3,
+      "edge_pts": 33.7,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-10",
+      "test_no": null
+    },
+    {
+      "bet": "v1-0003",
+      "placed": "2026-12-07T18:55:15Z",
+      "category": "Economics",
+      "market": "Will the Swiss National Bank hike 1-25bps at the December monetary policy assessment?",
+      "outcome_bet_on": "Hike 1-25bps",
+      "side": "NO",
+      "contracts": 11,
+      "cost": 9.66,
+      "bot_chance_pct": 93.0,
+      "price_paid_cents": 87.8,
+      "edge_pts": 5.2,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-10",
+      "test_no": null
+    }
+  ],
   "activity": [
     {
       "date": "2026-12-07",
-      "forecasts_checked": 27,
-      "bets_placed": 0,
+      "forecasts_checked": 73,
+      "bets_placed": 3,
       "bets_settled": 0
     }
   ]

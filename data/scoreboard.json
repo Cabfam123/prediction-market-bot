@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:02:57Z",
+  "updated_at": "2026-12-07T18:55:15Z",
   "bot_version": "v1",
   "settled_in_test": 0,
   "test_size": 150,
@@ -7,13 +7,13 @@
   "staked": 0,
   "wins": 0,
   "losses": 0,
-  "open_bets": 0,
+  "open_bets": 3,
   "level1": "IN PROGRESS - 0 of 150 settled bets so far",
   "level2": "not enough settled bets yet",
   "luck_bar": null,
   "luck_percentile_rank": null,
   "brier_bot": null,
   "brier_market": null,
-  "total_bets_placed": 0,
-  "decisions_logged": 43
+  "total_bets_placed": 3,
+  "decisions_logged": 89
 }
