@@ -24,7 +24,7 @@ def _clip(text, n):
     return text if len(text) <= n else text[: n - 3] + "..."
 
 
-LIST_FORMAT = 3  # bump to force a rebuild after changing how the list is made
+LIST_FORMAT = 4  # bump to force a rebuild after changing how the list is made
 
 
 def maybe_build(now):
@@ -56,6 +56,9 @@ def build(now):
             return False
         if (kalshi.dollars(m.get("volume_fp")) or 0) < MIN_MARKET_VOLUME:
             return False
+        occurred = parse_time(m.get("occurrence_datetime"))
+        if occurred and occurred < now:
+            return False  # the event already happened: outcome known, market one-sided
         return m.get("event_ticker") not in bet_events
 
     markets, scanned, finished = kalshi.scan("/markets", "markets", {

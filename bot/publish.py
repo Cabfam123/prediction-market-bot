@@ -1,0 +1,38 @@
+"""Publishes the dashboard data as an annotated git tag named "dashboard".
+
+The dashboard page reads it with the GitHub connector's get_tag tool, which
+returns the tag message as plain text. (File contents read through the
+connector don't reach the page, so data/dashboard.json alone isn't enough.)
+"""
+import json
+import os
+import subprocess
+import tempfile
+
+from .store import DASHBOARD_JSON, ROOT, log
+
+TAG = "dashboard"
+GIT = ["git", "-C", ROOT, "-c", "user.name=prediction-bot",
+       "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com"]
+
+
+def run(now):
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return  # only on GitHub's computers, where the push credentials exist
+    with open(DASHBOARD_JSON, encoding="utf-8") as f:
+        text = json.dumps(json.load(f), separators=(",", ":"), ensure_ascii=False)
+    with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as tf:
+        tf.write(text + "\n")
+        path = tf.name
+    try:
+        made = subprocess.run(GIT + ["tag", "-f", "-a", TAG, "--cleanup=verbatim", "-F", path, "HEAD"],
+                              capture_output=True, text=True)
+        if made.returncode:
+            log(f"publish: could not make the dashboard tag: {made.stderr.strip()[:300]}")
+            return
+        pushed = subprocess.run(GIT + ["push", "-f", "origin", f"refs/tags/{TAG}"],
+                                capture_output=True, text=True)
+        if pushed.returncode:
+            log(f"publish: could not push the dashboard tag: {pushed.stderr.strip()[:300]}")
+    finally:
+        os.unlink(path)

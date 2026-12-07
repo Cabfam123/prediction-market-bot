@@ -23,6 +23,13 @@ program in `bot/` compares your numbers with live prices and decides.
    agency decisions with public schedules, company announcements, science and
    technology milestones, entertainment results with public data. Prefer events
    that settle soonest. Skip events that are mostly unresearchable noise.
+
+   **Skip events whose outcome is already known or effectively decided**: an
+   election that has already been held, a day that is already over, a number
+   that has already been published. Nobody sells the losing side of a decided
+   market, so the program can't bet on it and the research is wasted. Choose
+   events that are still genuinely uncertain and will be decided at least
+   12 hours after you research them.
 3. **Do not look up prediction-market prices or betting odds** for these events
    (Kalshi, Polymarket, PredictIt, sportsbooks, odds sites). If you come across
    them anyway, set `"saw_market_odds": true` on that forecast. In this
@@ -38,9 +45,12 @@ program in `bot/` compares your numbers with live prices and decides.
 6. Calibrate. Start from base rates, adjust for evidence, and express real
    uncertainty. Overconfidence is the most common way forecasters lose money.
    Avoid 0 and 1 (the program clamps everything to 0.02-0.98 anyway).
-7. Write **one new file** named `forecasts/YYYY-MM-DDTHHMMZ.json` (current UTC
-   time) and commit it to `main`. Do not edit or delete any other file.
-   Copy every ticker exactly from the candidate files.
+7. Save **two files in one commit** to `main`, using the GitHub connector's
+   `push_files` tool: your forecast file, named `forecasts/YYYY-MM-DDTHHMMZ.json`
+   (current UTC time), and `tests/last_research.txt` containing just that file
+   name. The second file starts the bot straight away, so your forecasts are
+   checked against live prices within minutes. Do not edit or delete any other
+   file. Copy every ticker exactly from the candidate files.
 
 If nothing is worth forecasting, still write the file with an empty
 `"forecasts"` list and a `"note"` saying why.
