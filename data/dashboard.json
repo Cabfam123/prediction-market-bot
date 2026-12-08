@@ -1,9 +1,9 @@
 {
   "dashboard_format": 1,
-  "updated_at": "2026-12-08T10:59:40Z",
+  "updated_at": "2026-12-08T18:52:53Z",
   "summary": [
     {
-      "updated_at": "2026-12-08T10:59:40Z",
+      "updated_at": "2026-12-08T18:52:53Z",
       "bot_version": "v1",
       "settled_in_test": 0,
       "test_size": 150,
@@ -13,9 +13,9 @@
       "wins": 0,
       "losses": 0,
       "win_rate_pct": null,
-      "open_bets": 3,
-      "open_money": 30.5,
-      "bets_placed": 3,
+      "open_bets": 5,
+      "open_money": 51.39,
+      "bets_placed": 5,
       "level1": "IN PROGRESS - 0 of 150 settled bets so far",
       "level2": "not enough settled bets yet",
       "level1_status": "in_progress",
@@ -24,11 +24,47 @@
       "luck_rank_pct": null,
       "error_bot": null,
       "error_market": null,
-      "forecasts_checked": 73,
-      "research_runs": 2
+      "forecasts_checked": 119,
+      "research_runs": 3
     }
   ],
   "bets": [
+    {
+      "bet": "v1-0004",
+      "placed": "2026-12-08T18:52:53Z",
+      "category": "Economics",
+      "market": "How many dissenting votes at the next Fed meeting?",
+      "outcome_bet_on": "0",
+      "side": "NO",
+      "contracts": 27,
+      "cost": 10.44,
+      "bot_chance_pct": 62.0,
+      "price_paid_cents": 38.7,
+      "edge_pts": 23.3,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-09",
+      "test_no": null
+    },
+    {
+      "bet": "v1-0005",
+      "placed": "2026-12-08T18:52:53Z",
+      "category": "Economics",
+      "market": "Will the rate of CPI inflation be above 3.7% for the year ending in November 2026?",
+      "outcome_bet_on": "Above 3.7%",
+      "side": "YES",
+      "contracts": 52,
+      "cost": 10.45,
+      "bot_chance_pct": 47.0,
+      "price_paid_cents": 20.1,
+      "edge_pts": 26.9,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-10",
+      "test_no": null
+    },
     {
       "bet": "v1-0001",
       "placed": "2026-12-07T18:55:15Z",
@@ -89,6 +125,12 @@
       "date": "2026-12-07",
       "forecasts_checked": 73,
       "bets_placed": 3,
+      "bets_settled": 0
+    },
+    {
+      "date": "2026-12-08",
+      "forecasts_checked": 46,
+      "bets_placed": 2,
       "bets_settled": 0
     }
   ]

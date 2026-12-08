@@ -108,5 +108,25 @@
     "fee_type": "quadratic",
     "fee_multiplier": 1.0,
     "category": "Politics"
+  },
+  "KXFOMCDISSENTCOUNT": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXDOTPLOT": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXCBDTURKEY": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXCPIYOY": {
+    "fee_type": "quadratic_with_maker_fees",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
   }
 }
