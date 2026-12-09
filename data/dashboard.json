@@ -1,29 +1,29 @@
 {
   "dashboard_format": 1,
-  "updated_at": "2026-12-09T18:53:16Z",
+  "updated_at": "2026-12-09T23:30:23Z",
   "summary": [
     {
-      "updated_at": "2026-12-09T18:53:16Z",
+      "updated_at": "2026-12-09T23:30:23Z",
       "bot_version": "v1",
-      "settled_in_test": 0,
+      "settled_in_test": 1,
       "test_size": 150,
-      "net_profit": 0,
-      "money_bet": 0,
-      "return_pct": null,
+      "net_profit": -10.44,
+      "money_bet": 10.44,
+      "return_pct": -100.0,
       "wins": 0,
-      "losses": 0,
-      "win_rate_pct": null,
-      "open_bets": 11,
-      "open_money": 111.85,
+      "losses": 1,
+      "win_rate_pct": 0.0,
+      "open_bets": 10,
+      "open_money": 101.41,
       "bets_placed": 11,
-      "level1": "IN PROGRESS - 0 of 150 settled bets so far",
-      "level2": "not enough settled bets yet",
+      "level1": "IN PROGRESS - 1 of 150 settled bets so far",
+      "level2": "not there yet - luck bar +$16.56; the bot is ahead of 0.0% of no-skill replays (provisional until bet 150)",
       "level1_status": "in_progress",
-      "level2_status": "waiting",
-      "luck_bar": null,
-      "luck_rank_pct": null,
-      "error_bot": null,
-      "error_market": null,
+      "level2_status": "behind",
+      "luck_bar": 16.56,
+      "luck_rank_pct": 0.0,
+      "error_bot": 0.3844,
+      "error_market": 0.1225,
       "forecasts_checked": 153,
       "research_runs": 4
     }
@@ -149,11 +149,11 @@
       "bot_chance_pct": 62.0,
       "price_paid_cents": 38.7,
       "edge_pts": 23.3,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "lost",
+      "profit": -10.44,
+      "settled": "2026-12-09T23:30:23Z",
       "settles": "2026-12-09",
-      "test_no": null
+      "test_no": 1
     },
     {
       "bet": "v1-0005",
@@ -245,7 +245,7 @@
       "date": "2026-12-09",
       "forecasts_checked": 34,
       "bets_placed": 6,
-      "bets_settled": 0
+      "bets_settled": 1
     }
   ]
 }
