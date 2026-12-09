@@ -1,0 +1,467 @@
+{
+  "made_at": "2026-12-09T18:51:00Z",
+  "instructions_version": "v1",
+  "candidates_generated_at": "2026-12-09T07:43:56Z",
+  "dry_run": false,
+  "forecasts": [
+    {
+      "event_ticker": "KXCPICORE-26NOV",
+      "market_ticker": "KXCPICORE-26NOV-T0.0",
+      "prob_yes": 0.96,
+      "confidence": "medium",
+      "reasoning": "Consensus core MoM 0.2% (range 0.1-0.3). Unrounded: Goldman 0.16, Citi 0.16 (risk to 0.1), DB 0.22, Credit Agricole 0.24, BofA 0.26, Cleveland Fed nowcast 0.21. Modeled unrounded core ~N(0.205, 0.085); YES needs the one-decimal print above the threshold, so 'above 0.1' needs >=0.15 unrounded and 'above 0.2' needs >=0.25. Airfares up, used cars and health insurance down per GS; Oct was 0.3.",
+      "key_sources": [
+        "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
+        "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
+        "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCPICORE-26NOV",
+      "market_ticker": "KXCPICORE-26NOV-T0.1",
+      "prob_yes": 0.73,
+      "confidence": "medium",
+      "reasoning": "Consensus core MoM 0.2% (range 0.1-0.3). Unrounded: Goldman 0.16, Citi 0.16 (risk to 0.1), DB 0.22, Credit Agricole 0.24, BofA 0.26, Cleveland Fed nowcast 0.21. Modeled unrounded core ~N(0.205, 0.085); YES needs the one-decimal print above the threshold, so 'above 0.1' needs >=0.15 unrounded and 'above 0.2' needs >=0.25. Airfares up, used cars and health insurance down per GS; Oct was 0.3.",
+      "key_sources": [
+        "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
+        "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
+        "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCPICORE-26NOV",
+      "market_ticker": "KXCPICORE-26NOV-T0.2",
+      "prob_yes": 0.3,
+      "confidence": "medium",
+      "reasoning": "Consensus core MoM 0.2% (range 0.1-0.3). Unrounded: Goldman 0.16, Citi 0.16 (risk to 0.1), DB 0.22, Credit Agricole 0.24, BofA 0.26, Cleveland Fed nowcast 0.21. Modeled unrounded core ~N(0.205, 0.085); YES needs the one-decimal print above the threshold, so 'above 0.1' needs >=0.15 unrounded and 'above 0.2' needs >=0.25. Airfares up, used cars and health insurance down per GS; Oct was 0.3.",
+      "key_sources": [
+        "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
+        "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
+        "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCPICORE-26NOV",
+      "market_ticker": "KXCPICORE-26NOV-T0.3",
+      "prob_yes": 0.05,
+      "confidence": "medium",
+      "reasoning": "Consensus core MoM 0.2% (range 0.1-0.3). Unrounded: Goldman 0.16, Citi 0.16 (risk to 0.1), DB 0.22, Credit Agricole 0.24, BofA 0.26, Cleveland Fed nowcast 0.21. Modeled unrounded core ~N(0.205, 0.085); YES needs the one-decimal print above the threshold, so 'above 0.1' needs >=0.15 unrounded and 'above 0.2' needs >=0.25. Airfares up, used cars and health insurance down per GS; Oct was 0.3.",
+      "key_sources": [
+        "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
+        "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
+        "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCPICORE-26NOV",
+      "market_ticker": "KXCPICORE-26NOV-T0.4",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "Consensus core MoM 0.2% (range 0.1-0.3). Unrounded: Goldman 0.16, Citi 0.16 (risk to 0.1), DB 0.22, Credit Agricole 0.24, BofA 0.26, Cleveland Fed nowcast 0.21. Modeled unrounded core ~N(0.205, 0.085); YES needs the one-decimal print above the threshold, so 'above 0.1' needs >=0.15 unrounded and 'above 0.2' needs >=0.25. Airfares up, used cars and health insurance down per GS; Oct was 0.3.",
+      "key_sources": [
+        "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
+        "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
+        "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXECONSTATCPIYOY-26NOV",
+      "market_ticker": "KXECONSTATCPIYOY-26NOV-T3.4",
+      "prob_yes": 0.02,
+      "confidence": "low",
+      "reasoning": "Headline YoY forecasts: WSJ survey 3.7, Cleveland nowcast 3.73, BofA 3.7, Credit Agricole 3.63, DB 3.6, Goldman MoM -0.18 (implies ~3.6). Gasoline fell ~11% in Nov. Modeled YoY ~N(3.67, 0.10) and binned to one decimal. Base: Nov-2025 index exists (Oct-2025 missing), so YoY is published.",
+      "key_sources": [
+        "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
+        "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
+        "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXECONSTATCPIYOY-26NOV",
+      "market_ticker": "KXECONSTATCPIYOY-26NOV-T3.5",
+      "prob_yes": 0.09,
+      "confidence": "low",
+      "reasoning": "Headline YoY forecasts: WSJ survey 3.7, Cleveland nowcast 3.73, BofA 3.7, Credit Agricole 3.63, DB 3.6, Goldman MoM -0.18 (implies ~3.6). Gasoline fell ~11% in Nov. Modeled YoY ~N(3.67, 0.10) and binned to one decimal. Base: Nov-2025 index exists (Oct-2025 missing), so YoY is published.",
+      "key_sources": [
+        "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
+        "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
+        "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXECONSTATCPIYOY-26NOV",
+      "market_ticker": "KXECONSTATCPIYOY-26NOV-T3.6",
+      "prob_yes": 0.31,
+      "confidence": "medium",
+      "reasoning": "Headline YoY forecasts: WSJ survey 3.7, Cleveland nowcast 3.73, BofA 3.7, Credit Agricole 3.63, DB 3.6, Goldman MoM -0.18 (implies ~3.6). Gasoline fell ~11% in Nov. Modeled YoY ~N(3.67, 0.10) and binned to one decimal. Base: Nov-2025 index exists (Oct-2025 missing), so YoY is published.",
+      "key_sources": [
+        "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
+        "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
+        "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXECONSTATCPIYOY-26NOV",
+      "market_ticker": "KXECONSTATCPIYOY-26NOV-T3.7",
+      "prob_yes": 0.37,
+      "confidence": "medium",
+      "reasoning": "Headline YoY forecasts: WSJ survey 3.7, Cleveland nowcast 3.73, BofA 3.7, Credit Agricole 3.63, DB 3.6, Goldman MoM -0.18 (implies ~3.6). Gasoline fell ~11% in Nov. Modeled YoY ~N(3.67, 0.10) and binned to one decimal. Base: Nov-2025 index exists (Oct-2025 missing), so YoY is published.",
+      "key_sources": [
+        "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
+        "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
+        "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXECONSTATCPIYOY-26NOV",
+      "market_ticker": "KXECONSTATCPIYOY-26NOV-T3.8",
+      "prob_yes": 0.17,
+      "confidence": "low",
+      "reasoning": "Headline YoY forecasts: WSJ survey 3.7, Cleveland nowcast 3.73, BofA 3.7, Credit Agricole 3.63, DB 3.6, Goldman MoM -0.18 (implies ~3.6). Gasoline fell ~11% in Nov. Modeled YoY ~N(3.67, 0.10) and binned to one decimal. Base: Nov-2025 index exists (Oct-2025 missing), so YoY is published.",
+      "key_sources": [
+        "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
+        "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
+        "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXECONSTATCPIYOY-26NOV",
+      "market_ticker": "KXECONSTATCPIYOY-26NOV-T3.9",
+      "prob_yes": 0.03,
+      "confidence": "low",
+      "reasoning": "Headline YoY forecasts: WSJ survey 3.7, Cleveland nowcast 3.73, BofA 3.7, Credit Agricole 3.63, DB 3.6, Goldman MoM -0.18 (implies ~3.6). Gasoline fell ~11% in Nov. Modeled YoY ~N(3.67, 0.10) and binned to one decimal. Base: Nov-2025 index exists (Oct-2025 missing), so YoY is published.",
+      "key_sources": [
+        "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
+        "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
+        "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXECONSTATCPIYOY-26NOV",
+      "market_ticker": "KXECONSTATCPIYOY-26NOV-T4.0",
+      "prob_yes": 0.01,
+      "confidence": "low",
+      "reasoning": "Headline YoY forecasts: WSJ survey 3.7, Cleveland nowcast 3.73, BofA 3.7, Credit Agricole 3.63, DB 3.6, Goldman MoM -0.18 (implies ~3.6). Gasoline fell ~11% in Nov. Modeled YoY ~N(3.67, 0.10) and binned to one decimal. Base: Nov-2025 index exists (Oct-2025 missing), so YoY is published.",
+      "key_sources": [
+        "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
+        "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
+        "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCPICOREHEADMOM-26DEC10",
+      "market_ticker": "KXCPICOREHEADMOM-26DEC10-CVHMOM",
+      "prob_yes": 0.95,
+      "confidence": "high",
+      "reasoning": "Consensus core +0.2% MoM vs headline -0.1%; every bank forecast has headline negative (GS -0.18, DB -0.15, CA -0.16, Cleveland -0.06) and core +0.16 to +0.26. Gasoline fell ~11% in November, subtracting roughly 0.3-0.45pp from headline. Headline would need to tie or beat core (ties resolve No) - requires a very large miss on energy/food.",
+      "key_sources": [
+        "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
+        "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
+        "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXEGGS-NOV26",
+      "market_ticker": "KXEGGS-NOV26-0",
+      "prob_yes": 0.65,
+      "confidence": "low",
+      "reasoning": "BLS avg Grade A large eggs: Sep $2.272, Oct $2.320. USDA wholesale national large rose sharply through November from very low October levels (Oct avg ~36c; 46c Nov 6, 73c Nov 13, ~147c by early Dec before falling to ~102c Dec 8). Retail lags wholesale and holiday baking demand usually supports Nov prices, but retail ad prices fell in early Nov and retail is sticky at these wide margins.",
+      "key_sources": [
+        "https://fedratecalc.com/egg-prices/",
+        "https://the-scramble.com/",
+        "https://www.indexbox.io/blog/usda-egg-markets-overview-wholesale-egg-prices-rise-broadly-retail-features-shift-toward-cage-free/",
+        "https://www.indexbox.io/blog/usda-reports-wholesale-shell-egg-prices-higher-for-week-ending-november-6-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTURKEY-26DEC10",
+      "market_ticker": "KXCBDTURKEY-26DEC10-HOLD",
+      "prob_yes": 0.88,
+      "confidence": "high",
+      "reasoning": "Policy rate 36%. AA Finans poll (Dec 4): 19 of 20 economists expect hold, 1 expects 100bp cut. CBRT suspended one-week repo auctions Nov 26 (de facto tightening, funding via 39% O/N); ING and JPMorgan dropped December cut calls. Nov CPI 30.1% y/y. Small tail for a formal hike to align with 39% (as in Apr 2025) or a surprise cut.",
+      "key_sources": [
+        "https://web.matrixnews.in/news/c65l5prf45qzc/economists-expect-turkeys-central-bank-to-hold-rates-at-36-percent",
+        "https://www.fxstreet.com/news/turkish-lira-inflation-pressures-ease-but-december-rate-cut-unlikely-ing-202612031304",
+        "https://www.hurriyetdailynews.com/central-bank-to-hold-rate-setting-meeting-this-week-230237",
+        "https://www.turkiyetoday.com/business/jpmorgan-drops-december-january-rate-cut-forecasts-for-turkiye-3233344"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTURKEY-26DEC10",
+      "market_ticker": "KXCBDTURKEY-26DEC10-C250",
+      "prob_yes": 0.04,
+      "confidence": "medium",
+      "reasoning": "Policy rate 36%. AA Finans poll (Dec 4): 19 of 20 economists expect hold, 1 expects 100bp cut. CBRT suspended one-week repo auctions Nov 26 (de facto tightening, funding via 39% O/N); ING and JPMorgan dropped December cut calls. Nov CPI 30.1% y/y. Small tail for a formal hike to align with 39% (as in Apr 2025) or a surprise cut.",
+      "key_sources": [
+        "https://web.matrixnews.in/news/c65l5prf45qzc/economists-expect-turkeys-central-bank-to-hold-rates-at-36-percent",
+        "https://www.fxstreet.com/news/turkish-lira-inflation-pressures-ease-but-december-rate-cut-unlikely-ing-202612031304",
+        "https://www.hurriyetdailynews.com/central-bank-to-hold-rate-setting-meeting-this-week-230237",
+        "https://www.turkiyetoday.com/business/jpmorgan-drops-december-january-rate-cut-forecasts-for-turkiye-3233344"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTURKEY-26DEC10",
+      "market_ticker": "KXCBDTURKEY-26DEC10-C250P",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "Policy rate 36%. AA Finans poll (Dec 4): 19 of 20 economists expect hold, 1 expects 100bp cut. CBRT suspended one-week repo auctions Nov 26 (de facto tightening, funding via 39% O/N); ING and JPMorgan dropped December cut calls. Nov CPI 30.1% y/y. Small tail for a formal hike to align with 39% (as in Apr 2025) or a surprise cut.",
+      "key_sources": [
+        "https://web.matrixnews.in/news/c65l5prf45qzc/economists-expect-turkeys-central-bank-to-hold-rates-at-36-percent",
+        "https://www.fxstreet.com/news/turkish-lira-inflation-pressures-ease-but-december-rate-cut-unlikely-ing-202612031304",
+        "https://www.hurriyetdailynews.com/central-bank-to-hold-rate-setting-meeting-this-week-230237",
+        "https://www.turkiyetoday.com/business/jpmorgan-drops-december-january-rate-cut-forecasts-for-turkiye-3233344"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTURKEY-26DEC10",
+      "market_ticker": "KXCBDTURKEY-26DEC10-H250",
+      "prob_yes": 0.03,
+      "confidence": "medium",
+      "reasoning": "Policy rate 36%. AA Finans poll (Dec 4): 19 of 20 economists expect hold, 1 expects 100bp cut. CBRT suspended one-week repo auctions Nov 26 (de facto tightening, funding via 39% O/N); ING and JPMorgan dropped December cut calls. Nov CPI 30.1% y/y. Small tail for a formal hike to align with 39% (as in Apr 2025) or a surprise cut.",
+      "key_sources": [
+        "https://web.matrixnews.in/news/c65l5prf45qzc/economists-expect-turkeys-central-bank-to-hold-rates-at-36-percent",
+        "https://www.fxstreet.com/news/turkish-lira-inflation-pressures-ease-but-december-rate-cut-unlikely-ing-202612031304",
+        "https://www.hurriyetdailynews.com/central-bank-to-hold-rate-setting-meeting-this-week-230237",
+        "https://www.turkiyetoday.com/business/jpmorgan-drops-december-january-rate-cut-forecasts-for-turkiye-3233344"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTURKEY-26DEC10",
+      "market_ticker": "KXCBDTURKEY-26DEC10-H250P",
+      "prob_yes": 0.04,
+      "confidence": "medium",
+      "reasoning": "Policy rate 36%. AA Finans poll (Dec 4): 19 of 20 economists expect hold, 1 expects 100bp cut. CBRT suspended one-week repo auctions Nov 26 (de facto tightening, funding via 39% O/N); ING and JPMorgan dropped December cut calls. Nov CPI 30.1% y/y. Small tail for a formal hike to align with 39% (as in Apr 2025) or a surprise cut.",
+      "key_sources": [
+        "https://web.matrixnews.in/news/c65l5prf45qzc/economists-expect-turkeys-central-bank-to-hold-rates-at-36-percent",
+        "https://www.fxstreet.com/news/turkish-lira-inflation-pressures-ease-but-december-rate-cut-unlikely-ing-202612031304",
+        "https://www.hurriyetdailynews.com/central-bank-to-hold-rate-setting-meeting-this-week-230237",
+        "https://www.turkiyetoday.com/business/jpmorgan-drops-december-january-rate-cut-forecasts-for-turkiye-3233344"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXGOVTSHUTDOWN-26DEC12",
+      "market_ticker": "KXGOVTSHUTDOWN-26DEC12",
+      "prob_yes": 0.22,
+      "confidence": "low",
+      "reasoning": "Funding lapses 12:00am ET Sat Dec 12. House votes Wed Dec 9 on bipartisan Cole CR to Mar 19 (expected bipartisan support). Senate pursuing larger package; Democrats demand Iran offensive-ops limits but Duckworth says 'very close' with White House and would accept a separate amendment vote; Thune says some restriction will be included; one-week fallback CR discussed. Risks: chambers on different tracks, any senator can delay past Friday, OMB likely to order shutdown on a weekend lapse. Lapses have been frequent lately.",
+      "key_sources": [
+        "https://www.hngn.com/articles/274087/20261209/white-house-democrats-near-iran-war-deal-shutdown-looms.htm",
+        "https://www.yahoo.com/news/politics/articles/duckworth-says-senate-very-close-185201526.html",
+        "https://political.org/2026/12/08/congress-scrambles-to-avoid-government-shutdown-as-house-and-senate-pursue-rival-funding-plans-days-before-deadline/",
+        "https://www.hngn.com/articles/274070/20261207/iran-war-limits-emerge-price-shutdown-deal.htm"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBRAZILINF-26NOV",
+      "market_ticker": "KXBRAZILINF-26NOV-T4.70",
+      "prob_yes": 0.78,
+      "confidence": "medium",
+      "reasoning": "Oct-2026 IPCA 12m 4.63% (4.6284); Nov-2025 monthly IPCA 0.18% drops out. 12m = 1.046284*(1+m)/1.0018-1, so >4.70 needs m>=~0.26%, >4.80 needs m>=~0.35%, >4.90 needs m>=~0.45%. Nov IPCA-15 was 0.22% (below 0.36% consensus); post-release forecasts: XP 0.31%, another 0.35%. Food-at-home strong, gasoline falling. Modeled m~N(0.32,0.075).",
+      "key_sources": [
+        "https://spdiario.com.br/noticias/economia/ipca-de-novembro.html",
+        "https://conteudos.xpi.com.br/economia/ipca-15-de-novembro-alivio-disseminado-alimentacao-foi-a-excecao/",
+        "https://paraibabusiness.com.br/ibge-divulga-ipca-de-novembro-na-sexta-11-inflacao-em-12-meses-e-de-463/",
+        "https://www.moneytimes.com.br/ipca-15-desacelera-em-novembro-mas-sobe-464-em-12-meses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBRAZILINF-26NOV",
+      "market_ticker": "KXBRAZILINF-26NOV-T4.80",
+      "prob_yes": 0.37,
+      "confidence": "medium",
+      "reasoning": "Oct-2026 IPCA 12m 4.63% (4.6284); Nov-2025 monthly IPCA 0.18% drops out. 12m = 1.046284*(1+m)/1.0018-1, so >4.70 needs m>=~0.26%, >4.80 needs m>=~0.35%, >4.90 needs m>=~0.45%. Nov IPCA-15 was 0.22% (below 0.36% consensus); post-release forecasts: XP 0.31%, another 0.35%. Food-at-home strong, gasoline falling. Modeled m~N(0.32,0.075).",
+      "key_sources": [
+        "https://spdiario.com.br/noticias/economia/ipca-de-novembro.html",
+        "https://conteudos.xpi.com.br/economia/ipca-15-de-novembro-alivio-disseminado-alimentacao-foi-a-excecao/",
+        "https://paraibabusiness.com.br/ibge-divulga-ipca-de-novembro-na-sexta-11-inflacao-em-12-meses-e-de-463/",
+        "https://www.moneytimes.com.br/ipca-15-desacelera-em-novembro-mas-sobe-464-em-12-meses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBRAZILINF-26NOV",
+      "market_ticker": "KXBRAZILINF-26NOV-T4.90",
+      "prob_yes": 0.06,
+      "confidence": "medium",
+      "reasoning": "Oct-2026 IPCA 12m 4.63% (4.6284); Nov-2025 monthly IPCA 0.18% drops out. 12m = 1.046284*(1+m)/1.0018-1, so >4.70 needs m>=~0.26%, >4.80 needs m>=~0.35%, >4.90 needs m>=~0.45%. Nov IPCA-15 was 0.22% (below 0.36% consensus); post-release forecasts: XP 0.31%, another 0.35%. Food-at-home strong, gasoline falling. Modeled m~N(0.32,0.075).",
+      "key_sources": [
+        "https://spdiario.com.br/noticias/economia/ipca-de-novembro.html",
+        "https://conteudos.xpi.com.br/economia/ipca-15-de-novembro-alivio-disseminado-alimentacao-foi-a-excecao/",
+        "https://paraibabusiness.com.br/ibge-divulga-ipca-de-novembro-na-sexta-11-inflacao-em-12-meses-e-de-463/",
+        "https://www.moneytimes.com.br/ipca-15-desacelera-em-novembro-mas-sobe-464-em-12-meses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC14",
+      "market_ticker": "KXAAAGASW-26DEC14-3.3600",
+      "prob_yes": 0.98,
+      "confidence": "low",
+      "reasoning": "AAA regular national avg $3.4609 on Dec 9 (up 0.1c d/d, down 3.6c w/w); $3.4789 Dec 7, $3.5065 Nov 30. Decline has slowed to ~0.3-0.5c/day; GasBuddy sees stability in low-to-mid $3s. Brent spiked to ~$96 Dec 2 on Hormuz tanker attacks then fell back to ~$89-90 by Dec 8. Modeled Dec 14 value ~N(3.445, 0.03) with a modest upside tail for Iran escalation.",
+      "key_sources": [
+        "https://energynewsbeat.co/diesel/eia-sees-gasoline-falling-through-february-still-above-average-until-late-2027/",
+        "https://mynewsla.com/riverside/2026/12/09/riverside-county-gas-prices-drop-slightly-16/",
+        "https://www.nerdwallet.com/finance/learn/are-gas-prices-going-down",
+        "https://www.yahoo.com/news/us/articles/gas-prices-12-07-26-164500144.html",
+        "https://tradingeconomics.com/commodity/brent-crude-oil/news/582135"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC14",
+      "market_ticker": "KXAAAGASW-26DEC14-3.3800",
+      "prob_yes": 0.97,
+      "confidence": "low",
+      "reasoning": "AAA regular national avg $3.4609 on Dec 9 (up 0.1c d/d, down 3.6c w/w); $3.4789 Dec 7, $3.5065 Nov 30. Decline has slowed to ~0.3-0.5c/day; GasBuddy sees stability in low-to-mid $3s. Brent spiked to ~$96 Dec 2 on Hormuz tanker attacks then fell back to ~$89-90 by Dec 8. Modeled Dec 14 value ~N(3.445, 0.03) with a modest upside tail for Iran escalation.",
+      "key_sources": [
+        "https://energynewsbeat.co/diesel/eia-sees-gasoline-falling-through-february-still-above-average-until-late-2027/",
+        "https://mynewsla.com/riverside/2026/12/09/riverside-county-gas-prices-drop-slightly-16/",
+        "https://www.nerdwallet.com/finance/learn/are-gas-prices-going-down",
+        "https://www.yahoo.com/news/us/articles/gas-prices-12-07-26-164500144.html",
+        "https://tradingeconomics.com/commodity/brent-crude-oil/news/582135"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC14",
+      "market_ticker": "KXAAAGASW-26DEC14-3.4000",
+      "prob_yes": 0.93,
+      "confidence": "medium",
+      "reasoning": "AAA regular national avg $3.4609 on Dec 9 (up 0.1c d/d, down 3.6c w/w); $3.4789 Dec 7, $3.5065 Nov 30. Decline has slowed to ~0.3-0.5c/day; GasBuddy sees stability in low-to-mid $3s. Brent spiked to ~$96 Dec 2 on Hormuz tanker attacks then fell back to ~$89-90 by Dec 8. Modeled Dec 14 value ~N(3.445, 0.03) with a modest upside tail for Iran escalation.",
+      "key_sources": [
+        "https://energynewsbeat.co/diesel/eia-sees-gasoline-falling-through-february-still-above-average-until-late-2027/",
+        "https://mynewsla.com/riverside/2026/12/09/riverside-county-gas-prices-drop-slightly-16/",
+        "https://www.nerdwallet.com/finance/learn/are-gas-prices-going-down",
+        "https://www.yahoo.com/news/us/articles/gas-prices-12-07-26-164500144.html",
+        "https://tradingeconomics.com/commodity/brent-crude-oil/news/582135"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC14",
+      "market_ticker": "KXAAAGASW-26DEC14-3.4200",
+      "prob_yes": 0.8,
+      "confidence": "medium",
+      "reasoning": "AAA regular national avg $3.4609 on Dec 9 (up 0.1c d/d, down 3.6c w/w); $3.4789 Dec 7, $3.5065 Nov 30. Decline has slowed to ~0.3-0.5c/day; GasBuddy sees stability in low-to-mid $3s. Brent spiked to ~$96 Dec 2 on Hormuz tanker attacks then fell back to ~$89-90 by Dec 8. Modeled Dec 14 value ~N(3.445, 0.03) with a modest upside tail for Iran escalation.",
+      "key_sources": [
+        "https://energynewsbeat.co/diesel/eia-sees-gasoline-falling-through-february-still-above-average-until-late-2027/",
+        "https://mynewsla.com/riverside/2026/12/09/riverside-county-gas-prices-drop-slightly-16/",
+        "https://www.nerdwallet.com/finance/learn/are-gas-prices-going-down",
+        "https://www.yahoo.com/news/us/articles/gas-prices-12-07-26-164500144.html",
+        "https://tradingeconomics.com/commodity/brent-crude-oil/news/582135"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC14",
+      "market_ticker": "KXAAAGASW-26DEC14-3.4400",
+      "prob_yes": 0.57,
+      "confidence": "low",
+      "reasoning": "AAA regular national avg $3.4609 on Dec 9 (up 0.1c d/d, down 3.6c w/w); $3.4789 Dec 7, $3.5065 Nov 30. Decline has slowed to ~0.3-0.5c/day; GasBuddy sees stability in low-to-mid $3s. Brent spiked to ~$96 Dec 2 on Hormuz tanker attacks then fell back to ~$89-90 by Dec 8. Modeled Dec 14 value ~N(3.445, 0.03) with a modest upside tail for Iran escalation.",
+      "key_sources": [
+        "https://energynewsbeat.co/diesel/eia-sees-gasoline-falling-through-february-still-above-average-until-late-2027/",
+        "https://mynewsla.com/riverside/2026/12/09/riverside-county-gas-prices-drop-slightly-16/",
+        "https://www.nerdwallet.com/finance/learn/are-gas-prices-going-down",
+        "https://www.yahoo.com/news/us/articles/gas-prices-12-07-26-164500144.html",
+        "https://tradingeconomics.com/commodity/brent-crude-oil/news/582135"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC14",
+      "market_ticker": "KXAAAGASW-26DEC14-3.4600",
+      "prob_yes": 0.31,
+      "confidence": "low",
+      "reasoning": "AAA regular national avg $3.4609 on Dec 9 (up 0.1c d/d, down 3.6c w/w); $3.4789 Dec 7, $3.5065 Nov 30. Decline has slowed to ~0.3-0.5c/day; GasBuddy sees stability in low-to-mid $3s. Brent spiked to ~$96 Dec 2 on Hormuz tanker attacks then fell back to ~$89-90 by Dec 8. Modeled Dec 14 value ~N(3.445, 0.03) with a modest upside tail for Iran escalation.",
+      "key_sources": [
+        "https://energynewsbeat.co/diesel/eia-sees-gasoline-falling-through-february-still-above-average-until-late-2027/",
+        "https://mynewsla.com/riverside/2026/12/09/riverside-county-gas-prices-drop-slightly-16/",
+        "https://www.nerdwallet.com/finance/learn/are-gas-prices-going-down",
+        "https://www.yahoo.com/news/us/articles/gas-prices-12-07-26-164500144.html",
+        "https://tradingeconomics.com/commodity/brent-crude-oil/news/582135"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC14",
+      "market_ticker": "KXAAAGASW-26DEC14-3.4800",
+      "prob_yes": 0.12,
+      "confidence": "medium",
+      "reasoning": "AAA regular national avg $3.4609 on Dec 9 (up 0.1c d/d, down 3.6c w/w); $3.4789 Dec 7, $3.5065 Nov 30. Decline has slowed to ~0.3-0.5c/day; GasBuddy sees stability in low-to-mid $3s. Brent spiked to ~$96 Dec 2 on Hormuz tanker attacks then fell back to ~$89-90 by Dec 8. Modeled Dec 14 value ~N(3.445, 0.03) with a modest upside tail for Iran escalation.",
+      "key_sources": [
+        "https://energynewsbeat.co/diesel/eia-sees-gasoline-falling-through-february-still-above-average-until-late-2027/",
+        "https://mynewsla.com/riverside/2026/12/09/riverside-county-gas-prices-drop-slightly-16/",
+        "https://www.nerdwallet.com/finance/learn/are-gas-prices-going-down",
+        "https://www.yahoo.com/news/us/articles/gas-prices-12-07-26-164500144.html",
+        "https://tradingeconomics.com/commodity/brent-crude-oil/news/582135"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC14",
+      "market_ticker": "KXAAAGASW-26DEC14-3.5000",
+      "prob_yes": 0.05,
+      "confidence": "medium",
+      "reasoning": "AAA regular national avg $3.4609 on Dec 9 (up 0.1c d/d, down 3.6c w/w); $3.4789 Dec 7, $3.5065 Nov 30. Decline has slowed to ~0.3-0.5c/day; GasBuddy sees stability in low-to-mid $3s. Brent spiked to ~$96 Dec 2 on Hormuz tanker attacks then fell back to ~$89-90 by Dec 8. Modeled Dec 14 value ~N(3.445, 0.03) with a modest upside tail for Iran escalation.",
+      "key_sources": [
+        "https://energynewsbeat.co/diesel/eia-sees-gasoline-falling-through-february-still-above-average-until-late-2027/",
+        "https://mynewsla.com/riverside/2026/12/09/riverside-county-gas-prices-drop-slightly-16/",
+        "https://www.nerdwallet.com/finance/learn/are-gas-prices-going-down",
+        "https://www.yahoo.com/news/us/articles/gas-prices-12-07-26-164500144.html",
+        "https://tradingeconomics.com/commodity/brent-crude-oil/news/582135"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC14",
+      "market_ticker": "KXAAAGASW-26DEC14-3.5200",
+      "prob_yes": 0.03,
+      "confidence": "low",
+      "reasoning": "AAA regular national avg $3.4609 on Dec 9 (up 0.1c d/d, down 3.6c w/w); $3.4789 Dec 7, $3.5065 Nov 30. Decline has slowed to ~0.3-0.5c/day; GasBuddy sees stability in low-to-mid $3s. Brent spiked to ~$96 Dec 2 on Hormuz tanker attacks then fell back to ~$89-90 by Dec 8. Modeled Dec 14 value ~N(3.445, 0.03) with a modest upside tail for Iran escalation.",
+      "key_sources": [
+        "https://energynewsbeat.co/diesel/eia-sees-gasoline-falling-through-february-still-above-average-until-late-2027/",
+        "https://mynewsla.com/riverside/2026/12/09/riverside-county-gas-prices-drop-slightly-16/",
+        "https://www.nerdwallet.com/finance/learn/are-gas-prices-going-down",
+        "https://www.yahoo.com/news/us/articles/gas-prices-12-07-26-164500144.html",
+        "https://tradingeconomics.com/commodity/brent-crude-oil/news/582135"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC14",
+      "market_ticker": "KXAAAGASW-26DEC14-3.5400",
+      "prob_yes": 0.02,
+      "confidence": "low",
+      "reasoning": "AAA regular national avg $3.4609 on Dec 9 (up 0.1c d/d, down 3.6c w/w); $3.4789 Dec 7, $3.5065 Nov 30. Decline has slowed to ~0.3-0.5c/day; GasBuddy sees stability in low-to-mid $3s. Brent spiked to ~$96 Dec 2 on Hormuz tanker attacks then fell back to ~$89-90 by Dec 8. Modeled Dec 14 value ~N(3.445, 0.03) with a modest upside tail for Iran escalation.",
+      "key_sources": [
+        "https://energynewsbeat.co/diesel/eia-sees-gasoline-falling-through-february-still-above-average-until-late-2027/",
+        "https://mynewsla.com/riverside/2026/12/09/riverside-county-gas-prices-drop-slightly-16/",
+        "https://www.nerdwallet.com/finance/learn/are-gas-prices-going-down",
+        "https://www.yahoo.com/news/us/articles/gas-prices-12-07-26-164500144.html",
+        "https://tradingeconomics.com/commodity/brent-crude-oil/news/582135"
+      ],
+      "saw_market_odds": false
+    }
+  ]
+}
