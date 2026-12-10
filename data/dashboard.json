@@ -1,34 +1,52 @@
 {
   "dashboard_format": 1,
-  "updated_at": "2026-12-10T14:34:10Z",
+  "updated_at": "2026-12-10T18:50:50Z",
   "summary": [
     {
-      "updated_at": "2026-12-10T14:34:10Z",
+      "updated_at": "2026-12-10T18:50:50Z",
       "bot_version": "v1",
-      "settled_in_test": 5,
+      "settled_in_test": 8,
       "test_size": 150,
-      "net_profit": -40.39,
-      "money_bet": 51.39,
-      "return_pct": -78.6,
-      "wins": 1,
-      "losses": 4,
-      "win_rate_pct": 20.0,
-      "open_bets": 6,
-      "open_money": 60.46,
-      "bets_placed": 11,
-      "level1": "IN PROGRESS - 5 of 150 settled bets so far",
-      "level2": "not there yet - luck bar +$58.61; the bot is ahead of 3.9% of no-skill replays (provisional until bet 150)",
+      "net_profit": 9.08,
+      "money_bet": 81.92,
+      "return_pct": 11.1,
+      "wins": 3,
+      "losses": 5,
+      "win_rate_pct": 37.5,
+      "open_bets": 4,
+      "open_money": 40.49,
+      "bets_placed": 12,
+      "level1": "IN PROGRESS - 8 of 150 settled bets so far",
+      "level2": "not there yet - luck bar +$70.08; the bot is ahead of 69.7% of no-skill replays (provisional until bet 150)",
       "level1_status": "in_progress",
       "level2_status": "behind",
-      "luck_bar": 58.61,
-      "luck_rank_pct": 3.9,
-      "error_bot": 0.2271,
-      "error_market": 0.0566,
-      "forecasts_checked": 153,
-      "research_runs": 4
+      "luck_bar": 70.08,
+      "luck_rank_pct": 69.7,
+      "error_bot": 0.2556,
+      "error_market": 0.1944,
+      "forecasts_checked": 182,
+      "research_runs": 5
     }
   ],
   "bets": [
+    {
+      "bet": "v1-0012",
+      "placed": "2026-12-10T18:50:50Z",
+      "category": "Economics",
+      "market": "Will the Bank of England Hike 1-25bps at the December Monetary Policy Committee meeting?",
+      "outcome_bet_on": "Hike 1-25bps",
+      "side": "NO",
+      "contracts": 50,
+      "cost": 10.56,
+      "bot_chance_pct": 28.0,
+      "price_paid_cents": 21.1,
+      "edge_pts": 6.9,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-17",
+      "test_no": null
+    },
     {
       "bet": "v1-0006",
       "placed": "2026-12-09T18:53:16Z",
@@ -41,11 +59,11 @@
       "bot_chance_pct": 70.0,
       "price_paid_cents": 56.8,
       "edge_pts": 13.2,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "won",
+      "profit": 7.78,
+      "settled": "2026-12-10T18:50:50Z",
       "settles": "2026-12-10",
-      "test_no": null
+      "test_no": 6
     },
     {
       "bet": "v1-0007",
@@ -59,11 +77,11 @@
       "bot_chance_pct": 63.0,
       "price_paid_cents": 57.8,
       "edge_pts": 5.2,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "lost",
+      "profit": -9.82,
+      "settled": "2026-12-10T18:50:50Z",
       "settles": "2026-12-10",
-      "test_no": null
+      "test_no": 7
     },
     {
       "bet": "v1-0008",
@@ -77,11 +95,11 @@
       "bot_chance_pct": 35.0,
       "price_paid_cents": 16.9,
       "edge_pts": 18.1,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "won",
+      "profit": 51.51,
+      "settled": "2026-12-10T18:50:50Z",
       "settles": "2026-12-10",
-      "test_no": null
+      "test_no": 8
     },
     {
       "bet": "v1-0009",
@@ -249,9 +267,9 @@
     },
     {
       "date": "2026-12-10",
-      "forecasts_checked": 0,
-      "bets_placed": 0,
-      "bets_settled": 4
+      "forecasts_checked": 29,
+      "bets_placed": 1,
+      "bets_settled": 7
     }
   ]
 }
