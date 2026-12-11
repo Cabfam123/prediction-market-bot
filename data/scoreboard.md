@@ -1,32 +1,37 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-11T07:39:36Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-11T19:01:39Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
-- **Settled bets counted:** 8 of 150
-- **Net result after all costs:** +$9.08  (3 won, 5 lost)
-- **Paper money bet so far:** $81.92  (return +11.1%)
-- **Level 1 - net ahead:** IN PROGRESS - 8 of 150 settled bets so far
-- **Level 2 - luck check:** not there yet - luck bar +$70.08; the bot is ahead of 69.7% of no-skill replays (provisional until bet 150)
+- **Settled bets counted:** 9 of 150
+- **Net result after all costs:** +$10.42  (4 won, 5 lost)
+- **Paper money bet so far:** $91.58  (return +11.4%)
+- **Level 1 - net ahead:** IN PROGRESS - 9 of 150 settled bets so far
+- **Level 2 - luck check:** not there yet - luck bar +$67.42; the bot is ahead of 71.5% of no-skill replays (provisional until bet 150)
 
 ## Were the bot's chances more accurate than the market's?
 
-Average error on settled bets (lower is better): **bot 0.256** vs **market 0.194**.
+Average error on settled bets (lower is better): **bot 0.228** vs **market 0.176**.
 
-## Open bets (4)
+## Open bets (8)
 
 | Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
 |---|---|---|---|---|---|---|---|---|
 | v1-0009 | 2026-12-09 | Will the US government be shut down on Dec 12, 2026? Yes | NO | 14 | 0.68 | $9.74 | 78% | 2026-12-13 |
-| v1-0010 | 2026-12-09 | Will inflation in Brazil be above 4.90% in Nov 2026? Above 4.90% | NO | 11 | 0.87 | $9.66 | 94% | 2026-12-11 |
 | v1-0011 | 2026-12-09 | Will average **gas prices** be above $3.4400? Above 3.4400 | NO | 40 | 0.25 | $10.53 | 43% | 2026-12-14 |
 | v1-0012 | 2026-12-10 | Will the Bank of England Hike 1-25bps at the December Moneta Hike 1-25bps | NO | 50 | 0.20 | $10.56 | 28% | 2026-12-17 |
+| v1-0013 | 2026-12-11 | Will Bank Indonesia maintain the current rate at the Decembe Maintain current rate | NO | 27 | 0.36 | $10.16 | 56% | 2026-12-16 |
+| v1-0014 | 2026-12-11 | Will more than 2250000 people be **screened by the TSA** on  Above 2.25 million | NO | 35 | 0.28 | $10.24 | 36% | 2026-12-14 |
+| v1-0015 | 2026-12-11 | Will SpaceX launch another Starship before Dec 24, 2026? Before Dec 24, 2026 | NO | 19 | 0.50 | $9.89 | 68% | 2026-12-31 |
+| v1-0016 | 2026-12-11 | ZERO A.D.: The Birth of Christ Rotten Tomatoes score? Above 40 | NO | 61 | 0.16 | $10.45 | 24% | 2026-12-14 |
+| v1-0017 | 2026-12-11 | Will The Murder of JonBenet Ramsey: Limited Series : Season  The Murder of JonBenet Ramsey: | NO | 32 | 0.30 | $10.20 | 53% | 2026-12-15 |
 
 ## Most recent settled bets
 
 | Bet | Market | Side | Result | Profit/loss | Counts? |
 |---|---|---|---|---|---|
+| v1-0010 | Will inflation in Brazil be above 4.90% in Nov 2026? | NO | NO | +$1.34 | yes |
 | v1-0006 | Will CPI Core rise more than 0.2% in November? | NO | NO | +$7.78 | yes |
 | v1-0007 | CPI year-over-year in Nov 2026? | NO | YES | -$9.82 | yes |
 | v1-0008 | Will egg prices rise by more than 0% in Nov 2026? | NO | NO | +$51.51 | yes |
@@ -36,4 +41,4 @@ Average error on settled bets (lower is better): **bot 0.256** vs **market 0.194
 | v1-0005 | Will the rate of CPI inflation be above 3.7% for the year en | YES | NO | -$10.45 | yes |
 | v1-0004 | How many dissenting votes at the next Fed meeting? | NO | YES | -$10.44 | yes |
 
-*198 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
+*236 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
