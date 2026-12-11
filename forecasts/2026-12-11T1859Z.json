@@ -1,0 +1,507 @@
+{
+  "made_at": "2026-12-11T18:59:24Z",
+  "instructions_version": "v1",
+  "candidates_generated_at": "2026-12-11T07:39:36Z",
+  "dry_run": false,
+  "forecasts": [
+    {
+      "event_ticker": "KXCBDINDONESIA-26DEC16",
+      "market_ticker": "KXCBDINDONESIA-26DEC16-HOLD",
+      "prob_yes": 0.44,
+      "confidence": "low",
+      "reasoning": "BI hiked 25bp to 6.00% on Nov 18 (surprise, +125bp in 2026). Fed hiked 25bp Dec 9 and signalled 2 more 2027 hikes; rupiah near record low ~18,450/USD. Destry: Dec hike 'depends'. Goldman, UOB, Danamon expect 25bp hike to 6.25%; ING and Mirae expect hold. No hike market listed, so HOLD = 1 - P(hike). I put hike ~55%, hold ~44%, cut ~1%.",
+      "key_sources": [
+        "https://tradingeconomics.com/indonesia/interest-rate/news/518664",
+        "https://wisevoter.com/world/2026/12/11/asian-central-banks-rate-decisions-week-december-2026",
+        "https://pasardana.id/news/2026/11/19/bi-beri-sinyal-kembali-naikkan-suku-bunga-pada-desember-2026-rupiah-jadi-sorotan",
+        "https://tradingeconomics.com/indonesia/currency/news/584437"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDINDONESIA-26DEC16",
+      "market_ticker": "KXCBDINDONESIA-26DEC16-C25",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "BI is in a tightening cycle: it hiked 25bp to 6.00% on Nov 18 (+125bp in 2026), the rupiah is near a record low, and the Fed hiked on Dec 9. Economists are split between a hike and a hold; none expect a cut.",
+      "key_sources": [
+        "https://tradingeconomics.com/indonesia/interest-rate/news/518664",
+        "https://wisevoter.com/world/2026/12/11/asian-central-banks-rate-decisions-week-december-2026",
+        "https://pasardana.id/news/2026/11/19/bi-beri-sinyal-kembali-naikkan-suku-bunga-pada-desember-2026-rupiah-jadi-sorotan",
+        "https://tradingeconomics.com/indonesia/currency/news/584437"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDINDONESIA-26DEC16",
+      "market_ticker": "KXCBDINDONESIA-26DEC16-C25P",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "A cut of more than 25bp is essentially ruled out: BI is hiking to defend the rupiah after a Fed hike on Dec 9.",
+      "key_sources": [
+        "https://tradingeconomics.com/indonesia/interest-rate/news/518664",
+        "https://wisevoter.com/world/2026/12/11/asian-central-banks-rate-decisions-week-december-2026",
+        "https://pasardana.id/news/2026/11/19/bi-beri-sinyal-kembali-naikkan-suku-bunga-pada-desember-2026-rupiah-jadi-sorotan",
+        "https://tradingeconomics.com/indonesia/currency/news/584437"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-26DEC13",
+      "market_ticker": "KXTSAW-26DEC13-A2.20",
+      "prob_yes": 0.95,
+      "confidence": "medium",
+      "reasoning": "Week Nov30-Dec6 2026: 15,975,768 (avg 2.282M), -4.5% YoY; week to Nov 5 was -4.1%; Thanksgiving period ~-3%. Matching 2025 week (Dec 8-14) had ~16.59M (avg 2.370M). In 2025 the second December week was 0.9915x the first. Both methods give ~2.26-2.28M avg for Dec 7-13 2026. I model mean 2.265M, sd ~0.03-0.035M.",
+      "key_sources": [
+        "https://thecompanychronicle.com/story/tsa-week-to-december-6-2026-down-4-5-percent-sunday-down-7-8-percent",
+        "https://thebulkheadseat.com/?p=39896"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-26DEC13",
+      "market_ticker": "KXTSAW-26DEC13-A2.25",
+      "prob_yes": 0.64,
+      "confidence": "low",
+      "reasoning": "Week Nov30-Dec6 2026: 15,975,768 (avg 2.282M), -4.5% YoY; week to Nov 5 was -4.1%; Thanksgiving period ~-3%. Matching 2025 week (Dec 8-14) had ~16.59M (avg 2.370M). In 2025 the second December week was 0.9915x the first. Both methods give ~2.26-2.28M avg for Dec 7-13 2026. I model mean 2.265M, sd ~0.03-0.035M.",
+      "key_sources": [
+        "https://thecompanychronicle.com/story/tsa-week-to-december-6-2026-down-4-5-percent-sunday-down-7-8-percent",
+        "https://thebulkheadseat.com/?p=39896"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-26DEC13",
+      "market_ticker": "KXTSAW-26DEC13-A2.30",
+      "prob_yes": 0.14,
+      "confidence": "medium",
+      "reasoning": "Week Nov30-Dec6 2026: 15,975,768 (avg 2.282M), -4.5% YoY; week to Nov 5 was -4.1%; Thanksgiving period ~-3%. Matching 2025 week (Dec 8-14) had ~16.59M (avg 2.370M). In 2025 the second December week was 0.9915x the first. Both methods give ~2.26-2.28M avg for Dec 7-13 2026. I model mean 2.265M, sd ~0.03-0.035M.",
+      "key_sources": [
+        "https://thecompanychronicle.com/story/tsa-week-to-december-6-2026-down-4-5-percent-sunday-down-7-8-percent",
+        "https://thebulkheadseat.com/?p=39896"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-26DEC13",
+      "market_ticker": "KXTSAW-26DEC13-A2.35",
+      "prob_yes": 0.03,
+      "confidence": "medium",
+      "reasoning": "Week Nov30-Dec6 2026: 15,975,768 (avg 2.282M), -4.5% YoY; week to Nov 5 was -4.1%; Thanksgiving period ~-3%. Matching 2025 week (Dec 8-14) had ~16.59M (avg 2.370M). In 2025 the second December week was 0.9915x the first. Both methods give ~2.26-2.28M avg for Dec 7-13 2026. I model mean 2.265M, sd ~0.03-0.035M.",
+      "key_sources": [
+        "https://thecompanychronicle.com/story/tsa-week-to-december-6-2026-down-4-5-percent-sunday-down-7-8-percent",
+        "https://thebulkheadseat.com/?p=39896"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-26DEC13",
+      "market_ticker": "KXTSAW-26DEC13-A2.40",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "Week Nov30-Dec6 2026: 15,975,768 (avg 2.282M), -4.5% YoY; week to Nov 5 was -4.1%; Thanksgiving period ~-3%. Matching 2025 week (Dec 8-14) had ~16.59M (avg 2.370M). In 2025 the second December week was 0.9915x the first. Both methods give ~2.26-2.28M avg for Dec 7-13 2026. I model mean 2.265M, sd ~0.03-0.035M.",
+      "key_sources": [
+        "https://thecompanychronicle.com/story/tsa-week-to-december-6-2026-down-4-5-percent-sunday-down-7-8-percent",
+        "https://thebulkheadseat.com/?p=39896"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBWAYATTENDANCEW-26DEC13",
+      "market_ticker": "KXBWAYATTENDANCEW-26DEC13-A320000",
+      "prob_yes": 0.62,
+      "confidence": "low",
+      "reasoning": "W/e Dec 6 2026: 302,184 (36 shows). Same-week-pair growth (post-Thanksgiving week to next): 2023 +3.5%, 2024 +1.7% with one fewer show, 2025 +3.3% incl. a show with 2 previews -> ~+3% same-show. DOLLY began previews Dec 7 at the St. James (~1,700 seats), adding ~9-13k; no closings that week. Estimate ~311k + ~11k = ~322k, sd ~5k, so slightly better than even to clear 320,000.",
+      "key_sources": [
+        "https://kendavenport.com/broadway-grosses-w-e-12-6-2026/",
+        "https://kendavenport.com/broadway-grosses-w-e-12-14-2025/",
+        "https://kendavenport.com/broadway-grosses-w-e-12-15-2024/",
+        "https://theatregold.com/broadway-grosses-week-ending-12-06-2026/",
+        "https://www.broadway.com/buzz/207784/dolly-partons-story-comes-to-broadway-as-dolly-a-true-original-musical-begins-tonight/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSPACEXSTARSHIP-16",
+      "market_ticker": "KXSPACEXSTARSHIP-16-26DEC15",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "Flight 16 (B23/S43) NET Dec 16 only from planning docs; NOTAM hazard windows Dec 16-22, 21:00-22:55 UTC. Ship 43 static fires done Dec 5, but Booster 23 static fire planned Dec 10 did not happen; NSF host said Dec 10 it will not launch Dec 16. Still needs booster static fire, stacking, FAA sign-off. Starship Desk estimates Dec 20 best case, ~Jan 1 typical. Launches near Christmas rare; slip past Dec 22 likely means January.",
+      "key_sources": [
+        "https://starshipdesk.com/flights/F16/",
+        "https://www.neoteo.com/en/starship-flight-16-prep-points-to-a-possible-dec-16-window",
+        "https://driveteslacanada.ca/news/starship-flight-16-hazard-windows/",
+        "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSPACEXSTARSHIP-16",
+      "market_ticker": "KXSPACEXSTARSHIP-16-26DEC17",
+      "prob_yes": 0.04,
+      "confidence": "medium",
+      "reasoning": "Flight 16 (B23/S43) NET Dec 16 only from planning docs; NOTAM hazard windows Dec 16-22, 21:00-22:55 UTC. Ship 43 static fires done Dec 5, but Booster 23 static fire planned Dec 10 did not happen; NSF host said Dec 10 it will not launch Dec 16. Still needs booster static fire, stacking, FAA sign-off. Starship Desk estimates Dec 20 best case, ~Jan 1 typical. Launches near Christmas rare; slip past Dec 22 likely means January.",
+      "key_sources": [
+        "https://starshipdesk.com/flights/F16/",
+        "https://www.neoteo.com/en/starship-flight-16-prep-points-to-a-possible-dec-16-window",
+        "https://driveteslacanada.ca/news/starship-flight-16-hazard-windows/",
+        "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSPACEXSTARSHIP-16",
+      "market_ticker": "KXSPACEXSTARSHIP-16-26DEC20",
+      "prob_yes": 0.15,
+      "confidence": "medium",
+      "reasoning": "Flight 16 (B23/S43) NET Dec 16 only from planning docs; NOTAM hazard windows Dec 16-22, 21:00-22:55 UTC. Ship 43 static fires done Dec 5, but Booster 23 static fire planned Dec 10 did not happen; NSF host said Dec 10 it will not launch Dec 16. Still needs booster static fire, stacking, FAA sign-off. Starship Desk estimates Dec 20 best case, ~Jan 1 typical. Launches near Christmas rare; slip past Dec 22 likely means January.",
+      "key_sources": [
+        "https://starshipdesk.com/flights/F16/",
+        "https://www.neoteo.com/en/starship-flight-16-prep-points-to-a-possible-dec-16-window",
+        "https://driveteslacanada.ca/news/starship-flight-16-hazard-windows/",
+        "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSPACEXSTARSHIP-16",
+      "market_ticker": "KXSPACEXSTARSHIP-16-26DEC24",
+      "prob_yes": 0.32,
+      "confidence": "low",
+      "reasoning": "Flight 16 (B23/S43) NET Dec 16 only from planning docs; NOTAM hazard windows Dec 16-22, 21:00-22:55 UTC. Ship 43 static fires done Dec 5, but Booster 23 static fire planned Dec 10 did not happen; NSF host said Dec 10 it will not launch Dec 16. Still needs booster static fire, stacking, FAA sign-off. Starship Desk estimates Dec 20 best case, ~Jan 1 typical. Launches near Christmas rare; slip past Dec 22 likely means January.",
+      "key_sources": [
+        "https://starshipdesk.com/flights/F16/",
+        "https://www.neoteo.com/en/starship-flight-16-prep-points-to-a-possible-dec-16-window",
+        "https://driveteslacanada.ca/news/starship-flight-16-hazard-windows/",
+        "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBBSINGLE-26DEC19SAN",
+      "market_ticker": "KXBBSINGLE-26DEC19SAN-1T2",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "Santa Tell Me: #9 (Dec 5) -> #6 (Dec 12, 2026), best ever #5. Classics hold 1-5 (AIWFCIY, Jingle Bell Rock, Last Christmas, Rockin', Most Wonderful Time at #5). In 2025 it went #8 (Dec 13) -> #5 (Dec 20), passing Most Wonderful Time; Underneath the Tree (#8) has never been above #7. Don Toliver's NITROUS debut unlikely to push it out of the top 10. Most likely 5-6, else 7-10; 3-4 (~6%) not listed.",
+      "key_sources": [
+        "https://trygana.app/journal/christmas-songs-on-the-hot-100-2026",
+        "https://ca.billboard.com/charts/hot-100/2025-12-13",
+        "https://ca.billboard.com/charts/hot-100/2025-12-20",
+        "https://ratingsgamemusic.com/2026/12/08/don-tolivers-nitrous-projected-to-debut-at-no-1-with-162k-units/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBBSINGLE-26DEC19SAN",
+      "market_ticker": "KXBBSINGLE-26DEC19SAN-5T6",
+      "prob_yes": 0.66,
+      "confidence": "medium",
+      "reasoning": "Santa Tell Me: #9 (Dec 5) -> #6 (Dec 12, 2026), best ever #5. Classics hold 1-5 (AIWFCIY, Jingle Bell Rock, Last Christmas, Rockin', Most Wonderful Time at #5). In 2025 it went #8 (Dec 13) -> #5 (Dec 20), passing Most Wonderful Time; Underneath the Tree (#8) has never been above #7. Don Toliver's NITROUS debut unlikely to push it out of the top 10. Most likely 5-6, else 7-10; 3-4 (~6%) not listed.",
+      "key_sources": [
+        "https://trygana.app/journal/christmas-songs-on-the-hot-100-2026",
+        "https://ca.billboard.com/charts/hot-100/2025-12-13",
+        "https://ca.billboard.com/charts/hot-100/2025-12-20",
+        "https://ratingsgamemusic.com/2026/12/08/don-tolivers-nitrous-projected-to-debut-at-no-1-with-162k-units/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBBSINGLE-26DEC19SAN",
+      "market_ticker": "KXBBSINGLE-26DEC19SAN-7T10",
+      "prob_yes": 0.26,
+      "confidence": "medium",
+      "reasoning": "Santa Tell Me: #9 (Dec 5) -> #6 (Dec 12, 2026), best ever #5. Classics hold 1-5 (AIWFCIY, Jingle Bell Rock, Last Christmas, Rockin', Most Wonderful Time at #5). In 2025 it went #8 (Dec 13) -> #5 (Dec 20), passing Most Wonderful Time; Underneath the Tree (#8) has never been above #7. Don Toliver's NITROUS debut unlikely to push it out of the top 10. Most likely 5-6, else 7-10; 3-4 (~6%) not listed.",
+      "key_sources": [
+        "https://trygana.app/journal/christmas-songs-on-the-hot-100-2026",
+        "https://ca.billboard.com/charts/hot-100/2025-12-13",
+        "https://ca.billboard.com/charts/hot-100/2025-12-20",
+        "https://ratingsgamemusic.com/2026/12/08/don-tolivers-nitrous-projected-to-debut-at-no-1-with-162k-units/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBBSINGLE-26DEC19SAN",
+      "market_ticker": "KXBBSINGLE-26DEC19SAN-16T20",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "Santa Tell Me: #9 (Dec 5) -> #6 (Dec 12, 2026), best ever #5. Classics hold 1-5 (AIWFCIY, Jingle Bell Rock, Last Christmas, Rockin', Most Wonderful Time at #5). In 2025 it went #8 (Dec 13) -> #5 (Dec 20), passing Most Wonderful Time; Underneath the Tree (#8) has never been above #7. Don Toliver's NITROUS debut unlikely to push it out of the top 10. Most likely 5-6, else 7-10; 3-4 (~6%) not listed.",
+      "key_sources": [
+        "https://trygana.app/journal/christmas-songs-on-the-hot-100-2026",
+        "https://ca.billboard.com/charts/hot-100/2025-12-13",
+        "https://ca.billboard.com/charts/hot-100/2025-12-20",
+        "https://ratingsgamemusic.com/2026/12/08/don-tolivers-nitrous-projected-to-debut-at-no-1-with-162k-units/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ZER",
+      "market_ticker": "KXRT-ZER-25",
+      "prob_yes": 0.96,
+      "confidence": "medium",
+      "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
+        "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
+        "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
+        "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ZER",
+      "market_ticker": "KXRT-ZER-30",
+      "prob_yes": 0.95,
+      "confidence": "medium",
+      "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
+        "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
+        "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
+        "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ZER",
+      "market_ticker": "KXRT-ZER-35",
+      "prob_yes": 0.89,
+      "confidence": "medium",
+      "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
+        "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
+        "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
+        "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ZER",
+      "market_ticker": "KXRT-ZER-40",
+      "prob_yes": 0.76,
+      "confidence": "low",
+      "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
+        "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
+        "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
+        "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ZER",
+      "market_ticker": "KXRT-ZER-45",
+      "prob_yes": 0.52,
+      "confidence": "low",
+      "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
+        "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
+        "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
+        "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ZER",
+      "market_ticker": "KXRT-ZER-50",
+      "prob_yes": 0.27,
+      "confidence": "low",
+      "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
+        "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
+        "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
+        "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ZER",
+      "market_ticker": "KXRT-ZER-55",
+      "prob_yes": 0.1,
+      "confidence": "medium",
+      "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
+        "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
+        "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
+        "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ZER",
+      "market_ticker": "KXRT-ZER-60",
+      "prob_yes": 0.04,
+      "confidence": "medium",
+      "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
+        "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
+        "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
+        "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ZER",
+      "market_ticker": "KXRT-ZER-65",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
+        "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
+        "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
+        "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC14",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC14-MUR",
+      "prob_yes": 0.47,
+      "confidence": "low",
+      "reasoning": "Week Dec 8-14 US TV. 'The Murder of JonBenet Ramsey' (scripted, Melissa McCarthy/Clive Owen) dropped Dec 10: US-centric true crime with 5 days in window, the usual US #1 type. Fury vs Joshua streams live Fri Dec 11 (TV list; Canelo-Crawford was US #1, but this is a UK fight in US afternoon). Trinity was US daily #1 through Dec 9 but is in week 2 with poor reviews. P&P and Hunting Wives trail.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/murder-of-jonbenet-ramsey-cast-release-date",
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/trinity-pride-and-prejudice-the-hunting-wives-nov-30-dec-6/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/jake-paul-vs-anthony-joshua-fight-viewership/",
+        "https://www.comicbasics.com/canelo-alvarez-vs-terence-crawford-is-netflixs-most-watched-show-of-the-week-here-is-the-rest-of-the-top-10/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC14",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC14-TYS",
+      "prob_yes": 0.21,
+      "confidence": "low",
+      "reasoning": "Week Dec 8-14 US TV. 'The Murder of JonBenet Ramsey' (scripted, Melissa McCarthy/Clive Owen) dropped Dec 10: US-centric true crime with 5 days in window, the usual US #1 type. Fury vs Joshua streams live Fri Dec 11 (TV list; Canelo-Crawford was US #1, but this is a UK fight in US afternoon). Trinity was US daily #1 through Dec 9 but is in week 2 with poor reviews. P&P and Hunting Wives trail.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/murder-of-jonbenet-ramsey-cast-release-date",
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/trinity-pride-and-prejudice-the-hunting-wives-nov-30-dec-6/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/jake-paul-vs-anthony-joshua-fight-viewership/",
+        "https://www.comicbasics.com/canelo-alvarez-vs-terence-crawford-is-netflixs-most-watched-show-of-the-week-here-is-the-rest-of-the-top-10/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC14",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC14-TRI",
+      "prob_yes": 0.16,
+      "confidence": "low",
+      "reasoning": "Week Dec 8-14 US TV. 'The Murder of JonBenet Ramsey' (scripted, Melissa McCarthy/Clive Owen) dropped Dec 10: US-centric true crime with 5 days in window, the usual US #1 type. Fury vs Joshua streams live Fri Dec 11 (TV list; Canelo-Crawford was US #1, but this is a UK fight in US afternoon). Trinity was US daily #1 through Dec 9 but is in week 2 with poor reviews. P&P and Hunting Wives trail.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/murder-of-jonbenet-ramsey-cast-release-date",
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/trinity-pride-and-prejudice-the-hunting-wives-nov-30-dec-6/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/jake-paul-vs-anthony-joshua-fight-viewership/",
+        "https://www.comicbasics.com/canelo-alvarez-vs-terence-crawford-is-netflixs-most-watched-show-of-the-week-here-is-the-rest-of-the-top-10/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC14",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC14-PRI",
+      "prob_yes": 0.06,
+      "confidence": "low",
+      "reasoning": "Week Dec 8-14 US TV. 'The Murder of JonBenet Ramsey' (scripted, Melissa McCarthy/Clive Owen) dropped Dec 10: US-centric true crime with 5 days in window, the usual US #1 type. Fury vs Joshua streams live Fri Dec 11 (TV list; Canelo-Crawford was US #1, but this is a UK fight in US afternoon). Trinity was US daily #1 through Dec 9 but is in week 2 with poor reviews. P&P and Hunting Wives trail.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/murder-of-jonbenet-ramsey-cast-release-date",
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/trinity-pride-and-prejudice-the-hunting-wives-nov-30-dec-6/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/jake-paul-vs-anthony-joshua-fight-viewership/",
+        "https://www.comicbasics.com/canelo-alvarez-vs-terence-crawford-is-netflixs-most-watched-show-of-the-week-here-is-the-rest-of-the-top-10/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC14",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC14-THE",
+      "prob_yes": 0.06,
+      "confidence": "low",
+      "reasoning": "Week Dec 8-14 US TV. 'The Murder of JonBenet Ramsey' (scripted, Melissa McCarthy/Clive Owen) dropped Dec 10: US-centric true crime with 5 days in window, the usual US #1 type. Fury vs Joshua streams live Fri Dec 11 (TV list; Canelo-Crawford was US #1, but this is a UK fight in US afternoon). Trinity was US daily #1 through Dec 9 but is in week 2 with poor reviews. P&P and Hunting Wives trail.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/murder-of-jonbenet-ramsey-cast-release-date",
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/trinity-pride-and-prejudice-the-hunting-wives-nov-30-dec-6/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/jake-paul-vs-anthony-joshua-fight-viewership/",
+        "https://www.comicbasics.com/canelo-alvarez-vs-terence-crawford-is-netflixs-most-watched-show-of-the-week-here-is-the-rest-of-the-top-10/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC14",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC14-COL",
+      "prob_yes": 0.02,
+      "confidence": "low",
+      "reasoning": "Week Dec 8-14 US TV. 'The Murder of JonBenet Ramsey' (scripted, Melissa McCarthy/Clive Owen) dropped Dec 10: US-centric true crime with 5 days in window, the usual US #1 type. Fury vs Joshua streams live Fri Dec 11 (TV list; Canelo-Crawford was US #1, but this is a UK fight in US afternoon). Trinity was US daily #1 through Dec 9 but is in week 2 with poor reviews. P&P and Hunting Wives trail.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/murder-of-jonbenet-ramsey-cast-release-date",
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/trinity-pride-and-prejudice-the-hunting-wives-nov-30-dec-6/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/jake-paul-vs-anthony-joshua-fight-viewership/",
+        "https://www.comicbasics.com/canelo-alvarez-vs-terence-crawford-is-netflixs-most-watched-show-of-the-week-here-is-the-rest-of-the-top-10/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC14",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC14-THET",
+      "prob_yes": 0.01,
+      "confidence": "low",
+      "reasoning": "Week Dec 8-14 US TV. 'The Murder of JonBenet Ramsey' (scripted, Melissa McCarthy/Clive Owen) dropped Dec 10: US-centric true crime with 5 days in window, the usual US #1 type. Fury vs Joshua streams live Fri Dec 11 (TV list; Canelo-Crawford was US #1, but this is a UK fight in US afternoon). Trinity was US daily #1 through Dec 9 but is in week 2 with poor reviews. P&P and Hunting Wives trail.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/murder-of-jonbenet-ramsey-cast-release-date",
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/trinity-pride-and-prejudice-the-hunting-wives-nov-30-dec-6/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/jake-paul-vs-anthony-joshua-fight-viewership/",
+        "https://www.comicbasics.com/canelo-alvarez-vs-terence-crawford-is-netflixs-most-watched-show-of-the-week-here-is-the-rest-of-the-top-10/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXMICHELINEARN-NYC14DEC26THREE",
+      "market_ticker": "KXMICHELINEARN-NYC14DEC26THREE-ASKA",
+      "prob_yes": 0.08,
+      "confidence": "low",
+      "reasoning": "Ceremony Dec 14. 2025 NYC guide has 15 two-star restaurants (incl. Atomix, Aska, Cesar, Chef's Table at Brooklyn Fare, odo, Saga, Sushi Noz). Recent pace is about one NYC promotion to 3 stars per year (Jungsik 2024, Sushi Sho 2025); many years have none. Atomix is arguably the strongest candidate. Split ~50% chance of any promotion across ~6 plausible names. Brooklyn Fare was demoted to 2 after Cesar Ramirez left, so a rebound is less likely.",
+      "key_sources": [
+        "https://guide.michelin.com/ie/en/article/michelin-guide-ceremony/all-the-stars-in-the-michelin-guide-to-new-york-city-2025",
+        "https://en.wikipedia.org/wiki/List_of_Michelin_3-star_restaurants_in_the_United_States",
+        "https://chefsmag.com/brief/the-calendar/michelin-guide-northeast-cities-2026-ceremony-new-york/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXMICHELINEARN-NYC14DEC26THREE",
+      "market_ticker": "KXMICHELINEARN-NYC14DEC26THREE-CESAR",
+      "prob_yes": 0.09,
+      "confidence": "low",
+      "reasoning": "Ceremony Dec 14. 2025 NYC guide has 15 two-star restaurants (incl. Atomix, Aska, Cesar, Chef's Table at Brooklyn Fare, odo, Saga, Sushi Noz). Recent pace is about one NYC promotion to 3 stars per year (Jungsik 2024, Sushi Sho 2025); many years have none. Atomix is arguably the strongest candidate. Split ~50% chance of any promotion across ~6 plausible names. Brooklyn Fare was demoted to 2 after Cesar Ramirez left, so a rebound is less likely.",
+      "key_sources": [
+        "https://guide.michelin.com/ie/en/article/michelin-guide-ceremony/all-the-stars-in-the-michelin-guide-to-new-york-city-2025",
+        "https://en.wikipedia.org/wiki/List_of_Michelin_3-star_restaurants_in_the_United_States",
+        "https://chefsmag.com/brief/the-calendar/michelin-guide-northeast-cities-2026-ceremony-new-york/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXMICHELINEARN-NYC14DEC26THREE",
+      "market_ticker": "KXMICHELINEARN-NYC14DEC26THREE-BROOKFARE",
+      "prob_yes": 0.03,
+      "confidence": "medium",
+      "reasoning": "Ceremony Dec 14. 2025 NYC guide has 15 two-star restaurants (incl. Atomix, Aska, Cesar, Chef's Table at Brooklyn Fare, odo, Saga, Sushi Noz). Recent pace is about one NYC promotion to 3 stars per year (Jungsik 2024, Sushi Sho 2025); many years have none. Atomix is arguably the strongest candidate. Split ~50% chance of any promotion across ~6 plausible names. Brooklyn Fare was demoted to 2 after Cesar Ramirez left, so a rebound is less likely.",
+      "key_sources": [
+        "https://guide.michelin.com/ie/en/article/michelin-guide-ceremony/all-the-stars-in-the-michelin-guide-to-new-york-city-2025",
+        "https://en.wikipedia.org/wiki/List_of_Michelin_3-star_restaurants_in_the_United_States",
+        "https://chefsmag.com/brief/the-calendar/michelin-guide-northeast-cities-2026-ceremony-new-york/"
+      ],
+      "saw_market_odds": false
+    }
+  ]
+}
