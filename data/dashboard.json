@@ -1,29 +1,29 @@
 {
   "dashboard_format": 1,
-  "updated_at": "2026-12-12T01:36:24Z",
+  "updated_at": "2026-12-12T16:58:57Z",
   "summary": [
     {
-      "updated_at": "2026-12-12T01:36:24Z",
+      "updated_at": "2026-12-12T16:58:57Z",
       "bot_version": "v1",
-      "settled_in_test": 9,
+      "settled_in_test": 10,
       "test_size": 150,
-      "net_profit": 10.42,
-      "money_bet": 91.58,
-      "return_pct": 11.4,
-      "wins": 4,
+      "net_profit": 14.68,
+      "money_bet": 101.32,
+      "return_pct": 14.5,
+      "wins": 5,
       "losses": 5,
-      "win_rate_pct": 44.4,
-      "open_bets": 8,
-      "open_money": 81.77,
+      "win_rate_pct": 50.0,
+      "open_bets": 7,
+      "open_money": 72.03,
       "bets_placed": 17,
-      "level1": "IN PROGRESS - 9 of 150 settled bets so far",
-      "level2": "not there yet - luck bar +$67.42; the bot is ahead of 71.5% of no-skill replays (provisional until bet 150)",
+      "level1": "IN PROGRESS - 10 of 150 settled bets so far",
+      "level2": "not there yet - luck bar +$67.68; the bot is ahead of 73.5% of no-skill replays (provisional until bet 150)",
       "level1_status": "in_progress",
       "level2_status": "behind",
-      "luck_bar": 67.42,
-      "luck_rank_pct": 71.5,
-      "error_bot": 0.2276,
-      "error_market": 0.176,
+      "luck_bar": 67.68,
+      "luck_rank_pct": 73.5,
+      "error_bot": 0.2097,
+      "error_market": 0.169,
       "forecasts_checked": 220,
       "research_runs": 6
     }
@@ -203,11 +203,11 @@
       "bot_chance_pct": 78.0,
       "price_paid_cents": 69.6,
       "edge_pts": 8.4,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "won",
+      "profit": 4.26,
+      "settled": "2026-12-12T16:58:57Z",
       "settles": "2026-12-13",
-      "test_no": null
+      "test_no": 10
     },
     {
       "bet": "v1-0010",
@@ -365,6 +365,12 @@
       "date": "2026-12-11",
       "forecasts_checked": 38,
       "bets_placed": 5,
+      "bets_settled": 1
+    },
+    {
+      "date": "2026-12-12",
+      "forecasts_checked": 0,
+      "bets_placed": 0,
       "bets_settled": 1
     }
   ]

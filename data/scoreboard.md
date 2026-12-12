@@ -1,24 +1,23 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-12T01:36:24Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-12T16:58:57Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
-- **Settled bets counted:** 9 of 150
-- **Net result after all costs:** +$10.42  (4 won, 5 lost)
-- **Paper money bet so far:** $91.58  (return +11.4%)
-- **Level 1 - net ahead:** IN PROGRESS - 9 of 150 settled bets so far
-- **Level 2 - luck check:** not there yet - luck bar +$67.42; the bot is ahead of 71.5% of no-skill replays (provisional until bet 150)
+- **Settled bets counted:** 10 of 150
+- **Net result after all costs:** +$14.68  (5 won, 5 lost)
+- **Paper money bet so far:** $101.32  (return +14.5%)
+- **Level 1 - net ahead:** IN PROGRESS - 10 of 150 settled bets so far
+- **Level 2 - luck check:** not there yet - luck bar +$67.68; the bot is ahead of 73.5% of no-skill replays (provisional until bet 150)
 
 ## Were the bot's chances more accurate than the market's?
 
-Average error on settled bets (lower is better): **bot 0.228** vs **market 0.176**.
+Average error on settled bets (lower is better): **bot 0.210** vs **market 0.169**.
 
-## Open bets (8)
+## Open bets (7)
 
 | Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
 |---|---|---|---|---|---|---|---|---|
-| v1-0009 | 2026-12-09 | Will the US government be shut down on Dec 12, 2026? Yes | NO | 14 | 0.68 | $9.74 | 78% | 2026-12-13 |
 | v1-0011 | 2026-12-09 | Will average **gas prices** be above $3.4400? Above 3.4400 | NO | 40 | 0.25 | $10.53 | 43% | 2026-12-14 |
 | v1-0012 | 2026-12-10 | Will the Bank of England Hike 1-25bps at the December Moneta Hike 1-25bps | NO | 50 | 0.20 | $10.56 | 28% | 2026-12-17 |
 | v1-0013 | 2026-12-11 | Will Bank Indonesia maintain the current rate at the Decembe Maintain current rate | NO | 27 | 0.36 | $10.16 | 56% | 2026-12-16 |
@@ -31,6 +30,7 @@ Average error on settled bets (lower is better): **bot 0.228** vs **market 0.176
 
 | Bet | Market | Side | Result | Profit/loss | Counts? |
 |---|---|---|---|---|---|
+| v1-0009 | Will the US government be shut down on Dec 12, 2026? | NO | NO | +$4.26 | yes |
 | v1-0010 | Will inflation in Brazil be above 4.90% in Nov 2026? | NO | NO | +$1.34 | yes |
 | v1-0006 | Will CPI Core rise more than 0.2% in November? | NO | NO | +$7.78 | yes |
 | v1-0007 | CPI year-over-year in Nov 2026? | NO | YES | -$9.82 | yes |
