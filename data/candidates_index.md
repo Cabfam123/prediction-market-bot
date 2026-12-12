@@ -1,72 +1,82 @@
-# Research candidates - 2026-12-11T19:01:39Z
+# Research candidates - 2026-12-12T01:36:24Z
 
 One line per event: category | event ticker | title | markets | expected settlement (UTC).
 Full rules for each market are in data/candidates.json. No prices here on purpose (rule 8).
 
-- Entertainment | KXTOURCANCEL-LOOP-12DEC26 | Ed Sheeran Loop Tour · Number of Dates Cancelled - Before Dec 12, 2026| 15 | 2026-12-12T05:00
-- Politics | KXTRUTHSOCIALD-26DEC11 | Trump Truth Social posts on Dec 11, 2026? - On Dec 11, 2026| 7 | 2026-12-12T05:00
-- Crypto | KXBTCTHRESHOLD-11DEC26 | Where will Bitcoin end today? - 11:59 PM ET on Dec 11, 2026| 1 | 2026-12-12T05:04
-- Economics | KXAAAGASD-26DEC12 | US gas prices tomorrow - On Dec 12, 2026| 8 | 2026-12-12T15:00
-- Politics | KXATCFUNDING-26NOV | Will new air traffic control modernization funding become law? - Before Jul 1, 2027| 2 | 2026-12-12T15:00
-- Politics | KXGOVTFULLFUND-26DEC | When will the next government funding bill become law? - the next government funding bill| 3 | 2026-12-12T15:00
-- Politics | KXDEFAPPROP-26NOV | When will the FY2027 defense appropriations bill become law? - the FY2027 defense appropriations bill| 2 | 2026-12-12T15:00
+- Economics | KXAAAGASCDWA-26DEC12 | Washington gas price tomorrow - On Dec 12, 2026| 1 | 2026-12-12T15:00
 - Politics | KXTRUMPPHOTOD-26DEC13 | Will Trump be photographed today? - 12/7-12/13| 3 | 2026-12-12T15:00
+- Economics | KXAAAGASCDNY-26DEC12 | New York gas price tomorrow - On Dec 12, 2026| 1 | 2026-12-12T15:00
 - Politics | KXTRUMPENDORSEMENTS-26DEC11 | How many people will Trump endorse on Truth Social this week? (12/5-12/11) - Dec 5, 2026 to Dec 11, 2026| 1 | 2026-12-12T15:00
+- Economics | KXAAAGASCDND-26DEC12 | North Dakota gas price tomorrow - On Dec 12, 2026| 1 | 2026-12-12T15:00
 - Politics | KXCISAEXTEND-26OCT | Will the Cybersecurity Information Sharing Act of 2015 be extended? - Before Dec 12, 2026| 1 | 2026-12-12T15:00
+- Economics | KXAAAGASCDME-26DEC12 | Maine gas price tomorrow - On Dec 12, 2026| 1 | 2026-12-12T15:00
+- Economics | KXAAAGASCDMD-26DEC12 | Maryland gas price tomorrow - On Dec 12, 2026| 1 | 2026-12-12T15:00
+- Economics | KXAAAGASCDDE-26DEC12 | Delaware gas price tomorrow - On Dec 12, 2026| 1 | 2026-12-12T15:00
+- Economics | KXAAAGASCDCT-26DEC12 | Connecticut gas price tomorrow - On Dec 12, 2026| 1 | 2026-12-12T15:00
+- Economics | KXAAAGASCDAR-26DEC12 | Arkansas gas price tomorrow - On Dec 12, 2026| 1 | 2026-12-12T15:00
 - Politics | KXTRUMPAPPROVE-26DEC12 | Trump's RCP approval average on Dec 12, 2026? - On Dec 12, 2026| 8 | 2026-12-12T17:59
-- Climate and Weather | KXLOWTSFO-26DEC11 | Lowest temperature in San Francisco on Dec 11, 2026? - On Dec 11, 2026| 5 | 2026-12-12T20:00
-- Climate and Weather | KXLOWTSEA-26DEC11 | Lowest temperature in Seattle on Dec 11, 2026? - On Dec 11, 2026| 2 | 2026-12-12T20:00
+- Climate and Weather | KXLOWTSFO-26DEC11 | Lowest temperature in San Francisco on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
+- Climate and Weather | KXLOWTSEA-26DEC11 | Lowest temperature in Seattle on Dec 11, 2026? - On Dec 11, 2026| 4 | 2026-12-12T20:00
 - Climate and Weather | KXLOWTSAN-26DEC11 | Lowest temperature in San Diego on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
 - Climate and Weather | KXLOWTLV-26DEC11 | Lowest temperature in Las Vegas on Dec 11, 2026? - On Dec 11, 2026| 4 | 2026-12-12T20:00
 - Climate and Weather | KXLOWTLAX-26DEC11 | Lowest temperature in Los Angeles on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
 - Climate and Weather | KXHIGHTSFO-26DEC11 | Highest temperature in San Francisco on Dec 11, 2026? - On Dec 11, 2026| 5 | 2026-12-12T20:00
 - Climate and Weather | KXHIGHTSEA-26DEC11 | Highest temperature in Seattle on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
 - Climate and Weather | KXHIGHTSAN-26DEC11 | Highest temperature in San Diego on Dec 11, 2026? - On Dec 11, 2026| 3 | 2026-12-12T20:00
-- Climate and Weather | KXHIGHTLV-26DEC11 | Highest temperature in Las Vegas on Dec 11, 2026? - On Dec 11, 2026| 5 | 2026-12-12T20:00
+- Climate and Weather | KXHIGHTLV-26DEC11 | Highest temperature in Las Vegas on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
 - Climate and Weather | KXHIGHLAX-26DEC11 | Highest temperature in Los Angeles on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
-- Climate and Weather | KXLOWTPHX-26DEC11 | Lowest temperature in Phoenix on Dec 11, 2026? - On Dec 11, 2026| 4 | 2026-12-12T20:00
-- Climate and Weather | KXLOWTDEN-26DEC11 | Lowest temperature in Denver on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
-- Climate and Weather | KXHIGHTPHX-26DEC11 | Highest temperature in Phoenix on Dec 11, 2026? - On Dec 11, 2026| 5 | 2026-12-12T20:00
-- Climate and Weather | KXHIGHDEN-26DEC11 | Highest temperature in Denver on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
-- Climate and Weather | KXLOWTSATX-26DEC11 | Lowest temperature in San Antonio on Dec 11, 2026? - On Dec 11, 2026| 5 | 2026-12-12T20:00
-- Climate and Weather | KXLOWTOKC-26DEC11 | Lowest temperature in Oklahoma City on Dec 11, 2026? - On Dec 11, 2026| 5 | 2026-12-12T20:00
-- Climate and Weather | KXLOWTNOLA-26DEC11 | Lowest temperature in New Orleans on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
-- Climate and Weather | KXLOWTMIN-26DEC11 | Lowest temperature in Minneapolis on Dec 11, 2026? - On Dec 11, 2026| 3 | 2026-12-12T20:00
-- Climate and Weather | KXLOWTHOU-26DEC11 | Lowest temperature in Houston on Dec 11, 2026? - On Dec 11, 2026| 5 | 2026-12-12T20:00
-- Climate and Weather | KXLOWTDAL-26DEC11 | Lowest temperature in Dallas on Dec 11, 2026? - On Dec 11, 2026| 5 | 2026-12-12T20:00
-- Climate and Weather | KXLOWTCHI-26DEC11 | Lowest temperature in Chicago on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
-- Climate and Weather | KXLOWTAUS-26DEC11 | Lowest temperature in Austin on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
-- Climate and Weather | KXHIGHTSATX-26DEC11 | Highest temperature in San Antonio on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
-- Climate and Weather | KXHIGHTOKC-26DEC11 | Highest temperature in Oklahoma City on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
-- Climate and Weather | KXHIGHTNOLA-26DEC11 | Highest temperature in New Orleans on Dec 11, 2026? - On Dec 11, 2026| 5 | 2026-12-12T20:00
-- Climate and Weather | KXHIGHTMIN-26DEC11 | Highest temperature in Minneapolis on Dec 11, 2026? - On Dec 11, 2026| 5 | 2026-12-12T20:00
-- Climate and Weather | KXHIGHTHOU-26DEC11 | Highest temperature in Houston on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
-- Climate and Weather | KXHIGHTDAL-26DEC11 | Highest temperature in Dallas on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
-- Climate and Weather | KXHIGHCHI-26DEC11 | Highest temperature in Chicago on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
-- Climate and Weather | KXHIGHAUS-26DEC11 | Highest temperature in Austin on Dec 11, 2026? - On Dec 11, 2026| 6 | 2026-12-12T20:00
+- Crypto | KXXRPD-26DEC1217 |  XRP price at Dec 12, 2026 at 5pm EST?
+ - On Dec 12, 2026 at 5pm EST| 7 | 2026-12-12T22:05
+- Crypto | KXSOLD-26DEC1217 | SOL price on Dec 12, 2026 at 5pm EST? - On Dec 12, 2026 at 5pm EST| 5 | 2026-12-12T22:05
+- Crypto | KXETHD-26DEC1217 | ETH price on Dec 12, 2026 at 5pm EST? - On Dec 12, 2026 at 5pm EST| 9 | 2026-12-12T22:05
+- Crypto | KXETH-26DEC1217 | ETH price range on Dec 12, 2026 at 5pm EST? - On Dec 12, 2026 at 5pm EST| 4 | 2026-12-12T22:05
+- Crypto | KXBTCD-26DEC1217 | BTC price on Dec 12, 2026 at 5pm EST? - On Dec 12, 2026 at 5pm EST| 28 | 2026-12-12T22:05
+- Crypto | KXBTC-26DEC1217 | BTC price range on Dec 12, 2026 at 5pm EST? - On Dec 12, 2026 at 5pm EST| 10 | 2026-12-12T22:05
 - Entertainment | KXROLEINPRODUCTION-MAC26DEC12 | Will Macklemore open for Ed Sheeran's Loop Tour again? - Ed Sheeran's Loop Tour 2026| 1 | 2026-12-13T04:59
+- Climate and Weather | KXRAIN-26DEC11 | Where will it rain on Dec 11, 2026? - On Dec 11, 2026| 5 | 2026-12-13T04:59
+- Climate and Weather | KXBIGGESTQUAKE-12DEC26 | What will the biggest earthquake be on Dec 12, 2026? - Worldwide on Dec 12, 2026| 2 | 2026-12-13T05:00
 - Science and Technology | KXZAIVSPEND-12DEC26 | Z.AI share of spend on Dec 12, 2026 (Vercel) - Dec 12, 2026| 3 | 2026-12-13T15:00
-- Science and Technology | KXZAIVREQ-12DEC26 | Z.AI share of requests on Dec 12, 2026 (Vercel) - Dec 12, 2026| 3 | 2026-12-13T15:00
 - Entertainment | KXPUREALBUMS-WOR26DEC10 | WOR$T GIRL IN AMERICA / wor$t man in america: First Week Pure Album Sales - WOR$T GIRL IN AMERICA / wor$t man in america | December 04, 2026 - December 10, 2026| 2 | 2026-12-13T15:00
-- Science and Technology | KXOSSPEND-12DEC26 | Open source share of spend on Dec 12, 2026 (Vercel) - Dec 12, 2026| 3 | 2026-12-13T15:00
+- Science and Technology | KXZAIVREQ-12DEC26 | Z.AI share of requests on Dec 12, 2026 (Vercel) - Dec 12, 2026| 3 | 2026-12-13T15:00
 - Entertainment | KXPUREALBUMS-NIT26DEC10 | NITROUS: First Week Pure Album Sales - NITROUS | December 04, 2026 - December 10, 2026| 13 | 2026-12-13T15:00
-- Science and Technology | KXOPENVSPEND-12DEC26 | OpenAI share of spend on Dec 12, 2026 (Vercel) - Dec 12, 2026| 2 | 2026-12-13T15:00
+- Science and Technology | KXOSSPEND-12DEC26 | Open source share of spend on Dec 12, 2026 (Vercel) - Dec 12, 2026| 3 | 2026-12-13T15:00
 - Entertainment | KXALBUMSTREAMS-WOR26DEC10 | WOR$T GIRL IN AMERICA / wor$t man in america: First Week Streams - WOR$T GIRL IN AMERICA / wor$t man in america | December 04, 2026 - December 10, 2026| 4 | 2026-12-13T15:00
-- Science and Technology | KXMOONVSPEND-12DEC26 | Moonshot AI share of spend on Dec 12, 2026 (Vercel) - Dec 12, 2026| 1 | 2026-12-13T15:00
+- Science and Technology | KXOPENVSPEND-12DEC26 | OpenAI share of spend on Dec 12, 2026 (Vercel) - Dec 12, 2026| 2 | 2026-12-13T15:00
 - Entertainment | KXALBUMSTREAMS-NIT26DEC10 | NITROUS: First Week Streams - NITROUS | December 04, 2026 - December 10, 2026| 2 | 2026-12-13T15:00
-- Science and Technology | KXGOOGVSPEND-12DEC26 | Google share of spend on Dec 12, 2026 (Vercel) - Dec 12, 2026| 2 | 2026-12-13T15:00
+- Politics | KXGOVTFULLFUND-26DEC | When will the next government funding bill become law? - the next government funding bill| 3 | 2026-12-13T15:00
+- Science and Technology | KXOPENVREQ-12DEC26 | OpenAI share of requests on Dec 12, 2026 (Vercel) - Dec 12, 2026| 1 | 2026-12-13T15:00
 - Entertainment | KXALBUMEQUIV-WOR26DEC10 | WOR$T GIRL IN AMERICA / wor$t man in america: First Week Album Equivalent Units - WOR$T GIRL IN AMERICA / wor$t man in america | December 04, 2026 - December 10, 2026| 10 | 2026-12-13T15:00
-- Science and Technology | KXGOOGVREQ-12DEC26 | Google share of requests on Dec 12, 2026 (Vercel) - Dec 12, 2026| 4 | 2026-12-13T15:00
-- Entertainment | KXALBUMEQUIV-PLA26DEC10 | Playaz Only Live Once: First Week Album Equivalent Units - Playaz Only Live Once | December 04, 2026 - December 10, 2026| 8 | 2026-12-13T15:00
-- Science and Technology | KXDEEPVREQ-12DEC26 | DeepSeek share of requests on Dec 12, 2026 (Vercel) - Dec 12, 2026| 1 | 2026-12-13T15:00
-- Entertainment | KXALBUMEQUIV-NIT26DEC10 | NITROUS: First Week Album Equivalent Units - NITROUS | December 04, 2026 - December 10, 2026| 16 | 2026-12-13T15:00
 - Politics | KXTRUMPGOLFD-26DEC11 | When will Trump golf this weekend? (12/11-12/13) - 12/11-12/13| 4 | 2026-12-13T15:00
-- Science and Technology | KXANTHVSPEND-12DEC26 | Anthropic share of spend on Dec 12, 2026 (Vercel) - Dec 12, 2026| 1 | 2026-12-13T15:00
+- Science and Technology | KXMOONVSPEND-12DEC26 | Moonshot AI share of spend on Dec 12, 2026 (Vercel) - Dec 12, 2026| 2 | 2026-12-13T15:00
+- Entertainment | KXALBUMEQUIV-PLA26DEC10 | Playaz Only Live Once: First Week Album Equivalent Units - Playaz Only Live Once | December 04, 2026 - December 10, 2026| 8 | 2026-12-13T15:00
 - Politics | KXTRUMPNOMNUM-26DEC06 | How many nominations will Trump send to the Senate this week? (12/6-12/12) - 12/6-12/12| 5 | 2026-12-13T15:00
-- Science and Technology | KXANTHVREQ-12DEC26 | Anthropic share of requests on Dec 12, 2026 (Vercel) - Dec 12, 2026| 7 | 2026-12-13T15:00
-- Politics | KXTRUMPACT-26DEC06 | How many presidential actions will Trump take this week? (12/6-12/12) - 12/6-12/12| 4 | 2026-12-13T15:00
+- Science and Technology | KXGOOGVSPEND-12DEC26 | Google share of spend on Dec 12, 2026 (Vercel) - Dec 12, 2026| 2 | 2026-12-13T15:00
+- Entertainment | KXALBUMEQUIV-NIT26DEC10 | NITROUS: First Week Album Equivalent Units - NITROUS | December 04, 2026 - December 10, 2026| 16 | 2026-12-13T15:00
+- Politics | KXTRUMPACT-26DEC06 | How many presidential actions will Trump take this week? (12/6-12/12) - 12/6-12/12| 1 | 2026-12-13T15:00
+- Science and Technology | KXGOOGVREQ-12DEC26 | Google share of requests on Dec 12, 2026 (Vercel) - Dec 12, 2026| 4 | 2026-12-13T15:00
 - Politics | KXTRUTHSOCIAL-26DEC12 | Trump Truth Social posts this week? (12/6-12/12) - Dec 6, 2026 to Dec 12, 2026| 7 | 2026-12-13T15:00
-- Financials | KXUSDJPYEVENT-13DEC261950 | USD/JPY at 7:50pm ET · BOJ Tankan survey - Dec 13, 2026 at 7:50pm ET| 5 | 2026-12-14T00:50
+- Science and Technology | KXDEEPVREQ-12DEC26 | DeepSeek share of requests on Dec 12, 2026 (Vercel) - Dec 12, 2026| 1 | 2026-12-13T15:00
+- Science and Technology | KXANTHVSPEND-12DEC26 | Anthropic share of spend on Dec 12, 2026 (Vercel) - Dec 12, 2026| 5 | 2026-12-13T15:00
+- Science and Technology | KXANTHVREQ-12DEC26 | Anthropic share of requests on Dec 12, 2026 (Vercel) - Dec 12, 2026| 7 | 2026-12-13T15:00
+- Climate and Weather | KXLOWTLV-26DEC12 | Lowest temperature in Las Vegas on Dec 12, 2026? - On Dec 12, 2026| 1 | 2026-12-13T20:00
+- Climate and Weather | KXLOWTLAX-26DEC12 | Lowest temperature in Los Angeles on Dec 12, 2026? - On Dec 12, 2026| 1 | 2026-12-13T20:00
+- Climate and Weather | KXHIGHTSFO-26DEC12 | Highest temperature in San Francisco on Dec 12, 2026? - On Dec 12, 2026| 4 | 2026-12-13T20:00
+- Climate and Weather | KXHIGHTSEA-26DEC12 | Highest temperature in Seattle on Dec 12, 2026? - On Dec 12, 2026| 5 | 2026-12-13T20:00
+- Climate and Weather | KXHIGHTLV-26DEC12 | Highest temperature in Las Vegas on Dec 12, 2026? - On Dec 12, 2026| 5 | 2026-12-13T20:00
+- Climate and Weather | KXHIGHLAX-26DEC12 | Highest temperature in Los Angeles on Dec 12, 2026? - On Dec 12, 2026| 5 | 2026-12-13T20:00
+- Climate and Weather | KXLOWTPHX-26DEC12 | Lowest temperature in Phoenix on Dec 12, 2026? - On Dec 12, 2026| 2 | 2026-12-13T20:00
+- Climate and Weather | KXLOWTDEN-26DEC12 | Lowest temperature in Denver on Dec 12, 2026? - On Dec 12, 2026| 1 | 2026-12-13T20:00
+- Climate and Weather | KXHIGHTPHX-26DEC12 | Highest temperature in Phoenix on Dec 12, 2026? - On Dec 12, 2026| 4 | 2026-12-13T20:00
+- Climate and Weather | KXHIGHDEN-26DEC12 | Highest temperature in Denver on Dec 12, 2026? - On Dec 12, 2026| 4 | 2026-12-13T20:00
+- Climate and Weather | KXLOWTOKC-26DEC12 | Lowest temperature in Oklahoma City on Dec 12, 2026? - On Dec 12, 2026| 1 | 2026-12-13T20:00
+- Climate and Weather | KXLOWTMIN-26DEC12 | Lowest temperature in Minneapolis on Dec 12, 2026? - On Dec 12, 2026| 3 | 2026-12-13T20:00
+- Climate and Weather | KXLOWTDAL-26DEC12 | Lowest temperature in Dallas on Dec 12, 2026? - On Dec 12, 2026| 1 | 2026-12-13T20:00
+- Climate and Weather | KXLOWTCHI-26DEC12 | Lowest temperature in Chicago on Dec 12, 2026? - On Dec 12, 2026| 3 | 2026-12-13T20:00
+- Climate and Weather | KXLOWTAUS-26DEC12 | Lowest temperature in Austin on Dec 12, 2026? - On Dec 12, 2026| 1 | 2026-12-13T20:00
+- Climate and Weather | KXHIGHTSATX-26DEC12 | Highest temperature in San Antonio on Dec 12, 2026? - On Dec 12, 2026| 3 | 2026-12-13T20:00
+- Climate and Weather | KXHIGHTOKC-26DEC12 | Highest temperature in Oklahoma City on Dec 12, 2026? - On Dec 12, 2026| 4 | 2026-12-13T20:00
+- Climate and Weather | KXHIGHTMIN-26DEC12 | Highest temperature in Minneapolis on Dec 12, 2026? - On Dec 12, 2026| 5 | 2026-12-13T20:00
+- Financials | KXUSDJPYEVENT-13DEC261950 | USD/JPY at 7:50pm ET · BOJ Tankan survey - Dec 13, 2026 at 7:50pm ET| 7 | 2026-12-14T00:50
 - Entertainment | KXBWAYATTENDANCEW-26DEC13 | Broadway total attendance · week ending Dec 13, 2026 - Week ending December 13, 2026| 1 | 2026-12-14T04:59
 - Politics | KXTRUMPUFC-26DEC | Will Donald Trump attend UFC 335? - On Dec 12, 2026| 1 | 2026-12-14T04:59
 - Entertainment | KXMICHELINLOSE-NYC14DEC26LOSE | Which New York City restaurants lose Michelin stars in 2026? - New York City Lose (2026)| 5 | 2026-12-14T05:00
@@ -74,34 +84,38 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Entertainment | KXMICHELINEARN-NYC14DEC26THREE | Which New York City restaurants earn three Michelin stars in 2026? - New York City Three (2026)| 3 | 2026-12-14T05:00
 - Entertainment | KXMICHELINEARN-NYC14DEC26FIRST | Which New York City restaurants earn a Michelin star in 2026? - New York City First (2026)| 6 | 2026-12-14T05:00
 - Economics | KXTSAD-26DEC11 | TSA passenger screenings on Dec 11, 2026 - December 11, 2026| 2 | 2026-12-14T14:30
+- Politics | KXTRUMPPHOTO-26DEC13 | How many days will Trump be photographed this week? (12/7-12/13)  - Dec 7, 2026 to Dec 13, 2026| 5 | 2026-12-14T15:00
 - Science and Technology | KXTECHRANKLISTAICODE-26DEC14 | Top Coding AI this week - On Dec 14, 2026| 4 | 2026-12-14T15:00
 - Science and Technology | KXLLM1-26DEC14 | Best AI this week - On Dec 14, 2026| 9 | 2026-12-14T15:00
 - Science and Technology | KXCHINAAI-26DEC14 | Top Chinese AI Company week of December 7th - On Dec 14, 2026| 9 | 2026-12-14T15:00
-- Politics | KXTRUMPPHOTO-26DEC13 | How many days will Trump be photographed this week? (12/7-12/13)  - Dec 7, 2026 to Dec 13, 2026| 5 | 2026-12-14T15:00
-- Commodities | KXWTI-26DEC1414 | Oil Price (WTI) on Dec 14, 2026? - Dec 14, 2026| 3 | 2026-12-14T19:30
-- Commodities | KXSILVERD-26DEC1417 | Silver price on Dec 14, 2026 at 5:00 PM EST? - Dec 14, 2026 at 5:00 PM EST| 1 | 2026-12-14T22:00
-- Commodities | KXNATGASD-26DEC1417 | Natural gas price on Dec 14, 2026 at 5:00 PM EST? - Dec 14, 2026 at 5:00 PM EST| 2 | 2026-12-14T22:00
-- Commodities | KXGOLDD-26DEC1417 | Gold price on Dec 14, 2026 at 5:00 PM EST? - Dec 14, 2026 at 5:00 PM EST| 8 | 2026-12-14T22:00
-- Commodities | KXBRENTD-26DEC1417 | Brent crude oil price on Dec 14, 2026 at 5:00 PM EST? - Dec 14, 2026 at 5:00 PM EST| 1 | 2026-12-14T22:00
-- Financials | KXAUDUSDEVENT-14DEC262200 | AUD/USD at 10:00pm ET · China retail sales + industrial production - Dec 14, 2026 · China retail sales + industrial production · 10:00pm ET| 2 | 2026-12-15T03:00
+- Commodities | KXWTI-26DEC1414 | Oil Price (WTI) on Dec 14, 2026? - Dec 14, 2026| 9 | 2026-12-14T19:30
+- Financials | KXUST10AD-26DEC14 | 10Y US Treasury yield on Dec 14, 2026? - On Dec 14, 2026| 4 | 2026-12-14T20:30
+- Commodities | KXSILVERD-26DEC1417 | Silver price on Dec 14, 2026 at 5:00 PM EST? - Dec 14, 2026 at 5:00 PM EST| 3 | 2026-12-14T22:00
+- Commodities | KXNATGASD-26DEC1417 | Natural gas price on Dec 14, 2026 at 5:00 PM EST? - Dec 14, 2026 at 5:00 PM EST| 19 | 2026-12-14T22:00
+- Commodities | KXGOLDD-26DEC1417 | Gold price on Dec 14, 2026 at 5:00 PM EST? - Dec 14, 2026 at 5:00 PM EST| 15 | 2026-12-14T22:00
+- Commodities | KXBRENTD-26DEC1417 | Brent crude oil price on Dec 14, 2026 at 5:00 PM EST? - Dec 14, 2026 at 5:00 PM EST| 3 | 2026-12-14T22:00
+- Financials | KXAUDUSDEVENT-14DEC262200 | AUD/USD at 10:00pm ET · China retail sales + industrial production - Dec 14, 2026 · China retail sales + industrial production · 10:00pm ET| 4 | 2026-12-15T03:00
 - Economics | KXCBDHUNGARY-26DEC15 | Hungary rate decision in December - Dec 15, 2026 meeting| 5 | 2026-12-15T13:00
 - Financials | KX2YRRATEEVENT-15DEC260845 | US 2Y Treasury yield at 8:45am ET · US PPI - Dec 15, 2026 · US PPI · 8:45am ET| 2 | 2026-12-15T13:45
 - Financials | KX10YRRATEEVENT-15DEC260845 | US 10Y Treasury yield at 8:45am ET · US PPI - Dec 15, 2026 · US PPI · 8:45am ET| 3 | 2026-12-15T13:45
-- Crypto | KXBTCEVENT-15DEC260930 | Bitcoin at 9:30am ET · US PPI - Dec 15, 2026 · 9:30am EST · US PPI| 2 | 2026-12-15T14:30
-- Financials | KXUSDMXNEVENT-15DEC260930 | USD/MXN at 9:30am ET · US PPI - Dec 15, 2026 · US PPI · 9:30am ET| 1 | 2026-12-15T14:30
 - Commodities | KXSILVEREVENT-15DEC260930 | Silver at 9:30am ET · US PPI - Dec 15, 2026 · 9:30am ET · 1 hour after US PPI| 1 | 2026-12-15T14:30
-- Financials | KXUSDCADEVENT-15DEC260930 | USD/CAD at 9:30am ET · US PPI - Dec 15, 2026 · US PPI · 9:30am ET| 1 | 2026-12-15T14:30
+- Financials | KXUSDMXNEVENT-15DEC260930 | USD/MXN at 9:30am ET · US PPI - Dec 15, 2026 · US PPI · 9:30am ET| 1 | 2026-12-15T14:30
 - Commodities | KXGOLDEVENT-15DEC260930 | Gold at 9:30am ET · US PPI - Dec 15, 2026 · 9:30am ET · 1 hour after US PPI| 1 | 2026-12-15T14:30
+- Crypto | KXBTCEVENT-15DEC260930 | Bitcoin at 9:30am ET · US PPI - Dec 15, 2026 · 9:30am EST · US PPI| 2 | 2026-12-15T14:30
+- Financials | KXUSDCADEVENT-15DEC260930 | USD/CAD at 9:30am ET · US PPI - Dec 15, 2026 · US PPI · 9:30am ET| 1 | 2026-12-15T14:30
 - Financials | KXEURUSDEVENT-15DEC260930 | EUR/USD at 9:30am ET · US PPI - Dec 15, 2026 · US PPI · 9:30am ET| 1 | 2026-12-15T14:30
-- Science and Technology | KXOPENVSPEND-14DEC26 | OpenAI share of spend on Dec 14, 2026 (Vercel) - Dec 14, 2026| 1 | 2026-12-15T15:00
-- Entertainment | KXSTEAMTOPSELLER-26DEC15 | Steam: Weekly Top Seller - Dec 8 - Dec 15, 2026| 7 | 2026-12-15T15:00
 - Politics | KXCONFIRMUELAND-26NOV18 | Will Eric Ueland be confirmed as U.S. Comptroller General? - Before July 2027| 2 | 2026-12-15T15:00
-- Entertainment | KXNETFLIXTOPVIEWSTV-26DEC14 | How many views will the #1 Show on Netflix have this week? - The chart published on Dec 15, 2026| 11 | 2026-12-15T15:00
 - Politics | KXARMAHOUSEVOTE-26NOV | Will the House vote on the American Reserve Modernization Act? - Before Jan 3, 2027| 2 | 2026-12-15T15:00
-- Entertainment | KXNETFLIXTOPVIEWSMOVIE-26DEC14 | How many views will the #1 Movie on Netflix have this week? - The chart published on Dec 15, 2026| 11 | 2026-12-15T15:00
+- Entertainment | KXSTEAMTOPSELLER-26DEC15 | Steam: Weekly Top Seller - Dec 8 - Dec 15, 2026| 8 | 2026-12-15T15:00
 - Politics | KXCONFIRMSEVERS-26NOV18 | Will the Senate confirm Danielle Thumann Severs to the FCC? - Before Jul 2027| 2 | 2026-12-15T15:00
+- Entertainment | KXNETFLIXTOPVIEWSTV-26DEC14 | How many views will the #1 Show on Netflix have this week? - The chart published on Dec 15, 2026| 11 | 2026-12-15T15:00
+- Science and Technology | KXOSSPEND-14DEC26 | Open source share of spend on Dec 14, 2026 (Vercel) - Dec 14, 2026| 1 | 2026-12-15T15:00
+- Entertainment | KXNETFLIXTOPVIEWSMOVIE-26DEC14 | How many views will the #1 Movie on Netflix have this week? - The chart published on Dec 15, 2026| 11 | 2026-12-15T15:00
+- Science and Technology | KXOPENVSPEND-14DEC26 | OpenAI share of spend on Dec 14, 2026 (Vercel) - Dec 14, 2026| 3 | 2026-12-15T15:00
 - Entertainment | KXNETFLIXRANKSHOWRUNNERUP-26DEC14 | #2 US Netflix Show this week? - The chart published on Dec 15, 2026| 10 | 2026-12-15T15:00
+- Science and Technology | KXGOOGVSPEND-14DEC26 | Google share of spend on Dec 14, 2026 (Vercel) - Dec 14, 2026| 1 | 2026-12-15T15:00
 - Entertainment | KXNETFLIXRANKSHOWGLOBAL-26DEC14 | Top Global Netflix Show this week? - The chart published on Dec 15, 2026| 5 | 2026-12-15T15:00
+- Science and Technology | KXANTHVSPEND-14DEC26 | Anthropic share of spend on Dec 14, 2026 (Vercel) - Dec 14, 2026| 2 | 2026-12-15T15:00
 - Entertainment | KXNETFLIXRANKSHOWGLOBAL2-26DEC14 | #2 Global Netflix Show this week? - The chart published on Dec 15, 2026| 4 | 2026-12-15T15:00
 - Entertainment | KXNETFLIXRANKMOVIERUNNERUP-26DEC14 | #2 US Netflix Movie this week? - The chart published on Dec 15, 2026| 6 | 2026-12-15T15:00
 - Entertainment | KXNETFLIXRANKMOVIEGLOBAL-26DEC14 | Top Global Netflix Movie this week? - The chart published on Dec 15, 2026| 6 | 2026-12-15T15:00
@@ -111,6 +125,7 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Entertainment | KXBBSINGLE-26DEC19STU | "stupid song" · Billboard Hot 100 rank (Dec 19, 2026) - stupid song | Dec 19, 2026| 7 | 2026-12-15T18:00
 - Entertainment | KXBBSINGLE-26DEC19SAN | "Santa Tell Me" · Billboard Hot 100 rank (Dec 19, 2026) - Santa Tell Me | Dec 19, 2026| 9 | 2026-12-15T18:00
 - Entertainment | KXBBSINGLE-26DEC19ROC | "Rockin' Around The Christmas Tree" · Billboard Hot 100 rank (Dec 19, 2026) - Rockin' Around The Christmas Tree | Dec 19, 2026| 9 | 2026-12-15T18:00
+- Entertainment | KXBBSINGLE-26DEC19LET | "Let It Snow! Let It Snow! Let It Snow!" · Billboard Hot 100 rank (Dec 19, 2026) - Let It Snow! Let It Snow! Let It Snow! | Dec 19, 2026| 1 | 2026-12-15T18:00
 - Entertainment | KXBBSINGLE-26DEC19LAS | "Last Christmas" · Billboard Hot 100 rank (Dec 19, 2026) - Last Christmas | Dec 19, 2026| 10 | 2026-12-15T18:00
 - Politics | KXSUEZWEEKLY-26DEC13 | Traffic through the Suez Canal? (12/7 - 12/13) - 12/7 - 12/13| 11 | 2026-12-15T21:00
 - Politics | KXPANAMAWEEKLY-26DEC13 | Traffic through the Panama Canal? (12/7 - 12/13) - 12/7 - 12/13| 11 | 2026-12-15T21:00
@@ -123,7 +138,7 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Economics | KXCBDCHILE-26DEC15 | Chile rate decision in December - Dec 15, 2026 meeting| 5 | 2026-12-15T22:00
 - Financials | KXGBPUSDEVENT-16DEC260300 | GBP/USD at 3:00am ET · UK CPI - Dec 16, 2026 at 3:00am ET| 2 | 2026-12-16T08:00
 - Economics | KXCBDSWEDEN-26DEC16 | Sweden rate decision in December - Dec 16, 2026 meeting| 4 | 2026-12-16T08:30
-- Financials | KXEURUSDEVENT-16DEC260500 | EUR/USD at 5:00am ET · Eurozone flash PMIs - Dec 16, 2026 · Eurozone flash PMIs · 5:00am ET| 4 | 2026-12-16T10:00
+- Financials | KXEURUSDEVENT-16DEC260500 | EUR/USD at 5:00am ET · Eurozone flash PMIs - Dec 16, 2026 · Eurozone flash PMIs · 5:00am ET| 6 | 2026-12-16T10:00
 - Commodities | KXSILVEREVENT-16DEC260930 | Silver at 9:30am ET · US retail sales - Dec 16, 2026 · 9:30am ET · 1 hour after US retail sales| 1 | 2026-12-16T14:30
 - Politics | KXVIETNAMDEAL-27JUL01 | When will the US finalize a trade deal with Vietnam? - US-Vietnam trade deal| 2 | 2026-12-16T15:00
 - Politics | KXOHSENSWORNIN-26 | Will Ohio's special Senate winner be sworn in on Dec 15? - Before Dec 16, 2026| 1 | 2026-12-16T15:00
@@ -138,62 +153,65 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Economics | KXCBDECISIONEU-26DEC17 | European Central Bank rate decision in December - Dec 17, 2026 meeting| 5 | 2026-12-17T13:15
 - Economics | KXCBDCZECH-26DEC17 | Czech National Bank rate decision in December - Dec 17, 2026 meeting| 4 | 2026-12-17T13:30
 - Commodities | KXGOLDEVENT-17DEC260930 | Gold at 9:30am ET · ECB decision - Dec 17, 2026 · 9:30am ET · Following the ECB monetary policy decision| 1 | 2026-12-17T14:30
-- Economics | KXCBDTAIWAN-26DEC17 | Taiwan rate decision in December - Dec 17, 2026 meeting| 3 | 2026-12-17T14:30
-- Economics | KXJOBLESSCLAIMS-26DEC17 | Initial jobless claims for the week ending December 12, 2026 - For the week ending Dec 12, 2026| 4 | 2026-12-17T14:59
+- Economics | KXCBDTAIWAN-26DEC17 | Taiwan rate decision in December - Dec 17, 2026 meeting| 4 | 2026-12-17T14:30
+- Economics | KXJOBLESSCLAIMS-26DEC17 | Initial jobless claims for the week ending December 12, 2026 - For the week ending Dec 12, 2026| 5 | 2026-12-17T14:59
 - Politics | KXCHIBUDGET-27 | When will Chicago's City Council pass its 2027 budget? - Before Jan 1, 2027| 2 | 2026-12-17T15:00
 - Politics | KXEFTA2VETO-26 | Will Trump veto the Epstein Files Transparency Act II? - Before Dec 17, 2026| 1 | 2026-12-17T15:00
-- Financials | KXUSDJPYEVENT-17DEC261930 | USD/JPY at 7:30pm ET · Japan CPI - Dec 17, 2026 at 7:30pm ET| 4 | 2026-12-18T00:30
+- Financials | KXUSDJPYEVENT-17DEC261930 | USD/JPY at 7:30pm ET · Japan CPI - Dec 17, 2026 at 7:30pm ET| 5 | 2026-12-18T00:30
 - Economics | KXCBDECISIONMEXICO-26DEC17 | Bank of Mexico rate decision in December - Dec 17, 2026 meeting| 6 | 2026-12-18T01:00
 - Economics | KXCBDECISIONJAPAN-26DEC17 | Bank of Japan rate decision in December - Dec 17, 2026 meeting| 5 | 2026-12-18T03:30
 - Commodities | KXGOLDEVENT-18DEC260300 | Gold at 3:00am ET · Bank of Japan decision - Dec 18, 2026 · 3:00am ET · Following the December Bank of Japan meeting| 2 | 2026-12-18T08:00
+- Crypto | KXBTCEVENT-18DEC260330 | Bitcoin at 3:30am ET · Deribit weekly options expiry - Dec 18, 2026 · 3:30am EST · 30 minutes after BTC options expire on Deribit at 3:00 AM ET| 5 | 2026-12-18T08:30
 - Economics | KXCBDECISIONRUSSIA-26DEC18 | Bank of Russia rate decision in December - Dec 18, 2026 meeting| 5 | 2026-12-18T11:30
 - Financials | KXUSDCADEVENT-18DEC260930 | USD/CAD at 9:30am ET · Canada retail sales - Dec 18, 2026 · Canada retail sales · 9:30am ET| 2 | 2026-12-18T14:30
+- Politics | KXTRUMPVH-26DEC18 | Will Trump's approval rating increase this week? (12/11-12/18) - 12/11 to 12/18| 1 | 2026-12-18T15:00
 - Financials | KXUSDJPYEVENT-18DEC261100 | USD/JPY at 11:00am ET · Michigan sentiment (final) - Dec 18, 2026 at 11:00am ET| 3 | 2026-12-18T16:00
+- Politics | KXAPRPOTUS-26DEC18 | Trump's approval rating on Dec 18, 2026? - On Dec 18, 2026| 8 | 2026-12-18T16:00
 - Economics | KXCBDCOLOMBIA-26DEC18 | Colombia rate decision in December - Dec 18, 2026 meeting| 4 | 2026-12-18T19:00
-- Financials | KXFEAR-26DEC11 | Fear & Greed Index on Dec 11, 2026? - On Dec 11, 2026| 5 | 2026-12-18T21:00
-- Economics | KXTRUEV-26DEC11 | EV commodity prices on Dec 11, 2026 - Dec 11, 2026| 2 | 2026-12-19T04:59
-- Economics | KXTXERCOTPEAKD-26DEC12 | Texas ERCOT peak electricity demand on Dec 11, 2026 - December 11, 2026| 4 | 2026-12-19T05:56
-- Economics | KXDIESELD-26DEC12 | Diesel prices tomorrow - December 12, 2026| 6 | 2026-12-19T08:30
-- Science and Technology | KXGPT-ASTRA63 | When will OpenAI release Astra 6.3+? - Astra 6.3 or greater| 3 | 2026-12-19T15:00
+- Commodities | KXNATGASW-26DEC1817 | Natural gas price on Dec 18, 2026 at 5:00 PM EST? - Dec 18, 2026 at 5:00 PM EST| 1 | 2026-12-18T22:00
+- Commodities | KXPJMWESTW-11DEC26 | PJM Western Hub average real-time power price (Week 51) - Week 51: Dec 11, 2026 - Dec 18, 2026 · All-hours real-time average ($/MWh)| 1 | 2026-12-18T22:00
+- Commodities | KXPJMDOMW-11DEC26 | PJM Dominion Hub average real-time power price (Week 51) - Week 51: Dec 11, 2026 - Dec 18, 2026 · All-hours real-time average ($/MWh)| 2 | 2026-12-18T22:00
+- Commodities | KXMISOINDW-11DEC26 | MISO Indiana Hub average real-time power price (Week 51) - Week 51: Dec 11, 2026 - Dec 18, 2026 · All-hours real-time average ($/MWh)| 1 | 2026-12-18T22:00
+- Commodities | KXERCOTWESTW-11DEC26 | ERCOT West Hub average real-time power price (Week 51) - Week 51: Dec 11, 2026 - Dec 18, 2026 · All-hours real-time average ($/MWh)| 1 | 2026-12-18T22:00
+- Commodities | KXERCOTNORTHW-11DEC26 | ERCOT North Hub average real-time power price (Week 51) - Week 51: Dec 11, 2026 - Dec 18, 2026 · All-hours real-time average ($/MWh)| 1 | 2026-12-18T22:00
+- Crypto | KXXRPD-26DEC1817 |  XRP price at Dec 18, 2026 at 5pm EST?
+ - On Dec 18, 2026 at 5pm EST| 2 | 2026-12-18T22:05
+- Crypto | KXETHD-26DEC1817 | ETH price on Dec 18, 2026 at 5pm EST? - On Dec 18, 2026 at 5pm EST| 5 | 2026-12-18T22:05
+- Crypto | KXBTCD-26DEC1817 | BTC price on Dec 18, 2026 at 5pm EST? - On Dec 18, 2026 at 5pm EST| 24 | 2026-12-18T22:05
+- Crypto | KXBTC-26DEC1817 | BTC price range on Dec 18, 2026 at 5pm EST? - On Dec 18, 2026 at 5pm EST| 8 | 2026-12-18T22:05
 - Financials | KXVENICEHOME-30NOV26 | Venice, CA home values in November - November 2026| 4 | 2026-12-19T15:00
-- Financials | KXSEAHOME-30NOV26 | Seattle, WA home values in November - November 2026| 5 | 2026-12-19T15:00
+- Financials | KXSEAHOME-30NOV26 | Seattle, WA home values in November - November 2026| 6 | 2026-12-19T15:00
 - Financials | KXSDHOME-30NOV26 | San Diego, CA home values in November - November 2026| 8 | 2026-12-19T15:00
 - Financials | KXSANTAMONICAHOME-30NOV26 | Santa Monica, CA home values in November - November 2026| 5 | 2026-12-19T15:00
 - Financials | KXPHXHOME-30NOV26 | Phoenix, AZ home values in November - November 2026| 9 | 2026-12-19T15:00
 - Financials | KXPHLHOME-30NOV26 | Philadelphia, PA home values in November - November 2026| 9 | 2026-12-19T15:00
 - Financials | KXPALOHOME-30NOV26 | Palo Alto, CA home values in November - November 2026| 4 | 2026-12-19T15:00
-- Financials | KXPALISADESHOME-30NOV26 | Pacific Palisades, CA home values in November - November 2026| 5 | 2026-12-19T15:00
+- Financials | KXPALISADESHOME-30NOV26 | Pacific Palisades, CA home values in November - November 2026| 6 | 2026-12-19T15:00
 - Financials | KXNYCHOME-30NOV26 | New York, NY home values in November - November 2026| 5 | 2026-12-19T15:00
 - Financials | KXMIAHOME-30NOV26 | Miami, FL home values in November - November 2026| 5 | 2026-12-19T15:00
 - Financials | KXLAHOME-30NOV26 | Los Angeles, CA home values in November - November 2026| 5 | 2026-12-19T15:00
 - Financials | KXJCHOME-30NOV26 | Jersey City, NJ home values in November - November 2026| 5 | 2026-12-19T15:00
-- Financials | KXHOBHOME-30NOV26 | Hoboken, NJ home values in November - November 2026| 7 | 2026-12-19T15:00
-- Financials | KXDALHOME-30NOV26 | Dallas, TX home values in November - November 2026| 6 | 2026-12-19T15:00
+- Financials | KXHOBHOME-30NOV26 | Hoboken, NJ home values in November - November 2026| 10 | 2026-12-19T15:00
+- Financials | KXDALHOME-30NOV26 | Dallas, TX home values in November - November 2026| 7 | 2026-12-19T15:00
+- Politics | KXEOWEEK-26DEC05 | How many Executive Orders will Trump sign this week? (11/29 - 12/5) - Nov 29, 2026 to Dec 5, 2026| 3 | 2026-12-19T15:00
 - Science and Technology | KXOPENSOURCESHARE-26DEC12 | Open vs. Closed Token Volume (open weights share) in Dec 11, 2026 - Dec 11, 2026| 6 | 2026-12-19T16:31
-- Science and Technology | KXOPENSOURCESHARE-26DEC13 | Open vs. Closed Token Volume (open weights share) in Dec 12, 2026 - Dec 12, 2026| 3 | 2026-12-20T16:31
+- Science and Technology | KXOPENSOURCESHARE-26DEC13 | Open vs. Closed Token Volume (open weights share) in Dec 12, 2026 - Dec 12, 2026| 4 | 2026-12-20T16:31
 - Science and Technology | KXOPENSOURCESHAREOR-26DEC14 | Open source token share Dec 7–13 (OpenRouter) - Open-weight models market share - Dec 7, 2026| 1 | 2026-12-21T04:59
-- Science and Technology | KXOPENSHARE-26DEC14 | OpenAI market share this week - OpenAI market share - Dec 7, 2026| 6 | 2026-12-21T04:59
+- Science and Technology | KXOPENSHARE-26DEC14 | OpenAI market share this week - OpenAI market share - Dec 7, 2026| 7 | 2026-12-21T04:59
 - Science and Technology | KXGOOGSHARE-26DEC14 | Google market share this week - Google market share - Dec 7, 2026| 9 | 2026-12-21T04:59
 - Science and Technology | KXDEEPSHARE-26DEC14 | DeepSeek market share this week - DeepSeek market share - Dec 7, 2026| 9 | 2026-12-21T04:59
 - Science and Technology | KXANTHSHARE-26DEC14 | Anthropic market share this week - Anthropic market share - Dec 7, 2026| 9 | 2026-12-21T04:59
 - Science and Technology | KXTOKENUSE-26DEC14 | OpenRouter token usage in Dec 7–13, 2026 - Dec 7–13, 2026| 9 | 2026-12-21T06:30
 - Economics | KXDIESELW-26DEC14 | Diesel prices this week - December 14, 2026| 12 | 2026-12-21T08:30
-- Economics | KXCANCPIYOY-26DEC14 | Canada inflation rate YoY for November - November 2026| 8 | 2026-12-21T13:30
-- Economics | KXTGAW-26DEC14 | US Treasury cash balance on December 11, 2026 - December 11, 2026| 3 | 2026-12-21T15:00
+- Economics | KXSOFRD-26DEC14 | SOFR for December 11, 2026 - December 11, 2026| 3 | 2026-12-21T13:00
+- Economics | KXCANCPIYOY-26DEC14 | Canada inflation rate YoY for November - November 2026| 9 | 2026-12-21T13:30
 - Science and Technology | KXCHINAAI-26DEC21 | Top Chinese AI Company week of December 14th - On Dec 21, 2026| 1 | 2026-12-21T15:00
+- Economics | KXTGAW-26DEC14 | US Treasury cash balance on December 11, 2026 - December 11, 2026| 3 | 2026-12-21T15:00
 - Economics | KXWAGESAT-26NOV16 | Will wage satisfaction hit a new low in 2026? - In 2026| 1 | 2026-12-21T15:59
-- Economics | KXSAMOMINF-26DEC15 | South Africa inflation rate MoM for November - November 2026| 6 | 2026-12-22T10:30
-- Economics | KXUSPPI-26DEC15 | PPI MoM in November - November 2026| 4 | 2026-12-22T13:30
-- Economics | KXUSPPIYOY-26DEC15 | PPI YoY in November - November 2026| 5 | 2026-12-22T15:00
 - Crypto | KXSOLEVENT-22DEC261100 | Solana at 11:00am ET · US consumer confidence - Dec 22, 2026 · 11:00am EST · US consumer confidence| 1 | 2026-12-22T16:00
-- Economics | KXARMOMINF-26DEC15 | Argentina inflation rate MoM for November - November 2026| 4 | 2026-12-22T21:30
-- Economics | KXJPSGINFL-26DEC22 | Will Japan’s inflation rate be above Singapore’s in November? - November 2026| 1 | 2026-12-23T04:59
+- Science and Technology | KXOPENSOURCESHARE-26DEC15 | Open vs. Closed Token Volume (open weights share) in Dec 14, 2026 - Dec 14, 2026| 1 | 2026-12-22T16:31
 - Science and Technology | KXCLAUDE-OPUS6 | When will Anthropic release Opus 6? - Opus 6| 2 | 2026-12-23T15:00
-- Science and Technology | KXCLAUDE-OPUS56 | When will Anthropic release Opus 5.6+? - Opus 5.6| 3 | 2026-12-23T15:00
-- Science and Technology | KXCLAUDE-FABLE53 | When will Anthropic release Fable 5.3+? - Fable 5.3 or higher| 2 | 2026-12-23T15:00
 - Crypto | KXBTCHITBY-25DEC260000-7500000 | Will Bitcoin exceed $75,000 before Christmas? - After listing · before Dec 25, 2026 at 12:00 AM EST| 1 | 2026-12-25T05:00
-- Science and Technology | KXGROK-GROK48 | When will SpaceX release Grok 4.8+? - Grok 4.8 or greater| 3 | 2026-12-25T15:00
-- Science and Technology | KXCLAUDE-SONNET56 | When will Anthropic release Sonnet 5.6+? - Sonnet 5.6 or higher| 3 | 2026-12-25T15:00
 - Companies | TESLACEOCHANGE-26 | Elon Musk out as Tesla CEO before 2027? - Before 2027| 1 | 2026-12-31T15:00
 - Elections | KXVENEZUELALEADER-26DEC31 | Who will officially lead Venezuela at the end of 2026? - Dec 31, 2026| 18 | 2026-12-31T15:00
 - Mentions | KXEARNINGSMENTIONBB-26DEC17 | What will BlackBerry say during their next earnings call? - On Dec 17, 2026| 7 | 2026-12-31T15:00
@@ -202,7 +220,7 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Commodities | KXWTIDIRY-26DEC31H1430 | WTI price at year end? - On December 31, 2026 at 02:30 PM EST| 11 | 2026-12-31T19:30
 - Commodities | KXTTFMON-31DEC261659 | Dutch TTF gas price on December 31, 2026 at 4:59:59 PM EST - December 31, 2026 at 4:59:59 PM EST| 5 | 2026-12-31T21:59
 - Commodities | KXSILVERMON-26DEC3117 | Silver price on Dec 31, 2026 at 5:00 PM EST? - Dec 31, 2026 at 5:00 PM EST| 20 | 2026-12-31T22:00
-- Commodities | KXNATGASMON-26DEC3117 | Natural gas price on Dec 31, 2026 at 5:00 PM EST? - Dec 31, 2026 at 5:00 PM EST| 14 | 2026-12-31T22:00
+- Commodities | KXNATGASMON-26DEC3117 | Natural gas price on Dec 31, 2026 at 5:00 PM EST? - Dec 31, 2026 at 5:00 PM EST| 15 | 2026-12-31T22:00
 - Commodities | KXGOLDMON-26DEC3117 | Gold price on Dec 31, 2026 at 5:00 PM EST? - Dec 31, 2026 at 5:00 PM EST| 21 | 2026-12-31T22:00
 - Commodities | KXGOLDDIRY-26DEC31H1700 | Gold price at year end? - On December 31, 2026 at 05:00 PM EST| 24 | 2026-12-31T22:00
 - Commodities | KXCOPPERMON-26DEC3117 | Copper price on Dec 31, 2026 at 5:00 PM EST? - Dec 31, 2026 at 5:00 PM EST| 3 | 2026-12-31T22:00
@@ -220,29 +238,13 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Crypto | KXSOLMINY-SOL-26DEC31 | How low will SOL get in 2026? - 2026| 4 | 2027-01-01T04:59
 - Crypto | KXSOLMINMON-SOL-26DEC31 | How low will SOL get in December? - December| 4 | 2027-01-01T04:59
 - Crypto | KXSOLMAXMON-SOL-26DEC31 | How high will SOL get in December? - December| 7 | 2027-01-01T04:59
-- Crypto | KXNEARMINY-NEAR-26DEC31 | How low will NEAR get in 2026? - 2026| 3 | 2027-01-01T04:59
-- Crypto | KXHYPEMINMON-HYPE-26DEC31 | How low will HYPE get in December? - December| 5 | 2027-01-01T04:59
-- Crypto | KXHYPEMAXMON-HYPE-26DEC31 | How high will HYPE get in December? - December| 6 | 2027-01-01T04:59
-- Crypto | KXETHMINMON-ETH-26DEC31 | How low will ETH get in December? - December| 5 | 2027-01-01T04:59
 - Commodities | KXWTILOWM-31DEC26 | How low will WTI crude get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 6 | 2027-01-01T04:59
-- Crypto | KXETHMAXMON-ETH-26DEC31 | How high will ETH get in December? - December| 8 | 2027-01-01T04:59
+- Crypto | KXNEARMINY-NEAR-26DEC31 | How low will NEAR get in 2026? - 2026| 3 | 2027-01-01T04:59
 - Commodities | KXWTIHIGHM-31DEC26 | How high will WTI crude get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 4 | 2027-01-01T04:59
-- Crypto | KXDOGEMINY-DOGE-26DEC31 | How low will DOGE get in 2026? - 2026| 4 | 2027-01-01T04:59
+- Crypto | KXHYPEMINMON-HYPE-26DEC31 | How low will HYPE get in December? - December| 5 | 2027-01-01T04:59
 - Commodities | KXPALLADIUMHIGHM-31DEC26 | How high will palladium get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
-- Crypto | KXDOGEMINMON-DOGE-26DEC31 | How low will DOGE get in December? - December| 3 | 2027-01-01T04:59
-- Commodities | KXNATGASHIGHM-31DEC26 | How high will natural gas get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
-- Crypto | KXDOGEMAXY-DOGE-26DEC31 | How high will DOGE get in 2026? - 2026| 5 | 2027-01-01T04:59
-- Commodities | KXGOLDLOWM-31DEC26 | How low will gold get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
-- Crypto | KXDOGEMAXMON-DOGE-26DEC31 | How high will DOGE get in December? - December| 5 | 2027-01-01T04:59
-- Commodities | KXEUBEEFQ-31DEC26 | EU beef price by Dec 31, 2026? - Observation window: Oct 1, 2026 through Dec 31, 2026| 6 | 2027-01-01T04:59
-- Crypto | KXBTCMINMON-BTC-26DEC31 | How low will BTC get in December? - December| 10 | 2027-01-01T04:59
-- Commodities | KXBRENTLOWM-31DEC26 | How low will Brent crude get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 5 | 2027-01-01T04:59
-- Crypto | KXBTCMAXMON-BTC-26DEC31 | How high will BTC get in December? - December| 8 | 2027-01-01T04:59
-- Commodities | KXBRENTHIGHM-31DEC26 | How high will Brent crude get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
-- Crypto | KXBNBMINMON-BNB-26DEC31 | How low will BNB get in December? - December| 6 | 2027-01-01T04:59
-- Crypto | KXBNBMAXMON-BNB-26DEC31 | How high will BNB get in December? - December| 1 | 2027-01-01T04:59
+- Crypto | KXHYPEMAXMON-HYPE-26DEC31 | How high will HYPE get in December? - December| 6 | 2027-01-01T04:59
 - Companies | KXBOARDNVDA-01JAN27 | Who will leave Nvidia's board before 2027? - Before Jan 1, 2027| 9 | 2027-01-01T05:00
-- Commodities | KXPJMWESTM-01DEC26 | PJM Western Hub average real-time power price (December 2026) - December 2026 · All-hours real-time average ($/MWh)| 6 | 2027-01-01T05:00
 - AI | KXBUCKMASTERSUE-26SEP | Will Tristan Buckmaster sue OpenAI or Bubeck? - Before Jan 1, 2027| 1 | 2027-01-01T15:00
 - Health | KXNEWOUTBREAK-P-26 | Pandemic in 2026? - In 2026| 1 | 2027-01-01T15:00
 - Social | KXTWITCHSUBSNINJA-27JAN01 | Will Ninja reach at least 10k Twitch subscribers this year? - Before Jan 1, 2027| 1 | 2027-01-01T15:00
