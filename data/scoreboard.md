@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-12T16:58:57Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-12T18:55:08Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -14,7 +14,7 @@
 
 Average error on settled bets (lower is better): **bot 0.210** vs **market 0.169**.
 
-## Open bets (7)
+## Open bets (11)
 
 | Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
 |---|---|---|---|---|---|---|---|---|
@@ -25,6 +25,10 @@ Average error on settled bets (lower is better): **bot 0.210** vs **market 0.169
 | v1-0015 | 2026-12-11 | Will SpaceX launch another Starship before Dec 24, 2026? Before Dec 24, 2026 | NO | 19 | 0.50 | $9.89 | 68% | 2026-12-31 |
 | v1-0016 | 2026-12-11 | ZERO A.D.: The Birth of Christ Rotten Tomatoes score? Above 40 | NO | 61 | 0.16 | $10.45 | 24% | 2026-12-14 |
 | v1-0017 | 2026-12-11 | Will The Murder of JonBenet Ramsey: Limited Series : Season  The Murder of JonBenet Ramsey: | NO | 32 | 0.30 | $10.20 | 53% | 2026-12-15 |
+| v1-0018 | 2026-12-12 | At least 2,000,000 passengers TSA passenger screenings on De At least 2,000,000 passengers | NO | 58 | 0.17 | $10.44 | 84% | 2026-12-14 |
+| v1-0019 | 2026-12-12 | How many initial jobless claims will there be the week endin At least 200,000 | YES | 46 | 0.21 | $10.42 | 34% | 2026-12-17 |
+| v1-0020 | 2026-12-12 | Will US PPI MoM for November 2026 be above 0.0%? Above 0.0% | YES | 29 | 0.34 | $10.30 | 42% | 2026-12-22 |
+| v1-0021 | 2026-12-12 | Will the Central Bank of Chile maintain the current rate at  Maintain current rate | NO | 100 | 0.10 | $10.63 | 24% | 2026-12-15 |
 
 ## Most recent settled bets
 
@@ -41,4 +45,4 @@ Average error on settled bets (lower is better): **bot 0.210** vs **market 0.169
 | v1-0005 | Will the rate of CPI inflation be above 3.7% for the year en | YES | NO | -$10.45 | yes |
 | v1-0004 | How many dissenting votes at the next Fed meeting? | NO | YES | -$10.44 | yes |
 
-*236 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
+*275 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*

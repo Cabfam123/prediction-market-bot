@@ -1,9 +1,9 @@
 {
   "dashboard_format": 1,
-  "updated_at": "2026-12-12T16:58:57Z",
+  "updated_at": "2026-12-12T18:55:08Z",
   "summary": [
     {
-      "updated_at": "2026-12-12T16:58:57Z",
+      "updated_at": "2026-12-12T18:55:08Z",
       "bot_version": "v1",
       "settled_in_test": 10,
       "test_size": 150,
@@ -13,9 +13,9 @@
       "wins": 5,
       "losses": 5,
       "win_rate_pct": 50.0,
-      "open_bets": 7,
-      "open_money": 72.03,
-      "bets_placed": 17,
+      "open_bets": 11,
+      "open_money": 113.82,
+      "bets_placed": 21,
       "level1": "IN PROGRESS - 10 of 150 settled bets so far",
       "level2": "not there yet - luck bar +$67.68; the bot is ahead of 73.5% of no-skill replays (provisional until bet 150)",
       "level1_status": "in_progress",
@@ -24,11 +24,83 @@
       "luck_rank_pct": 73.5,
       "error_bot": 0.2097,
       "error_market": 0.169,
-      "forecasts_checked": 220,
-      "research_runs": 6
+      "forecasts_checked": 259,
+      "research_runs": 7
     }
   ],
   "bets": [
+    {
+      "bet": "v1-0018",
+      "placed": "2026-12-12T18:55:08Z",
+      "category": "Economics",
+      "market": "At least 2,000,000 passengers TSA passenger screenings on December 12, 2026?",
+      "outcome_bet_on": "At least 2,000,000 passengers",
+      "side": "NO",
+      "contracts": 58,
+      "cost": 10.44,
+      "bot_chance_pct": 84.0,
+      "price_paid_cents": 18.0,
+      "edge_pts": 66.0,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-14",
+      "test_no": null
+    },
+    {
+      "bet": "v1-0019",
+      "placed": "2026-12-12T18:55:08Z",
+      "category": "Economics",
+      "market": "How many initial jobless claims will there be the week ending Dec 12, 2026?",
+      "outcome_bet_on": "At least 200,000",
+      "side": "YES",
+      "contracts": 46,
+      "cost": 10.42,
+      "bot_chance_pct": 34.0,
+      "price_paid_cents": 22.7,
+      "edge_pts": 11.3,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-17",
+      "test_no": null
+    },
+    {
+      "bet": "v1-0020",
+      "placed": "2026-12-12T18:55:08Z",
+      "category": "Economics",
+      "market": "Will US PPI MoM for November 2026 be above 0.0%?",
+      "outcome_bet_on": "Above 0.0%",
+      "side": "YES",
+      "contracts": 29,
+      "cost": 10.3,
+      "bot_chance_pct": 42.0,
+      "price_paid_cents": 35.5,
+      "edge_pts": 6.5,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-22",
+      "test_no": null
+    },
+    {
+      "bet": "v1-0021",
+      "placed": "2026-12-12T18:55:08Z",
+      "category": "Economics",
+      "market": "Will the Central Bank of Chile maintain the current rate at the December Monetary Policy Meeting?",
+      "outcome_bet_on": "Maintain current rate",
+      "side": "NO",
+      "contracts": 100,
+      "cost": 10.63,
+      "bot_chance_pct": 24.5,
+      "price_paid_cents": 10.6,
+      "edge_pts": 13.9,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-15",
+      "test_no": null
+    },
     {
       "bet": "v1-0013",
       "placed": "2026-12-11T19:01:39Z",
@@ -369,8 +441,8 @@
     },
     {
       "date": "2026-12-12",
-      "forecasts_checked": 0,
-      "bets_placed": 0,
+      "forecasts_checked": 39,
+      "bets_placed": 4,
       "bets_settled": 1
     }
   ]
