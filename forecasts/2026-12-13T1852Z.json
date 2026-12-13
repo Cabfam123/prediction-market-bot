@@ -1,0 +1,288 @@
+{
+  "made_at": "2026-12-13T18:52:22Z",
+  "instructions_version": "v1",
+  "candidates_generated_at": "2026-12-13T06:53:40Z",
+  "dry_run": false,
+  "forecasts": [
+    {
+      "event_ticker": "KXCBDHUNGARY-26DEC15",
+      "market_ticker": "KXCBDHUNGARY-26DEC15-HOLD",
+      "prob_yes": 0.85,
+      "confidence": "medium",
+      "reasoning": "Base rate 5.50%. Nov hold was 7-3 (3 wanted -25bp) and MNB said it would reassess with the Dec Inflation Report, so a cut is live. But ING (Dec 10 preview and Dec 11 week-ahead) expects a hold and says a cut needs 'a Christmas miracle': external risks, Fed/ECB hikes narrowing the rate gap, forint stability, Nov CPI 2.2% above consensus. Hold favoured; 25bp cut the main alternative; hikes very unlikely.",
+      "key_sources": [
+        "https://think.ing.com/articles/national-bank-of-hungary-preview-a-christmas-miracle-needed-for-a-december-cut",
+        "https://think.ing.com/articles/cee-cca-week-ahead-rate-decisions-across-the-regions-alongside-polish-inflation-data",
+        "https://gsmglobalnews.com/article/d20261204-ctry-hun2.html"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDHUNGARY-26DEC15",
+      "market_ticker": "KXCBDHUNGARY-26DEC15-C25",
+      "prob_yes": 0.135,
+      "confidence": "medium",
+      "reasoning": "MNB at 5.50%; Nov vote 7-3 with three for a 25bp cut, but ING and local analysts expect a hold on Dec 15 given external/forint risks. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://think.ing.com/articles/national-bank-of-hungary-preview-a-christmas-miracle-needed-for-a-december-cut"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDHUNGARY-26DEC15",
+      "market_ticker": "KXCBDHUNGARY-26DEC15-C25P",
+      "prob_yes": 0.008,
+      "confidence": "medium",
+      "reasoning": "A cut larger than 25bp has not been discussed by anyone; MNB moves in 25bp steps. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://think.ing.com/articles/national-bank-of-hungary-preview-a-christmas-miracle-needed-for-a-december-cut"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDHUNGARY-26DEC15",
+      "market_ticker": "KXCBDHUNGARY-26DEC15-H25",
+      "prob_yes": 0.005,
+      "confidence": "medium",
+      "reasoning": "No analyst or MNB member has floated a hike; debate is hold vs cut. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://think.ing.com/articles/national-bank-of-hungary-preview-a-christmas-miracle-needed-for-a-december-cut"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDHUNGARY-26DEC15",
+      "market_ticker": "KXCBDHUNGARY-26DEC15-H25P",
+      "prob_yes": 0.002,
+      "confidence": "medium",
+      "reasoning": "No analyst or MNB member has floated a hike. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://think.ing.com/articles/national-bank-of-hungary-preview-a-christmas-miracle-needed-for-a-december-cut"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXOHSENSWORNIN-26",
+      "market_ticker": "KXOHSENSWORNIN-26",
+      "prob_yes": 0.91,
+      "confidence": "high",
+      "reasoning": "Sherrod Brown (D) won the Nov 3 special election 50.1-45.1. Under Ohio law Husted's appointment ends Dec 15. Brown's office said (Dec 9-10, via Cleveland Plain Dealer) he will be sworn in on Dec 15; Washington Times (Dec 11) says he is sworn in Tuesday with Sen. Moreno escorting him. Congress is back in session the week of Dec 14. Residual risk: schedule slip to another day, or thin coverage by the listed outlets (Fox/ABC/CBS/WaPo very likely to report it).",
+      "key_sources": [
+        "https://politicalwire.com/2026/12/10/moreno-to-escort-sherrod-brown-at-senate-swearing-in/",
+        "https://www.washingtontimes.com/news/2026/dec/11/ohio-gop-sen-moreno-meet-2024-opponent-new-sen-elect-sherrod-brown/",
+        "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Ohio"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDSWEDEN-26DEC16",
+      "market_ticker": "KXCBDSWEDEN-26DEC16-HOLD",
+      "prob_yes": 0.92,
+      "confidence": "high",
+      "reasoning": "Riksbank hiked to 2.00% on Nov 4 and signalled more hikes within a year. Infront survey (EFN, Dec 11): all 10 economists expect a hold at 2.00% on Dec 16; SEB and DNB Carnegie see the next hike in March. Nov CPIF 1.9% with weak ex-energy inflation gives no urgency. Hold strongly favoured; a surprise hike is the main tail.",
+      "key_sources": [
+        "https://efn.se/eniga-ekonomer-riksbanken-tar-rantepaus-men-fler-hojningar-vantar",
+        "https://www.placera.se/telegram/seb-raknar-med-oforandrad-styrranta-fran-riksbanken-i-december-hojning-i-mars-20261209"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDSWEDEN-26DEC16",
+      "market_ticker": "KXCBDSWEDEN-26DEC16-H25",
+      "prob_yes": 0.07,
+      "confidence": "high",
+      "reasoning": "All 10 economists in Infront survey expect hold at 2.00%; next hike seen in March. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://efn.se/eniga-ekonomer-riksbanken-tar-rantepaus-men-fler-hojningar-vantar"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDSWEDEN-26DEC16",
+      "market_ticker": "KXCBDSWEDEN-26DEC16-H25P",
+      "prob_yes": 0.005,
+      "confidence": "high",
+      "reasoning": "No one expects a 50bp move. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://efn.se/eniga-ekonomer-riksbanken-tar-rantepaus-men-fler-hojningar-vantar"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDSWEDEN-26DEC16",
+      "market_ticker": "KXCBDSWEDEN-26DEC16-C25",
+      "prob_yes": 0.005,
+      "confidence": "high",
+      "reasoning": "Riksbank is in a hiking cycle; a cut is very unlikely. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://efn.se/eniga-ekonomer-riksbanken-tar-rantepaus-men-fler-hojningar-vantar"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXEFTA2VETO-26",
+      "market_ticker": "KXEFTA2VETO-26",
+      "prob_yes": 0.25,
+      "confidence": "low",
+      "reasoning": "H.R.185 passed House 419-4 and Senate by UC; presented Dec 4, so the 10-day (ex-Sunday) clock ends Dec 16. Trump won't commit ('a lot of time wasted', 'see if it's worthy'); DOJ opposes it. But the House is in session the week of Dec 14 (NDAA), so no pocket veto: inaction = law (No). A veto would likely be overridden; GOP let it pass by UC; he signed Act I in 2025. Sign or let it lapse seem likelier than a veto, but he vetoed unanimous bills in Dec 2025.",
+      "key_sources": [
+        "https://www.yahoo.com/news/politics/articles/epstein-files-everything-trump-said-162538160.html",
+        "https://gsmglobalnews.com/article/d20261210-trumpepsteinact1.html",
+        "https://www.polialert.com/political-news/trump-epstein-files-bill-unsigned-deadline/",
+        "https://newsroomamerica.com/a/3y49r0GhovunqpgRPHUAfx5OUX3/house_schedule_for_the_week_of_december_14_includes_the_michael_d_rogers_national_defense_authorization_act_for_fiscal_year_2027_a_foreign_intelligence_accountability_act_and_more_than_40_bills_under_suspension_of_the_rules.html"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUKEAINFL-26DEC17",
+      "market_ticker": "KXUKEAINFL-26DEC17-UKVEA",
+      "prob_yes": 0.42,
+      "confidence": "low",
+      "reasoning": "Needs UK Nov CPI strictly above EA final Nov HICP (flash 3.7%; final usually unrevised; tie = No). UK Oct 3.6%. Nov consensus 3.7% (TE), Pantheon 3.7%, TE model 3.8%, a nowcast 3.9%. Base effect helps (Nov 2025 m/m about -0.2%) but UK petrol had a record fall in Nov. I centre UK ~3.72 (sd ~0.17): P(UK>=3.8) ~0.4; small extra chance from an EA revision to 3.6. Slightly below a coin flip.",
+      "key_sources": [
+        "https://tradingeconomics.com/united-kingdom/inflation-cpi",
+        "https://www.ireland-live.ie/uk-news/little-festive-cheer-for-borrowers-facing-back-to-back-interest-rate-hikes-9502698",
+        "https://www.scanalytics.co.uk/cpi-forecast/",
+        "https://www.fxstreet.com/news/eurozone-flash-hicp-growth-remains-slower-than-expected-at-37-yoy-in-november-202612011002"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDNORWAY-26DEC17",
+      "market_ticker": "KXCBDNORWAY-26DEC17-HOLD",
+      "prob_yes": 0.9,
+      "confidence": "high",
+      "reasoning": "Policy rate 4.50% since the Sept hike; Nov hold unanimous. TDN Direkt survey (Dec 11): all 10 economists expect a hold on Dec 17; Nordea sees the new path signalling ~50% chance of a Q1 2027 hike (likely March), Handelsbanken/Sparebank 1 see the path nudged down. Hike risk from Nov core CPI 3.0% beating forecasts is real but most see it as a path signal, not a Dec move.",
+      "key_sources": [
+        "https://www.placera.se/telegram/norges-bank-vantas-halla-rantan-oforandrad-17-12-tdn-enkat-20261211",
+        "https://www.fxstreet.com/news/norges-bank-rate-path-may-signal-a-50-chance-of-a-q1-hike-nordea-202612111255"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDNORWAY-26DEC17",
+      "market_ticker": "KXCBDNORWAY-26DEC17-H25",
+      "prob_yes": 0.085,
+      "confidence": "high",
+      "reasoning": "All 10 economists (TDN) expect hold at 4.50%; hike debate is about Q1 2027. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://www.placera.se/telegram/norges-bank-vantas-halla-rantan-oforandrad-17-12-tdn-enkat-20261211"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDNORWAY-26DEC17",
+      "market_ticker": "KXCBDNORWAY-26DEC17-H25P",
+      "prob_yes": 0.003,
+      "confidence": "high",
+      "reasoning": "No one expects a 50bp hike. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://www.placera.se/telegram/norges-bank-vantas-halla-rantan-oforandrad-17-12-tdn-enkat-20261211"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDNORWAY-26DEC17",
+      "market_ticker": "KXCBDNORWAY-26DEC17-C25",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "Inflation above target and path flat-to-higher; a cut is very unlikely. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://www.placera.se/telegram/norges-bank-vantas-halla-rantan-oforandrad-17-12-tdn-enkat-20261211"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDNORWAY-26DEC17",
+      "market_ticker": "KXCBDNORWAY-26DEC17-C25P",
+      "prob_yes": 0.002,
+      "confidence": "high",
+      "reasoning": "No one expects a large cut. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://www.placera.se/telegram/norges-bank-vantas-halla-rantan-oforandrad-17-12-tdn-enkat-20261211"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDPHILIPPINES-26DEC17",
+      "market_ticker": "KXCBDPHILIPPINES-26DEC17-H25",
+      "prob_yes": 0.66,
+      "confidence": "medium",
+      "reasoning": "BSP rate 5.50% after 125bp of hikes this year (25bp Apr/Jun/Aug, 50bp Oct). Nov CPI eased to 7.4% (BSP range 7.2-8.2%), core at a 3-year high. STAR poll (Dec 14): 9 of 12 expect +25bp to 5.75%, 3 expect a hold; BusinessWorld (Dec 13) also expects a quarter-point hike. But Remolona said a Dec hike was more likely if Nov CPI hit the upper end, and it came near the lower end; Barclays/Deutsche flag a hold. Small chance of another 50bp (doesn't count).",
+      "key_sources": [
+        "https://www.philstar.com/business/2026/12/14/2576619/final-bsp-rate-hike-year-looms",
+        "https://mb.com.ph/2026/12/06/cooling-inflation-tames-rate-hike-bets-but-sticky-core-prices-linger",
+        "https://www.fxstreet.com/news/philippines-bsp-tightening-path-stays-in-focus-uob-202612041852",
+        "https://bworldonline.com/top-stories/2026/12/13/800601/bsp-rate-hike-expected-this-week/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDPHILIPPINES-26DEC17",
+      "market_ticker": "KXCBDPHILIPPINES-26DEC17-C25",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "Inflation 7.4% far above the 2-4% target; debate is hike vs hold, a cut is very unlikely. Full reasoning on -H25.",
+      "key_sources": [
+        "https://www.philstar.com/business/2026/12/14/2576619/final-bsp-rate-hike-year-looms"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDPHILIPPINES-26DEC17",
+      "market_ticker": "KXCBDPHILIPPINES-26DEC17-C25P",
+      "prob_yes": 0.004,
+      "confidence": "high",
+      "reasoning": "Inflation 7.4%; no one expects a cut. Full reasoning on -H25.",
+      "key_sources": [
+        "https://www.philstar.com/business/2026/12/14/2576619/final-bsp-rate-hike-year-looms"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDCZECH-26DEC17",
+      "market_ticker": "KXCBDCZECH-26DEC17-HOLD",
+      "prob_yes": 0.93,
+      "confidence": "high",
+      "reasoning": "CNB repo rate 4.00% after earlier tightening. Nov CPI 2.4% y/y (-0.3% m/m on cheaper fuel), below 2.6% consensus and the CNB's 2.7% forecast. ING (Dec 11) and Commerzbank (Dec 7) expect a hold on Dec 17, and CNB's own forecast sees the early-2027 inflation rise as temporary. Hold strongly favoured; small hike tail if the board worries about an early-2027 inflation spike.",
+      "key_sources": [
+        "https://think.ing.com/articles/cee-cca-week-ahead-rate-decisions-across-the-regions-alongside-polish-inflation-data",
+        "https://www.fxstreet.com/news/czech-koruna-softer-inflation-supports-december-rate-hold-commerzbank-202612070916"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDCZECH-26DEC17",
+      "market_ticker": "KXCBDCZECH-26DEC17-H25",
+      "prob_yes": 0.05,
+      "confidence": "high",
+      "reasoning": "ING and Commerzbank expect hold at 4.00%; Nov CPI undershot CNB forecast. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://think.ing.com/articles/cee-cca-week-ahead-rate-decisions-across-the-regions-alongside-polish-inflation-data"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDCZECH-26DEC17",
+      "market_ticker": "KXCBDCZECH-26DEC17-H25P",
+      "prob_yes": 0.004,
+      "confidence": "high",
+      "reasoning": "No one expects a large hike. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://think.ing.com/articles/cee-cca-week-ahead-rate-decisions-across-the-regions-alongside-polish-inflation-data"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDCZECH-26DEC17",
+      "market_ticker": "KXCBDCZECH-26DEC17-C25P",
+      "prob_yes": 0.004,
+      "confidence": "high",
+      "reasoning": "CNB just tightened and inflation expected to rise early 2027; a big cut is very unlikely. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://think.ing.com/articles/cee-cca-week-ahead-rate-decisions-across-the-regions-alongside-polish-inflation-data"
+      ],
+      "saw_market_odds": false
+    }
+  ]
+}
