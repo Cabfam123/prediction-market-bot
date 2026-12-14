@@ -1,34 +1,70 @@
 {
   "dashboard_format": 1,
-  "updated_at": "2026-12-14T10:50:34Z",
+  "updated_at": "2026-12-14T18:53:01Z",
   "summary": [
     {
-      "updated_at": "2026-12-14T10:50:34Z",
+      "updated_at": "2026-12-14T18:53:01Z",
       "bot_version": "v1",
-      "settled_in_test": 10,
+      "settled_in_test": 14,
       "test_size": 150,
-      "net_profit": 14.68,
-      "money_bet": 101.32,
-      "return_pct": 14.5,
-      "wins": 5,
-      "losses": 5,
+      "net_profit": 48.02,
+      "money_bet": 142.98,
+      "return_pct": 33.6,
+      "wins": 7,
+      "losses": 7,
       "win_rate_pct": 50.0,
-      "open_bets": 11,
-      "open_money": 113.82,
-      "bets_placed": 21,
-      "level1": "IN PROGRESS - 10 of 150 settled bets so far",
-      "level2": "not there yet - luck bar +$67.68; the bot is ahead of 73.5% of no-skill replays (provisional until bet 150)",
+      "open_bets": 9,
+      "open_money": 92.92,
+      "bets_placed": 23,
+      "level1": "IN PROGRESS - 14 of 150 settled bets so far",
+      "level2": "not there yet - luck bar +$80.02; the bot is ahead of 87.9% of no-skill replays (provisional until bet 150)",
       "level1_status": "in_progress",
       "level2_status": "behind",
-      "luck_bar": 67.68,
-      "luck_rank_pct": 73.5,
-      "error_bot": 0.2097,
-      "error_market": 0.169,
-      "forecasts_checked": 285,
-      "research_runs": 8
+      "luck_bar": 80.02,
+      "luck_rank_pct": 87.9,
+      "error_bot": 0.2568,
+      "error_market": 0.2079,
+      "forecasts_checked": 316,
+      "research_runs": 9
     }
   ],
   "bets": [
+    {
+      "bet": "v1-0022",
+      "placed": "2026-12-14T18:53:01Z",
+      "category": "Economics",
+      "market": "Will the YoY percent change in United States Producer Price Index for final demand for November 2026 be above 5.9%?",
+      "outcome_bet_on": "Above 5.9%",
+      "side": "YES",
+      "contracts": 24,
+      "cost": 10.35,
+      "bot_chance_pct": 55.0,
+      "price_paid_cents": 43.1,
+      "edge_pts": 11.9,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-22",
+      "test_no": null
+    },
+    {
+      "bet": "v1-0023",
+      "placed": "2026-12-14T18:53:01Z",
+      "category": "Politics",
+      "market": "Will Trump veto the Epstein Files Transparency Act II?",
+      "outcome_bet_on": "Yes",
+      "side": "YES",
+      "contracts": 54,
+      "cost": 10.41,
+      "bot_chance_pct": 27.0,
+      "price_paid_cents": 19.3,
+      "edge_pts": 7.7,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-17",
+      "test_no": null
+    },
     {
       "bet": "v1-0018",
       "placed": "2026-12-12T18:55:08Z",
@@ -41,11 +77,11 @@
       "bot_chance_pct": 84.0,
       "price_paid_cents": 18.0,
       "edge_pts": 66.0,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "lost",
+      "profit": -10.44,
+      "settled": "2026-12-14T18:53:01Z",
       "settles": "2026-12-14",
-      "test_no": null
+      "test_no": 14
     },
     {
       "bet": "v1-0019",
@@ -131,11 +167,11 @@
       "bot_chance_pct": 36.0,
       "price_paid_cents": 29.3,
       "edge_pts": 6.7,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "won",
+      "profit": 24.76,
+      "settled": "2026-12-14T18:53:01Z",
       "settles": "2026-12-14",
-      "test_no": null
+      "test_no": 12
     },
     {
       "bet": "v1-0015",
@@ -167,11 +203,11 @@
       "bot_chance_pct": 24.0,
       "price_paid_cents": 17.1,
       "edge_pts": 6.9,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "lost",
+      "profit": -10.45,
+      "settled": "2026-12-14T18:53:01Z",
       "settles": "2026-12-14",
-      "test_no": null
+      "test_no": 13
     },
     {
       "bet": "v1-0017",
@@ -311,11 +347,11 @@
       "bot_chance_pct": 43.0,
       "price_paid_cents": 26.3,
       "edge_pts": 16.7,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "won",
+      "profit": 29.47,
+      "settled": "2026-12-14T18:53:01Z",
       "settles": "2026-12-14",
-      "test_no": null
+      "test_no": 11
     },
     {
       "bet": "v1-0004",
@@ -450,6 +486,12 @@
       "forecasts_checked": 26,
       "bets_placed": 0,
       "bets_settled": 0
+    },
+    {
+      "date": "2026-12-14",
+      "forecasts_checked": 31,
+      "bets_placed": 2,
+      "bets_settled": 4
     }
   ]
 }
