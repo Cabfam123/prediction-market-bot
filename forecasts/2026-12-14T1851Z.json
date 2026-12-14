@@ -1,0 +1,407 @@
+{
+  "made_at": "2026-12-14T18:51:08Z",
+  "instructions_version": "v1",
+  "candidates_generated_at": "2026-12-14T10:50:34Z",
+  "dry_run": false,
+  "forecasts": [
+    {
+      "event_ticker": "KXCBDHUNGARY-26DEC15",
+      "market_ticker": "KXCBDHUNGARY-26DEC15-HOLD",
+      "prob_yes": 0.88,
+      "confidence": "high",
+      "reasoning": "Base rate 5.50%. Portfolio survey (Dec 14): 9 of 10 analysts expect a hold Tue; only Equilor sees -25bp. Nov hold was 7-3 (Dancso, Gottfried, Kovacs wanted -25bp), widest split in 13 yrs, and Nov CPI only 2.2%, so a cut is live. But forint was >370/EUR for much of the past month, the Fed just hiked 25bp, ECB expected to hike, energy risks; Erste says Dec was never the right time, easing seen H2 2027. Next meeting mid-Feb (8/yr from 2027).",
+      "key_sources": [
+        "https://www.portfolio.hu/gazdasag/20261214/iden-utoljara-meg-osszeulnek-az-mnb-ben-marad-az-ovatossag-vagy-tobbsegbe-kerulnek-a-galambok-883138",
+        "https://www.penzcentrum.hu/hitel/20261214/hiaba-az-alacsony-inflacio-elmaradhat-a-kamatvagas-fontos-dontes-elott-all-a-jegybank-1210743"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDHUNGARY-26DEC15",
+      "market_ticker": "KXCBDHUNGARY-26DEC15-C25",
+      "prob_yes": 0.11,
+      "confidence": "medium",
+      "reasoning": "MNB 5.50%; Nov vote 7-3 with three for -25bp and Nov CPI 2.2%, but 9/10 analysts in Portfolio's Dec 14 survey expect a hold given forint weakness and global tightening (Fed hiked). Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://www.portfolio.hu/gazdasag/20261214/iden-utoljara-meg-osszeulnek-az-mnb-ben-marad-az-ovatossag-vagy-tobbsegbe-kerulnek-a-galambok-883138",
+        "https://www.penzcentrum.hu/hitel/20261214/hiaba-az-alacsony-inflacio-elmaradhat-a-kamatvagas-fontos-dontes-elott-all-a-jegybank-1210743"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDHUNGARY-26DEC15",
+      "market_ticker": "KXCBDHUNGARY-26DEC15-C25P",
+      "prob_yes": 0.004,
+      "confidence": "high",
+      "reasoning": "No analyst or MNB member has floated a cut bigger than 25bp; MNB moves in 25bp steps. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://www.portfolio.hu/gazdasag/20261214/iden-utoljara-meg-osszeulnek-az-mnb-ben-marad-az-ovatossag-vagy-tobbsegbe-kerulnek-a-galambok-883138",
+        "https://www.penzcentrum.hu/hitel/20261214/hiaba-az-alacsony-inflacio-elmaradhat-a-kamatvagas-fontos-dontes-elott-all-a-jegybank-1210743"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDHUNGARY-26DEC15",
+      "market_ticker": "KXCBDHUNGARY-26DEC15-H25",
+      "prob_yes": 0.004,
+      "confidence": "high",
+      "reasoning": "No analyst or MNB member has floated a hike; the debate is hold vs cut. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://www.portfolio.hu/gazdasag/20261214/iden-utoljara-meg-osszeulnek-az-mnb-ben-marad-az-ovatossag-vagy-tobbsegbe-kerulnek-a-galambok-883138",
+        "https://www.penzcentrum.hu/hitel/20261214/hiaba-az-alacsony-inflacio-elmaradhat-a-kamatvagas-fontos-dontes-elott-all-a-jegybank-1210743"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDHUNGARY-26DEC15",
+      "market_ticker": "KXCBDHUNGARY-26DEC15-H25P",
+      "prob_yes": 0.002,
+      "confidence": "high",
+      "reasoning": "No analyst or MNB member has floated a hike. Full reasoning on -HOLD.",
+      "key_sources": [
+        "https://www.portfolio.hu/gazdasag/20261214/iden-utoljara-meg-osszeulnek-az-mnb-ben-marad-az-ovatossag-vagy-tobbsegbe-kerulnek-a-galambok-883138",
+        "https://www.penzcentrum.hu/hitel/20261214/hiaba-az-alacsony-inflacio-elmaradhat-a-kamatvagas-fontos-dontes-elott-all-a-jegybank-1210743"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSPPIYOY-26DEC15",
+      "market_ticker": "KXUSPPIYOY-26DEC15-T5.8",
+      "prob_yes": 0.64,
+      "confidence": "medium",
+      "reasoning": "NSA final demand index: Oct26 160.248, Nov25 150.580 (Oct25 150.439), so YoY = 1.0642*(1+NSA m/m)-1. Nov NSA runs ~0.3pp below SA (Nov25: NSA +0.09 vs SA +0.4; Oct seasonal gap stable y/y), so YoY ~= 6.09 + SA m/m. Consensus SA m/m: TE -0.2, FactSet 0.0, TE own -0.1; energy fell sharply in Nov. Centre YoY ~6.00, sd ~0.43 (surprise + Oct revision). YES needs print >=5.9.",
+      "key_sources": [
+        "https://www.bls.gov/news.release/ppi.nr0.htm",
+        "https://fred.stlouisfed.org/data/PPIFID.txt",
+        "https://tradingeconomics.com/united-states/producer-price-inflation-mom",
+        "https://wisevoter.com/world/us/2026/12/11/november-producer-price-index-december-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSPPIYOY-26DEC15",
+      "market_ticker": "KXUSPPIYOY-26DEC15-T5.9",
+      "prob_yes": 0.55,
+      "confidence": "medium",
+      "reasoning": "NSA final demand index: Oct26 160.248, Nov25 150.580 (Oct25 150.439), so YoY = 1.0642*(1+NSA m/m)-1. Nov NSA runs ~0.3pp below SA (Nov25: NSA +0.09 vs SA +0.4; Oct seasonal gap stable y/y), so YoY ~= 6.09 + SA m/m. Consensus SA m/m: TE -0.2, FactSet 0.0, TE own -0.1; energy fell sharply in Nov. Centre YoY ~6.00, sd ~0.43 (surprise + Oct revision). YES needs print >=6.0.",
+      "key_sources": [
+        "https://www.bls.gov/news.release/ppi.nr0.htm",
+        "https://fred.stlouisfed.org/data/PPIFID.txt",
+        "https://tradingeconomics.com/united-states/producer-price-inflation-mom",
+        "https://wisevoter.com/world/us/2026/12/11/november-producer-price-index-december-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSPPIYOY-26DEC15",
+      "market_ticker": "KXUSPPIYOY-26DEC15-T6.0",
+      "prob_yes": 0.45,
+      "confidence": "medium",
+      "reasoning": "NSA final demand index: Oct26 160.248, Nov25 150.580 (Oct25 150.439), so YoY = 1.0642*(1+NSA m/m)-1. Nov NSA runs ~0.3pp below SA (Nov25: NSA +0.09 vs SA +0.4; Oct seasonal gap stable y/y), so YoY ~= 6.09 + SA m/m. Consensus SA m/m: TE -0.2, FactSet 0.0, TE own -0.1; energy fell sharply in Nov. Centre YoY ~6.00, sd ~0.43 (surprise + Oct revision). YES needs print >=6.1.",
+      "key_sources": [
+        "https://www.bls.gov/news.release/ppi.nr0.htm",
+        "https://fred.stlouisfed.org/data/PPIFID.txt",
+        "https://tradingeconomics.com/united-states/producer-price-inflation-mom",
+        "https://wisevoter.com/world/us/2026/12/11/november-producer-price-index-december-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSPPIYOY-26DEC15",
+      "market_ticker": "KXUSPPIYOY-26DEC15-T6.1",
+      "prob_yes": 0.36,
+      "confidence": "medium",
+      "reasoning": "NSA final demand index: Oct26 160.248, Nov25 150.580 (Oct25 150.439), so YoY = 1.0642*(1+NSA m/m)-1. Nov NSA runs ~0.3pp below SA (Nov25: NSA +0.09 vs SA +0.4; Oct seasonal gap stable y/y), so YoY ~= 6.09 + SA m/m. Consensus SA m/m: TE -0.2, FactSet 0.0, TE own -0.1; energy fell sharply in Nov. Centre YoY ~6.00, sd ~0.43 (surprise + Oct revision). YES needs print >=6.2.",
+      "key_sources": [
+        "https://www.bls.gov/news.release/ppi.nr0.htm",
+        "https://fred.stlouisfed.org/data/PPIFID.txt",
+        "https://tradingeconomics.com/united-states/producer-price-inflation-mom",
+        "https://wisevoter.com/world/us/2026/12/11/november-producer-price-index-december-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSPPIYOY-26DEC15",
+      "market_ticker": "KXUSPPIYOY-26DEC15-T6.2",
+      "prob_yes": 0.28,
+      "confidence": "medium",
+      "reasoning": "NSA final demand index: Oct26 160.248, Nov25 150.580 (Oct25 150.439), so YoY = 1.0642*(1+NSA m/m)-1. Nov NSA runs ~0.3pp below SA (Nov25: NSA +0.09 vs SA +0.4; Oct seasonal gap stable y/y), so YoY ~= 6.09 + SA m/m. Consensus SA m/m: TE -0.2, FactSet 0.0, TE own -0.1; energy fell sharply in Nov. Centre YoY ~6.00, sd ~0.43 (surprise + Oct revision). YES needs print >=6.3.",
+      "key_sources": [
+        "https://www.bls.gov/news.release/ppi.nr0.htm",
+        "https://fred.stlouisfed.org/data/PPIFID.txt",
+        "https://tradingeconomics.com/united-states/producer-price-inflation-mom",
+        "https://wisevoter.com/world/us/2026/12/11/november-producer-price-index-december-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSPPIYOY-26DEC15",
+      "market_ticker": "KXUSPPIYOY-26DEC15-T6.3",
+      "prob_yes": 0.2,
+      "confidence": "medium",
+      "reasoning": "NSA final demand index: Oct26 160.248, Nov25 150.580 (Oct25 150.439), so YoY = 1.0642*(1+NSA m/m)-1. Nov NSA runs ~0.3pp below SA (Nov25: NSA +0.09 vs SA +0.4; Oct seasonal gap stable y/y), so YoY ~= 6.09 + SA m/m. Consensus SA m/m: TE -0.2, FactSet 0.0, TE own -0.1; energy fell sharply in Nov. Centre YoY ~6.00, sd ~0.43 (surprise + Oct revision). YES needs print >=6.4.",
+      "key_sources": [
+        "https://www.bls.gov/news.release/ppi.nr0.htm",
+        "https://fred.stlouisfed.org/data/PPIFID.txt",
+        "https://tradingeconomics.com/united-states/producer-price-inflation-mom",
+        "https://wisevoter.com/world/us/2026/12/11/november-producer-price-index-december-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXOHSENSWORNIN-26",
+      "market_ticker": "KXOHSENSWORNIN-26",
+      "prob_yes": 0.93,
+      "confidence": "high",
+      "reasoning": "Sherrod Brown won the Nov special election. Under Ohio law Husted's appointment ends Dec 15. Brown's office says the swearing-in is set for Dec 15, with Schatz, Murray and Moreno escorting (Plain Dealer via Political Wire, Dec 10); Senate is in session this week (cloture vote Mon 5:30pm, exit Dec 18), and Dec 13-14 reports still say Dec 15. Residual risk: schedule slip to Dec 16 or a scheduling dispute; a senator's swearing-in will be widely reported by listed outlets.",
+      "key_sources": [
+        "https://politicalwire.com/2026/12/10/moreno-to-escort-sherrod-brown-at-senate-swearing-in",
+        "https://senatefund.com/lameducktracker/",
+        "https://gsmglobalnews.com/article/d20261213-sub12458-husted1.html"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUKINFYOY-26DEC16",
+      "market_ticker": "KXUKINFYOY-26DEC16-T3.7",
+      "prob_yes": 0.34,
+      "confidence": "medium",
+      "reasoning": "UK Oct CPI 3.6%. Nov consensus 3.7% (Kalkine Dec 14); BoE Nov MPR projected 3.84% but before November's record fuel drop (RAC: petrol -16p, diesel -10p over Nov). Consensus has missed low 5 of last 12, high once. Nov25 m/m was -0.2% (favourable base). Centre ~3.68, sd ~0.17. YES needs >=3.8.",
+      "key_sources": [
+        "https://kalkine.co.uk/news/financial/will-uk-inflation-climb-to-37-on-wednesday-a-day-before-the-bank-of-england-decides",
+        "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+        "https://www.rac.co.uk/drive/news/fuel-news/petrol-drops-by-16p-litre-ahead-of-christmas/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUKINFYOY-26DEC16",
+      "market_ticker": "KXUKINFYOY-26DEC16-T3.8",
+      "prob_yes": 0.16,
+      "confidence": "medium",
+      "reasoning": "UK Oct CPI 3.6%. Nov consensus 3.7% (Kalkine Dec 14); BoE Nov MPR projected 3.84% but before November's record fuel drop (RAC: petrol -16p, diesel -10p over Nov). Consensus has missed low 5 of last 12, high once. Nov25 m/m was -0.2% (favourable base). Centre ~3.68, sd ~0.17. YES needs >=3.9.",
+      "key_sources": [
+        "https://kalkine.co.uk/news/financial/will-uk-inflation-climb-to-37-on-wednesday-a-day-before-the-bank-of-england-decides",
+        "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+        "https://www.rac.co.uk/drive/news/fuel-news/petrol-drops-by-16p-litre-ahead-of-christmas/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUKINFYOY-26DEC16",
+      "market_ticker": "KXUKINFYOY-26DEC16-T3.9",
+      "prob_yes": 0.06,
+      "confidence": "medium",
+      "reasoning": "UK Oct CPI 3.6%. Nov consensus 3.7% (Kalkine Dec 14); BoE Nov MPR projected 3.84% but before November's record fuel drop (RAC: petrol -16p, diesel -10p over Nov). Consensus has missed low 5 of last 12, high once. Nov25 m/m was -0.2% (favourable base). Centre ~3.68, sd ~0.17. YES needs >=4.0.",
+      "key_sources": [
+        "https://kalkine.co.uk/news/financial/will-uk-inflation-climb-to-37-on-wednesday-a-day-before-the-bank-of-england-decides",
+        "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+        "https://www.rac.co.uk/drive/news/fuel-news/petrol-drops-by-16p-litre-ahead-of-christmas/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUKEAINFL-26DEC17",
+      "market_ticker": "KXUKEAINFL-26DEC17-UKVEA",
+      "prob_yes": 0.34,
+      "confidence": "medium",
+      "reasoning": "Needs UK Nov CPI strictly above EA final Nov HICP; tie = No. EA flash 3.7% (final usually unrevised, ~15% chance of +/-0.1). UK Oct 3.6%; Nov consensus 3.7%, BoE projection 3.84% pre-dated a record Nov fuel-price fall; consensus has tended to miss low. My UK centre ~3.68 (sd 0.17): P(UK>=3.8)~0.34, P(=3.7)~0.23. Combining with EA revision odds gives ~0.34.",
+      "key_sources": [
+        "https://www.fxstreet.com/news/eurozone-flash-hicp-growth-remains-slower-than-expected-at-37-yoy-in-november-202612011002",
+        "https://kalkine.co.uk/news/financial/will-uk-inflation-climb-to-37-on-wednesday-a-day-before-the-bank-of-england-decides",
+        "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSRETAIL-26DEC16",
+      "market_ticker": "KXUSRETAIL-26DEC16-T-0.4",
+      "prob_yes": 0.8,
+      "confidence": "medium",
+      "reasoning": "Nov headline m/m: consensus 0.0% (TE), TE +0.1, RBC +0.1 (control +0.4), Wells Fargo flat; gas prices fell ~11% (big drag on gas stations). Chicago Fed CARTS ex-autos +0.5% and NRF monitor +0.2% lean higher; autos seen up modestly. Oct +0.2%. Centre ~+0.12, sd ~0.55. YES needs >=-0.3.",
+      "key_sources": [
+        "https://tradingeconomics.com/united-states/retail-sales",
+        "https://www.rbc.com/en/economics/us-week-ahead/retail-momentum-to-continue-with-help-from-lower-gas-prices/",
+        "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+        "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSRETAIL-26DEC16",
+      "market_ticker": "KXUSRETAIL-26DEC16-T-0.2",
+      "prob_yes": 0.69,
+      "confidence": "medium",
+      "reasoning": "Nov headline m/m: consensus 0.0% (TE), TE +0.1, RBC +0.1 (control +0.4), Wells Fargo flat; gas prices fell ~11% (big drag on gas stations). Chicago Fed CARTS ex-autos +0.5% and NRF monitor +0.2% lean higher; autos seen up modestly. Oct +0.2%. Centre ~+0.12, sd ~0.55. YES needs >=-0.1.",
+      "key_sources": [
+        "https://tradingeconomics.com/united-states/retail-sales",
+        "https://www.rbc.com/en/economics/us-week-ahead/retail-momentum-to-continue-with-help-from-lower-gas-prices/",
+        "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+        "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSRETAIL-26DEC16",
+      "market_ticker": "KXUSRETAIL-26DEC16-T0.0",
+      "prob_yes": 0.55,
+      "confidence": "medium",
+      "reasoning": "Nov headline m/m: consensus 0.0% (TE), TE +0.1, RBC +0.1 (control +0.4), Wells Fargo flat; gas prices fell ~11% (big drag on gas stations). Chicago Fed CARTS ex-autos +0.5% and NRF monitor +0.2% lean higher; autos seen up modestly. Oct +0.2%. Centre ~+0.12, sd ~0.55. YES needs >=0.1.",
+      "key_sources": [
+        "https://tradingeconomics.com/united-states/retail-sales",
+        "https://www.rbc.com/en/economics/us-week-ahead/retail-momentum-to-continue-with-help-from-lower-gas-prices/",
+        "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+        "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSRETAIL-26DEC16",
+      "market_ticker": "KXUSRETAIL-26DEC16-T0.2",
+      "prob_yes": 0.41,
+      "confidence": "medium",
+      "reasoning": "Nov headline m/m: consensus 0.0% (TE), TE +0.1, RBC +0.1 (control +0.4), Wells Fargo flat; gas prices fell ~11% (big drag on gas stations). Chicago Fed CARTS ex-autos +0.5% and NRF monitor +0.2% lean higher; autos seen up modestly. Oct +0.2%. Centre ~+0.12, sd ~0.55. YES needs >=0.3.",
+      "key_sources": [
+        "https://tradingeconomics.com/united-states/retail-sales",
+        "https://www.rbc.com/en/economics/us-week-ahead/retail-momentum-to-continue-with-help-from-lower-gas-prices/",
+        "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+        "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSRETAIL-26DEC16",
+      "market_ticker": "KXUSRETAIL-26DEC16-T0.4",
+      "prob_yes": 0.27,
+      "confidence": "medium",
+      "reasoning": "Nov headline m/m: consensus 0.0% (TE), TE +0.1, RBC +0.1 (control +0.4), Wells Fargo flat; gas prices fell ~11% (big drag on gas stations). Chicago Fed CARTS ex-autos +0.5% and NRF monitor +0.2% lean higher; autos seen up modestly. Oct +0.2%. Centre ~+0.12, sd ~0.55. YES needs >=0.5.",
+      "key_sources": [
+        "https://tradingeconomics.com/united-states/retail-sales",
+        "https://www.rbc.com/en/economics/us-week-ahead/retail-momentum-to-continue-with-help-from-lower-gas-prices/",
+        "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+        "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSRETAIL-26DEC16",
+      "market_ticker": "KXUSRETAIL-26DEC16-T0.6",
+      "prob_yes": 0.17,
+      "confidence": "medium",
+      "reasoning": "Nov headline m/m: consensus 0.0% (TE), TE +0.1, RBC +0.1 (control +0.4), Wells Fargo flat; gas prices fell ~11% (big drag on gas stations). Chicago Fed CARTS ex-autos +0.5% and NRF monitor +0.2% lean higher; autos seen up modestly. Oct +0.2%. Centre ~+0.12, sd ~0.55. YES needs >=0.7.",
+      "key_sources": [
+        "https://tradingeconomics.com/united-states/retail-sales",
+        "https://www.rbc.com/en/economics/us-week-ahead/retail-momentum-to-continue-with-help-from-lower-gas-prices/",
+        "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+        "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSRETAIL-26DEC16",
+      "market_ticker": "KXUSRETAIL-26DEC16-T1.0",
+      "prob_yes": 0.045,
+      "confidence": "medium",
+      "reasoning": "Nov headline m/m: consensus 0.0% (TE), TE +0.1, RBC +0.1 (control +0.4), Wells Fargo flat; gas prices fell ~11% (big drag on gas stations). Chicago Fed CARTS ex-autos +0.5% and NRF monitor +0.2% lean higher; autos seen up modestly. Oct +0.2%. Centre ~+0.12, sd ~0.55. YES needs >=1.1.",
+      "key_sources": [
+        "https://tradingeconomics.com/united-states/retail-sales",
+        "https://www.rbc.com/en/economics/us-week-ahead/retail-momentum-to-continue-with-help-from-lower-gas-prices/",
+        "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+        "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSRETAIL-26DEC16",
+      "market_ticker": "KXUSRETAIL-26DEC16-T1.6",
+      "prob_yes": 0.005,
+      "confidence": "high",
+      "reasoning": "Nov headline m/m: consensus 0.0% (TE), TE +0.1, RBC +0.1 (control +0.4), Wells Fargo flat; gas prices fell ~11% (big drag on gas stations). Chicago Fed CARTS ex-autos +0.5% and NRF monitor +0.2% lean higher; autos seen up modestly. Oct +0.2%. Centre ~+0.12, sd ~0.55. YES needs >=1.7.",
+      "key_sources": [
+        "https://tradingeconomics.com/united-states/retail-sales",
+        "https://www.rbc.com/en/economics/us-week-ahead/retail-momentum-to-continue-with-help-from-lower-gas-prices/",
+        "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
+        "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXEFTA2VETO-26",
+      "market_ticker": "KXEFTA2VETO-26",
+      "prob_yes": 0.27,
+      "confidence": "low",
+      "reasoning": "H.R.185 passed House 419-4 and Senate by UC; presented Dec 4, so the deadline is Dec 16 (Congress in session, no pocket veto). As of Dec 13-14 unsigned while Trump signed six other bills; he called it 'a lot of time wasted', 'Congress has better things to do', DOJ calls it deeply flawed, and a Massie aide alleges the WH lobbied senators to block it. But a veto would surely be overridden, survivors and GOP members urge signing, and he signed EFTA I in 2025. Options: sign (most likely), let it become law unsigned, or veto.",
+      "key_sources": [
+        "https://wisevoter.com/world/us/2026/12/14/trump-epstein-files-transparency-act-unsigned",
+        "https://newsweek.com/epstein-files-update-everything-trump-has-said-as-signature-deadline-looms-12817030",
+        "https://www.ibtimes.co.uk/aide-claims-white-house-offered-absolutely-whatever-they-want-halt-epstein-bill-ahead-trump-1838596"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDECISIONEU-26DEC17",
+      "market_ticker": "KXCBDECISIONEU-26DEC17-H25",
+      "prob_yes": 0.95,
+      "confidence": "high",
+      "reasoning": "Deposit rate 2.50% after hikes in June and Sept. Reuters poll (Dec 7-9): all 73 economists expect +25bp to 2.75% on Dec 17. Reuters preview (Dec 14) says chief economist Lane has 'all but confirmed' it; Wells Fargo and Newsquawk previews also expect +25bp. Nov HICP flash 3.7%, core 2.4%. Residual risk: surprise hold or (very unlikely) 50bp.",
+      "key_sources": [
+        "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/",
+        "https://investing.com/news/economy-news/only-one-more-to-go-five-questions-for-the-ecb-5084451",
+        "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDECISIONEU-26DEC17",
+      "market_ticker": "KXCBDECISIONEU-26DEC17-HOLD",
+      "prob_yes": 0.04,
+      "confidence": "high",
+      "reasoning": "All 73 economists in the Reuters poll expect +25bp and Lane has all but confirmed it; a hold would be a major surprise. Full reasoning on -H25.",
+      "key_sources": [
+        "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/",
+        "https://investing.com/news/economy-news/only-one-more-to-go-five-questions-for-the-ecb-5084451",
+        "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDECISIONEU-26DEC17",
+      "market_ticker": "KXCBDECISIONEU-26DEC17-H25P",
+      "prob_yes": 0.006,
+      "confidence": "high",
+      "reasoning": "No one expects a 50bp hike; the ECB is moving in measured 25bp steps. Full reasoning on -H25.",
+      "key_sources": [
+        "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/",
+        "https://investing.com/news/economy-news/only-one-more-to-go-five-questions-for-the-ecb-5084451",
+        "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDECISIONEU-26DEC17",
+      "market_ticker": "KXCBDECISIONEU-26DEC17-C25",
+      "prob_yes": 0.002,
+      "confidence": "high",
+      "reasoning": "ECB is in a hiking cycle with inflation 3.7%; a cut is very unlikely. Full reasoning on -H25.",
+      "key_sources": [
+        "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/",
+        "https://investing.com/news/economy-news/only-one-more-to-go-five-questions-for-the-ecb-5084451",
+        "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDECISIONEU-26DEC17",
+      "market_ticker": "KXCBDECISIONEU-26DEC17-C25P",
+      "prob_yes": 0.002,
+      "confidence": "high",
+      "reasoning": "ECB is in a hiking cycle; a large cut is very unlikely. Full reasoning on -H25.",
+      "key_sources": [
+        "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/",
+        "https://investing.com/news/economy-news/only-one-more-to-go-five-questions-for-the-ecb-5084451",
+        "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515"
+      ],
+      "saw_market_odds": false
+    }
+  ]
+}
