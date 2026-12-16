@@ -1,29 +1,29 @@
 {
   "dashboard_format": 1,
-  "updated_at": "2026-12-16T04:24:00Z",
+  "updated_at": "2026-12-16T16:03:19Z",
   "summary": [
     {
-      "updated_at": "2026-12-16T04:24:00Z",
+      "updated_at": "2026-12-16T16:03:19Z",
       "bot_version": "v1",
-      "settled_in_test": 18,
+      "settled_in_test": 19,
       "test_size": 150,
-      "net_profit": 106.54,
-      "money_bet": 184.46,
-      "return_pct": 57.8,
-      "wins": 8,
+      "net_profit": 123.38,
+      "money_bet": 194.62,
+      "return_pct": 63.4,
+      "wins": 9,
       "losses": 10,
-      "win_rate_pct": 44.4,
-      "open_bets": 5,
-      "open_money": 51.44,
+      "win_rate_pct": 47.4,
+      "open_bets": 4,
+      "open_money": 41.28,
       "bets_placed": 23,
-      "level1": "IN PROGRESS - 18 of 150 settled bets so far",
-      "level2": "on track - luck bar +$98.54; the bot is ahead of 95.9% of no-skill replays (provisional until bet 150)",
+      "level1": "IN PROGRESS - 19 of 150 settled bets so far",
+      "level2": "on track - luck bar +$96.38; the bot is ahead of 97.1% of no-skill replays (provisional until bet 150)",
       "level1_status": "in_progress",
       "level2_status": "on_track",
-      "luck_bar": 98.54,
-      "luck_rank_pct": 95.9,
-      "error_bot": 0.2736,
-      "error_market": 0.2245,
+      "luck_bar": 96.38,
+      "luck_rank_pct": 97.1,
+      "error_bot": 0.2694,
+      "error_market": 0.237,
       "forecasts_checked": 349,
       "research_runs": 10
     }
@@ -149,11 +149,11 @@
       "bot_chance_pct": 56.0,
       "price_paid_cents": 37.6,
       "edge_pts": 18.4,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "won",
+      "profit": 16.84,
+      "settled": "2026-12-16T16:03:19Z",
       "settles": "2026-12-16",
-      "test_no": null
+      "test_no": 19
     },
     {
       "bet": "v1-0014",
@@ -503,7 +503,7 @@
       "date": "2026-12-16",
       "forecasts_checked": 0,
       "bets_placed": 0,
-      "bets_settled": 2
+      "bets_settled": 3
     }
   ]
 }
