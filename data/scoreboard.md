@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-16T16:03:19Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-16T18:50:54Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -47,4 +47,4 @@ Average error on settled bets (lower is better): **bot 0.269** vs **market 0.237
 | v1-0005 | Will the rate of CPI inflation be above 3.7% for the year en | YES | NO | -$10.45 | yes |
 | v1-0004 | How many dissenting votes at the next Fed meeting? | NO | YES | -$10.44 | yes |
 
-*365 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
+*405 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*

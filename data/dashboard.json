@@ -1,9 +1,9 @@
 {
   "dashboard_format": 1,
-  "updated_at": "2026-12-16T16:03:19Z",
+  "updated_at": "2026-12-16T18:50:54Z",
   "summary": [
     {
-      "updated_at": "2026-12-16T16:03:19Z",
+      "updated_at": "2026-12-16T18:50:54Z",
       "bot_version": "v1",
       "settled_in_test": 19,
       "test_size": 150,
@@ -24,8 +24,8 @@
       "luck_rank_pct": 97.1,
       "error_bot": 0.2694,
       "error_market": 0.237,
-      "forecasts_checked": 349,
-      "research_runs": 10
+      "forecasts_checked": 389,
+      "research_runs": 11
     }
   ],
   "bets": [
@@ -501,7 +501,7 @@
     },
     {
       "date": "2026-12-16",
-      "forecasts_checked": 0,
+      "forecasts_checked": 40,
       "bets_placed": 0,
       "bets_settled": 3
     }
