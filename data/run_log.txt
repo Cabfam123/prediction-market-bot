@@ -120,3 +120,74 @@
 [2026-12-16T23:07:25Z] cycle done (no errors)
 [2026-12-17T03:20:09Z] candidates: scanned 120011 markets (complete), 3229 eligible events, 1657 sports skipped among the first 6000, 300 written
 [2026-12-17T03:20:10Z] cycle done (no errors)
+[2026-12-17T11:01:31Z] settle: could not check KXCBDECISIONENGLAND-26DEC17-H25: https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDECISIONENGLAND-26DEC17-H25 -> HTTP 403: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML><HEAD><META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
+<TITLE>ERROR: The request could not be satisfied</TITLE>
+</HEAD><BODY>
+<H1>403 ERROR</H1>
+<H2>The request could 
+[2026-12-17T11:01:31Z] settle: could not check KXSPACEXSTARSHIP-16-26DEC24: https://api.elections.kalshi.com/trade-api/v2/markets/KXSPACEXSTARSHIP-16-26DEC24 -> HTTP 403: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML><HEAD><META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
+<TITLE>ERROR: The request could not be satisfied</TITLE>
+</HEAD><BODY>
+<H1>403 ERROR</H1>
+<H2>The request could 
+[2026-12-17T11:01:31Z] settle: could not check KXJOBLESSCLAIMS-26DEC17-200000: https://api.elections.kalshi.com/trade-api/v2/markets/KXJOBLESSCLAIMS-26DEC17-200000 -> HTTP 403: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML><HEAD><META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
+<TITLE>ERROR: The request could not be satisfied</TITLE>
+</HEAD><BODY>
+<H1>403 ERROR</H1>
+<H2>The request could 
+[2026-12-17T11:01:32Z] settle: could not check KXEFTA2VETO-26: https://api.elections.kalshi.com/trade-api/v2/markets/KXEFTA2VETO-26 -> HTTP 403: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML><HEAD><META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
+<TITLE>ERROR: The request could not be satisfied</TITLE>
+</HEAD><BODY>
+<H1>403 ERROR</H1>
+<H2>The request could 
+[2026-12-17T11:01:32Z] ERROR in candidates:
+Traceback (most recent call last):
+  File "/home/runner/work/prediction-market-bot/prediction-market-bot/bot/kalshi.py", line 27, in get
+    with urllib.request.urlopen(req, timeout=30) as resp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 403: Forbidden
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/prediction-market-bot/prediction-market-bot/bot/cycle.py", line 17, in run
+    fn(now)
+  File "/home/runner/work/prediction-market-bot/prediction-market-bot/bot/candidates.py", line 36, in maybe_build
+    build(now)
+  File "/home/runner/work/prediction-market-bot/prediction-market-bot/bot/candidates.py", line 64, in build
+    markets, scanned, finished = kalshi.scan("/markets", "markets", {
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/prediction-market-bot/prediction-market-bot/bot/kalshi.py", line 69, in scan
+    data = get(path, p)
+           ^^^^^^^^^^^^
+  File "/home/runner/work/prediction-market-bot/prediction-market-bot/bot/kalshi.py", line 39, in get
+    raise KalshiError(f"{url} -> {last}")
+bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?limit=1000&min_close_ts=1797526891&max_close_ts=1799924491&mve_filter=exclude -> HTTP 403: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML><HEAD><META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
+<TITLE>ERROR: The request could not be satisfied</TITLE>
+</HEAD><BODY>
+<H1>403 ERROR</H1>
+<H2>The request could 
+
+[2026-12-17T11:01:33Z] cycle done (errors in candidates)
