@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-17T17:14:32Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-17T18:55:48Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -14,11 +14,14 @@
 
 Average error on settled bets (lower is better): **bot 0.286** vs **market 0.269**.
 
-## Open bets (1)
+## Open bets (4)
 
 | Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
 |---|---|---|---|---|---|---|---|---|
 | v1-0015 | 2026-12-11 | Will SpaceX launch another Starship before Dec 24, 2026? Before Dec 24, 2026 | NO | 19 | 0.50 | $9.89 | 68% | 2026-12-31 |
+| v1-0024 | 2026-12-17 | Avengers: Doomsday Rotten Tomatoes score? Above 41 | YES | 51 | 0.19 | $10.40 | 92% | 2026-12-21 |
+| v1-0025 | 2026-12-17 | Dune: Part Three Rotten Tomatoes score? Above 77 | YES | 45 | 0.22 | $10.45 | 67% | 2026-12-21 |
+| v1-0026 | 2026-12-17 | Will average **gas prices** be above $3.3400? Above 3.3400 | NO | 79 | 0.13 | $10.55 | 92% | 2026-12-21 |
 
 ## Most recent settled bets
 
@@ -45,4 +48,4 @@ Average error on settled bets (lower is better): **bot 0.286** vs **market 0.269
 | v1-0002 | How many initial jobless claims will there be the week endin | YES | NO | -$10.48 | yes |
 | v1-0003 | Will the Swiss National Bank hike 1-25bps at the December mo | NO | NO | +$1.34 | yes |
 
-*405 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
+*461 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*

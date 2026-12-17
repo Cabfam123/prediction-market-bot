@@ -196,3 +196,7 @@ bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?li
 [2026-12-17T17:14:32Z] settle: v1-0023 WON +43.59
 [2026-12-17T17:16:14Z] candidates: scanned 142702 markets (complete), 3221 eligible events, 1680 sports skipped among the first 6000, 300 written
 [2026-12-17T17:16:15Z] cycle done (no errors)
+[2026-12-17T18:55:50Z] trade: BET v1-0024 YES KXRT-AVE-41 x51 @ 0.19 + fee 0.56 (edge +0.716)
+[2026-12-17T18:55:50Z] trade: BET v1-0025 YES KXRT-DUNE-77 x45 @ 0.22 + fee 0.55 (edge +0.438)
+[2026-12-17T18:55:53Z] trade: BET v1-0026 NO KXAAAGASW-26DEC21-3.3400 x79 @ 0.13 + fee 0.61 (edge +0.786)
+[2026-12-17T18:55:54Z] cycle done (no errors)

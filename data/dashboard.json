@@ -1,9 +1,9 @@
 {
   "dashboard_format": 1,
-  "updated_at": "2026-12-17T17:14:32Z",
+  "updated_at": "2026-12-17T18:55:48Z",
   "summary": [
     {
-      "updated_at": "2026-12-17T17:14:32Z",
+      "updated_at": "2026-12-17T18:55:48Z",
       "bot_version": "v1",
       "settled_in_test": 22,
       "test_size": 150,
@@ -13,9 +13,9 @@
       "wins": 11,
       "losses": 11,
       "win_rate_pct": 50.0,
-      "open_bets": 1,
-      "open_money": 9.89,
-      "bets_placed": 23,
+      "open_bets": 4,
+      "open_money": 41.29,
+      "bets_placed": 26,
       "level1": "IN PROGRESS - 22 of 150 settled bets so far",
       "level2": "on track - luck bar +$101.99; the bot is ahead of 99.5% of no-skill replays (provisional until bet 150)",
       "level1_status": "in_progress",
@@ -24,11 +24,65 @@
       "luck_rank_pct": 99.5,
       "error_bot": 0.2857,
       "error_market": 0.2692,
-      "forecasts_checked": 389,
-      "research_runs": 11
+      "forecasts_checked": 445,
+      "research_runs": 12
     }
   ],
   "bets": [
+    {
+      "bet": "v1-0024",
+      "placed": "2026-12-17T18:55:48Z",
+      "category": "Entertainment",
+      "market": "Avengers: Doomsday Rotten Tomatoes score?",
+      "outcome_bet_on": "Above 41",
+      "side": "YES",
+      "contracts": 51,
+      "cost": 10.4,
+      "bot_chance_pct": 92.0,
+      "price_paid_cents": 20.4,
+      "edge_pts": 71.6,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-21",
+      "test_no": null
+    },
+    {
+      "bet": "v1-0025",
+      "placed": "2026-12-17T18:55:48Z",
+      "category": "Entertainment",
+      "market": "Dune: Part Three Rotten Tomatoes score?",
+      "outcome_bet_on": "Above 77",
+      "side": "YES",
+      "contracts": 45,
+      "cost": 10.45,
+      "bot_chance_pct": 67.0,
+      "price_paid_cents": 23.2,
+      "edge_pts": 43.8,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-21",
+      "test_no": null
+    },
+    {
+      "bet": "v1-0026",
+      "placed": "2026-12-17T18:55:48Z",
+      "category": "Economics",
+      "market": "Will average **gas prices** be above $3.3400?",
+      "outcome_bet_on": "Above 3.3400",
+      "side": "NO",
+      "contracts": 79,
+      "cost": 10.55,
+      "bot_chance_pct": 92.0,
+      "price_paid_cents": 13.4,
+      "edge_pts": 78.6,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-21",
+      "test_no": null
+    },
     {
       "bet": "v1-0022",
       "placed": "2026-12-14T18:53:01Z",
@@ -507,8 +561,8 @@
     },
     {
       "date": "2026-12-17",
-      "forecasts_checked": 0,
-      "bets_placed": 0,
+      "forecasts_checked": 56,
+      "bets_placed": 3,
       "bets_settled": 3
     }
   ]

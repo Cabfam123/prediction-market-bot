@@ -298,5 +298,20 @@
     "fee_type": "quadratic",
     "fee_multiplier": 1.0,
     "category": "Economics"
+  },
+  "KXPCECORE": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXNECOF": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXUKRETAIL": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
   }
 }
