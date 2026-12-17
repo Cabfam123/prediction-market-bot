@@ -1,32 +1,32 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-17T11:01:31Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-17T17:14:32Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
-- **Settled bets counted:** 19 of 150
-- **Net result after all costs:** +$123.38  (9 won, 10 lost)
-- **Paper money bet so far:** $194.62  (return +63.4%)
-- **Level 1 - net ahead:** IN PROGRESS - 19 of 150 settled bets so far
-- **Level 2 - luck check:** on track - luck bar +$96.38; the bot is ahead of 97.1% of no-skill replays (provisional until bet 150)
+- **Settled bets counted:** 22 of 150
+- **Net result after all costs:** +$195.99  (11 won, 11 lost)
+- **Paper money bet so far:** $226.01  (return +86.7%)
+- **Level 1 - net ahead:** IN PROGRESS - 22 of 150 settled bets so far
+- **Level 2 - luck check:** on track - luck bar +$101.99; the bot is ahead of 99.5% of no-skill replays (provisional until bet 150)
 
 ## Were the bot's chances more accurate than the market's?
 
-Average error on settled bets (lower is better): **bot 0.269** vs **market 0.237**.
+Average error on settled bets (lower is better): **bot 0.286** vs **market 0.269**.
 
-## Open bets (4)
+## Open bets (1)
 
 | Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
 |---|---|---|---|---|---|---|---|---|
-| v1-0012 | 2026-12-10 | Will the Bank of England Hike 1-25bps at the December Moneta Hike 1-25bps | NO | 50 | 0.20 | $10.56 | 28% | 2026-12-17 |
 | v1-0015 | 2026-12-11 | Will SpaceX launch another Starship before Dec 24, 2026? Before Dec 24, 2026 | NO | 19 | 0.50 | $9.89 | 68% | 2026-12-31 |
-| v1-0019 | 2026-12-12 | How many initial jobless claims will there be the week endin At least 200,000 | YES | 46 | 0.21 | $10.42 | 34% | 2026-12-17 |
-| v1-0023 | 2026-12-14 | Will Trump veto the Epstein Files Transparency Act II? Yes | YES | 54 | 0.18 | $10.41 | 27% | 2026-12-17 |
 
 ## Most recent settled bets
 
 | Bet | Market | Side | Result | Profit/loss | Counts? |
 |---|---|---|---|---|---|
+| v1-0012 | Will the Bank of England Hike 1-25bps at the December Moneta | NO | NO | +$39.44 | yes |
+| v1-0019 | How many initial jobless claims will there be the week endin | YES | NO | -$10.42 | yes |
+| v1-0023 | Will Trump veto the Epstein Files Transparency Act II? | YES | YES | +$43.59 | yes |
 | v1-0013 | Will Bank Indonesia maintain the current rate at the Decembe | NO | NO | +$16.84 | yes |
 | v1-0017 | Will The Murder of JonBenet Ramsey: Limited Series : Season  | NO | YES | -$10.20 | yes |
 | v1-0021 | Will the Central Bank of Chile maintain the current rate at  | NO | NO | +$89.37 | yes |
@@ -44,7 +44,5 @@ Average error on settled bets (lower is better): **bot 0.269** vs **market 0.237
 | v1-0001 | Will CPI rise more than -0.1% in November 2026? | YES | NO | -$10.36 | yes |
 | v1-0002 | How many initial jobless claims will there be the week endin | YES | NO | -$10.48 | yes |
 | v1-0003 | Will the Swiss National Bank hike 1-25bps at the December mo | NO | NO | +$1.34 | yes |
-| v1-0005 | Will the rate of CPI inflation be above 3.7% for the year en | YES | NO | -$10.45 | yes |
-| v1-0004 | How many dissenting votes at the next Fed meeting? | NO | YES | -$10.44 | yes |
 
 *405 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*

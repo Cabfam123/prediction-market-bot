@@ -191,3 +191,8 @@ bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?li
 <H2>The request could 
 
 [2026-12-17T11:01:33Z] cycle done (errors in candidates)
+[2026-12-17T17:14:32Z] settle: v1-0012 WON +39.44
+[2026-12-17T17:14:32Z] settle: v1-0019 LOST -10.42
+[2026-12-17T17:14:32Z] settle: v1-0023 WON +43.59
+[2026-12-17T17:16:14Z] candidates: scanned 142702 markets (complete), 3221 eligible events, 1680 sports skipped among the first 6000, 300 written
+[2026-12-17T17:16:15Z] cycle done (no errors)
