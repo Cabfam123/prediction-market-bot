@@ -1,0 +1,561 @@
+{
+  "made_at": "2026-12-18T18:51:00Z",
+  "instructions_version": "v1",
+  "candidates_generated_at": "2026-12-18T15:49:59Z",
+  "dry_run": false,
+  "forecasts": [
+    {
+      "event_ticker": "KXPCECORE-26NOV",
+      "market_ticker": "KXPCECORE-26NOV-T0.0",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "Post-CPI/PPI nowcasts for Nov core PCE m/m: Goldman 0.21, Econvitals 0.24, street ~0.24, BofA 0.25, Capital Economics 0.26, Pantheon 0.26, Oxford 0.2 rounded. Mean ~0.24. Needs unrounded >=0.25 to print 0.3 (>0.2). Nowcast error sd ~0.035 -> ~42%. Prints <=0.1 or >=0.4 very unlikely. Release Dec 23; government funded to Mar 2027 so no delay risk.",
+      "key_sources": [
+        "https://pro.thestreet.com/market-commentary/hot-core-producer-prices-give-fed-no-reason-to-pause",
+        "https://www.newsquawk.com/headlines/pce-forecasts",
+        "https://broadspectrum.substack.com/p/broad-spectrum-finance-133-the-core",
+        "https://globaleye24.com/news/core-pce-seen-firmer-as-us-stocks-and-sentiment-stay-weak-5683"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCECORE-26NOV",
+      "market_ticker": "KXPCECORE-26NOV-T0.1",
+      "prob_yes": 0.97,
+      "confidence": "high",
+      "reasoning": "Post-CPI/PPI nowcasts for Nov core PCE m/m: Goldman 0.21, Econvitals 0.24, street ~0.24, BofA 0.25, Capital Economics 0.26, Pantheon 0.26, Oxford 0.2 rounded. Mean ~0.24. Needs unrounded >=0.25 to print 0.3 (>0.2). Nowcast error sd ~0.035 -> ~42%. Prints <=0.1 or >=0.4 very unlikely. Release Dec 23; government funded to Mar 2027 so no delay risk.",
+      "key_sources": [
+        "https://pro.thestreet.com/market-commentary/hot-core-producer-prices-give-fed-no-reason-to-pause",
+        "https://www.newsquawk.com/headlines/pce-forecasts",
+        "https://broadspectrum.substack.com/p/broad-spectrum-finance-133-the-core",
+        "https://globaleye24.com/news/core-pce-seen-firmer-as-us-stocks-and-sentiment-stay-weak-5683"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCECORE-26NOV",
+      "market_ticker": "KXPCECORE-26NOV-T0.2",
+      "prob_yes": 0.42,
+      "confidence": "medium",
+      "reasoning": "Post-CPI/PPI nowcasts for Nov core PCE m/m: Goldman 0.21, Econvitals 0.24, street ~0.24, BofA 0.25, Capital Economics 0.26, Pantheon 0.26, Oxford 0.2 rounded. Mean ~0.24. Needs unrounded >=0.25 to print 0.3 (>0.2). Nowcast error sd ~0.035 -> ~42%. Prints <=0.1 or >=0.4 very unlikely. Release Dec 23; government funded to Mar 2027 so no delay risk.",
+      "key_sources": [
+        "https://pro.thestreet.com/market-commentary/hot-core-producer-prices-give-fed-no-reason-to-pause",
+        "https://www.newsquawk.com/headlines/pce-forecasts",
+        "https://broadspectrum.substack.com/p/broad-spectrum-finance-133-the-core",
+        "https://globaleye24.com/news/core-pce-seen-firmer-as-us-stocks-and-sentiment-stay-weak-5683"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCECORE-26NOV",
+      "market_ticker": "KXPCECORE-26NOV-T0.3",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "Post-CPI/PPI nowcasts for Nov core PCE m/m: Goldman 0.21, Econvitals 0.24, street ~0.24, BofA 0.25, Capital Economics 0.26, Pantheon 0.26, Oxford 0.2 rounded. Mean ~0.24. Needs unrounded >=0.25 to print 0.3 (>0.2). Nowcast error sd ~0.035 -> ~42%. Prints <=0.1 or >=0.4 very unlikely. Release Dec 23; government funded to Mar 2027 so no delay risk.",
+      "key_sources": [
+        "https://pro.thestreet.com/market-commentary/hot-core-producer-prices-give-fed-no-reason-to-pause",
+        "https://www.newsquawk.com/headlines/pce-forecasts",
+        "https://broadspectrum.substack.com/p/broad-spectrum-finance-133-the-core",
+        "https://globaleye24.com/news/core-pce-seen-firmer-as-us-stocks-and-sentiment-stay-weak-5683"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCECORE-26NOV",
+      "market_ticker": "KXPCECORE-26NOV-T0.4",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "Post-CPI/PPI nowcasts for Nov core PCE m/m: Goldman 0.21, Econvitals 0.24, street ~0.24, BofA 0.25, Capital Economics 0.26, Pantheon 0.26, Oxford 0.2 rounded. Mean ~0.24. Needs unrounded >=0.25 to print 0.3 (>0.2). Nowcast error sd ~0.035 -> ~42%. Prints <=0.1 or >=0.4 very unlikely. Release Dec 23; government funded to Mar 2027 so no delay risk.",
+      "key_sources": [
+        "https://pro.thestreet.com/market-commentary/hot-core-producer-prices-give-fed-no-reason-to-pause",
+        "https://www.newsquawk.com/headlines/pce-forecasts",
+        "https://broadspectrum.substack.com/p/broad-spectrum-finance-133-the-core",
+        "https://globaleye24.com/news/core-pce-seen-firmer-as-us-stocks-and-sentiment-stay-weak-5683"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCEHEAD-26DEC23",
+      "market_ticker": "KXPCEHEAD-26DEC23-T0.0",
+      "prob_yes": 0.62,
+      "confidence": "low",
+      "reasoning": "Nov CPI -0.1% with gasoline -8.6% SA, energy -4.6%, food +0.5%. Bottom-up: core ~0.24 x 0.89 + food ~+0.045 + energy ~-0.18 to -0.20 = ~+0.06-0.08. Econvitals est 0.06, Oxford 0.1 (rounded). Needs unrounded >=0.05 to print 0.1 (>0.0): ~62%. >=0.15 needs a big upside miss (~5%).",
+      "key_sources": [
+        "https://www.hngn.com/articles/274097/20261210/consumer-prices-fall-01-november-gasoline-drops-86.htm",
+        "https://broadspectrum.substack.com/p/broad-spectrum-finance-133-the-core",
+        "https://www.newsquawk.com/headlines/pce-forecasts"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCEHEAD-26DEC23",
+      "market_ticker": "KXPCEHEAD-26DEC23-T0.1",
+      "prob_yes": 0.05,
+      "confidence": "medium",
+      "reasoning": "Nov CPI -0.1% with gasoline -8.6% SA, energy -4.6%, food +0.5%. Bottom-up: core ~0.24 x 0.89 + food ~+0.045 + energy ~-0.18 to -0.20 = ~+0.06-0.08. Econvitals est 0.06, Oxford 0.1 (rounded). Needs unrounded >=0.05 to print 0.1 (>0.0): ~62%. >=0.15 needs a big upside miss (~5%).",
+      "key_sources": [
+        "https://www.hngn.com/articles/274097/20261210/consumer-prices-fall-01-november-gasoline-drops-86.htm",
+        "https://broadspectrum.substack.com/p/broad-spectrum-finance-133-the-core",
+        "https://www.newsquawk.com/headlines/pce-forecasts"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCEHEAD-26DEC23",
+      "market_ticker": "KXPCEHEAD-26DEC23-T0.2",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "Nov CPI -0.1% with gasoline -8.6% SA, energy -4.6%, food +0.5%. Bottom-up: core ~0.24 x 0.89 + food ~+0.045 + energy ~-0.18 to -0.20 = ~+0.06-0.08. Econvitals est 0.06, Oxford 0.1 (rounded). Needs unrounded >=0.05 to print 0.1 (>0.0): ~62%. >=0.15 needs a big upside miss (~5%).",
+      "key_sources": [
+        "https://www.hngn.com/articles/274097/20261210/consumer-prices-fall-01-november-gasoline-drops-86.htm",
+        "https://broadspectrum.substack.com/p/broad-spectrum-finance-133-the-core",
+        "https://www.newsquawk.com/headlines/pce-forecasts"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCEHEAD-26DEC23",
+      "market_ticker": "KXPCEHEAD-26DEC23-T0.3",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "Nov CPI -0.1% with gasoline -8.6% SA, energy -4.6%, food +0.5%. Bottom-up: core ~0.24 x 0.89 + food ~+0.045 + energy ~-0.18 to -0.20 = ~+0.06-0.08. Econvitals est 0.06, Oxford 0.1 (rounded). Needs unrounded >=0.05 to print 0.1 (>0.0): ~62%. >=0.15 needs a big upside miss (~5%).",
+      "key_sources": [
+        "https://www.hngn.com/articles/274097/20261210/consumer-prices-fall-01-november-gasoline-drops-86.htm",
+        "https://broadspectrum.substack.com/p/broad-spectrum-finance-133-the-core",
+        "https://www.newsquawk.com/headlines/pce-forecasts"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCEHEAD-26DEC23",
+      "market_ticker": "KXPCEHEAD-26DEC23-T0.4",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "Nov CPI -0.1% with gasoline -8.6% SA, energy -4.6%, food +0.5%. Bottom-up: core ~0.24 x 0.89 + food ~+0.045 + energy ~-0.18 to -0.20 = ~+0.06-0.08. Econvitals est 0.06, Oxford 0.1 (rounded). Needs unrounded >=0.05 to print 0.1 (>0.0): ~62%. >=0.15 needs a big upside miss (~5%).",
+      "key_sources": [
+        "https://www.hngn.com/articles/274097/20261210/consumer-prices-fall-01-november-gasoline-drops-86.htm",
+        "https://broadspectrum.substack.com/p/broad-spectrum-finance-133-the-core",
+        "https://www.newsquawk.com/headlines/pce-forecasts"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCEHEAD-26DEC23",
+      "market_ticker": "KXPCEHEAD-26DEC23-T0.5",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "Nov CPI -0.1% with gasoline -8.6% SA, energy -4.6%, food +0.5%. Bottom-up: core ~0.24 x 0.89 + food ~+0.045 + energy ~-0.18 to -0.20 = ~+0.06-0.08. Econvitals est 0.06, Oxford 0.1 (rounded). Needs unrounded >=0.05 to print 0.1 (>0.0): ~62%. >=0.15 needs a big upside miss (~5%).",
+      "key_sources": [
+        "https://www.hngn.com/articles/274097/20261210/consumer-prices-fall-01-november-gasoline-drops-86.htm",
+        "https://broadspectrum.substack.com/p/broad-spectrum-finance-133-the-core",
+        "https://www.newsquawk.com/headlines/pce-forecasts"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCEHEAD-26DEC23",
+      "market_ticker": "KXPCEHEAD-26DEC23-T0.6",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "Nov CPI -0.1% with gasoline -8.6% SA, energy -4.6%, food +0.5%. Bottom-up: core ~0.24 x 0.89 + food ~+0.045 + energy ~-0.18 to -0.20 = ~+0.06-0.08. Econvitals est 0.06, Oxford 0.1 (rounded). Needs unrounded >=0.05 to print 0.1 (>0.0): ~62%. >=0.15 needs a big upside miss (~5%).",
+      "key_sources": [
+        "https://www.hngn.com/articles/274097/20261210/consumer-prices-fall-01-november-gasoline-drops-86.htm",
+        "https://broadspectrum.substack.com/p/broad-spectrum-finance-133-the-core",
+        "https://www.newsquawk.com/headlines/pce-forecasts"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCEHEAD-26DEC23",
+      "market_ticker": "KXPCEHEAD-26DEC23-T0.7",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "Nov CPI -0.1% with gasoline -8.6% SA, energy -4.6%, food +0.5%. Bottom-up: core ~0.24 x 0.89 + food ~+0.045 + energy ~-0.18 to -0.20 = ~+0.06-0.08. Econvitals est 0.06, Oxford 0.1 (rounded). Needs unrounded >=0.05 to print 0.1 (>0.0): ~62%. >=0.15 needs a big upside miss (~5%).",
+      "key_sources": [
+        "https://www.hngn.com/articles/274097/20261210/consumer-prices-fall-01-november-gasoline-drops-86.htm",
+        "https://broadspectrum.substack.com/p/broad-spectrum-finance-133-the-core",
+        "https://www.newsquawk.com/headlines/pce-forecasts"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXJOBLESSCLAIMS-26DEC23",
+      "market_ticker": "KXJOBLESSCLAIMS-26DEC23-180000",
+      "prob_yes": 0.91,
+      "confidence": "medium",
+      "reasoning": "Recent SA initial claims: 202k,191k,181k,195k,181k (wk to Dec 12; consensus was 195k). Dec 12 drop partly from cyberattacks that took state UI portals offline (TX, PA, MO, etc.); portals restored ~Dec 11+, so delayed filings should add catch-up in the Dec 19 week (Citi expects rebound). Center ~195k, sd ~10k.",
+      "key_sources": [
+        "https://stockanalysis.com/news/jobless-claims-december-17-2026/",
+        "https://za.investing.com/news/economic-indicators/us-weekly-jobless-claims-back-at-more-than-57year-lows-4634350",
+        "https://www.kctv5.com/2026/12/11/missouri-unemployment-system-restored-after-suspicious-activity-prompted-shutdown/?outputType=amp"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXJOBLESSCLAIMS-26DEC23",
+      "market_ticker": "KXJOBLESSCLAIMS-26DEC23-185000",
+      "prob_yes": 0.82,
+      "confidence": "medium",
+      "reasoning": "Recent SA initial claims: 202k,191k,181k,195k,181k (wk to Dec 12; consensus was 195k). Dec 12 drop partly from cyberattacks that took state UI portals offline (TX, PA, MO, etc.); portals restored ~Dec 11+, so delayed filings should add catch-up in the Dec 19 week (Citi expects rebound). Center ~195k, sd ~10k.",
+      "key_sources": [
+        "https://stockanalysis.com/news/jobless-claims-december-17-2026/",
+        "https://za.investing.com/news/economic-indicators/us-weekly-jobless-claims-back-at-more-than-57year-lows-4634350",
+        "https://www.kctv5.com/2026/12/11/missouri-unemployment-system-restored-after-suspicious-activity-prompted-shutdown/?outputType=amp"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXJOBLESSCLAIMS-26DEC23",
+      "market_ticker": "KXJOBLESSCLAIMS-26DEC23-190000",
+      "prob_yes": 0.67,
+      "confidence": "low",
+      "reasoning": "Recent SA initial claims: 202k,191k,181k,195k,181k (wk to Dec 12; consensus was 195k). Dec 12 drop partly from cyberattacks that took state UI portals offline (TX, PA, MO, etc.); portals restored ~Dec 11+, so delayed filings should add catch-up in the Dec 19 week (Citi expects rebound). Center ~195k, sd ~10k.",
+      "key_sources": [
+        "https://stockanalysis.com/news/jobless-claims-december-17-2026/",
+        "https://za.investing.com/news/economic-indicators/us-weekly-jobless-claims-back-at-more-than-57year-lows-4634350",
+        "https://www.kctv5.com/2026/12/11/missouri-unemployment-system-restored-after-suspicious-activity-prompted-shutdown/?outputType=amp"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXJOBLESSCLAIMS-26DEC23",
+      "market_ticker": "KXJOBLESSCLAIMS-26DEC23-195000",
+      "prob_yes": 0.49,
+      "confidence": "low",
+      "reasoning": "Recent SA initial claims: 202k,191k,181k,195k,181k (wk to Dec 12; consensus was 195k). Dec 12 drop partly from cyberattacks that took state UI portals offline (TX, PA, MO, etc.); portals restored ~Dec 11+, so delayed filings should add catch-up in the Dec 19 week (Citi expects rebound). Center ~195k, sd ~10k.",
+      "key_sources": [
+        "https://stockanalysis.com/news/jobless-claims-december-17-2026/",
+        "https://za.investing.com/news/economic-indicators/us-weekly-jobless-claims-back-at-more-than-57year-lows-4634350",
+        "https://www.kctv5.com/2026/12/11/missouri-unemployment-system-restored-after-suspicious-activity-prompted-shutdown/?outputType=amp"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTHAILAND-26DEC23",
+      "market_ticker": "KXCBDTHAILAND-26DEC23-HOLD",
+      "prob_yes": 0.92,
+      "confidence": "high",
+      "reasoning": "BoT held 1.00% unanimously on Oct 28 (4th straight hold), raised GDP forecasts, flagged costs of low rates; no signal of cuts. Reuters poll: most of 26 economists see 1.00% through end-2027. Dec 18 market report: participants expect hold on Dec 23. Baht weak and Fed hiking argue against a cut; headline inflation seen temporarily above 3%. Hold ~92%.",
+      "key_sources": [
+        "https://www.ebc.com/forex/bank-of-thailand-holds-at-1-as-others-tighten-and-flags-the-cost-of-cheap-money",
+        "https://finance.biggo.com/news/a0ff47cf-aa9c-459e-abc2-3858bbe4eb8b",
+        "https://www.kaohooninternational.com/markets/596760"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTHAILAND-26DEC23",
+      "market_ticker": "KXCBDTHAILAND-26DEC23-C25",
+      "prob_yes": 0.04,
+      "confidence": "medium",
+      "reasoning": "BoT held 1.00% unanimously on Oct 28 (4th straight hold), raised GDP forecasts, flagged costs of low rates; no signal of cuts. Reuters poll: most of 26 economists see 1.00% through end-2027. Dec 18 market report: participants expect hold on Dec 23. Baht weak and Fed hiking argue against a cut; headline inflation seen temporarily above 3%. Hold ~92%.",
+      "key_sources": [
+        "https://www.ebc.com/forex/bank-of-thailand-holds-at-1-as-others-tighten-and-flags-the-cost-of-cheap-money",
+        "https://finance.biggo.com/news/a0ff47cf-aa9c-459e-abc2-3858bbe4eb8b",
+        "https://www.kaohooninternational.com/markets/596760"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTHAILAND-26DEC23",
+      "market_ticker": "KXCBDTHAILAND-26DEC23-C25P",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "BoT held 1.00% unanimously on Oct 28 (4th straight hold), raised GDP forecasts, flagged costs of low rates; no signal of cuts. Reuters poll: most of 26 economists see 1.00% through end-2027. Dec 18 market report: participants expect hold on Dec 23. Baht weak and Fed hiking argue against a cut; headline inflation seen temporarily above 3%. Hold ~92%.",
+      "key_sources": [
+        "https://www.ebc.com/forex/bank-of-thailand-holds-at-1-as-others-tighten-and-flags-the-cost-of-cheap-money",
+        "https://finance.biggo.com/news/a0ff47cf-aa9c-459e-abc2-3858bbe4eb8b",
+        "https://www.kaohooninternational.com/markets/596760"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTHAILAND-26DEC23",
+      "market_ticker": "KXCBDTHAILAND-26DEC23-H25P",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "BoT held 1.00% unanimously on Oct 28 (4th straight hold), raised GDP forecasts, flagged costs of low rates; no signal of cuts. Reuters poll: most of 26 economists see 1.00% through end-2027. Dec 18 market report: participants expect hold on Dec 23. Baht weak and Fed hiking argue against a cut; headline inflation seen temporarily above 3%. Hold ~92%.",
+      "key_sources": [
+        "https://www.ebc.com/forex/bank-of-thailand-holds-at-1-as-others-tighten-and-flags-the-cost-of-cheap-money",
+        "https://finance.biggo.com/news/a0ff47cf-aa9c-459e-abc2-3858bbe4eb8b",
+        "https://www.kaohooninternational.com/markets/596760"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXJPSGINFL-26DEC22",
+      "market_ticker": "KXJPSGINFL-26DEC22-JPVSG",
+      "prob_yes": 0.95,
+      "confidence": "high",
+      "reasoning": "Japan Nov 2026 national CPI already out Dec 18: headline 2.5% y/y (core 2.6%) as energy subsidies ended. Singapore Oct headline 1.9% (Sep 2.2%), electricity tariff cut for Q4, MAS sees ~2.0% for 2026. Singapore Nov (due Dec 23) would need to jump >=0.6pp to 2.5%+ for No (tie = No). Rare; ~5%.",
+      "key_sources": [
+        "https://www.archynewsy.com/japan-core-inflation-hits-2-6-in-november-energy-costs-drive-rise/",
+        "https://english.news.cn/20261218/11c27ea5154c4979aefb1e229dc5f4de/c.html",
+        "https://www.mas.gov.sg/-/media/mas-media-library/news/consumer-price-developments/2026/consumer-price-developments-in-october-2026.pdf"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC19",
+      "market_ticker": "KXAAAGASD-26DEC19-3.3250",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "AAA regular: Dec 11 3.4514, Dec 16 3.3793, Dec 17 3.3662 (-1.31c), Dec 18 3.3597 (-0.65c). Declines decelerating; RBOB ~2.45 rebounded from 9-month low Dec 16, so retail margin is normalizing. Expect Dec 19 ~3.354-3.355 (decline ~0.5c, sd ~0.6c). >3.360 needs an uptick.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://gasprices.aaa.com/as-holiday-road-trips-begin-travelers-find-relief-at-the-pump/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC19",
+      "market_ticker": "KXAAAGASD-26DEC19-3.3300",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "AAA regular: Dec 11 3.4514, Dec 16 3.3793, Dec 17 3.3662 (-1.31c), Dec 18 3.3597 (-0.65c). Declines decelerating; RBOB ~2.45 rebounded from 9-month low Dec 16, so retail margin is normalizing. Expect Dec 19 ~3.354-3.355 (decline ~0.5c, sd ~0.6c). >3.360 needs an uptick.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://gasprices.aaa.com/as-holiday-road-trips-begin-travelers-find-relief-at-the-pump/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC19",
+      "market_ticker": "KXAAAGASD-26DEC19-3.3350",
+      "prob_yes": 0.97,
+      "confidence": "high",
+      "reasoning": "AAA regular: Dec 11 3.4514, Dec 16 3.3793, Dec 17 3.3662 (-1.31c), Dec 18 3.3597 (-0.65c). Declines decelerating; RBOB ~2.45 rebounded from 9-month low Dec 16, so retail margin is normalizing. Expect Dec 19 ~3.354-3.355 (decline ~0.5c, sd ~0.6c). >3.360 needs an uptick.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://gasprices.aaa.com/as-holiday-road-trips-begin-travelers-find-relief-at-the-pump/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC19",
+      "market_ticker": "KXAAAGASD-26DEC19-3.3400",
+      "prob_yes": 0.95,
+      "confidence": "medium",
+      "reasoning": "AAA regular: Dec 11 3.4514, Dec 16 3.3793, Dec 17 3.3662 (-1.31c), Dec 18 3.3597 (-0.65c). Declines decelerating; RBOB ~2.45 rebounded from 9-month low Dec 16, so retail margin is normalizing. Expect Dec 19 ~3.354-3.355 (decline ~0.5c, sd ~0.6c). >3.360 needs an uptick.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://gasprices.aaa.com/as-holiday-road-trips-begin-travelers-find-relief-at-the-pump/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC19",
+      "market_ticker": "KXAAAGASD-26DEC19-3.3450",
+      "prob_yes": 0.9,
+      "confidence": "medium",
+      "reasoning": "AAA regular: Dec 11 3.4514, Dec 16 3.3793, Dec 17 3.3662 (-1.31c), Dec 18 3.3597 (-0.65c). Declines decelerating; RBOB ~2.45 rebounded from 9-month low Dec 16, so retail margin is normalizing. Expect Dec 19 ~3.354-3.355 (decline ~0.5c, sd ~0.6c). >3.360 needs an uptick.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://gasprices.aaa.com/as-holiday-road-trips-begin-travelers-find-relief-at-the-pump/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC19",
+      "market_ticker": "KXAAAGASD-26DEC19-3.3500",
+      "prob_yes": 0.75,
+      "confidence": "medium",
+      "reasoning": "AAA regular: Dec 11 3.4514, Dec 16 3.3793, Dec 17 3.3662 (-1.31c), Dec 18 3.3597 (-0.65c). Declines decelerating; RBOB ~2.45 rebounded from 9-month low Dec 16, so retail margin is normalizing. Expect Dec 19 ~3.354-3.355 (decline ~0.5c, sd ~0.6c). >3.360 needs an uptick.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://gasprices.aaa.com/as-holiday-road-trips-begin-travelers-find-relief-at-the-pump/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC19",
+      "market_ticker": "KXAAAGASD-26DEC19-3.3550",
+      "prob_yes": 0.48,
+      "confidence": "low",
+      "reasoning": "AAA regular: Dec 11 3.4514, Dec 16 3.3793, Dec 17 3.3662 (-1.31c), Dec 18 3.3597 (-0.65c). Declines decelerating; RBOB ~2.45 rebounded from 9-month low Dec 16, so retail margin is normalizing. Expect Dec 19 ~3.354-3.355 (decline ~0.5c, sd ~0.6c). >3.360 needs an uptick.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://gasprices.aaa.com/as-holiday-road-trips-begin-travelers-find-relief-at-the-pump/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC19",
+      "market_ticker": "KXAAAGASD-26DEC19-3.3600",
+      "prob_yes": 0.15,
+      "confidence": "medium",
+      "reasoning": "AAA regular: Dec 11 3.4514, Dec 16 3.3793, Dec 17 3.3662 (-1.31c), Dec 18 3.3597 (-0.65c). Declines decelerating; RBOB ~2.45 rebounded from 9-month low Dec 16, so retail margin is normalizing. Expect Dec 19 ~3.354-3.355 (decline ~0.5c, sd ~0.6c). >3.360 needs an uptick.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://gasprices.aaa.com/as-holiday-road-trips-begin-travelers-find-relief-at-the-pump/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC19",
+      "market_ticker": "KXAAAGASD-26DEC19-3.3650",
+      "prob_yes": 0.05,
+      "confidence": "medium",
+      "reasoning": "AAA regular: Dec 11 3.4514, Dec 16 3.3793, Dec 17 3.3662 (-1.31c), Dec 18 3.3597 (-0.65c). Declines decelerating; RBOB ~2.45 rebounded from 9-month low Dec 16, so retail margin is normalizing. Expect Dec 19 ~3.354-3.355 (decline ~0.5c, sd ~0.6c). >3.360 needs an uptick.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://gasprices.aaa.com/as-holiday-road-trips-begin-travelers-find-relief-at-the-pump/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-26DEC19",
+      "market_ticker": "KXDIESELD-26DEC19-T5.065",
+      "prob_yes": 0.75,
+      "confidence": "medium",
+      "reasoning": "AAA diesel: Dec 11 5.3377, Dec 16 5.1868, Dec 17 5.1468 (-4.0c), Dec 18 5.1087 (-3.8c); still ~87c below a month ago and falling ~3-4c/day. Expect Dec 19 ~5.074 (decline ~3.5c, sd ~1.3c). Levels above ~5.10 need the slide to stop.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://gasprices.aaa.com/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-26DEC19",
+      "market_ticker": "KXDIESELD-26DEC19-T5.070",
+      "prob_yes": 0.61,
+      "confidence": "low",
+      "reasoning": "AAA diesel: Dec 11 5.3377, Dec 16 5.1868, Dec 17 5.1468 (-4.0c), Dec 18 5.1087 (-3.8c); still ~87c below a month ago and falling ~3-4c/day. Expect Dec 19 ~5.074 (decline ~3.5c, sd ~1.3c). Levels above ~5.10 need the slide to stop.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://gasprices.aaa.com/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-26DEC19",
+      "market_ticker": "KXDIESELD-26DEC19-T5.075",
+      "prob_yes": 0.46,
+      "confidence": "low",
+      "reasoning": "AAA diesel: Dec 11 5.3377, Dec 16 5.1868, Dec 17 5.1468 (-4.0c), Dec 18 5.1087 (-3.8c); still ~87c below a month ago and falling ~3-4c/day. Expect Dec 19 ~5.074 (decline ~3.5c, sd ~1.3c). Levels above ~5.10 need the slide to stop.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://gasprices.aaa.com/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-26DEC19",
+      "market_ticker": "KXDIESELD-26DEC19-T5.080",
+      "prob_yes": 0.31,
+      "confidence": "low",
+      "reasoning": "AAA diesel: Dec 11 5.3377, Dec 16 5.1868, Dec 17 5.1468 (-4.0c), Dec 18 5.1087 (-3.8c); still ~87c below a month ago and falling ~3-4c/day. Expect Dec 19 ~5.074 (decline ~3.5c, sd ~1.3c). Levels above ~5.10 need the slide to stop.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://gasprices.aaa.com/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-26DEC19",
+      "market_ticker": "KXDIESELD-26DEC19-T5.085",
+      "prob_yes": 0.19,
+      "confidence": "medium",
+      "reasoning": "AAA diesel: Dec 11 5.3377, Dec 16 5.1868, Dec 17 5.1468 (-4.0c), Dec 18 5.1087 (-3.8c); still ~87c below a month ago and falling ~3-4c/day. Expect Dec 19 ~5.074 (decline ~3.5c, sd ~1.3c). Levels above ~5.10 need the slide to stop.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://gasprices.aaa.com/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-26DEC19",
+      "market_ticker": "KXDIESELD-26DEC19-T5.095",
+      "prob_yes": 0.06,
+      "confidence": "medium",
+      "reasoning": "AAA diesel: Dec 11 5.3377, Dec 16 5.1868, Dec 17 5.1468 (-4.0c), Dec 18 5.1087 (-3.8c); still ~87c below a month ago and falling ~3-4c/day. Expect Dec 19 ~5.074 (decline ~3.5c, sd ~1.3c). Levels above ~5.10 need the slide to stop.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://gasprices.aaa.com/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-26DEC19",
+      "market_ticker": "KXDIESELD-26DEC19-T5.100",
+      "prob_yes": 0.03,
+      "confidence": "medium",
+      "reasoning": "AAA diesel: Dec 11 5.3377, Dec 16 5.1868, Dec 17 5.1468 (-4.0c), Dec 18 5.1087 (-3.8c); still ~87c below a month ago and falling ~3-4c/day. Expect Dec 19 ~5.074 (decline ~3.5c, sd ~1.3c). Levels above ~5.10 need the slide to stop.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://gasprices.aaa.com/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-26DEC19",
+      "market_ticker": "KXDIESELD-26DEC19-T5.110",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "AAA diesel: Dec 11 5.3377, Dec 16 5.1868, Dec 17 5.1468 (-4.0c), Dec 18 5.1087 (-3.8c); still ~87c below a month ago and falling ~3-4c/day. Expect Dec 19 ~5.074 (decline ~3.5c, sd ~1.3c). Levels above ~5.10 need the slide to stop.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://gasprices.aaa.com/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-26DEC19",
+      "market_ticker": "KXDIESELD-26DEC19-T5.120",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "AAA diesel: Dec 11 5.3377, Dec 16 5.1868, Dec 17 5.1468 (-4.0c), Dec 18 5.1087 (-3.8c); still ~87c below a month ago and falling ~3-4c/day. Expect Dec 19 ~5.074 (decline ~3.5c, sd ~1.3c). Levels above ~5.10 need the slide to stop.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://gasprices.aaa.com/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-26DEC19",
+      "market_ticker": "KXDIESELD-26DEC19-T5.125",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "AAA diesel: Dec 11 5.3377, Dec 16 5.1868, Dec 17 5.1468 (-4.0c), Dec 18 5.1087 (-3.8c); still ~87c below a month ago and falling ~3-4c/day. Expect Dec 19 ~5.074 (decline ~3.5c, sd ~1.3c). Levels above ~5.10 need the slide to stop.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://gasprices.aaa.com/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-26DEC19",
+      "market_ticker": "KXDIESELD-26DEC19-T5.130",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "AAA diesel: Dec 11 5.3377, Dec 16 5.1868, Dec 17 5.1468 (-4.0c), Dec 18 5.1087 (-3.8c); still ~87c below a month ago and falling ~3-4c/day. Expect Dec 19 ~5.074 (decline ~3.5c, sd ~1.3c). Levels above ~5.10 need the slide to stop.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=US",
+        "https://gasprices.aaa.com/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXLORUNDROSTAT-26",
+      "market_ticker": "KXLORUNDROSTAT-26-Y",
+      "prob_yes": 0.82,
+      "confidence": "medium",
+      "reasoning": "NDA accepted with PDUFA Dec 22, 2026; no AdCom; mgmt (Nov) said FDA dialogue 'proceeding at normal course', sales force hired. Positive Phase 3 (Launch-HTN) and OLE data; hyperkalemia manageable (1.6% discontinued). Class precedent: AstraZeneca's baxdrostat approved May 2026. Risks: CMC/inspection CRL for small sponsor, FDA missing date. No news of action by Dec 18. ~82%.",
+      "key_sources": [
+        "https://www.benzinga.com/news/26/11/62897821/mineralys-therapeutics-q3-2026-earnings-call-transcript",
+        "https://ir.mineralystx.com/news-events/press-releases/detail/129/mineralys-therapeutics-presents-new-late-breaking-data-from",
+        "https://www.acc.org/latest-in-cardiology/articles/2026/05/19/15/49/fda-update-agency-approves-baxdrostat-to-treat-adults-with-htn"
+      ],
+      "saw_market_odds": false
+    }
+  ]
+}
