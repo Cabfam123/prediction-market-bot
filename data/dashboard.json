@@ -1,9 +1,9 @@
 {
   "dashboard_format": 1,
-  "updated_at": "2026-12-18T15:49:59Z",
+  "updated_at": "2026-12-18T18:52:04Z",
   "summary": [
     {
-      "updated_at": "2026-12-18T15:49:59Z",
+      "updated_at": "2026-12-18T18:52:04Z",
       "bot_version": "v1",
       "settled_in_test": 22,
       "test_size": 150,
@@ -13,9 +13,9 @@
       "wins": 11,
       "losses": 11,
       "win_rate_pct": 50.0,
-      "open_bets": 4,
-      "open_money": 41.29,
-      "bets_placed": 26,
+      "open_bets": 7,
+      "open_money": 72.84,
+      "bets_placed": 29,
       "level1": "IN PROGRESS - 22 of 150 settled bets so far",
       "level2": "on track - luck bar +$101.99; the bot is ahead of 99.5% of no-skill replays (provisional until bet 150)",
       "level1_status": "in_progress",
@@ -24,11 +24,65 @@
       "luck_rank_pct": 99.5,
       "error_bot": 0.2857,
       "error_market": 0.2692,
-      "forecasts_checked": 445,
-      "research_runs": 12
+      "forecasts_checked": 490,
+      "research_runs": 13
     }
   ],
   "bets": [
+    {
+      "bet": "v1-0027",
+      "placed": "2026-12-18T18:52:04Z",
+      "category": "Economics",
+      "market": "How many initial jobless claims will there be the week ending Dec 19, 2026?",
+      "outcome_bet_on": "At least 195,000",
+      "side": "YES",
+      "contracts": 79,
+      "cost": 10.62,
+      "bot_chance_pct": 49.0,
+      "price_paid_cents": 13.4,
+      "edge_pts": 35.6,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-23",
+      "test_no": null
+    },
+    {
+      "bet": "v1-0028",
+      "placed": "2026-12-18T18:52:04Z",
+      "category": "Economics",
+      "market": "Will average **gas prices** be above $3.3550?",
+      "outcome_bet_on": "Above 3.3550",
+      "side": "YES",
+      "contracts": 76,
+      "cost": 10.49,
+      "bot_chance_pct": 48.0,
+      "price_paid_cents": 13.8,
+      "edge_pts": 34.2,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-19",
+      "test_no": null
+    },
+    {
+      "bet": "v1-0029",
+      "placed": "2026-12-18T18:52:04Z",
+      "category": "Economics",
+      "market": "Will Diesel Price on December 19, 2026 be above $5.075?",
+      "outcome_bet_on": "Above $5.075",
+      "side": "NO",
+      "contracts": 57,
+      "cost": 10.44,
+      "bot_chance_pct": 54.0,
+      "price_paid_cents": 18.3,
+      "edge_pts": 35.7,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-26",
+      "test_no": null
+    },
     {
       "bet": "v1-0024",
       "placed": "2026-12-17T18:55:48Z",
@@ -564,6 +618,12 @@
       "forecasts_checked": 56,
       "bets_placed": 3,
       "bets_settled": 3
+    },
+    {
+      "date": "2026-12-18",
+      "forecasts_checked": 45,
+      "bets_placed": 3,
+      "bets_settled": 0
     }
   ]
 }
