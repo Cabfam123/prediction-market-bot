@@ -224,3 +224,9 @@ bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?li
 [2026-12-19T18:30:53Z] settle: v1-0029 LOST -10.44
 [2026-12-19T18:33:08Z] candidates: scanned 166461 markets (complete), 3809 eligible events, 2257 sports skipped among the first 6000, 300 written
 [2026-12-19T18:33:09Z] cycle done (no errors)
+[2026-12-19T18:53:42Z] trade: BET v1-0030 YES KXTSAW-26DEC20-A2.45 x37 @ 0.27 + fee 0.51 (edge +0.149)
+[2026-12-19T18:53:44Z] trade: BET v1-0031 NO KXTSAXMASPEAKDAY-26-26DEC27 x36 @ 0.27 + fee 0.50 (edge +0.354)
+[2026-12-19T18:53:45Z] trade: BET v1-0032 NO KXSPRLVL-26DEC23-T259 x19 @ 0.52 + fee 0.34 (edge +0.082)
+[2026-12-19T18:53:46Z] trade: BET v1-0033 YES KXTGAW-26DEC21-T900 x23 @ 0.42 + fee 0.40 (edge +0.283)
+[2026-12-19T18:53:48Z] trade: BET v1-0034 NO KXHKCPIYOY-26DEC21-T2.1 x30 @ 0.33 + fee 0.47 (edge +0.154)
+[2026-12-19T18:53:49Z] cycle done (no errors)

@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-19T18:30:53Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-19T18:53:40Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -14,7 +14,7 @@
 
 Average error on settled bets (lower is better): **bot 0.284** vs **market 0.248**.
 
-## Open bets (5)
+## Open bets (10)
 
 | Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
 |---|---|---|---|---|---|---|---|---|
@@ -23,6 +23,11 @@ Average error on settled bets (lower is better): **bot 0.284** vs **market 0.248
 | v1-0025 | 2026-12-17 | Dune: Part Three Rotten Tomatoes score? Above 77 | YES | 45 | 0.22 | $10.45 | 67% | 2026-12-21 |
 | v1-0026 | 2026-12-17 | Will average **gas prices** be above $3.3400? Above 3.3400 | NO | 79 | 0.13 | $10.55 | 92% | 2026-12-21 |
 | v1-0027 | 2026-12-18 | How many initial jobless claims will there be the week endin At least 195,000 | YES | 79 | 0.13 | $10.62 | 49% | 2026-12-23 |
+| v1-0030 | 2026-12-19 | Will more than 2450000 people be **screened by the TSA** on  Above 2.45 million | YES | 37 | 0.27 | $10.40 | 43% | 2026-12-21 |
+| v1-0031 | 2026-12-19 | Will December 27 be the busiest day for Christmas air travel Dec. 27 | NO | 36 | 0.27 | $10.28 | 64% | 2026-12-29 |
+| v1-0032 | 2026-12-19 | Will US Strategic Petroleum Reserve for the week ending Dece Above 259M | NO | 19 | 0.52 | $10.22 | 62% | 2026-12-30 |
+| v1-0033 | 2026-12-19 | Will the Treasury General Account closing balance for Decemb Above $900 billion | YES | 23 | 0.42 | $10.06 | 72% | 2026-12-28 |
+| v1-0034 | 2026-12-19 | Will Hong Kong’s headline Composite CPI inflation rate (YoY) Above 2.1% | NO | 30 | 0.33 | $10.37 | 50% | 2026-12-28 |
 
 ## Most recent settled bets
 
@@ -49,4 +54,4 @@ Average error on settled bets (lower is better): **bot 0.284** vs **market 0.248
 | v1-0008 | Will egg prices rise by more than 0% in Nov 2026? | NO | NO | +$51.51 | yes |
 | v1-0001 | Will CPI rise more than -0.1% in November 2026? | YES | NO | -$10.36 | yes |
 
-*506 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
+*543 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
