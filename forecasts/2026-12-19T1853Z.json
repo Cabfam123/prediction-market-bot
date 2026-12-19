@@ -1,0 +1,495 @@
+{
+  "made_at": "2026-12-19T18:53:14Z",
+  "instructions_version": "v1",
+  "candidates_generated_at": "2026-12-19T18:30:53Z",
+  "dry_run": false,
+  "forecasts": [
+    {
+      "event_ticker": "KXTSAD-26DEC19",
+      "market_ticker": "KXTSAD-26DEC19-T2300000",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "Sat Dec 19 is the first Saturday after most schools break. Analog Saturdays: 2,748,731 (Dec 20 2025), 2,773,545 (Dec 21 2024), ~1.04-1.05x the prior Thursday; Thu Dec 17 2026 was 2,580,921 -> ~2.69M. But 2026 is running 4-6% below 2025 (week to Dec 13 -6.4%), giving ~2.58-2.64M. Blend ~2.65M, sd ~0.07M. Dec 18 figure not seen.",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAD-26DEC19",
+      "market_ticker": "KXTSAD-26DEC19-T2400000",
+      "prob_yes": 0.97,
+      "confidence": "medium",
+      "reasoning": "Sat Dec 19 is the first Saturday after most schools break. Analog Saturdays: 2,748,731 (Dec 20 2025), 2,773,545 (Dec 21 2024), ~1.04-1.05x the prior Thursday; Thu Dec 17 2026 was 2,580,921 -> ~2.69M. But 2026 is running 4-6% below 2025 (week to Dec 13 -6.4%), giving ~2.58-2.64M. Blend ~2.65M, sd ~0.07M. Dec 18 figure not seen.",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAD-26DEC19",
+      "market_ticker": "KXTSAD-26DEC19-T2500000",
+      "prob_yes": 0.94,
+      "confidence": "medium",
+      "reasoning": "Sat Dec 19 is the first Saturday after most schools break. Analog Saturdays: 2,748,731 (Dec 20 2025), 2,773,545 (Dec 21 2024), ~1.04-1.05x the prior Thursday; Thu Dec 17 2026 was 2,580,921 -> ~2.69M. But 2026 is running 4-6% below 2025 (week to Dec 13 -6.4%), giving ~2.58-2.64M. Blend ~2.65M, sd ~0.07M. Dec 18 figure not seen.",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAD-26DEC19",
+      "market_ticker": "KXTSAD-26DEC19-T2600000",
+      "prob_yes": 0.72,
+      "confidence": "medium",
+      "reasoning": "Sat Dec 19 is the first Saturday after most schools break. Analog Saturdays: 2,748,731 (Dec 20 2025), 2,773,545 (Dec 21 2024), ~1.04-1.05x the prior Thursday; Thu Dec 17 2026 was 2,580,921 -> ~2.69M. But 2026 is running 4-6% below 2025 (week to Dec 13 -6.4%), giving ~2.58-2.64M. Blend ~2.65M, sd ~0.07M. Dec 18 figure not seen.",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAD-26DEC19",
+      "market_ticker": "KXTSAD-26DEC19-T2700000",
+      "prob_yes": 0.27,
+      "confidence": "medium",
+      "reasoning": "Sat Dec 19 is the first Saturday after most schools break. Analog Saturdays: 2,748,731 (Dec 20 2025), 2,773,545 (Dec 21 2024), ~1.04-1.05x the prior Thursday; Thu Dec 17 2026 was 2,580,921 -> ~2.69M. But 2026 is running 4-6% below 2025 (week to Dec 13 -6.4%), giving ~2.58-2.64M. Blend ~2.65M, sd ~0.07M. Dec 18 figure not seen.",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-26DEC20",
+      "market_ticker": "KXTSAW-26DEC20-A2.25",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "Known Mon-Thu Dec 14-17: 2,280,950+2,019,973+2,200,528+2,580,921 = 9,082,372. Estimates: Fri Dec 18 ~2.73M, Sat ~2.65M, Sun ~2.67M (2024/2025 Fri/Sat/Sun after school break = 1.07/1.04/1.05x prior Thu, trimmed for 2026's -4 to -6% YoY trend). Weekly avg ~2.43M, sd ~0.025M. >2.45M needs remaining 3 days >8.07M, roughly a coin flip or a bit less.",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-26DEC20",
+      "market_ticker": "KXTSAW-26DEC20-A2.30",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "Known Mon-Thu Dec 14-17: 2,280,950+2,019,973+2,200,528+2,580,921 = 9,082,372. Estimates: Fri Dec 18 ~2.73M, Sat ~2.65M, Sun ~2.67M (2024/2025 Fri/Sat/Sun after school break = 1.07/1.04/1.05x prior Thu, trimmed for 2026's -4 to -6% YoY trend). Weekly avg ~2.43M, sd ~0.025M. >2.45M needs remaining 3 days >8.07M, roughly a coin flip or a bit less.",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-26DEC20",
+      "market_ticker": "KXTSAW-26DEC20-A2.35",
+      "prob_yes": 0.97,
+      "confidence": "medium",
+      "reasoning": "Known Mon-Thu Dec 14-17: 2,280,950+2,019,973+2,200,528+2,580,921 = 9,082,372. Estimates: Fri Dec 18 ~2.73M, Sat ~2.65M, Sun ~2.67M (2024/2025 Fri/Sat/Sun after school break = 1.07/1.04/1.05x prior Thu, trimmed for 2026's -4 to -6% YoY trend). Weekly avg ~2.43M, sd ~0.025M. >2.45M needs remaining 3 days >8.07M, roughly a coin flip or a bit less.",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-26DEC20",
+      "market_ticker": "KXTSAW-26DEC20-A2.40",
+      "prob_yes": 0.92,
+      "confidence": "medium",
+      "reasoning": "Known Mon-Thu Dec 14-17: 2,280,950+2,019,973+2,200,528+2,580,921 = 9,082,372. Estimates: Fri Dec 18 ~2.73M, Sat ~2.65M, Sun ~2.67M (2024/2025 Fri/Sat/Sun after school break = 1.07/1.04/1.05x prior Thu, trimmed for 2026's -4 to -6% YoY trend). Weekly avg ~2.43M, sd ~0.025M. >2.45M needs remaining 3 days >8.07M, roughly a coin flip or a bit less.",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-26DEC20",
+      "market_ticker": "KXTSAW-26DEC20-A2.45",
+      "prob_yes": 0.43,
+      "confidence": "medium",
+      "reasoning": "Known Mon-Thu Dec 14-17: 2,280,950+2,019,973+2,200,528+2,580,921 = 9,082,372. Estimates: Fri Dec 18 ~2.73M, Sat ~2.65M, Sun ~2.67M (2024/2025 Fri/Sat/Sun after school break = 1.07/1.04/1.05x prior Thu, trimmed for 2026's -4 to -6% YoY trend). Weekly avg ~2.43M, sd ~0.025M. >2.45M needs remaining 3 days >8.07M, roughly a coin flip or a bit less.",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAXMASPEAKDAY-26",
+      "market_ticker": "KXTSAXMASPEAKDAY-26-26DEC18",
+      "prob_yes": 0.24,
+      "confidence": "low",
+      "reasoning": "Christmas is Friday. Past peaks: 2025 Sun Dec 28 (2.92M, Sun after Thu Xmas), 2024 Fri Dec 27 2.848M just above pre-Xmas Fri Dec 20 2.846M, 2023 Fri Dec 22. Pre-Xmas Friday ranked top-3 every year. 2026 est: Fri Dec 18 ~2.73M (unseen), Sun Dec 27 ~2.75-2.85M; Dec 22-23 at risk from Dec 22-24 storm. 2026 Sundays have run weakest YoY. Dec 19 and 21 have no market (~5% combined).",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly",
+        "https://www.ibtimes.com.au/us-airports-holiday-travel-storm-flight-delays-1880786"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAXMASPEAKDAY-26",
+      "market_ticker": "KXTSAXMASPEAKDAY-26-26DEC20",
+      "prob_yes": 0.04,
+      "confidence": "low",
+      "reasoning": "Christmas is Friday. Past peaks: 2025 Sun Dec 28 (2.92M, Sun after Thu Xmas), 2024 Fri Dec 27 2.848M just above pre-Xmas Fri Dec 20 2.846M, 2023 Fri Dec 22. Pre-Xmas Friday ranked top-3 every year. 2026 est: Fri Dec 18 ~2.73M (unseen), Sun Dec 27 ~2.75-2.85M; Dec 22-23 at risk from Dec 22-24 storm. 2026 Sundays have run weakest YoY. Dec 19 and 21 have no market (~5% combined).",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly",
+        "https://www.ibtimes.com.au/us-airports-holiday-travel-storm-flight-delays-1880786"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAXMASPEAKDAY-26",
+      "market_ticker": "KXTSAXMASPEAKDAY-26-26DEC22",
+      "prob_yes": 0.04,
+      "confidence": "low",
+      "reasoning": "Christmas is Friday. Past peaks: 2025 Sun Dec 28 (2.92M, Sun after Thu Xmas), 2024 Fri Dec 27 2.848M just above pre-Xmas Fri Dec 20 2.846M, 2023 Fri Dec 22. Pre-Xmas Friday ranked top-3 every year. 2026 est: Fri Dec 18 ~2.73M (unseen), Sun Dec 27 ~2.75-2.85M; Dec 22-23 at risk from Dec 22-24 storm. 2026 Sundays have run weakest YoY. Dec 19 and 21 have no market (~5% combined).",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly",
+        "https://www.ibtimes.com.au/us-airports-holiday-travel-storm-flight-delays-1880786"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAXMASPEAKDAY-26",
+      "market_ticker": "KXTSAXMASPEAKDAY-26-26DEC23",
+      "prob_yes": 0.09,
+      "confidence": "low",
+      "reasoning": "Christmas is Friday. Past peaks: 2025 Sun Dec 28 (2.92M, Sun after Thu Xmas), 2024 Fri Dec 27 2.848M just above pre-Xmas Fri Dec 20 2.846M, 2023 Fri Dec 22. Pre-Xmas Friday ranked top-3 every year. 2026 est: Fri Dec 18 ~2.73M (unseen), Sun Dec 27 ~2.75-2.85M; Dec 22-23 at risk from Dec 22-24 storm. 2026 Sundays have run weakest YoY. Dec 19 and 21 have no market (~5% combined).",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly",
+        "https://www.ibtimes.com.au/us-airports-holiday-travel-storm-flight-delays-1880786"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAXMASPEAKDAY-26",
+      "market_ticker": "KXTSAXMASPEAKDAY-26-26DEC24",
+      "prob_yes": 0.02,
+      "confidence": "low",
+      "reasoning": "Christmas is Friday. Past peaks: 2025 Sun Dec 28 (2.92M, Sun after Thu Xmas), 2024 Fri Dec 27 2.848M just above pre-Xmas Fri Dec 20 2.846M, 2023 Fri Dec 22. Pre-Xmas Friday ranked top-3 every year. 2026 est: Fri Dec 18 ~2.73M (unseen), Sun Dec 27 ~2.75-2.85M; Dec 22-23 at risk from Dec 22-24 storm. 2026 Sundays have run weakest YoY. Dec 19 and 21 have no market (~5% combined).",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly",
+        "https://www.ibtimes.com.au/us-airports-holiday-travel-storm-flight-delays-1880786"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAXMASPEAKDAY-26",
+      "market_ticker": "KXTSAXMASPEAKDAY-26-26DEC25",
+      "prob_yes": 0.02,
+      "confidence": "low",
+      "reasoning": "Christmas is Friday. Past peaks: 2025 Sun Dec 28 (2.92M, Sun after Thu Xmas), 2024 Fri Dec 27 2.848M just above pre-Xmas Fri Dec 20 2.846M, 2023 Fri Dec 22. Pre-Xmas Friday ranked top-3 every year. 2026 est: Fri Dec 18 ~2.73M (unseen), Sun Dec 27 ~2.75-2.85M; Dec 22-23 at risk from Dec 22-24 storm. 2026 Sundays have run weakest YoY. Dec 19 and 21 have no market (~5% combined).",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly",
+        "https://www.ibtimes.com.au/us-airports-holiday-travel-storm-flight-delays-1880786"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAXMASPEAKDAY-26",
+      "market_ticker": "KXTSAXMASPEAKDAY-26-26DEC26",
+      "prob_yes": 0.06,
+      "confidence": "low",
+      "reasoning": "Christmas is Friday. Past peaks: 2025 Sun Dec 28 (2.92M, Sun after Thu Xmas), 2024 Fri Dec 27 2.848M just above pre-Xmas Fri Dec 20 2.846M, 2023 Fri Dec 22. Pre-Xmas Friday ranked top-3 every year. 2026 est: Fri Dec 18 ~2.73M (unseen), Sun Dec 27 ~2.75-2.85M; Dec 22-23 at risk from Dec 22-24 storm. 2026 Sundays have run weakest YoY. Dec 19 and 21 have no market (~5% combined).",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly",
+        "https://www.ibtimes.com.au/us-airports-holiday-travel-storm-flight-delays-1880786"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAXMASPEAKDAY-26",
+      "market_ticker": "KXTSAXMASPEAKDAY-26-26DEC27",
+      "prob_yes": 0.36,
+      "confidence": "low",
+      "reasoning": "Christmas is Friday. Past peaks: 2025 Sun Dec 28 (2.92M, Sun after Thu Xmas), 2024 Fri Dec 27 2.848M just above pre-Xmas Fri Dec 20 2.846M, 2023 Fri Dec 22. Pre-Xmas Friday ranked top-3 every year. 2026 est: Fri Dec 18 ~2.73M (unseen), Sun Dec 27 ~2.75-2.85M; Dec 22-23 at risk from Dec 22-24 storm. 2026 Sundays have run weakest YoY. Dec 19 and 21 have no market (~5% combined).",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly",
+        "https://www.ibtimes.com.au/us-airports-holiday-travel-storm-flight-delays-1880786"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAXMASPEAKDAY-26",
+      "market_ticker": "KXTSAXMASPEAKDAY-26-26DEC28",
+      "prob_yes": 0.1,
+      "confidence": "low",
+      "reasoning": "Christmas is Friday. Past peaks: 2025 Sun Dec 28 (2.92M, Sun after Thu Xmas), 2024 Fri Dec 27 2.848M just above pre-Xmas Fri Dec 20 2.846M, 2023 Fri Dec 22. Pre-Xmas Friday ranked top-3 every year. 2026 est: Fri Dec 18 ~2.73M (unseen), Sun Dec 27 ~2.75-2.85M; Dec 22-23 at risk from Dec 22-24 storm. 2026 Sundays have run weakest YoY. Dec 19 and 21 have no market (~5% combined).",
+      "key_sources": [
+        "https://passengerindex.com/tsa/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
+        "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly",
+        "https://www.ibtimes.com.au/us-airports-holiday-travel-storm-flight-delays-1880786"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSPRLVL-26DEC23",
+      "market_ticker": "KXSPRLVL-26DEC23-T259",
+      "prob_yes": 0.38,
+      "confidence": "medium",
+      "reasoning": "SPR 263.1M bbl for week to Dec 11 (-4.0M). Weekly draws accelerating: Nov 6 -2.6, ~-3.1, ~-2.9, Nov 27 -3.0, Dec 4 -3.4, Dec 11 -4.0. About 21M of the >40M bbl exchange awarded Oct 29 remains to deliver; one report says it is scheduled for Nov-Dec (implies faster draws), EIA sees bottom just above 240M in H1 2027. Above 259 needs draw <=4.0M; above 260 needs <=3.0M.",
+      "key_sources": [
+        "https://fedprimerate.com/docs/Crude-Oil/Crude--Oil--Stocks--for-Week--Ending--DECEMBER--11--2026---DATA--OVERVIEW---.pdf",
+        "https://www.oilpriceapi.com/blog/spr-releases-slowed-fact-check-november-2026",
+        "https://www.roic.ai/news/us-strategic-petroleum-reserve-hits-record-low-as-drawdown-continues-12-07-2026",
+        "https://www.energy.gov/node/4861019"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSPRLVL-26DEC23",
+      "market_ticker": "KXSPRLVL-26DEC23-T260",
+      "prob_yes": 0.15,
+      "confidence": "medium",
+      "reasoning": "SPR 263.1M bbl for week to Dec 11 (-4.0M). Weekly draws accelerating: Nov 6 -2.6, ~-3.1, ~-2.9, Nov 27 -3.0, Dec 4 -3.4, Dec 11 -4.0. About 21M of the >40M bbl exchange awarded Oct 29 remains to deliver; one report says it is scheduled for Nov-Dec (implies faster draws), EIA sees bottom just above 240M in H1 2027. Above 259 needs draw <=4.0M; above 260 needs <=3.0M.",
+      "key_sources": [
+        "https://fedprimerate.com/docs/Crude-Oil/Crude--Oil--Stocks--for-Week--Ending--DECEMBER--11--2026---DATA--OVERVIEW---.pdf",
+        "https://www.oilpriceapi.com/blog/spr-releases-slowed-fact-check-november-2026",
+        "https://www.roic.ai/news/us-strategic-petroleum-reserve-hits-record-low-as-drawdown-continues-12-07-2026",
+        "https://www.energy.gov/node/4861019"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCONTCLAIMS-26DEC23",
+      "market_ticker": "KXCONTCLAIMS-26DEC23-T1670",
+      "prob_yes": 0.6,
+      "confidence": "low",
+      "reasoning": "Advance SA continuing claims: Dec 5 1,683K; Nov 28 1,653K (Thanksgiving week, revised); Nov 21 1,712K; Nov 14 1,686K; Oct mostly 1,693-1,722K. Initial claims very low (181K wk to Dec 12; 4wk avg 187K, multi-decade low), so slight downward drift. Underlying level ~1,680-1,690K with week-to-week noise sd ~30-40K. P(advance >= 1,670K) about 0.6.",
+      "key_sources": [
+        "https://stockanalysis.com/news/jobless-claims-december-17-2026/",
+        "https://www.dol.gov/ui/data.pdf?release=20261210"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTGAW-26DEC21",
+      "market_ticker": "KXTGAW-26DEC21-T725",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "DTS: TGA closed $902.93B on Thu Dec 17 (Dec 15: $935.7B). Fri Dec 18 has no regular bill/coupon settlement (next 17-wk bill settles Dec 22), so the change is just taxes minus spending; the previous Friday (Dec 11) was +$5.9B, and corporate tax receipts trail the Dec 15 date. Expect net about +$5B +/- $10B. Above $900B needs net > -$2.9B; lower strikes need a big outflow.",
+      "key_sources": [
+        "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261217.pdf",
+        "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261211.pdf",
+        "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261216_1.pdf"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTGAW-26DEC21",
+      "market_ticker": "KXTGAW-26DEC21-T750",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "DTS: TGA closed $902.93B on Thu Dec 17 (Dec 15: $935.7B). Fri Dec 18 has no regular bill/coupon settlement (next 17-wk bill settles Dec 22), so the change is just taxes minus spending; the previous Friday (Dec 11) was +$5.9B, and corporate tax receipts trail the Dec 15 date. Expect net about +$5B +/- $10B. Above $900B needs net > -$2.9B; lower strikes need a big outflow.",
+      "key_sources": [
+        "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261217.pdf",
+        "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261211.pdf",
+        "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261216_1.pdf"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTGAW-26DEC21",
+      "market_ticker": "KXTGAW-26DEC21-T850",
+      "prob_yes": 0.97,
+      "confidence": "medium",
+      "reasoning": "DTS: TGA closed $902.93B on Thu Dec 17 (Dec 15: $935.7B). Fri Dec 18 has no regular bill/coupon settlement (next 17-wk bill settles Dec 22), so the change is just taxes minus spending; the previous Friday (Dec 11) was +$5.9B, and corporate tax receipts trail the Dec 15 date. Expect net about +$5B +/- $10B. Above $900B needs net > -$2.9B; lower strikes need a big outflow.",
+      "key_sources": [
+        "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261217.pdf",
+        "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261211.pdf",
+        "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261216_1.pdf"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTGAW-26DEC21",
+      "market_ticker": "KXTGAW-26DEC21-T875",
+      "prob_yes": 0.95,
+      "confidence": "medium",
+      "reasoning": "DTS: TGA closed $902.93B on Thu Dec 17 (Dec 15: $935.7B). Fri Dec 18 has no regular bill/coupon settlement (next 17-wk bill settles Dec 22), so the change is just taxes minus spending; the previous Friday (Dec 11) was +$5.9B, and corporate tax receipts trail the Dec 15 date. Expect net about +$5B +/- $10B. Above $900B needs net > -$2.9B; lower strikes need a big outflow.",
+      "key_sources": [
+        "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261217.pdf",
+        "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261211.pdf",
+        "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261216_1.pdf"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTGAW-26DEC21",
+      "market_ticker": "KXTGAW-26DEC21-T900",
+      "prob_yes": 0.72,
+      "confidence": "medium",
+      "reasoning": "DTS: TGA closed $902.93B on Thu Dec 17 (Dec 15: $935.7B). Fri Dec 18 has no regular bill/coupon settlement (next 17-wk bill settles Dec 22), so the change is just taxes minus spending; the previous Friday (Dec 11) was +$5.9B, and corporate tax receipts trail the Dec 15 date. Expect net about +$5B +/- $10B. Above $900B needs net > -$2.9B; lower strikes need a big outflow.",
+      "key_sources": [
+        "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261217.pdf",
+        "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261211.pdf",
+        "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261216_1.pdf"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCHIBUDGET-27",
+      "market_ticker": "KXCHIBUDGET-27-26DEC21",
+      "prob_yes": 0.03,
+      "confidence": "high",
+      "reasoning": "As of Dec 16-18 no deal; key committee meetings postponed; Johnson dropped head tax but lease-tax dispute remains. Council meetings set for Dec 22-24 and Dec 28-29; nothing scheduled before Dec 21. Property tax levy must pass by Dec 29 and the budget by Dec 31 (no stopgap allowed). Last year an alternative budget passed Dec 20. Coverage says the fight is 'certain to stretch into the week of Christmas and likely beyond'.",
+      "key_sources": [
+        "https://www.cbsnews.com/chicago/news/city-council-mayor-brandon-johnson-budget-deadline-looming-no-deal/",
+        "https://news.wttw.com/2026/12/16/how-mayor-brandon-johnson-and-his-foes-lost-control-debate-over-chicago-s-2027-budget",
+        "https://www.fox32chicago.com/news/chicago-budget-battle-intensifies-year-end-deadline-approaches",
+        "https://marypatcampbell.substack.com/p/chicago-budget-watch-catching-up"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCHIBUDGET-27",
+      "market_ticker": "KXCHIBUDGET-27-26DEC25",
+      "prob_yes": 0.3,
+      "confidence": "medium",
+      "reasoning": "As of Dec 16-18 no deal; key committee meetings postponed; Johnson dropped head tax but lease-tax dispute remains. Council meetings set for Dec 22-24 and Dec 28-29; nothing scheduled before Dec 21. Property tax levy must pass by Dec 29 and the budget by Dec 31 (no stopgap allowed). Last year an alternative budget passed Dec 20. Coverage says the fight is 'certain to stretch into the week of Christmas and likely beyond'.",
+      "key_sources": [
+        "https://www.cbsnews.com/chicago/news/city-council-mayor-brandon-johnson-budget-deadline-looming-no-deal/",
+        "https://news.wttw.com/2026/12/16/how-mayor-brandon-johnson-and-his-foes-lost-control-debate-over-chicago-s-2027-budget",
+        "https://www.fox32chicago.com/news/chicago-budget-battle-intensifies-year-end-deadline-approaches",
+        "https://marypatcampbell.substack.com/p/chicago-budget-watch-catching-up"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCHIBUDGET-27",
+      "market_ticker": "KXCHIBUDGET-27-26DEC30",
+      "prob_yes": 0.74,
+      "confidence": "medium",
+      "reasoning": "As of Dec 16-18 no deal; key committee meetings postponed; Johnson dropped head tax but lease-tax dispute remains. Council meetings set for Dec 22-24 and Dec 28-29; nothing scheduled before Dec 21. Property tax levy must pass by Dec 29 and the budget by Dec 31 (no stopgap allowed). Last year an alternative budget passed Dec 20. Coverage says the fight is 'certain to stretch into the week of Christmas and likely beyond'.",
+      "key_sources": [
+        "https://www.cbsnews.com/chicago/news/city-council-mayor-brandon-johnson-budget-deadline-looming-no-deal/",
+        "https://news.wttw.com/2026/12/16/how-mayor-brandon-johnson-and-his-foes-lost-control-debate-over-chicago-s-2027-budget",
+        "https://www.fox32chicago.com/news/chicago-budget-battle-intensifies-year-end-deadline-approaches",
+        "https://marypatcampbell.substack.com/p/chicago-budget-watch-catching-up"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXHKCPIYOY-26DEC21",
+      "market_ticker": "KXHKCPIYOY-26DEC21-T1.9",
+      "prob_yes": 0.86,
+      "confidence": "low",
+      "reasoning": "HK headline CPI YoY: Aug 1.7, Sep 1.9, Oct 2.2; underlying: 1.9, 2.1, 2.0. Oct headline exceeded underlying by 0.2pt after the rates concession ended in Sep; base year had the same 0.2pt gap in Oct and Nov 2025 (1.2 vs 1.0), so it should persist. Fuel-driven items (electricity +12.7%, transport +4.5%) eased slightly in Oct. Nov 2026 headline central ~2.15%, sd ~0.2pt.",
+      "key_sources": [
+        "https://www.info.gov.hk/gia/general/202611/20/P2026112000312.htm",
+        "https://tradingeconomics.com/hong-kong/inflation-cpi/news/594184",
+        "https://www.info.gov.hk/gia/general/202512/22/P2025122200435.htm",
+        "https://www.info.gov.hk/gia/general/202608/20/P2026082000318.htm"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXHKCPIYOY-26DEC21",
+      "market_ticker": "KXHKCPIYOY-26DEC21-T2.0",
+      "prob_yes": 0.7,
+      "confidence": "low",
+      "reasoning": "HK headline CPI YoY: Aug 1.7, Sep 1.9, Oct 2.2; underlying: 1.9, 2.1, 2.0. Oct headline exceeded underlying by 0.2pt after the rates concession ended in Sep; base year had the same 0.2pt gap in Oct and Nov 2025 (1.2 vs 1.0), so it should persist. Fuel-driven items (electricity +12.7%, transport +4.5%) eased slightly in Oct. Nov 2026 headline central ~2.15%, sd ~0.2pt.",
+      "key_sources": [
+        "https://www.info.gov.hk/gia/general/202611/20/P2026112000312.htm",
+        "https://tradingeconomics.com/hong-kong/inflation-cpi/news/594184",
+        "https://www.info.gov.hk/gia/general/202512/22/P2025122200435.htm",
+        "https://www.info.gov.hk/gia/general/202608/20/P2026082000318.htm"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXHKCPIYOY-26DEC21",
+      "market_ticker": "KXHKCPIYOY-26DEC21-T2.1",
+      "prob_yes": 0.5,
+      "confidence": "low",
+      "reasoning": "HK headline CPI YoY: Aug 1.7, Sep 1.9, Oct 2.2; underlying: 1.9, 2.1, 2.0. Oct headline exceeded underlying by 0.2pt after the rates concession ended in Sep; base year had the same 0.2pt gap in Oct and Nov 2025 (1.2 vs 1.0), so it should persist. Fuel-driven items (electricity +12.7%, transport +4.5%) eased slightly in Oct. Nov 2026 headline central ~2.15%, sd ~0.2pt.",
+      "key_sources": [
+        "https://www.info.gov.hk/gia/general/202611/20/P2026112000312.htm",
+        "https://tradingeconomics.com/hong-kong/inflation-cpi/news/594184",
+        "https://www.info.gov.hk/gia/general/202512/22/P2025122200435.htm",
+        "https://www.info.gov.hk/gia/general/202608/20/P2026082000318.htm"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXHKCPIYOY-26DEC21",
+      "market_ticker": "KXHKCPIYOY-26DEC21-T2.3",
+      "prob_yes": 0.16,
+      "confidence": "low",
+      "reasoning": "HK headline CPI YoY: Aug 1.7, Sep 1.9, Oct 2.2; underlying: 1.9, 2.1, 2.0. Oct headline exceeded underlying by 0.2pt after the rates concession ended in Sep; base year had the same 0.2pt gap in Oct and Nov 2025 (1.2 vs 1.0), so it should persist. Fuel-driven items (electricity +12.7%, transport +4.5%) eased slightly in Oct. Nov 2026 headline central ~2.15%, sd ~0.2pt.",
+      "key_sources": [
+        "https://www.info.gov.hk/gia/general/202611/20/P2026112000312.htm",
+        "https://tradingeconomics.com/hong-kong/inflation-cpi/news/594184",
+        "https://www.info.gov.hk/gia/general/202512/22/P2025122200435.htm",
+        "https://www.info.gov.hk/gia/general/202608/20/P2026082000318.htm"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXHKCPIYOY-26DEC21",
+      "market_ticker": "KXHKCPIYOY-26DEC21-T2.4",
+      "prob_yes": 0.08,
+      "confidence": "low",
+      "reasoning": "HK headline CPI YoY: Aug 1.7, Sep 1.9, Oct 2.2; underlying: 1.9, 2.1, 2.0. Oct headline exceeded underlying by 0.2pt after the rates concession ended in Sep; base year had the same 0.2pt gap in Oct and Nov 2025 (1.2 vs 1.0), so it should persist. Fuel-driven items (electricity +12.7%, transport +4.5%) eased slightly in Oct. Nov 2026 headline central ~2.15%, sd ~0.2pt.",
+      "key_sources": [
+        "https://www.info.gov.hk/gia/general/202611/20/P2026112000312.htm",
+        "https://tradingeconomics.com/hong-kong/inflation-cpi/news/594184",
+        "https://www.info.gov.hk/gia/general/202512/22/P2025122200435.htm",
+        "https://www.info.gov.hk/gia/general/202608/20/P2026082000318.htm"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXHKCPIYOY-26DEC21",
+      "market_ticker": "KXHKCPIYOY-26DEC21-T2.5",
+      "prob_yes": 0.04,
+      "confidence": "low",
+      "reasoning": "HK headline CPI YoY: Aug 1.7, Sep 1.9, Oct 2.2; underlying: 1.9, 2.1, 2.0. Oct headline exceeded underlying by 0.2pt after the rates concession ended in Sep; base year had the same 0.2pt gap in Oct and Nov 2025 (1.2 vs 1.0), so it should persist. Fuel-driven items (electricity +12.7%, transport +4.5%) eased slightly in Oct. Nov 2026 headline central ~2.15%, sd ~0.2pt.",
+      "key_sources": [
+        "https://www.info.gov.hk/gia/general/202611/20/P2026112000312.htm",
+        "https://tradingeconomics.com/hong-kong/inflation-cpi/news/594184",
+        "https://www.info.gov.hk/gia/general/202512/22/P2025122200435.htm",
+        "https://www.info.gov.hk/gia/general/202608/20/P2026082000318.htm"
+      ],
+      "saw_market_odds": false
+    }
+  ]
+}
