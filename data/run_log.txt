@@ -230,3 +230,5 @@ bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?li
 [2026-12-19T18:53:46Z] trade: BET v1-0033 YES KXTGAW-26DEC21-T900 x23 @ 0.42 + fee 0.40 (edge +0.283)
 [2026-12-19T18:53:48Z] trade: BET v1-0034 NO KXHKCPIYOY-26DEC21-T2.1 x30 @ 0.33 + fee 0.47 (edge +0.154)
 [2026-12-19T18:53:49Z] cycle done (no errors)
+[2026-12-19T22:16:08Z] candidates: scanned 154902 markets (complete), 3468 eligible events, 1886 sports skipped among the first 6000, 300 written
+[2026-12-19T22:16:10Z] cycle done (no errors)
