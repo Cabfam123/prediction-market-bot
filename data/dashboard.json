@@ -1,29 +1,29 @@
 {
   "dashboard_format": 1,
-  "updated_at": "2026-12-19T13:20:10Z",
+  "updated_at": "2026-12-19T18:30:53Z",
   "summary": [
     {
-      "updated_at": "2026-12-19T13:20:10Z",
+      "updated_at": "2026-12-19T18:30:53Z",
       "bot_version": "v1",
-      "settled_in_test": 22,
+      "settled_in_test": 24,
       "test_size": 150,
-      "net_profit": 195.99,
-      "money_bet": 226.01,
-      "return_pct": 86.7,
+      "net_profit": 175.06,
+      "money_bet": 246.94,
+      "return_pct": 70.9,
       "wins": 11,
-      "losses": 11,
-      "win_rate_pct": 50.0,
-      "open_bets": 7,
-      "open_money": 72.84,
+      "losses": 13,
+      "win_rate_pct": 45.8,
+      "open_bets": 5,
+      "open_money": 51.91,
       "bets_placed": 29,
-      "level1": "IN PROGRESS - 22 of 150 settled bets so far",
-      "level2": "on track - luck bar +$101.99; the bot is ahead of 99.5% of no-skill replays (provisional until bet 150)",
+      "level1": "IN PROGRESS - 24 of 150 settled bets so far",
+      "level2": "on track - luck bar +$109.06; the bot is ahead of 98.6% of no-skill replays (provisional until bet 150)",
       "level1_status": "in_progress",
       "level2_status": "on_track",
-      "luck_bar": 101.99,
-      "luck_rank_pct": 99.5,
-      "error_bot": 0.2857,
-      "error_market": 0.2692,
+      "luck_bar": 109.06,
+      "luck_rank_pct": 98.6,
+      "error_bot": 0.2836,
+      "error_market": 0.2484,
       "forecasts_checked": 490,
       "research_runs": 13
     }
@@ -59,11 +59,11 @@
       "bot_chance_pct": 48.0,
       "price_paid_cents": 13.8,
       "edge_pts": 34.2,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "lost",
+      "profit": -10.49,
+      "settled": "2026-12-19T18:30:53Z",
       "settles": "2026-12-19",
-      "test_no": null
+      "test_no": 23
     },
     {
       "bet": "v1-0029",
@@ -77,11 +77,11 @@
       "bot_chance_pct": 54.0,
       "price_paid_cents": 18.3,
       "edge_pts": 35.7,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "lost",
+      "profit": -10.44,
+      "settled": "2026-12-19T18:30:53Z",
       "settles": "2026-12-26",
-      "test_no": null
+      "test_no": 24
     },
     {
       "bet": "v1-0024",
@@ -624,6 +624,12 @@
       "forecasts_checked": 45,
       "bets_placed": 3,
       "bets_settled": 0
+    },
+    {
+      "date": "2026-12-19",
+      "forecasts_checked": 0,
+      "bets_placed": 0,
+      "bets_settled": 2
     }
   ]
 }

@@ -220,3 +220,7 @@ bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?li
 [2026-12-19T06:26:21Z] cycle done (no errors)
 [2026-12-19T13:21:46Z] candidates: scanned 179108 markets (complete), 3892 eligible events, 2378 sports skipped among the first 6000, 300 written
 [2026-12-19T13:21:48Z] cycle done (no errors)
+[2026-12-19T18:30:53Z] settle: v1-0028 LOST -10.49
+[2026-12-19T18:30:53Z] settle: v1-0029 LOST -10.44
+[2026-12-19T18:33:08Z] candidates: scanned 166461 markets (complete), 3809 eligible events, 2257 sports skipped among the first 6000, 300 written
+[2026-12-19T18:33:09Z] cycle done (no errors)
