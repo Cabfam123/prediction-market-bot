@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-20T18:32:27Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-20T18:53:22Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -14,7 +14,7 @@
 
 Average error on settled bets (lower is better): **bot 0.284** vs **market 0.248**.
 
-## Open bets (10)
+## Open bets (13)
 
 | Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
 |---|---|---|---|---|---|---|---|---|
@@ -28,6 +28,9 @@ Average error on settled bets (lower is better): **bot 0.284** vs **market 0.248
 | v1-0032 | 2026-12-19 | Will US Strategic Petroleum Reserve for the week ending Dece Above 259M | NO | 19 | 0.52 | $10.22 | 62% | 2026-12-30 |
 | v1-0033 | 2026-12-19 | Will the Treasury General Account closing balance for Decemb Above $900 billion | YES | 23 | 0.42 | $10.06 | 72% | 2026-12-28 |
 | v1-0034 | 2026-12-19 | Will Hong Kong’s headline Composite CPI inflation rate (YoY) Above 2.1% | NO | 30 | 0.33 | $10.37 | 50% | 2026-12-28 |
+| v1-0035 | 2026-12-20 | Will Chicago Fed National Activity Index for November 2026 b Above -0.20 | NO | 40 | 0.25 | $10.53 | 54% | 2026-12-28 |
+| v1-0036 | 2026-12-20 | What will the FDA's decision be on Lorundrostat by Mineralys a full approval or an accelera | NO | 83 | 0.12 | $10.58 | 20% | 2026-12-23 |
+| v1-0037 | 2026-12-20 | Will headline PCE inflation for November 2026 be above 0.0%? Above 0.0% | NO | 23 | 0.42 | $10.06 | 50% | 2026-12-30 |
 
 ## Most recent settled bets
 
@@ -54,4 +57,4 @@ Average error on settled bets (lower is better): **bot 0.284** vs **market 0.248
 | v1-0008 | Will egg prices rise by more than 0% in Nov 2026? | NO | NO | +$51.51 | yes |
 | v1-0001 | Will CPI rise more than -0.1% in November 2026? | YES | NO | -$10.36 | yes |
 
-*543 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
+*581 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*

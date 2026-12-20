@@ -1,9 +1,9 @@
 {
   "dashboard_format": 1,
-  "updated_at": "2026-12-20T18:32:27Z",
+  "updated_at": "2026-12-20T18:53:22Z",
   "summary": [
     {
-      "updated_at": "2026-12-20T18:32:27Z",
+      "updated_at": "2026-12-20T18:53:22Z",
       "bot_version": "v1",
       "settled_in_test": 24,
       "test_size": 150,
@@ -13,9 +13,9 @@
       "wins": 11,
       "losses": 13,
       "win_rate_pct": 45.8,
-      "open_bets": 10,
-      "open_money": 103.24,
-      "bets_placed": 34,
+      "open_bets": 13,
+      "open_money": 134.41,
+      "bets_placed": 37,
       "level1": "IN PROGRESS - 24 of 150 settled bets so far",
       "level2": "on track - luck bar +$109.06; the bot is ahead of 98.6% of no-skill replays (provisional until bet 150)",
       "level1_status": "in_progress",
@@ -24,11 +24,65 @@
       "luck_rank_pct": 98.6,
       "error_bot": 0.2836,
       "error_market": 0.2484,
-      "forecasts_checked": 527,
-      "research_runs": 14
+      "forecasts_checked": 565,
+      "research_runs": 15
     }
   ],
   "bets": [
+    {
+      "bet": "v1-0035",
+      "placed": "2026-12-20T18:53:22Z",
+      "category": "Economics",
+      "market": "Will Chicago Fed National Activity Index for November 2026 be above -0.20?",
+      "outcome_bet_on": "Above -0.20",
+      "side": "NO",
+      "contracts": 40,
+      "cost": 10.53,
+      "bot_chance_pct": 54.0,
+      "price_paid_cents": 26.3,
+      "edge_pts": 27.7,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-28",
+      "test_no": null
+    },
+    {
+      "bet": "v1-0036",
+      "placed": "2026-12-20T18:53:22Z",
+      "category": "Financials",
+      "market": "What will the FDA's decision be on Lorundrostat by Mineralys Therapeutics on or before December 22, 2026?",
+      "outcome_bet_on": "a full approval or an accelerated approval",
+      "side": "NO",
+      "contracts": 83,
+      "cost": 10.58,
+      "bot_chance_pct": 20.0,
+      "price_paid_cents": 12.8,
+      "edge_pts": 7.2,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-23",
+      "test_no": null
+    },
+    {
+      "bet": "v1-0037",
+      "placed": "2026-12-20T18:53:22Z",
+      "category": "Economics",
+      "market": "Will headline PCE inflation for November 2026 be above 0.0%?",
+      "outcome_bet_on": "Above 0.0%",
+      "side": "NO",
+      "contracts": 23,
+      "cost": 10.06,
+      "bot_chance_pct": 50.0,
+      "price_paid_cents": 43.7,
+      "edge_pts": 6.3,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-30",
+      "test_no": null
+    },
     {
       "bet": "v1-0030",
       "placed": "2026-12-19T18:53:40Z",
@@ -720,6 +774,12 @@
       "forecasts_checked": 37,
       "bets_placed": 5,
       "bets_settled": 2
+    },
+    {
+      "date": "2026-12-20",
+      "forecasts_checked": 38,
+      "bets_placed": 3,
+      "bets_settled": 0
     }
   ]
 }
