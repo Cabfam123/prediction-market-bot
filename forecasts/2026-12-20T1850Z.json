@@ -1,0 +1,476 @@
+{
+ "made_at": "2026-12-20T18:50:54Z",
+ "instructions_version": "v1",
+ "candidates_generated_at": "2026-12-20T18:32:27Z",
+ "dry_run": false,
+ "forecasts": [
+  {
+   "event_ticker": "KXCFNAI-26DEC21",
+   "market_ticker": "KXCFNAI-26DEC21-T-0.30",
+   "prob_yes": 0.68,
+   "confidence": "medium",
+   "reasoning": "Oct CFNAI -0.06 (prod -0.07, sales +0.03, empl +0.04, cons/housing -0.06). Nov inputs weaker: IP -0.1%, mfg -0.2%, CU 76.7 from 76.9; payrolls -6k vs +144k Oct (UR 4.0 from 4.1, hours flat); housing starts -7.1% to 1.191M, permits lowest since 2020; ISM 55.4 keeps sales/orders mildly positive. Bottom-up: prod ~-0.10, empl ~-0.05, cons/housing ~-0.10, sales ~+0.03 => about -0.20, SD ~0.17. Threshold -0.30.",
+   "key_sources": [
+    "https://www.haver.com/articles/chicago-fed-national-activity-index-negative-in-october",
+    "https://www.federalreserve.gov/releases/G17/20261216/g17.txt",
+    "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXCFNAI-26DEC21",
+   "market_ticker": "KXCFNAI-26DEC21-T-0.20",
+   "prob_yes": 0.46,
+   "confidence": "medium",
+   "reasoning": "Oct CFNAI -0.06 (prod -0.07, sales +0.03, empl +0.04, cons/housing -0.06). Nov inputs weaker: IP -0.1%, mfg -0.2%, CU 76.7 from 76.9; payrolls -6k vs +144k Oct (UR 4.0 from 4.1, hours flat); housing starts -7.1% to 1.191M, permits lowest since 2020; ISM 55.4 keeps sales/orders mildly positive. Bottom-up: prod ~-0.10, empl ~-0.05, cons/housing ~-0.10, sales ~+0.03 => about -0.20, SD ~0.17. Threshold -0.20.",
+   "key_sources": [
+    "https://www.haver.com/articles/chicago-fed-national-activity-index-negative-in-october",
+    "https://www.federalreserve.gov/releases/G17/20261216/g17.txt",
+    "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXCFNAI-26DEC21",
+   "market_ticker": "KXCFNAI-26DEC21-T-0.10",
+   "prob_yes": 0.26,
+   "confidence": "medium",
+   "reasoning": "Oct CFNAI -0.06 (prod -0.07, sales +0.03, empl +0.04, cons/housing -0.06). Nov inputs weaker: IP -0.1%, mfg -0.2%, CU 76.7 from 76.9; payrolls -6k vs +144k Oct (UR 4.0 from 4.1, hours flat); housing starts -7.1% to 1.191M, permits lowest since 2020; ISM 55.4 keeps sales/orders mildly positive. Bottom-up: prod ~-0.10, empl ~-0.05, cons/housing ~-0.10, sales ~+0.03 => about -0.20, SD ~0.17. Threshold -0.10.",
+   "key_sources": [
+    "https://www.haver.com/articles/chicago-fed-national-activity-index-negative-in-october",
+    "https://www.federalreserve.gov/releases/G17/20261216/g17.txt",
+    "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXCFNAI-26DEC21",
+   "market_ticker": "KXCFNAI-26DEC21-T0.00",
+   "prob_yes": 0.12,
+   "confidence": "medium",
+   "reasoning": "Oct CFNAI -0.06 (prod -0.07, sales +0.03, empl +0.04, cons/housing -0.06). Nov inputs weaker: IP -0.1%, mfg -0.2%, CU 76.7 from 76.9; payrolls -6k vs +144k Oct (UR 4.0 from 4.1, hours flat); housing starts -7.1% to 1.191M, permits lowest since 2020; ISM 55.4 keeps sales/orders mildly positive. Bottom-up: prod ~-0.10, empl ~-0.05, cons/housing ~-0.10, sales ~+0.03 => about -0.20, SD ~0.17. Threshold 0.00.",
+   "key_sources": [
+    "https://www.haver.com/articles/chicago-fed-national-activity-index-negative-in-october",
+    "https://www.federalreserve.gov/releases/G17/20261216/g17.txt",
+    "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXCFNAI-26DEC21",
+   "market_ticker": "KXCFNAI-26DEC21-T0.10",
+   "prob_yes": 0.05,
+   "confidence": "medium",
+   "reasoning": "Oct CFNAI -0.06 (prod -0.07, sales +0.03, empl +0.04, cons/housing -0.06). Nov inputs weaker: IP -0.1%, mfg -0.2%, CU 76.7 from 76.9; payrolls -6k vs +144k Oct (UR 4.0 from 4.1, hours flat); housing starts -7.1% to 1.191M, permits lowest since 2020; ISM 55.4 keeps sales/orders mildly positive. Bottom-up: prod ~-0.10, empl ~-0.05, cons/housing ~-0.10, sales ~+0.03 => about -0.20, SD ~0.17. Threshold 0.10.",
+   "key_sources": [
+    "https://www.haver.com/articles/chicago-fed-national-activity-index-negative-in-october",
+    "https://www.federalreserve.gov/releases/G17/20261216/g17.txt",
+    "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXCFNAI-26DEC21",
+   "market_ticker": "KXCFNAI-26DEC21-T0.20",
+   "prob_yes": 0.03,
+   "confidence": "medium",
+   "reasoning": "Oct CFNAI -0.06 (prod -0.07, sales +0.03, empl +0.04, cons/housing -0.06). Nov inputs weaker: IP -0.1%, mfg -0.2%, CU 76.7 from 76.9; payrolls -6k vs +144k Oct (UR 4.0 from 4.1, hours flat); housing starts -7.1% to 1.191M, permits lowest since 2020; ISM 55.4 keeps sales/orders mildly positive. Bottom-up: prod ~-0.10, empl ~-0.05, cons/housing ~-0.10, sales ~+0.03 => about -0.20, SD ~0.17. Threshold 0.20.",
+   "key_sources": [
+    "https://www.haver.com/articles/chicago-fed-national-activity-index-negative-in-october",
+    "https://www.federalreserve.gov/releases/G17/20261216/g17.txt",
+    "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXCFNAI-26DEC21",
+   "market_ticker": "KXCFNAI-26DEC21-T0.30",
+   "prob_yes": 0.02,
+   "confidence": "medium",
+   "reasoning": "Oct CFNAI -0.06 (prod -0.07, sales +0.03, empl +0.04, cons/housing -0.06). Nov inputs weaker: IP -0.1%, mfg -0.2%, CU 76.7 from 76.9; payrolls -6k vs +144k Oct (UR 4.0 from 4.1, hours flat); housing starts -7.1% to 1.191M, permits lowest since 2020; ISM 55.4 keeps sales/orders mildly positive. Bottom-up: prod ~-0.10, empl ~-0.05, cons/housing ~-0.10, sales ~+0.03 => about -0.20, SD ~0.17. Threshold 0.30.",
+   "key_sources": [
+    "https://www.haver.com/articles/chicago-fed-national-activity-index-negative-in-october",
+    "https://www.federalreserve.gov/releases/G17/20261216/g17.txt",
+    "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXLORUNDROSTAT-26",
+   "market_ticker": "KXLORUNDROSTAT-26-Y",
+   "prob_yes": 0.8,
+   "confidence": "medium",
+   "reasoning": "PDUFA target Dec 22, 2026 (standard review, NDA accepted Mar 2026). Two positive Phase 3s (Launch-HTN in JAMA, Advance-HTN); same class as AstraZeneca's baxdrostat, already approved and launched (class validation). No advisory committee reported; Q3 update says FDA review continuing and launch prep 'well underway'. No news of CRL or extension as of Dec 20; CR funds government to Mar 2027 so no shutdown delay. Risks: small-sponsor CMC/inspection CRLs (elevated in 2025-26), hyperkalemia labeling issues, missed goal date. Base rate ~80-85%.",
+   "key_sources": [
+    "https://finviz.com/news/415869/mineralys-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update",
+    "https://finviz.com/news/416362/mineralys-misses-as-launch-spending-surges-lorundrostat-readiness-improves-while-the-stock-slides-to-a-52-week-low",
+    "https://www.drugs.com/history/lorundrostat.html"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXJPSGINFL-26DEC22",
+   "market_ticker": "KXJPSGINFL-26DEC22-JPVSG",
+   "prob_yes": 0.91,
+   "confidence": "high",
+   "reasoning": "Japan's November 2026 national CPI is already published at 2.5% y/y (Dec 18), up from 2.3%. Singapore needs >=2.5% for NO (tie = NO). Singapore headline was 1.9% in Oct (2.2% Sep), core 1.5%; OCBC says price pressures likely peaked in August and YTD average is 1.9%. Some Nov rebound as quarterly S&CC/U-Save housing rebates drop out, but a jump of 0.6pp+ to 2.5% would be unusual. Singapore Nov CPI due Dec 23.",
+   "key_sources": [
+    "https://finscans.com/news/2026/12/18/japan-national-cpi-rises-25-in-november-matching-market",
+    "https://www.investing.com/news/economic-indicators/singapore-october-inflation-cools-to-19-as-core-prices-ease-further-5044356",
+    "https://ffnews.com/news/ocbc-report-consumer-price-index-cpi-23-nov-df5b8650"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXCBDTHAILAND-26DEC23",
+   "market_ticker": "KXCBDTHAILAND-26DEC23-HOLD",
+   "prob_yes": 0.92,
+   "confidence": "high",
+   "reasoning": "Policy rate 1.00%, held at four straight meetings; Oct 28 hold was unanimous. Kasikorn and Krungsri (Dec 19) both expect a hold on Dec 23 and through 2027. Nov headline CPI eased to 3.13%, core 1.59%; weak domestic demand and household debt argue against hikes, while Fed tightening and a weaker baht argue against cuts. Hike risk is flagged for H1 2027, not December. Hold.",
+   "key_sources": [
+    "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027",
+    "https://www.world-today-news.com/thailand-expected-to-hold-rate-at-1-as-fed-tightens-krungsri-research-says/",
+    "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/17/baht-weakens-against-the-dollar-but-gains-on-euro-as-thailands-external-position-has-begun-to-unravel/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXCBDTHAILAND-26DEC23",
+   "market_ticker": "KXCBDTHAILAND-26DEC23-H25",
+   "prob_yes": 0.04,
+   "confidence": "high",
+   "reasoning": "Policy rate 1.00%, held at four straight meetings; Oct 28 hold was unanimous. Kasikorn and Krungsri (Dec 19) both expect a hold on Dec 23 and through 2027. Nov headline CPI eased to 3.13%, core 1.59%; weak domestic demand and household debt argue against hikes, while Fed tightening and a weaker baht argue against cuts. Hike risk is flagged for H1 2027, not December. Hike 25bp unlikely now.",
+   "key_sources": [
+    "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027",
+    "https://www.world-today-news.com/thailand-expected-to-hold-rate-at-1-as-fed-tightens-krungsri-research-says/",
+    "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/17/baht-weakens-against-the-dollar-but-gains-on-euro-as-thailands-external-position-has-begun-to-unravel/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXCBDTHAILAND-26DEC23",
+   "market_ticker": "KXCBDTHAILAND-26DEC23-C25",
+   "prob_yes": 0.02,
+   "confidence": "high",
+   "reasoning": "Policy rate 1.00%, held at four straight meetings; Oct 28 hold was unanimous. Kasikorn and Krungsri (Dec 19) both expect a hold on Dec 23 and through 2027. Nov headline CPI eased to 3.13%, core 1.59%; weak domestic demand and household debt argue against hikes, while Fed tightening and a weaker baht argue against cuts. Hike risk is flagged for H1 2027, not December. Cut unlikely with Fed hiking.",
+   "key_sources": [
+    "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027",
+    "https://www.world-today-news.com/thailand-expected-to-hold-rate-at-1-as-fed-tightens-krungsri-research-says/",
+    "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/17/baht-weakens-against-the-dollar-but-gains-on-euro-as-thailands-external-position-has-begun-to-unravel/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXCBDTHAILAND-26DEC23",
+   "market_ticker": "KXCBDTHAILAND-26DEC23-C25P",
+   "prob_yes": 0.01,
+   "confidence": "high",
+   "reasoning": "Policy rate 1.00%, held at four straight meetings; Oct 28 hold was unanimous. Kasikorn and Krungsri (Dec 19) both expect a hold on Dec 23 and through 2027. Nov headline CPI eased to 3.13%, core 1.59%; weak domestic demand and household debt argue against hikes, while Fed tightening and a weaker baht argue against cuts. Hike risk is flagged for H1 2027, not December. Large cut very unlikely.",
+   "key_sources": [
+    "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027",
+    "https://www.world-today-news.com/thailand-expected-to-hold-rate-at-1-as-fed-tightens-krungsri-research-says/",
+    "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/17/baht-weakens-against-the-dollar-but-gains-on-euro-as-thailands-external-position-has-begun-to-unravel/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXCBDTHAILAND-26DEC23",
+   "market_ticker": "KXCBDTHAILAND-26DEC23-H25P",
+   "prob_yes": 0.01,
+   "confidence": "high",
+   "reasoning": "Policy rate 1.00%, held at four straight meetings; Oct 28 hold was unanimous. Kasikorn and Krungsri (Dec 19) both expect a hold on Dec 23 and through 2027. Nov headline CPI eased to 3.13%, core 1.59%; weak domestic demand and household debt argue against hikes, while Fed tightening and a weaker baht argue against cuts. Hike risk is flagged for H1 2027, not December. Large hike very unlikely.",
+   "key_sources": [
+    "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027",
+    "https://www.world-today-news.com/thailand-expected-to-hold-rate-at-1-as-fed-tightens-krungsri-research-says/",
+    "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/17/baht-weakens-against-the-dollar-but-gains-on-euro-as-thailands-external-position-has-begun-to-unravel/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXPCECORE-26NOV",
+   "market_ticker": "KXPCECORE-26NOV-T0.0",
+   "prob_yes": 0.98,
+   "confidence": "high",
+   "reasoning": "Post-CPI/PPI translations for Nov core PCE m/m: Capital Economics 0.26, Pantheon 0.26, BofA 0.25, Cleveland Fed nowcast 0.25, Wells Fargo 0.23, Goldman 0.21, Oxford ~0.2. Core CPI was 0.245 unrounded; core PPI +0.4 but driven partly by items not in PCE, airfares firm. Mean ~0.24, median 0.25, SD ~0.045. Single-decimal print 0.3 needs >=0.25 unrounded. Above 0.0%.",
+   "key_sources": [
+    "https://www.newsquawk.com/headlines/pce-forecasts",
+    "https://www.tokenpost.com/news/investing/75700",
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXPCECORE-26NOV",
+   "market_ticker": "KXPCECORE-26NOV-T0.1",
+   "prob_yes": 0.95,
+   "confidence": "high",
+   "reasoning": "Post-CPI/PPI translations for Nov core PCE m/m: Capital Economics 0.26, Pantheon 0.26, BofA 0.25, Cleveland Fed nowcast 0.25, Wells Fargo 0.23, Goldman 0.21, Oxford ~0.2. Core CPI was 0.245 unrounded; core PPI +0.4 but driven partly by items not in PCE, airfares firm. Mean ~0.24, median 0.25, SD ~0.045. Single-decimal print 0.3 needs >=0.25 unrounded. Above 0.1%.",
+   "key_sources": [
+    "https://www.newsquawk.com/headlines/pce-forecasts",
+    "https://www.tokenpost.com/news/investing/75700",
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXPCECORE-26NOV",
+   "market_ticker": "KXPCECORE-26NOV-T0.2",
+   "prob_yes": 0.43,
+   "confidence": "medium",
+   "reasoning": "Post-CPI/PPI translations for Nov core PCE m/m: Capital Economics 0.26, Pantheon 0.26, BofA 0.25, Cleveland Fed nowcast 0.25, Wells Fargo 0.23, Goldman 0.21, Oxford ~0.2. Core CPI was 0.245 unrounded; core PPI +0.4 but driven partly by items not in PCE, airfares firm. Mean ~0.24, median 0.25, SD ~0.045. Single-decimal print 0.3 needs >=0.25 unrounded. Above 0.2%.",
+   "key_sources": [
+    "https://www.newsquawk.com/headlines/pce-forecasts",
+    "https://www.tokenpost.com/news/investing/75700",
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXPCECORE-26NOV",
+   "market_ticker": "KXPCECORE-26NOV-T0.3",
+   "prob_yes": 0.03,
+   "confidence": "high",
+   "reasoning": "Post-CPI/PPI translations for Nov core PCE m/m: Capital Economics 0.26, Pantheon 0.26, BofA 0.25, Cleveland Fed nowcast 0.25, Wells Fargo 0.23, Goldman 0.21, Oxford ~0.2. Core CPI was 0.245 unrounded; core PPI +0.4 but driven partly by items not in PCE, airfares firm. Mean ~0.24, median 0.25, SD ~0.045. Single-decimal print 0.3 needs >=0.25 unrounded. Above 0.3%.",
+   "key_sources": [
+    "https://www.newsquawk.com/headlines/pce-forecasts",
+    "https://www.tokenpost.com/news/investing/75700",
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXPCECORE-26NOV",
+   "market_ticker": "KXPCECORE-26NOV-T0.4",
+   "prob_yes": 0.02,
+   "confidence": "high",
+   "reasoning": "Post-CPI/PPI translations for Nov core PCE m/m: Capital Economics 0.26, Pantheon 0.26, BofA 0.25, Cleveland Fed nowcast 0.25, Wells Fargo 0.23, Goldman 0.21, Oxford ~0.2. Core CPI was 0.245 unrounded; core PPI +0.4 but driven partly by items not in PCE, airfares firm. Mean ~0.24, median 0.25, SD ~0.045. Single-decimal print 0.3 needs >=0.25 unrounded. Above 0.4%.",
+   "key_sources": [
+    "https://www.newsquawk.com/headlines/pce-forecasts",
+    "https://www.tokenpost.com/news/investing/75700",
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXPCEHEAD-26DEC23",
+   "market_ticker": "KXPCEHEAD-26DEC23-T0.0",
+   "prob_yes": 0.5,
+   "confidence": "low",
+   "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.0%.",
+   "key_sources": [
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+    "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
+    "https://www.newsquawk.com/headlines/pce-forecasts"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXPCEHEAD-26DEC23",
+   "market_ticker": "KXPCEHEAD-26DEC23-T0.1",
+   "prob_yes": 0.06,
+   "confidence": "high",
+   "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.1%.",
+   "key_sources": [
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+    "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
+    "https://www.newsquawk.com/headlines/pce-forecasts"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXPCEHEAD-26DEC23",
+   "market_ticker": "KXPCEHEAD-26DEC23-T0.2",
+   "prob_yes": 0.02,
+   "confidence": "high",
+   "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.2%.",
+   "key_sources": [
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+    "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
+    "https://www.newsquawk.com/headlines/pce-forecasts"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXPCEHEAD-26DEC23",
+   "market_ticker": "KXPCEHEAD-26DEC23-T0.3",
+   "prob_yes": 0.02,
+   "confidence": "high",
+   "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.3%.",
+   "key_sources": [
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+    "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
+    "https://www.newsquawk.com/headlines/pce-forecasts"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXPCEHEAD-26DEC23",
+   "market_ticker": "KXPCEHEAD-26DEC23-T0.4",
+   "prob_yes": 0.02,
+   "confidence": "high",
+   "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.4%.",
+   "key_sources": [
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+    "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
+    "https://www.newsquawk.com/headlines/pce-forecasts"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXPCEHEAD-26DEC23",
+   "market_ticker": "KXPCEHEAD-26DEC23-T0.5",
+   "prob_yes": 0.02,
+   "confidence": "high",
+   "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.5%.",
+   "key_sources": [
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+    "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
+    "https://www.newsquawk.com/headlines/pce-forecasts"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXPCEHEAD-26DEC23",
+   "market_ticker": "KXPCEHEAD-26DEC23-T0.6",
+   "prob_yes": 0.02,
+   "confidence": "high",
+   "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.6%.",
+   "key_sources": [
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+    "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
+    "https://www.newsquawk.com/headlines/pce-forecasts"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXPCEHEAD-26DEC23",
+   "market_ticker": "KXPCEHEAD-26DEC23-T0.7",
+   "prob_yes": 0.02,
+   "confidence": "high",
+   "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.7%.",
+   "key_sources": [
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+    "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
+    "https://www.newsquawk.com/headlines/pce-forecasts"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXNHSALES-26DEC23",
+   "market_ticker": "KXNHSALES-26DEC23-T640000",
+   "prob_yes": 0.62,
+   "confidence": "low",
+   "reasoning": "Oct jumped 14.2% to 701K (90% CI +/-22.6%, likely to be revised); Sep 614K. Feb-Oct 2026 average ~654K (range 614-701). Wells Fargo expects 668K for Nov. Headwinds: single-family starts at 6-yr low, permits lowest since 2020, Fed hiking. Center ~655K, SD ~50K. Above 640K.",
+   "key_sources": [
+    "https://www.hud.gov/news/hud-no-26-098",
+    "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+    "https://fxstreet.com/analysis/economics-week-ahead-202612181821"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXNHSALES-26DEC23",
+   "market_ticker": "KXNHSALES-26DEC23-T660000",
+   "prob_yes": 0.47,
+   "confidence": "low",
+   "reasoning": "Oct jumped 14.2% to 701K (90% CI +/-22.6%, likely to be revised); Sep 614K. Feb-Oct 2026 average ~654K (range 614-701). Wells Fargo expects 668K for Nov. Headwinds: single-family starts at 6-yr low, permits lowest since 2020, Fed hiking. Center ~655K, SD ~50K. Above 660K.",
+   "key_sources": [
+    "https://www.hud.gov/news/hud-no-26-098",
+    "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+    "https://fxstreet.com/analysis/economics-week-ahead-202612181821"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXNHSALES-26DEC23",
+   "market_ticker": "KXNHSALES-26DEC23-T680000",
+   "prob_yes": 0.31,
+   "confidence": "low",
+   "reasoning": "Oct jumped 14.2% to 701K (90% CI +/-22.6%, likely to be revised); Sep 614K. Feb-Oct 2026 average ~654K (range 614-701). Wells Fargo expects 668K for Nov. Headwinds: single-family starts at 6-yr low, permits lowest since 2020, Fed hiking. Center ~655K, SD ~50K. Above 680K.",
+   "key_sources": [
+    "https://www.hud.gov/news/hud-no-26-098",
+    "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+    "https://fxstreet.com/analysis/economics-week-ahead-202612181821"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXUSHOME-26DEC23",
+   "market_ticker": "KXUSHOME-26DEC23-T380000",
+   "prob_yes": 0.84,
+   "confidence": "medium",
+   "reasoning": "Median new-home price (NSA) Jul-Oct 2026: 397.0K, 388.9K, 392.6K, 391.3K; Oct -3.2% y/y; Nov 2025 was 402.5K, so the same y/y trend implies ~390K. Builders using incentives and smaller homes. Center ~392K, SD ~12K (monthly noise ~3%). Above $380K.",
+   "key_sources": [
+    "https://www.hud.gov/news/hud-no-26-098",
+    "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+    "https://mortgagenewsdaily.com/news/11272026-new-home-sales"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXUSHOME-26DEC23",
+   "market_ticker": "KXUSHOME-26DEC23-T395000",
+   "prob_yes": 0.4,
+   "confidence": "low",
+   "reasoning": "Median new-home price (NSA) Jul-Oct 2026: 397.0K, 388.9K, 392.6K, 391.3K; Oct -3.2% y/y; Nov 2025 was 402.5K, so the same y/y trend implies ~390K. Builders using incentives and smaller homes. Center ~392K, SD ~12K (monthly noise ~3%). Above $395K.",
+   "key_sources": [
+    "https://www.hud.gov/news/hud-no-26-098",
+    "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+    "https://mortgagenewsdaily.com/news/11272026-new-home-sales"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXUSHOME-26DEC23",
+   "market_ticker": "KXUSHOME-26DEC23-T400000",
+   "prob_yes": 0.25,
+   "confidence": "low",
+   "reasoning": "Median new-home price (NSA) Jul-Oct 2026: 397.0K, 388.9K, 392.6K, 391.3K; Oct -3.2% y/y; Nov 2025 was 402.5K, so the same y/y trend implies ~390K. Builders using incentives and smaller homes. Center ~392K, SD ~12K (monthly noise ~3%). Above $400K.",
+   "key_sources": [
+    "https://www.hud.gov/news/hud-no-26-098",
+    "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+    "https://mortgagenewsdaily.com/news/11272026-new-home-sales"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXUSHOME-26DEC23",
+   "market_ticker": "KXUSHOME-26DEC23-T405000",
+   "prob_yes": 0.13,
+   "confidence": "low",
+   "reasoning": "Median new-home price (NSA) Jul-Oct 2026: 397.0K, 388.9K, 392.6K, 391.3K; Oct -3.2% y/y; Nov 2025 was 402.5K, so the same y/y trend implies ~390K. Builders using incentives and smaller homes. Center ~392K, SD ~12K (monthly noise ~3%). Above $405K.",
+   "key_sources": [
+    "https://www.hud.gov/news/hud-no-26-098",
+    "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+    "https://mortgagenewsdaily.com/news/11272026-new-home-sales"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXUSHOME-26DEC23",
+   "market_ticker": "KXUSHOME-26DEC23-T410000",
+   "prob_yes": 0.07,
+   "confidence": "medium",
+   "reasoning": "Median new-home price (NSA) Jul-Oct 2026: 397.0K, 388.9K, 392.6K, 391.3K; Oct -3.2% y/y; Nov 2025 was 402.5K, so the same y/y trend implies ~390K. Builders using incentives and smaller homes. Center ~392K, SD ~12K (monthly noise ~3%). Above $410K.",
+   "key_sources": [
+    "https://www.hud.gov/news/hud-no-26-098",
+    "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+    "https://mortgagenewsdaily.com/news/11272026-new-home-sales"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXUSHOME-26DEC23",
+   "market_ticker": "KXUSHOME-26DEC23-T415000",
+   "prob_yes": 0.04,
+   "confidence": "medium",
+   "reasoning": "Median new-home price (NSA) Jul-Oct 2026: 397.0K, 388.9K, 392.6K, 391.3K; Oct -3.2% y/y; Nov 2025 was 402.5K, so the same y/y trend implies ~390K. Builders using incentives and smaller homes. Center ~392K, SD ~12K (monthly noise ~3%). Above $415K.",
+   "key_sources": [
+    "https://www.hud.gov/news/hud-no-26-098",
+    "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+    "https://mortgagenewsdaily.com/news/11272026-new-home-sales"
+   ],
+   "saw_market_odds": false
+  }
+ ]
+}
