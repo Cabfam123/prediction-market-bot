@@ -1,0 +1,528 @@
+{
+  "made_at": "2026-12-21T18:50:06Z",
+  "instructions_version": "v1",
+  "candidates_generated_at": "2026-12-21T09:12:56Z",
+  "dry_run": false,
+  "forecasts": [
+    {
+      "event_ticker": "KXCBDTHAILAND-26DEC23",
+      "market_ticker": "KXCBDTHAILAND-26DEC23-HOLD",
+      "prob_yes": 0.89,
+      "confidence": "high",
+      "reasoning": "Policy rate 1.00%, held at last four meetings (unanimous Oct 28). Dec 19 reports: consensus sees rate unchanged on Dec 23 and through 2027 (Kasikorn, Krungsri). Main tail risk is a hike: Fed hiking, baht weak, headline CPI 3.13% in Nov (above 1-3% target), Krungsri says MPC may signal rebuilding policy space. Weak domestic demand and household debt argue against a move. Cut unlikely with inflation above target.",
+      "key_sources": [
+        "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027",
+        "https://www.world-today-news.com/thailand-expected-to-hold-rate-at-1-as-fed-tightens-krungsri-research-says/",
+        "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/17/baht-weakens-against-the-dollar-but-gains-on-euro-as-thailands-external-position-has-begun-to-unravel/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTHAILAND-26DEC23",
+      "market_ticker": "KXCBDTHAILAND-26DEC23-H25",
+      "prob_yes": 0.06,
+      "confidence": "medium",
+      "reasoning": "Policy rate 1.00%, held at last four meetings (unanimous Oct 28). Dec 19 reports: consensus sees rate unchanged on Dec 23 and through 2027 (Kasikorn, Krungsri). Main tail risk is a hike: Fed hiking, baht weak, headline CPI 3.13% in Nov (above 1-3% target), Krungsri says MPC may signal rebuilding policy space. Weak domestic demand and household debt argue against a move. Cut unlikely with inflation above target.",
+      "key_sources": [
+        "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027",
+        "https://www.world-today-news.com/thailand-expected-to-hold-rate-at-1-as-fed-tightens-krungsri-research-says/",
+        "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/17/baht-weakens-against-the-dollar-but-gains-on-euro-as-thailands-external-position-has-begun-to-unravel/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTHAILAND-26DEC23",
+      "market_ticker": "KXCBDTHAILAND-26DEC23-C25",
+      "prob_yes": 0.03,
+      "confidence": "medium",
+      "reasoning": "Policy rate 1.00%, held at last four meetings (unanimous Oct 28). Dec 19 reports: consensus sees rate unchanged on Dec 23 and through 2027 (Kasikorn, Krungsri). Main tail risk is a hike: Fed hiking, baht weak, headline CPI 3.13% in Nov (above 1-3% target), Krungsri says MPC may signal rebuilding policy space. Weak domestic demand and household debt argue against a move. Cut unlikely with inflation above target.",
+      "key_sources": [
+        "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027",
+        "https://www.world-today-news.com/thailand-expected-to-hold-rate-at-1-as-fed-tightens-krungsri-research-says/",
+        "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/17/baht-weakens-against-the-dollar-but-gains-on-euro-as-thailands-external-position-has-begun-to-unravel/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTHAILAND-26DEC23",
+      "market_ticker": "KXCBDTHAILAND-26DEC23-H25P",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "Policy rate 1.00%, held at last four meetings (unanimous Oct 28). Dec 19 reports: consensus sees rate unchanged on Dec 23 and through 2027 (Kasikorn, Krungsri). Main tail risk is a hike: Fed hiking, baht weak, headline CPI 3.13% in Nov (above 1-3% target), Krungsri says MPC may signal rebuilding policy space. Weak domestic demand and household debt argue against a move. Cut unlikely with inflation above target.",
+      "key_sources": [
+        "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027",
+        "https://www.world-today-news.com/thailand-expected-to-hold-rate-at-1-as-fed-tightens-krungsri-research-says/",
+        "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/17/baht-weakens-against-the-dollar-but-gains-on-euro-as-thailands-external-position-has-begun-to-unravel/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTHAILAND-26DEC23",
+      "market_ticker": "KXCBDTHAILAND-26DEC23-C25P",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "Policy rate 1.00%, held at last four meetings (unanimous Oct 28). Dec 19 reports: consensus sees rate unchanged on Dec 23 and through 2027 (Kasikorn, Krungsri). Main tail risk is a hike: Fed hiking, baht weak, headline CPI 3.13% in Nov (above 1-3% target), Krungsri says MPC may signal rebuilding policy space. Weak domestic demand and household debt argue against a move. Cut unlikely with inflation above target.",
+      "key_sources": [
+        "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027",
+        "https://www.world-today-news.com/thailand-expected-to-hold-rate-at-1-as-fed-tightens-krungsri-research-says/",
+        "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/17/baht-weakens-against-the-dollar-but-gains-on-euro-as-thailands-external-position-has-begun-to-unravel/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCECORE-26NOV",
+      "market_ticker": "KXPCECORE-26NOV-T0.0",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "Post-CPI/PPI nowcasts of Nov core PCE m/m: Goldman 0.22, Deutsche 0.23, Wells Fargo 0.23, O. Hansen 0.24, Cleveland Fed nowcast 0.25, Barclays 0.26, Capital Economics 0.26, Pantheon 0.26; consensus 0.2. Center ~0.24, straddling the 0.25 rounding line between 0.2 and 0.3. Post-PPI translation error ~0.04-0.05pp. So P(prints 0.3+) ~0.42; 0.4+ very unlikely; 0.1 or lower very unlikely.",
+      "key_sources": [
+        "https://www.fxstreet.com/news/united-states-core-pce-inflation-seen-near-peak-wells-fargo-202612210950",
+        "https://longbridge.com/en/news/309325085",
+        "https://www.newsquawk.com/headlines/pce-forecasts",
+        "https://ifttt.itbehere.com/2026/12/21/key-events-this-holiday-shortened-week-core-pce-gdp-and-durable-goods/",
+        "https://www.tokenpost.com/news/investing/75700"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCECORE-26NOV",
+      "market_ticker": "KXPCECORE-26NOV-T0.1",
+      "prob_yes": 0.96,
+      "confidence": "high",
+      "reasoning": "Post-CPI/PPI nowcasts of Nov core PCE m/m: Goldman 0.22, Deutsche 0.23, Wells Fargo 0.23, O. Hansen 0.24, Cleveland Fed nowcast 0.25, Barclays 0.26, Capital Economics 0.26, Pantheon 0.26; consensus 0.2. Center ~0.24, straddling the 0.25 rounding line between 0.2 and 0.3. Post-PPI translation error ~0.04-0.05pp. So P(prints 0.3+) ~0.42; 0.4+ very unlikely; 0.1 or lower very unlikely.",
+      "key_sources": [
+        "https://www.fxstreet.com/news/united-states-core-pce-inflation-seen-near-peak-wells-fargo-202612210950",
+        "https://longbridge.com/en/news/309325085",
+        "https://www.newsquawk.com/headlines/pce-forecasts",
+        "https://ifttt.itbehere.com/2026/12/21/key-events-this-holiday-shortened-week-core-pce-gdp-and-durable-goods/",
+        "https://www.tokenpost.com/news/investing/75700"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCECORE-26NOV",
+      "market_ticker": "KXPCECORE-26NOV-T0.2",
+      "prob_yes": 0.42,
+      "confidence": "medium",
+      "reasoning": "Post-CPI/PPI nowcasts of Nov core PCE m/m: Goldman 0.22, Deutsche 0.23, Wells Fargo 0.23, O. Hansen 0.24, Cleveland Fed nowcast 0.25, Barclays 0.26, Capital Economics 0.26, Pantheon 0.26; consensus 0.2. Center ~0.24, straddling the 0.25 rounding line between 0.2 and 0.3. Post-PPI translation error ~0.04-0.05pp. So P(prints 0.3+) ~0.42; 0.4+ very unlikely; 0.1 or lower very unlikely.",
+      "key_sources": [
+        "https://www.fxstreet.com/news/united-states-core-pce-inflation-seen-near-peak-wells-fargo-202612210950",
+        "https://longbridge.com/en/news/309325085",
+        "https://www.newsquawk.com/headlines/pce-forecasts",
+        "https://ifttt.itbehere.com/2026/12/21/key-events-this-holiday-shortened-week-core-pce-gdp-and-durable-goods/",
+        "https://www.tokenpost.com/news/investing/75700"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCECORE-26NOV",
+      "market_ticker": "KXPCECORE-26NOV-T0.3",
+      "prob_yes": 0.03,
+      "confidence": "high",
+      "reasoning": "Post-CPI/PPI nowcasts of Nov core PCE m/m: Goldman 0.22, Deutsche 0.23, Wells Fargo 0.23, O. Hansen 0.24, Cleveland Fed nowcast 0.25, Barclays 0.26, Capital Economics 0.26, Pantheon 0.26; consensus 0.2. Center ~0.24, straddling the 0.25 rounding line between 0.2 and 0.3. Post-PPI translation error ~0.04-0.05pp. So P(prints 0.3+) ~0.42; 0.4+ very unlikely; 0.1 or lower very unlikely.",
+      "key_sources": [
+        "https://www.fxstreet.com/news/united-states-core-pce-inflation-seen-near-peak-wells-fargo-202612210950",
+        "https://longbridge.com/en/news/309325085",
+        "https://www.newsquawk.com/headlines/pce-forecasts",
+        "https://ifttt.itbehere.com/2026/12/21/key-events-this-holiday-shortened-week-core-pce-gdp-and-durable-goods/",
+        "https://www.tokenpost.com/news/investing/75700"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCECORE-26NOV",
+      "market_ticker": "KXPCECORE-26NOV-T0.4",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "Post-CPI/PPI nowcasts of Nov core PCE m/m: Goldman 0.22, Deutsche 0.23, Wells Fargo 0.23, O. Hansen 0.24, Cleveland Fed nowcast 0.25, Barclays 0.26, Capital Economics 0.26, Pantheon 0.26; consensus 0.2. Center ~0.24, straddling the 0.25 rounding line between 0.2 and 0.3. Post-PPI translation error ~0.04-0.05pp. So P(prints 0.3+) ~0.42; 0.4+ very unlikely; 0.1 or lower very unlikely.",
+      "key_sources": [
+        "https://www.fxstreet.com/news/united-states-core-pce-inflation-seen-near-peak-wells-fargo-202612210950",
+        "https://longbridge.com/en/news/309325085",
+        "https://www.newsquawk.com/headlines/pce-forecasts",
+        "https://ifttt.itbehere.com/2026/12/21/key-events-this-holiday-shortened-week-core-pce-gdp-and-durable-goods/",
+        "https://www.tokenpost.com/news/investing/75700"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXJPSGINFL-26DEC22",
+      "market_ticker": "KXJPSGINFL-26DEC22-JPVSG",
+      "prob_yes": 0.92,
+      "confidence": "high",
+      "reasoning": "Japan Nov national CPI already published Dec 18: 2.5% y/y. Singapore Nov CPI-All Items due ~Dec 23 13:00 SGT; Oct was 1.9% (Sep 2.2%), core 1.5%; Dec MAS survey trimmed 2026 inflation to 1.9%. Singapore would need a +0.6pp jump to 2.5%+ (tie resolves No); such jumps are rare. Small risk from COE/accommodation volatility or base effects.",
+      "key_sources": [
+        "https://finscans.com/news/2026/12/18/japan-national-cpi-rises-25-in-november-matching-market",
+        "https://finance.yahoo.com/economy/policy/articles/singapore-october-inflation-cools-1-054817746.html",
+        "https://tradingeconomics.com/singapore/inflation-cpi/news/511987"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTURKEYS-01NOV26",
+      "market_ticker": "KXTURKEYS-01NOV26-T16000",
+      "prob_yes": 0.78,
+      "confidence": "medium",
+      "reasoning": "Nov 2025 = 15.44M head (18 working weekdays), Nov 2024 = 16.37M (19). Nov 2026 has 19 working weekdays (+1 vs 2025). Oct 2026 = 19.08M, -1.9% y/y but ~+2.7% per working weekday; Jan-Oct +2.5%. ERS Dec outlook Q4 forecast 1,285M lb implies Nov+Dec production ~+6% y/y. Scaling Nov 2025 by days and per-day growth gives ~16.5-16.7M; HPAI hit two flocks in Nov. Central ~16.5M, sd ~0.5M.",
+      "key_sources": [
+        "https://esmis.nal.usda.gov/sites/default/release-files/796168/psla1126.pdf",
+        "https://esmis.nal.usda.gov/sites/default/release-files/795705/psla1225.txt",
+        "https://ers.usda.gov/media/30538/ldp-m-390.pdf"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTURKEYS-01NOV26",
+      "market_ticker": "KXTURKEYS-01NOV26-T17000",
+      "prob_yes": 0.18,
+      "confidence": "medium",
+      "reasoning": "Nov 2025 = 15.44M head (18 working weekdays), Nov 2024 = 16.37M (19). Nov 2026 has 19 working weekdays (+1 vs 2025). Oct 2026 = 19.08M, -1.9% y/y but ~+2.7% per working weekday; Jan-Oct +2.5%. ERS Dec outlook Q4 forecast 1,285M lb implies Nov+Dec production ~+6% y/y. Scaling Nov 2025 by days and per-day growth gives ~16.5-16.7M; HPAI hit two flocks in Nov. Central ~16.5M, sd ~0.5M.",
+      "key_sources": [
+        "https://esmis.nal.usda.gov/sites/default/release-files/796168/psla1126.pdf",
+        "https://esmis.nal.usda.gov/sites/default/release-files/795705/psla1225.txt",
+        "https://ers.usda.gov/media/30538/ldp-m-390.pdf"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCONTCLAIMS-26DEC23",
+      "market_ticker": "KXCONTCLAIMS-26DEC23-T1670",
+      "prob_yes": 0.62,
+      "confidence": "low",
+      "reasoning": "Recent SA continuing claims: 1,712K (Nov 21), 1,653K (Nov 28, lowest since Feb 2023), 1,683K advance (Dec 5); mostly 1.65-1.72M since Sep. Consensus for w/e Dec 12 is 1,680K. Initial claims fell to 181K in w/e Dec 12, a mild downward pull. Weekly noise sd ~30K and holiday seasonals are noisy. Threshold 1,670K is just below consensus.",
+      "key_sources": [
+        "https://stockanalysis.com/news/jobless-claims-december-17-2026/",
+        "https://ifttt.itbehere.com/2026/12/21/key-events-this-holiday-shortened-week-core-pce-gdp-and-durable-goods/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNHSALES-26DEC23",
+      "market_ticker": "KXNHSALES-26DEC23-T640000",
+      "prob_yes": 0.64,
+      "confidence": "low",
+      "reasoning": "Oct new home sales jumped 14.2% to 701K SAAR (consensus was 660K), with sharp downward revisions to prior months and 8.0 months supply. Consensus for Nov is -5.9% (GS -6.2%), i.e. ~658-660K. Mortgage rates ~7.1-7.2% and 10y near 5% weigh on demand. Series is noisy (surprise sd ~45K) and Oct may be revised. Center ~658K.",
+      "key_sources": [
+        "https://calculatedrisk.substack.com/p/new-home-sales-increase-to-701000",
+        "https://ifttt.itbehere.com/2026/12/21/key-events-this-holiday-shortened-week-core-pce-gdp-and-durable-goods/",
+        "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNHSALES-26DEC23",
+      "market_ticker": "KXNHSALES-26DEC23-T660000",
+      "prob_yes": 0.48,
+      "confidence": "low",
+      "reasoning": "Oct new home sales jumped 14.2% to 701K SAAR (consensus was 660K), with sharp downward revisions to prior months and 8.0 months supply. Consensus for Nov is -5.9% (GS -6.2%), i.e. ~658-660K. Mortgage rates ~7.1-7.2% and 10y near 5% weigh on demand. Series is noisy (surprise sd ~45K) and Oct may be revised. Center ~658K.",
+      "key_sources": [
+        "https://calculatedrisk.substack.com/p/new-home-sales-increase-to-701000",
+        "https://ifttt.itbehere.com/2026/12/21/key-events-this-holiday-shortened-week-core-pce-gdp-and-durable-goods/",
+        "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNHSALES-26DEC23",
+      "market_ticker": "KXNHSALES-26DEC23-T680000",
+      "prob_yes": 0.32,
+      "confidence": "low",
+      "reasoning": "Oct new home sales jumped 14.2% to 701K SAAR (consensus was 660K), with sharp downward revisions to prior months and 8.0 months supply. Consensus for Nov is -5.9% (GS -6.2%), i.e. ~658-660K. Mortgage rates ~7.1-7.2% and 10y near 5% weigh on demand. Series is noisy (surprise sd ~45K) and Oct may be revised. Center ~658K.",
+      "key_sources": [
+        "https://calculatedrisk.substack.com/p/new-home-sales-increase-to-701000",
+        "https://ifttt.itbehere.com/2026/12/21/key-events-this-holiday-shortened-week-core-pce-gdp-and-durable-goods/",
+        "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUE-MEX26NOV",
+      "market_ticker": "KXUE-MEX26NOV-2.8",
+      "prob_yes": 0.6,
+      "confidence": "low",
+      "reasoning": "INEGI NSA rate: Aug 2026 3.0%, Sep 2.8%, Oct 3.0% (Oct 2025 2.6%, Nov 2025 2.7%). Oct->Nov change in recent years ~0 to +0.1, which points to ~3.0; but Oct's jump (SA 2.6->3.0) looks partly noise and y/y gaps vary (-0.2 to +0.4), pointing to ~2.8-2.9. Center ~2.9, sd ~0.2 after rounding.",
+      "key_sources": [
+        "https://traccionmedia.com/desempleo-en-mexico-sube-a-30-en-octubre-de-2026-224515-personas-mas-sin-trabajo",
+        "https://tradingeconomics.com/mexico/unemployment-rate/news/505839",
+        "https://www.elimparcial.com/mexico/2025/12/24/tasa-de-desempleo-en-mexico-sube-a-27-en-noviembre-informalidad-y-condiciones-criticas-persisten-como-reto-estructural/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUE-MEX26NOV",
+      "market_ticker": "KXUE-MEX26NOV-2.9",
+      "prob_yes": 0.4,
+      "confidence": "low",
+      "reasoning": "INEGI NSA rate: Aug 2026 3.0%, Sep 2.8%, Oct 3.0% (Oct 2025 2.6%, Nov 2025 2.7%). Oct->Nov change in recent years ~0 to +0.1, which points to ~3.0; but Oct's jump (SA 2.6->3.0) looks partly noise and y/y gaps vary (-0.2 to +0.4), pointing to ~2.8-2.9. Center ~2.9, sd ~0.2 after rounding.",
+      "key_sources": [
+        "https://traccionmedia.com/desempleo-en-mexico-sube-a-30-en-octubre-de-2026-224515-personas-mas-sin-trabajo",
+        "https://tradingeconomics.com/mexico/unemployment-rate/news/505839",
+        "https://www.elimparcial.com/mexico/2025/12/24/tasa-de-desempleo-en-mexico-sube-a-27-en-noviembre-informalidad-y-condiciones-criticas-persisten-como-reto-estructural/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUE-MEX26NOV",
+      "market_ticker": "KXUE-MEX26NOV-3.0",
+      "prob_yes": 0.22,
+      "confidence": "low",
+      "reasoning": "INEGI NSA rate: Aug 2026 3.0%, Sep 2.8%, Oct 3.0% (Oct 2025 2.6%, Nov 2025 2.7%). Oct->Nov change in recent years ~0 to +0.1, which points to ~3.0; but Oct's jump (SA 2.6->3.0) looks partly noise and y/y gaps vary (-0.2 to +0.4), pointing to ~2.8-2.9. Center ~2.9, sd ~0.2 after rounding.",
+      "key_sources": [
+        "https://traccionmedia.com/desempleo-en-mexico-sube-a-30-en-octubre-de-2026-224515-personas-mas-sin-trabajo",
+        "https://tradingeconomics.com/mexico/unemployment-rate/news/505839",
+        "https://www.elimparcial.com/mexico/2025/12/24/tasa-de-desempleo-en-mexico-sube-a-27-en-noviembre-informalidad-y-condiciones-criticas-persisten-como-reto-estructural/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUE-MEX26NOV",
+      "market_ticker": "KXUE-MEX26NOV-3.4",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "INEGI NSA rate: Aug 2026 3.0%, Sep 2.8%, Oct 3.0% (Oct 2025 2.6%, Nov 2025 2.7%). Oct->Nov change in recent years ~0 to +0.1, which points to ~3.0; but Oct's jump (SA 2.6->3.0) looks partly noise and y/y gaps vary (-0.2 to +0.4), pointing to ~2.8-2.9. Center ~2.9, sd ~0.2 after rounding.",
+      "key_sources": [
+        "https://traccionmedia.com/desempleo-en-mexico-sube-a-30-en-octubre-de-2026-224515-personas-mas-sin-trabajo",
+        "https://tradingeconomics.com/mexico/unemployment-rate/news/505839",
+        "https://www.elimparcial.com/mexico/2025/12/24/tasa-de-desempleo-en-mexico-sube-a-27-en-noviembre-informalidad-y-condiciones-criticas-persisten-como-reto-estructural/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.06",
+      "prob_yes": 0.96,
+      "confidence": "medium",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.07",
+      "prob_yes": 0.95,
+      "confidence": "medium",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.08",
+      "prob_yes": 0.94,
+      "confidence": "medium",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.12",
+      "prob_yes": 0.87,
+      "confidence": "medium",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.13",
+      "prob_yes": 0.83,
+      "confidence": "medium",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.14",
+      "prob_yes": 0.79,
+      "confidence": "medium",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.15",
+      "prob_yes": 0.74,
+      "confidence": "low",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.16",
+      "prob_yes": 0.68,
+      "confidence": "low",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.17",
+      "prob_yes": 0.61,
+      "confidence": "low",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.18",
+      "prob_yes": 0.54,
+      "confidence": "low",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.19",
+      "prob_yes": 0.46,
+      "confidence": "low",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.20",
+      "prob_yes": 0.39,
+      "confidence": "low",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.21",
+      "prob_yes": 0.32,
+      "confidence": "low",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.22",
+      "prob_yes": 0.26,
+      "confidence": "low",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.23",
+      "prob_yes": 0.21,
+      "confidence": "medium",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.24",
+      "prob_yes": 0.16,
+      "confidence": "medium",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KX30YMORTW-26DEC24",
+      "market_ticker": "KX30YMORTW-26DEC24-T7.25",
+      "prob_yes": 0.12,
+      "confidence": "medium",
+      "reasoning": "PMMS Dec 17 = 7.15% (from 7.23%). In that survey window the 10y was ~4.85-4.90%; since Dec 17 it is 4.98-4.99% and back near/above 5% on Dec 21 (+~10bp). Daily indices: MortgageDaily 7.09-7.14 prior week vs 7.17-7.18 now; Zillow 30y +6bp w/w. Implies PMMS ~+4-6bp to ~7.19-7.20. PCE on Dec 23 and holiday timing add noise. Model: normal mean 7.19, sd 0.055.",
+      "key_sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://www.mortgagedaily.com/mortgage-rate-forecast/week-of-december-21-2026/",
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026",
+        "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
+      ],
+      "saw_market_odds": false
+    }
+  ]
+}
