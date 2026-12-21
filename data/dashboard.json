@@ -1,34 +1,70 @@
 {
   "dashboard_format": 1,
-  "updated_at": "2026-12-21T09:12:56Z",
+  "updated_at": "2026-12-21T18:50:33Z",
   "summary": [
     {
-      "updated_at": "2026-12-21T09:12:56Z",
+      "updated_at": "2026-12-21T18:50:33Z",
       "bot_version": "v1",
-      "settled_in_test": 24,
+      "settled_in_test": 30,
       "test_size": 150,
-      "net_profit": 175.06,
-      "money_bet": 246.94,
-      "return_pct": 70.9,
+      "net_profit": 112.36,
+      "money_bet": 309.64,
+      "return_pct": 36.3,
       "wins": 11,
-      "losses": 13,
-      "win_rate_pct": 45.8,
-      "open_bets": 13,
-      "open_money": 134.41,
-      "bets_placed": 37,
-      "level1": "IN PROGRESS - 24 of 150 settled bets so far",
-      "level2": "on track - luck bar +$109.06; the bot is ahead of 98.6% of no-skill replays (provisional until bet 150)",
+      "losses": 19,
+      "win_rate_pct": 36.7,
+      "open_bets": 9,
+      "open_money": 92.75,
+      "bets_placed": 39,
+      "level1": "IN PROGRESS - 30 of 150 settled bets so far",
+      "level2": "not there yet - luck bar +$118.36; the bot is ahead of 94.4% of no-skill replays (provisional until bet 150)",
       "level1_status": "in_progress",
-      "level2_status": "on_track",
-      "luck_bar": 109.06,
-      "luck_rank_pct": 98.6,
-      "error_bot": 0.2836,
-      "error_market": 0.2484,
-      "forecasts_checked": 565,
-      "research_runs": 15
+      "level2_status": "behind",
+      "luck_bar": 118.36,
+      "luck_rank_pct": 94.4,
+      "error_bot": 0.3225,
+      "error_market": 0.2085,
+      "forecasts_checked": 609,
+      "research_runs": 16
     }
   ],
   "bets": [
+    {
+      "bet": "v1-0038",
+      "placed": "2026-12-21T18:50:33Z",
+      "category": "Economics",
+      "market": "US turkey slaughter above 16 million in November 2026?",
+      "outcome_bet_on": "Above 16 million",
+      "side": "YES",
+      "contracts": 57,
+      "cost": 10.5,
+      "bot_chance_pct": 78.0,
+      "price_paid_cents": 18.4,
+      "edge_pts": 59.6,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-23",
+      "test_no": null
+    },
+    {
+      "bet": "v1-0039",
+      "placed": "2026-12-21T18:50:33Z",
+      "category": "Economics",
+      "market": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.16%?",
+      "outcome_bet_on": "Above 7.16%",
+      "side": "NO",
+      "contracts": 74,
+      "cost": 10.54,
+      "bot_chance_pct": 32.0,
+      "price_paid_cents": 14.2,
+      "edge_pts": 17.8,
+      "status": "open",
+      "profit": null,
+      "settled": null,
+      "settles": "2026-12-31",
+      "test_no": null
+    },
     {
       "bet": "v1-0035",
       "placed": "2026-12-20T18:53:22Z",
@@ -41,11 +77,11 @@
       "bot_chance_pct": 54.0,
       "price_paid_cents": 26.3,
       "edge_pts": 27.7,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "lost",
+      "profit": -10.53,
+      "settled": "2026-12-21T18:50:33Z",
       "settles": "2026-12-28",
-      "test_no": null
+      "test_no": 30
     },
     {
       "bet": "v1-0036",
@@ -95,11 +131,11 @@
       "bot_chance_pct": 43.0,
       "price_paid_cents": 28.1,
       "edge_pts": 14.9,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "lost",
+      "profit": -10.4,
+      "settled": "2026-12-21T18:50:33Z",
       "settles": "2026-12-21",
-      "test_no": null
+      "test_no": 28
     },
     {
       "bet": "v1-0031",
@@ -167,11 +203,11 @@
       "bot_chance_pct": 50.0,
       "price_paid_cents": 34.6,
       "edge_pts": 15.4,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "lost",
+      "profit": -10.37,
+      "settled": "2026-12-21T18:50:33Z",
       "settles": "2026-12-28",
-      "test_no": null
+      "test_no": 29
     },
     {
       "bet": "v1-0027",
@@ -239,11 +275,11 @@
       "bot_chance_pct": 92.0,
       "price_paid_cents": 20.4,
       "edge_pts": 71.6,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "lost",
+      "profit": -10.4,
+      "settled": "2026-12-21T18:50:33Z",
       "settles": "2026-12-21",
-      "test_no": null
+      "test_no": 25
     },
     {
       "bet": "v1-0025",
@@ -257,11 +293,11 @@
       "bot_chance_pct": 67.0,
       "price_paid_cents": 23.2,
       "edge_pts": 43.8,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "lost",
+      "profit": -10.45,
+      "settled": "2026-12-21T18:50:33Z",
       "settles": "2026-12-21",
-      "test_no": null
+      "test_no": 26
     },
     {
       "bet": "v1-0026",
@@ -275,11 +311,11 @@
       "bot_chance_pct": 92.0,
       "price_paid_cents": 13.4,
       "edge_pts": 78.6,
-      "status": "open",
-      "profit": null,
-      "settled": null,
+      "status": "lost",
+      "profit": -10.55,
+      "settled": "2026-12-21T18:50:33Z",
       "settles": "2026-12-21",
-      "test_no": null
+      "test_no": 27
     },
     {
       "bet": "v1-0022",
@@ -780,6 +816,12 @@
       "forecasts_checked": 38,
       "bets_placed": 3,
       "bets_settled": 0
+    },
+    {
+      "date": "2026-12-21",
+      "forecasts_checked": 44,
+      "bets_placed": 2,
+      "bets_settled": 6
     }
   ]
 }

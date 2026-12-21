@@ -249,3 +249,13 @@ bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?li
 [2026-12-21T02:17:55Z] cycle done (no errors)
 [2026-12-21T09:14:05Z] candidates: scanned 90958 markets (complete), 2624 eligible events, 1114 sports skipped among the first 6000, 300 written
 [2026-12-21T09:14:07Z] cycle done (no errors)
+[2026-12-21T18:50:33Z] settle: v1-0024 LOST -10.40
+[2026-12-21T18:50:33Z] settle: v1-0025 LOST -10.45
+[2026-12-21T18:50:33Z] settle: v1-0026 LOST -10.55
+[2026-12-21T18:50:33Z] settle: v1-0030 LOST -10.40
+[2026-12-21T18:50:33Z] settle: v1-0034 LOST -10.37
+[2026-12-21T18:50:33Z] settle: v1-0035 LOST -10.53
+[2026-12-21T18:50:35Z] trade: BET v1-0038 YES KXTURKEYS-01NOV26-T16000 x57 @ 0.17 + fee 0.58 (edge +0.596)
+[2026-12-21T18:50:38Z] trade: BET v1-0039 NO KX30YMORTW-26DEC24-T7.16 x74 @ 0.13 + fee 0.61 (edge +0.178)
+[2026-12-21T18:52:28Z] candidates: scanned 135332 markets (complete), 3088 eligible events, 1531 sports skipped among the first 6000, 300 written
+[2026-12-21T18:52:29Z] cycle done (no errors)
