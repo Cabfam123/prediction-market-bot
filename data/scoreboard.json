@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:54:49Z",
+  "updated_at": "2026-12-22T18:55:22Z",
   "bot_version": "v1",
   "settled_in_test": 32,
   "test_size": 150,
@@ -7,13 +7,13 @@
   "staked": 329.59,
   "wins": 12,
   "losses": 20,
-  "open_bets": 7,
+  "open_bets": 10,
   "level1": "IN PROGRESS - 32 of 150 settled bets so far",
   "level2": "not there yet - luck bar +$121.41; the bot is ahead of 94.3% of no-skill replays (provisional until bet 150)",
   "luck_bar": 121.41,
   "luck_percentile_rank": 94.3,
   "brier_bot": 0.3192,
   "brier_market": 0.2124,
-  "total_bets_placed": 39,
-  "decisions_logged": 625
+  "total_bets_placed": 42,
+  "decisions_logged": 674
 }

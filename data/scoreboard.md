@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-22T16:54:49Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-22T18:55:22Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -14,7 +14,7 @@
 
 Average error on settled bets (lower is better): **bot 0.319** vs **market 0.212**.
 
-## Open bets (7)
+## Open bets (10)
 
 | Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
 |---|---|---|---|---|---|---|---|---|
@@ -25,6 +25,9 @@ Average error on settled bets (lower is better): **bot 0.319** vs **market 0.212
 | v1-0037 | 2026-12-20 | Will headline PCE inflation for November 2026 be above 0.0%? Above 0.0% | NO | 23 | 0.42 | $10.06 | 50% | 2026-12-30 |
 | v1-0038 | 2026-12-21 | US turkey slaughter above 16 million in November 2026? Above 16 million | YES | 57 | 0.17 | $10.50 | 78% | 2026-12-23 |
 | v1-0039 | 2026-12-21 | Will the average U.S. 30-year fixed-rate mortgage rate for D Above 7.16% | NO | 74 | 0.13 | $10.54 | 32% | 2026-12-31 |
+| v1-0040 | 2026-12-22 | Will more than 2500000 people be **screened by the TSA** on  Above 2.5 million | NO | 24 | 0.40 | $10.11 | 62% | 2026-12-28 |
+| v1-0041 | 2026-12-22 | Will average **gas prices** be above $3.4000? Above 3.4000 | YES | 71 | 0.14 | $10.54 | 45% | 2026-12-28 |
+| v1-0042 | 2026-12-22 | Will U.S. seasonally adjusted continuing unemployment insura At least 1680K | YES | 22 | 0.45 | $10.38 | 64% | 2026-12-30 |
 
 ## Most recent settled bets
 
@@ -51,4 +54,4 @@ Average error on settled bets (lower is better): **bot 0.319** vs **market 0.212
 | v1-0011 | Will average **gas prices** be above $3.4400? | NO | NO | +$29.47 | yes |
 | v1-0014 | Will more than 2250000 people be **screened by the TSA** on  | NO | NO | +$24.76 | yes |
 
-*625 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
+*674 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
