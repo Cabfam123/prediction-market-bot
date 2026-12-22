@@ -1,0 +1,644 @@
+{
+  "made_at": "2026-12-22T18:54:54Z",
+  "instructions_version": "v1",
+  "candidates_generated_at": "2026-12-22T16:54:49Z",
+  "dry_run": false,
+  "forecasts": [
+    {
+      "event_ticker": "KXPCECORE-26NOV",
+      "market_ticker": "KXPCECORE-26NOV-T0.0",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "Post-CPI/PPI (Dec 15) nowcasts of Nov core PCE m/m: Goldman 0.21, Oxford ~0.2, unnamed 0.24, BofA 0.25, Nomura 0.251, Pantheon 0.26, Capital Economics 0.26. Mean ~0.243, median ~0.25, right at the 0.25 rounding line for a 0.3% print. Typical post-PPI translation error SD ~0.045pp gives P(>=0.25) ~44%. Print of 0.1 or lower (needs <0.15) or 0.4+ (needs >=0.35) is a >2 SD miss.",
+      "key_sources": [
+        "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026",
+        "https://www.newsquawk.com/headlines/pce-forecasts",
+        "https://squawknews.com/news/1134630-nomura-on-ppi-impact-on-pce",
+        "https://www.newsquawk.com/headlines/us-ppi-pce-components-nov"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCECORE-26NOV",
+      "market_ticker": "KXPCECORE-26NOV-T0.1",
+      "prob_yes": 0.96,
+      "confidence": "high",
+      "reasoning": "Post-CPI/PPI (Dec 15) nowcasts of Nov core PCE m/m: Goldman 0.21, Oxford ~0.2, unnamed 0.24, BofA 0.25, Nomura 0.251, Pantheon 0.26, Capital Economics 0.26. Mean ~0.243, median ~0.25, right at the 0.25 rounding line for a 0.3% print. Typical post-PPI translation error SD ~0.045pp gives P(>=0.25) ~44%. Print of 0.1 or lower (needs <0.15) or 0.4+ (needs >=0.35) is a >2 SD miss.",
+      "key_sources": [
+        "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026",
+        "https://www.newsquawk.com/headlines/pce-forecasts",
+        "https://squawknews.com/news/1134630-nomura-on-ppi-impact-on-pce",
+        "https://www.newsquawk.com/headlines/us-ppi-pce-components-nov"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCECORE-26NOV",
+      "market_ticker": "KXPCECORE-26NOV-T0.2",
+      "prob_yes": 0.44,
+      "confidence": "medium",
+      "reasoning": "Post-CPI/PPI (Dec 15) nowcasts of Nov core PCE m/m: Goldman 0.21, Oxford ~0.2, unnamed 0.24, BofA 0.25, Nomura 0.251, Pantheon 0.26, Capital Economics 0.26. Mean ~0.243, median ~0.25, right at the 0.25 rounding line for a 0.3% print. Typical post-PPI translation error SD ~0.045pp gives P(>=0.25) ~44%. Print of 0.1 or lower (needs <0.15) or 0.4+ (needs >=0.35) is a >2 SD miss.",
+      "key_sources": [
+        "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026",
+        "https://www.newsquawk.com/headlines/pce-forecasts",
+        "https://squawknews.com/news/1134630-nomura-on-ppi-impact-on-pce",
+        "https://www.newsquawk.com/headlines/us-ppi-pce-components-nov"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCECORE-26NOV",
+      "market_ticker": "KXPCECORE-26NOV-T0.3",
+      "prob_yes": 0.03,
+      "confidence": "high",
+      "reasoning": "Post-CPI/PPI (Dec 15) nowcasts of Nov core PCE m/m: Goldman 0.21, Oxford ~0.2, unnamed 0.24, BofA 0.25, Nomura 0.251, Pantheon 0.26, Capital Economics 0.26. Mean ~0.243, median ~0.25, right at the 0.25 rounding line for a 0.3% print. Typical post-PPI translation error SD ~0.045pp gives P(>=0.25) ~44%. Print of 0.1 or lower (needs <0.15) or 0.4+ (needs >=0.35) is a >2 SD miss.",
+      "key_sources": [
+        "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026",
+        "https://www.newsquawk.com/headlines/pce-forecasts",
+        "https://squawknews.com/news/1134630-nomura-on-ppi-impact-on-pce",
+        "https://www.newsquawk.com/headlines/us-ppi-pce-components-nov"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPCECORE-26NOV",
+      "market_ticker": "KXPCECORE-26NOV-T0.4",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "Post-CPI/PPI (Dec 15) nowcasts of Nov core PCE m/m: Goldman 0.21, Oxford ~0.2, unnamed 0.24, BofA 0.25, Nomura 0.251, Pantheon 0.26, Capital Economics 0.26. Mean ~0.243, median ~0.25, right at the 0.25 rounding line for a 0.3% print. Typical post-PPI translation error SD ~0.045pp gives P(>=0.25) ~44%. Print of 0.1 or lower (needs <0.15) or 0.4+ (needs >=0.35) is a >2 SD miss.",
+      "key_sources": [
+        "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026",
+        "https://www.newsquawk.com/headlines/pce-forecasts",
+        "https://squawknews.com/news/1134630-nomura-on-ppi-impact-on-pce",
+        "https://www.newsquawk.com/headlines/us-ppi-pce-components-nov"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTHAILAND-26DEC23",
+      "market_ticker": "KXCBDTHAILAND-26DEC23-HOLD",
+      "prob_yes": 0.92,
+      "confidence": "high",
+      "reasoning": "Policy rate 1.00%, unanimous hold Oct 28. Dec 22 Nation report: CIMB Thai, Kasikorn, KKP, TMBThanachart all expect a hold on Dec 23; hike calls are for 2027 (CIMB first hike ~Aug 2027), no cut calls. Krungsri and Trading Economics also expect hold. Tail risk is a hike: Fed hiking, baht at 20-month low (34.2), Nov CPI 3.13% above 1-3% target; but growth below potential and household debt argue against moving now.",
+      "key_sources": [
+        "https://www.nationthailand.com/business/economy/40074903",
+        "https://1trader.com/en/bot-rate-decision-2026-12-23/",
+        "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTHAILAND-26DEC23",
+      "market_ticker": "KXCBDTHAILAND-26DEC23-H25",
+      "prob_yes": 0.05,
+      "confidence": "medium",
+      "reasoning": "Policy rate 1.00%, unanimous hold Oct 28. Dec 22 Nation report: CIMB Thai, Kasikorn, KKP, TMBThanachart all expect a hold on Dec 23; hike calls are for 2027 (CIMB first hike ~Aug 2027), no cut calls. Krungsri and Trading Economics also expect hold. Tail risk is a hike: Fed hiking, baht at 20-month low (34.2), Nov CPI 3.13% above 1-3% target; but growth below potential and household debt argue against moving now.",
+      "key_sources": [
+        "https://www.nationthailand.com/business/economy/40074903",
+        "https://1trader.com/en/bot-rate-decision-2026-12-23/",
+        "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTHAILAND-26DEC23",
+      "market_ticker": "KXCBDTHAILAND-26DEC23-C25",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "Policy rate 1.00%, unanimous hold Oct 28. Dec 22 Nation report: CIMB Thai, Kasikorn, KKP, TMBThanachart all expect a hold on Dec 23; hike calls are for 2027 (CIMB first hike ~Aug 2027), no cut calls. Krungsri and Trading Economics also expect hold. Tail risk is a hike: Fed hiking, baht at 20-month low (34.2), Nov CPI 3.13% above 1-3% target; but growth below potential and household debt argue against moving now.",
+      "key_sources": [
+        "https://www.nationthailand.com/business/economy/40074903",
+        "https://1trader.com/en/bot-rate-decision-2026-12-23/",
+        "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTHAILAND-26DEC23",
+      "market_ticker": "KXCBDTHAILAND-26DEC23-H25P",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "Policy rate 1.00%, unanimous hold Oct 28. Dec 22 Nation report: CIMB Thai, Kasikorn, KKP, TMBThanachart all expect a hold on Dec 23; hike calls are for 2027 (CIMB first hike ~Aug 2027), no cut calls. Krungsri and Trading Economics also expect hold. Tail risk is a hike: Fed hiking, baht at 20-month low (34.2), Nov CPI 3.13% above 1-3% target; but growth below potential and household debt argue against moving now.",
+      "key_sources": [
+        "https://www.nationthailand.com/business/economy/40074903",
+        "https://1trader.com/en/bot-rate-decision-2026-12-23/",
+        "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDTHAILAND-26DEC23",
+      "market_ticker": "KXCBDTHAILAND-26DEC23-C25P",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "Policy rate 1.00%, unanimous hold Oct 28. Dec 22 Nation report: CIMB Thai, Kasikorn, KKP, TMBThanachart all expect a hold on Dec 23; hike calls are for 2027 (CIMB first hike ~Aug 2027), no cut calls. Krungsri and Trading Economics also expect hold. Tail risk is a hike: Fed hiking, baht at 20-month low (34.2), Nov CPI 3.13% above 1-3% target; but growth below potential and household debt argue against moving now.",
+      "key_sources": [
+        "https://www.nationthailand.com/business/economy/40074903",
+        "https://1trader.com/en/bot-rate-decision-2026-12-23/",
+        "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-26DEC27",
+      "market_ticker": "KXTSAW-26DEC27-A2.50",
+      "prob_yes": 0.38,
+      "confidence": "medium",
+      "reasoning": "Mon Dec 21 actual 2,635,582. 2026 running below 2025: week to Dec 13 -6.4%, week to Dec 20 -3.7%, Dec 21 -4.8% vs Christmas-aligned 2025 day. Aligning the other 6 days to 2025 by days-from-Christmas (2.795, 2.823, 2.236, 2.066, 2.716, 2.805M, Sunday C+2 bumped) and applying -4% to -5% gives a weekly average ~2.47-2.50M. Above 2.55M needs the gap to close to ~-2%; 2.60M+ needs growth vs 2025.",
+      "key_sources": [
+        "https://passengerindex.com/tsa/2026/",
+        "https://passengerindex.com/tsa/2025/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-20-2026-down-3-7-percent-monday-down-8-9-percent"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-26DEC27",
+      "market_ticker": "KXTSAW-26DEC27-A2.55",
+      "prob_yes": 0.08,
+      "confidence": "medium",
+      "reasoning": "Mon Dec 21 actual 2,635,582. 2026 running below 2025: week to Dec 13 -6.4%, week to Dec 20 -3.7%, Dec 21 -4.8% vs Christmas-aligned 2025 day. Aligning the other 6 days to 2025 by days-from-Christmas (2.795, 2.823, 2.236, 2.066, 2.716, 2.805M, Sunday C+2 bumped) and applying -4% to -5% gives a weekly average ~2.47-2.50M. Above 2.55M needs the gap to close to ~-2%; 2.60M+ needs growth vs 2025.",
+      "key_sources": [
+        "https://passengerindex.com/tsa/2026/",
+        "https://passengerindex.com/tsa/2025/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-20-2026-down-3-7-percent-monday-down-8-9-percent"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-26DEC27",
+      "market_ticker": "KXTSAW-26DEC27-A2.60",
+      "prob_yes": 0.03,
+      "confidence": "medium",
+      "reasoning": "Mon Dec 21 actual 2,635,582. 2026 running below 2025: week to Dec 13 -6.4%, week to Dec 20 -3.7%, Dec 21 -4.8% vs Christmas-aligned 2025 day. Aligning the other 6 days to 2025 by days-from-Christmas (2.795, 2.823, 2.236, 2.066, 2.716, 2.805M, Sunday C+2 bumped) and applying -4% to -5% gives a weekly average ~2.47-2.50M. Above 2.55M needs the gap to close to ~-2%; 2.60M+ needs growth vs 2025.",
+      "key_sources": [
+        "https://passengerindex.com/tsa/2026/",
+        "https://passengerindex.com/tsa/2025/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-20-2026-down-3-7-percent-monday-down-8-9-percent"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-26DEC27",
+      "market_ticker": "KXTSAW-26DEC27-A2.65",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "Mon Dec 21 actual 2,635,582. 2026 running below 2025: week to Dec 13 -6.4%, week to Dec 20 -3.7%, Dec 21 -4.8% vs Christmas-aligned 2025 day. Aligning the other 6 days to 2025 by days-from-Christmas (2.795, 2.823, 2.236, 2.066, 2.716, 2.805M, Sunday C+2 bumped) and applying -4% to -5% gives a weekly average ~2.47-2.50M. Above 2.55M needs the gap to close to ~-2%; 2.60M+ needs growth vs 2025.",
+      "key_sources": [
+        "https://passengerindex.com/tsa/2026/",
+        "https://passengerindex.com/tsa/2025/",
+        "https://thecompanychronicle.com/story/tsa-week-to-december-20-2026-down-3-7-percent-monday-down-8-9-percent"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.1600",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.2200",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.2400",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.2600",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.2800",
+      "prob_yes": 0.97,
+      "confidence": "high",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.3000",
+      "prob_yes": 0.95,
+      "confidence": "high",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.3200",
+      "prob_yes": 0.92,
+      "confidence": "medium",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.3400",
+      "prob_yes": 0.85,
+      "confidence": "medium",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.3600",
+      "prob_yes": 0.74,
+      "confidence": "low",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.3800",
+      "prob_yes": 0.6,
+      "confidence": "low",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.4000",
+      "prob_yes": 0.45,
+      "confidence": "low",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.4200",
+      "prob_yes": 0.3,
+      "confidence": "low",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.4400",
+      "prob_yes": 0.17,
+      "confidence": "medium",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.4600",
+      "prob_yes": 0.09,
+      "confidence": "medium",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.4800",
+      "prob_yes": 0.05,
+      "confidence": "medium",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.5000",
+      "prob_yes": 0.03,
+      "confidence": "high",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "market_ticker": "KXAAAGASW-26DEC28-3.5200",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://commoditynews.morgandowney.com/news/2026-12-21",
+        "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+        "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNHSALES-26DEC23",
+      "market_ticker": "KXNHSALES-26DEC23-T640000",
+      "prob_yes": 0.62,
+      "confidence": "low",
+      "reasoning": "2026 prints (SAAR, K): 576, 630, 659, 641, 636, 680, 644, 680, 614 (Sep rev from 676), 701 (Oct prelim, +14.2%, MoE +/-22.6pp, 2026 high). Last-6 avg ~659. Headwinds for Nov: NAHB index fell to 24 in Dec, Nov single-family starts 786K (slowest since May 2020), mortgage rates ~7.1-7.5%. Expect some reversion after Oct's jump: median ~655K, SD ~45K. No published consensus found.",
+      "key_sources": [
+        "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+        "https://calculatedrisk.substack.com/p/new-home-sales-increase-to-701000",
+        "https://realtywire.com/week-ahead-real-estate-dec-21-25/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNHSALES-26DEC23",
+      "market_ticker": "KXNHSALES-26DEC23-T660000",
+      "prob_yes": 0.45,
+      "confidence": "low",
+      "reasoning": "2026 prints (SAAR, K): 576, 630, 659, 641, 636, 680, 644, 680, 614 (Sep rev from 676), 701 (Oct prelim, +14.2%, MoE +/-22.6pp, 2026 high). Last-6 avg ~659. Headwinds for Nov: NAHB index fell to 24 in Dec, Nov single-family starts 786K (slowest since May 2020), mortgage rates ~7.1-7.5%. Expect some reversion after Oct's jump: median ~655K, SD ~45K. No published consensus found.",
+      "key_sources": [
+        "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+        "https://calculatedrisk.substack.com/p/new-home-sales-increase-to-701000",
+        "https://realtywire.com/week-ahead-real-estate-dec-21-25/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNHSALES-26DEC23",
+      "market_ticker": "KXNHSALES-26DEC23-T680000",
+      "prob_yes": 0.29,
+      "confidence": "low",
+      "reasoning": "2026 prints (SAAR, K): 576, 630, 659, 641, 636, 680, 644, 680, 614 (Sep rev from 676), 701 (Oct prelim, +14.2%, MoE +/-22.6pp, 2026 high). Last-6 avg ~659. Headwinds for Nov: NAHB index fell to 24 in Dec, Nov single-family starts 786K (slowest since May 2020), mortgage rates ~7.1-7.5%. Expect some reversion after Oct's jump: median ~655K, SD ~45K. No published consensus found.",
+      "key_sources": [
+        "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+        "https://calculatedrisk.substack.com/p/new-home-sales-increase-to-701000",
+        "https://realtywire.com/week-ahead-real-estate-dec-21-25/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSHOME-26DEC23",
+      "market_ticker": "KXUSHOME-26DEC23-T370000",
+      "prob_yes": 0.97,
+      "confidence": "high",
+      "reasoning": "Median new-home price (NSA) 2026: 416.2, 412.0, 398.7, 415.7, 414.3, 410.2, 397.0, 388.9, 392.6, 391.3K (Oct, -3.2% y/y). Nov 2025 was 402.5K; ~-3% y/y gives ~390K. Builders using incentives and price cuts, mix shifting smaller. Recent 4-month mean ~392.5K; monthly noise SD ~11K. Center ~393K.",
+      "key_sources": [
+        "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+        "https://www.housingwire.com/articles/new-home-sales-october-2026/",
+        "https://jorgai.com/blog/november-2026-new-home-sales-december-23"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSHOME-26DEC23",
+      "market_ticker": "KXUSHOME-26DEC23-T375000",
+      "prob_yes": 0.94,
+      "confidence": "high",
+      "reasoning": "Median new-home price (NSA) 2026: 416.2, 412.0, 398.7, 415.7, 414.3, 410.2, 397.0, 388.9, 392.6, 391.3K (Oct, -3.2% y/y). Nov 2025 was 402.5K; ~-3% y/y gives ~390K. Builders using incentives and price cuts, mix shifting smaller. Recent 4-month mean ~392.5K; monthly noise SD ~11K. Center ~393K.",
+      "key_sources": [
+        "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+        "https://www.housingwire.com/articles/new-home-sales-october-2026/",
+        "https://jorgai.com/blog/november-2026-new-home-sales-december-23"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSHOME-26DEC23",
+      "market_ticker": "KXUSHOME-26DEC23-T380000",
+      "prob_yes": 0.87,
+      "confidence": "medium",
+      "reasoning": "Median new-home price (NSA) 2026: 416.2, 412.0, 398.7, 415.7, 414.3, 410.2, 397.0, 388.9, 392.6, 391.3K (Oct, -3.2% y/y). Nov 2025 was 402.5K; ~-3% y/y gives ~390K. Builders using incentives and price cuts, mix shifting smaller. Recent 4-month mean ~392.5K; monthly noise SD ~11K. Center ~393K.",
+      "key_sources": [
+        "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+        "https://www.housingwire.com/articles/new-home-sales-october-2026/",
+        "https://jorgai.com/blog/november-2026-new-home-sales-december-23"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSHOME-26DEC23",
+      "market_ticker": "KXUSHOME-26DEC23-T395000",
+      "prob_yes": 0.43,
+      "confidence": "low",
+      "reasoning": "Median new-home price (NSA) 2026: 416.2, 412.0, 398.7, 415.7, 414.3, 410.2, 397.0, 388.9, 392.6, 391.3K (Oct, -3.2% y/y). Nov 2025 was 402.5K; ~-3% y/y gives ~390K. Builders using incentives and price cuts, mix shifting smaller. Recent 4-month mean ~392.5K; monthly noise SD ~11K. Center ~393K.",
+      "key_sources": [
+        "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+        "https://www.housingwire.com/articles/new-home-sales-october-2026/",
+        "https://jorgai.com/blog/november-2026-new-home-sales-december-23"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSHOME-26DEC23",
+      "market_ticker": "KXUSHOME-26DEC23-T400000",
+      "prob_yes": 0.26,
+      "confidence": "low",
+      "reasoning": "Median new-home price (NSA) 2026: 416.2, 412.0, 398.7, 415.7, 414.3, 410.2, 397.0, 388.9, 392.6, 391.3K (Oct, -3.2% y/y). Nov 2025 was 402.5K; ~-3% y/y gives ~390K. Builders using incentives and price cuts, mix shifting smaller. Recent 4-month mean ~392.5K; monthly noise SD ~11K. Center ~393K.",
+      "key_sources": [
+        "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+        "https://www.housingwire.com/articles/new-home-sales-october-2026/",
+        "https://jorgai.com/blog/november-2026-new-home-sales-december-23"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSHOME-26DEC23",
+      "market_ticker": "KXUSHOME-26DEC23-T405000",
+      "prob_yes": 0.14,
+      "confidence": "medium",
+      "reasoning": "Median new-home price (NSA) 2026: 416.2, 412.0, 398.7, 415.7, 414.3, 410.2, 397.0, 388.9, 392.6, 391.3K (Oct, -3.2% y/y). Nov 2025 was 402.5K; ~-3% y/y gives ~390K. Builders using incentives and price cuts, mix shifting smaller. Recent 4-month mean ~392.5K; monthly noise SD ~11K. Center ~393K.",
+      "key_sources": [
+        "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+        "https://www.housingwire.com/articles/new-home-sales-october-2026/",
+        "https://jorgai.com/blog/november-2026-new-home-sales-december-23"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSHOME-26DEC23",
+      "market_ticker": "KXUSHOME-26DEC23-T410000",
+      "prob_yes": 0.07,
+      "confidence": "medium",
+      "reasoning": "Median new-home price (NSA) 2026: 416.2, 412.0, 398.7, 415.7, 414.3, 410.2, 397.0, 388.9, 392.6, 391.3K (Oct, -3.2% y/y). Nov 2025 was 402.5K; ~-3% y/y gives ~390K. Builders using incentives and price cuts, mix shifting smaller. Recent 4-month mean ~392.5K; monthly noise SD ~11K. Center ~393K.",
+      "key_sources": [
+        "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+        "https://www.housingwire.com/articles/new-home-sales-october-2026/",
+        "https://jorgai.com/blog/november-2026-new-home-sales-december-23"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUSHOME-26DEC23",
+      "market_ticker": "KXUSHOME-26DEC23-T415000",
+      "prob_yes": 0.03,
+      "confidence": "high",
+      "reasoning": "Median new-home price (NSA) 2026: 416.2, 412.0, 398.7, 415.7, 414.3, 410.2, 397.0, 388.9, 392.6, 391.3K (Oct, -3.2% y/y). Nov 2025 was 402.5K; ~-3% y/y gives ~390K. Builders using incentives and price cuts, mix shifting smaller. Recent 4-month mean ~392.5K; monthly noise SD ~11K. Center ~393K.",
+      "key_sources": [
+        "https://fedprimerate.com/docs/New-Home-Sales/Fed-Prime-Rate--Housing---NEW--HOME--SALES---OCTOBER---2026.pdf",
+        "https://www.housingwire.com/articles/new-home-sales-october-2026/",
+        "https://jorgai.com/blog/november-2026-new-home-sales-december-23"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCONTCLAIMS-26DEC23",
+      "market_ticker": "KXCONTCLAIMS-26DEC23-T1670",
+      "prob_yes": 0.76,
+      "confidence": "low",
+      "reasoning": "Continuing claims (SA): mostly 1.69-1.72M Sep-Nov (spike 1.792M w/e Nov 7), dipped to 1.653M (rev) in Thanksgiving week, rebounded to 1.683M w/e Dec 5. Last year showed the same post-Thanksgiving dip then a sharp rebound by mid-Dec (1.92M w/e Dec 13, 2025). Initial claims very low (181K) argue for a slow downtrend. Center ~1.695M, weekly SD ~25-30K.",
+      "key_sources": [
+        "https://stockanalysis.com/news/jobless-claims-december-17-2026/",
+        "https://jbiznews.com/us-jobless-claims-fall-to-181000-as-continuing-claims-rise/",
+        "https://www.cpapracticeadvisor.com/2025/12/26/u-s-jobless-claims-fall-to-214000-during-volatile-holiday-season/175504/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCONTCLAIMS-26DEC23",
+      "market_ticker": "KXCONTCLAIMS-26DEC23-T1680",
+      "prob_yes": 0.64,
+      "confidence": "low",
+      "reasoning": "Continuing claims (SA): mostly 1.69-1.72M Sep-Nov (spike 1.792M w/e Nov 7), dipped to 1.653M (rev) in Thanksgiving week, rebounded to 1.683M w/e Dec 5. Last year showed the same post-Thanksgiving dip then a sharp rebound by mid-Dec (1.92M w/e Dec 13, 2025). Initial claims very low (181K) argue for a slow downtrend. Center ~1.695M, weekly SD ~25-30K.",
+      "key_sources": [
+        "https://stockanalysis.com/news/jobless-claims-december-17-2026/",
+        "https://jbiznews.com/us-jobless-claims-fall-to-181000-as-continuing-claims-rise/",
+        "https://www.cpapracticeadvisor.com/2025/12/26/u-s-jobless-claims-fall-to-214000-during-volatile-holiday-season/175504/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBWAYATTENDANCEW-26DEC27",
+      "market_ticker": "KXBWAYATTENDANCEW-26DEC27-A330000",
+      "prob_yes": 0.62,
+      "confidence": "low",
+      "reasoning": "W/e 12/13/26: 320,122 (37 shows, +6.2% y/y); Awake and Sing! began previews Dec 15, and no listed closings before Jan 3, so ~38 shows. Christmas weeks: 2025 305.0K (33 shows, 9.24K/show), 2024 306.2K (33). Friday-Christmas years (2015, 2009) rose only ~8% from the prior week vs 12-16% for Wed/Thu years; recent years jump less. Est ~8.8-8.9K/show x 38 = ~335K, SD ~13K. W/e 12/20/26 figures not yet found.",
+      "key_sources": [
+        "https://www.broadwayworld.com/article/Broadway-Grosses-Week-Ending-121326-20261215",
+        "https://www.broadwayworld.com/grossesbyweek.php?week=52",
+        "https://www.broadwayworld.com/grossesbyweek.php?week=51",
+        "https://www.broadway.com/broadway-guide/9/broadway-shows-closing-soon/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBWAYATTENDANCEW-26DEC27",
+      "market_ticker": "KXBWAYATTENDANCEW-26DEC27-A340000",
+      "prob_yes": 0.35,
+      "confidence": "low",
+      "reasoning": "W/e 12/13/26: 320,122 (37 shows, +6.2% y/y); Awake and Sing! began previews Dec 15, and no listed closings before Jan 3, so ~38 shows. Christmas weeks: 2025 305.0K (33 shows, 9.24K/show), 2024 306.2K (33). Friday-Christmas years (2015, 2009) rose only ~8% from the prior week vs 12-16% for Wed/Thu years; recent years jump less. Est ~8.8-8.9K/show x 38 = ~335K, SD ~13K. W/e 12/20/26 figures not yet found.",
+      "key_sources": [
+        "https://www.broadwayworld.com/article/Broadway-Grosses-Week-Ending-121326-20261215",
+        "https://www.broadwayworld.com/grossesbyweek.php?week=52",
+        "https://www.broadwayworld.com/grossesbyweek.php?week=51",
+        "https://www.broadway.com/broadway-guide/9/broadway-shows-closing-soon/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBWAYATTENDANCEW-26DEC27",
+      "market_ticker": "KXBWAYATTENDANCEW-26DEC27-A350000",
+      "prob_yes": 0.12,
+      "confidence": "low",
+      "reasoning": "W/e 12/13/26: 320,122 (37 shows, +6.2% y/y); Awake and Sing! began previews Dec 15, and no listed closings before Jan 3, so ~38 shows. Christmas weeks: 2025 305.0K (33 shows, 9.24K/show), 2024 306.2K (33). Friday-Christmas years (2015, 2009) rose only ~8% from the prior week vs 12-16% for Wed/Thu years; recent years jump less. Est ~8.8-8.9K/show x 38 = ~335K, SD ~13K. W/e 12/20/26 figures not yet found.",
+      "key_sources": [
+        "https://www.broadwayworld.com/article/Broadway-Grosses-Week-Ending-121326-20261215",
+        "https://www.broadwayworld.com/grossesbyweek.php?week=52",
+        "https://www.broadwayworld.com/grossesbyweek.php?week=51",
+        "https://www.broadway.com/broadway-guide/9/broadway-shows-closing-soon/"
+      ],
+      "saw_market_odds": false
+    }
+  ]
+}
