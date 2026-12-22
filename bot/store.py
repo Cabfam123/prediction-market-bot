@@ -18,7 +18,9 @@ SERIES_CACHE = os.path.join(DATA, "series_cache.json")
 RUN_LOG = os.path.join(DATA, "run_log.txt")
 SCOREBOARD_MD = os.path.join(DATA, "scoreboard.md")
 SCOREBOARD_JSON = os.path.join(DATA, "scoreboard.json")
-DASHBOARD_JSON = os.path.join(DATA, "dashboard.json")
+# Not in data/: the robot only saves data/ to the repository, and this file holds
+# market prices and scores that the research step must not come across.
+DASHBOARD_JSON = os.path.join(ROOT, ".dashboard", "dashboard.json")
 
 
 def utcnow():

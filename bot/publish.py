@@ -2,7 +2,8 @@
 
 The dashboard page reads it with the GitHub connector's get_tag tool, which
 returns the tag message as plain text. (File contents read through the
-connector don't reach the page, so data/dashboard.json alone isn't enough.)
+connector don't reach the page.) The file itself stays out of the repository so the
+research step never comes across market prices or scores in it.
 """
 import json
 import os

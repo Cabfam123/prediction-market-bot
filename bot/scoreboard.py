@@ -1,6 +1,8 @@
 """Writes data/scoreboard.md (for people) and data/scoreboard.json (for programs)."""
 import random
 
+from . import forecast_scores
+
 from .config import LUCK_PERCENTILE, LUCK_REPLAYS, LUCK_SEED, TEST_SIZE, VERSION
 from .store import (BETS, DASHBOARD_JSON, DECISIONS, FORECASTS, SCOREBOARD_JSON, SCOREBOARD_MD,
                     SETTLEMENTS, iso, read_jsonl, write_json)
@@ -76,6 +78,12 @@ def build(now):
                   f"of no-skill replays" + ("" if done else " (provisional until bet 150)"))
 
     decisions = read_jsonl(DECISIONS)
+    try:
+        fs_summary, fs_table = forecast_scores.build(now, VERSION)
+    except Exception as e:  # scoring must never stop the scoreboard
+        fs_summary, fs_table = {}, []
+        from .store import log
+        log(f"scoreboard: forecast scoring failed: {e!r}")
     summary = {
         "updated_at": iso(now), "bot_version": VERSION, "settled_in_test": n, "test_size": TEST_SIZE,
         "net_pnl": net, "staked": staked, "wins": wins, "losses": n - wins,
@@ -83,8 +91,9 @@ def build(now):
         "luck_bar": lc["bar"] if lc else None, "luck_percentile_rank": pct_rank,
         "brier_bot": bot_err, "brier_market": mkt_err,
         "total_bets_placed": len(bets), "decisions_logged": len(decisions),
+        **fs_summary,
     }
-    write_json(SCOREBOARD_JSON, summary)
+    write_json(SCOREBOARD_JSON, {**summary, "forecast_scores": fs_table})
 
     L = [f"# Scoreboard - Bot 1 ({VERSION})", "",
          f"*Updated {iso(now)} (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*", "",
@@ -115,11 +124,26 @@ def build(now):
                      f"{_money(s['pnl'])} | {'yes' if s.get('counts') else 'no (void)'} |")
     else:
         L.append("None yet.")
+    L += ["", "## Every forecast, not just bets", ""]
+    if fs_summary.get("forecasts_priced_scored"):
+        L += [f"{fs_summary['forecasts_scored']} forecasts have settled so far "
+              f"({fs_summary['forecasts_waiting']} still waiting). On the "
+              f"{fs_summary['forecasts_priced_scored']} that had a market price to compare, average error "
+              f"(lower is better): **bot {fs_summary['forecast_error_bot']:.3f}** vs "
+              f"**market {fs_summary['forecast_error_market']:.3f}**; the bot was closer on "
+              f"{fs_summary['forecast_bot_closer_pct']:.0f}% of them. These don't count toward the 150-bet test.", "",
+              "| Group | Forecasts | Events | Bot error | Market error | Bot closer |", "|---|---|---|---|---|---|"]
+        for r in fs_table:
+            if r.get("priced"):
+                L.append(f"| {r['group']} | {r['priced']} | {r['priced_events']} | {r['error_bot']:.3f} | "
+                         f"{r['error_market']:.3f} | {r['bot_closer_pct']:.0f}% |")
+    else:
+        L.append("No forecast markets have settled yet.")
     L += ["", f"*{len(decisions)} research forecasts have been checked against live prices so far "
           f"(see data/decisions.jsonl). Most do not become bets.*", ""]
     with open(SCOREBOARD_MD, "w", encoding="utf-8") as f:
         f.write("\n".join(L))
-    write_dashboard(now, summary, bets, sett, in_test, decisions)
+    write_dashboard(now, summary, bets, sett, in_test, decisions, fs_table)
     return summary
 
 
@@ -130,8 +154,33 @@ def _status(text, table):
     return "unknown"
 
 
-def write_dashboard(now, summary, bets, sett, in_test, decisions):
-    """data/dashboard.json: everything the dashboard page shows, in one small file."""
+def _gap_pts(b):
+    if b.get("midpoint_side") is None:
+        return None
+    return round(100 * (b["prob_side"] - b["midpoint_side"]), 1)
+
+
+def bet_gaps(bets, sett, in_test):
+    """Settled bets grouped by how far the bot's chance was from the market's."""
+    out = []
+    for i, (_, _, label) in enumerate(forecast_scores.GAP_BUCKETS):
+        rs = [(b, s) for b, s in in_test if _gap_pts(b) is not None
+              and forecast_scores.gap_bucket(abs(_gap_pts(b))) == label]
+        still_open = sum(1 for b in bets if b["id"] not in sett and _gap_pts(b) is not None
+                         and forecast_scores.gap_bucket(abs(_gap_pts(b))) == label)
+        out.append({
+            "gap": label, "order": i, "bets_settled": len(rs), "won": sum(1 for _, s in rs if s.get("won")),
+            "bot_expected_wins": round(sum(b["prob_side"] for b, _ in rs), 1),
+            "market_expected_wins": round(sum(b["midpoint_side"] for b, _ in rs), 1),
+            "profit": round(sum(s["pnl"] for _, s in rs), 2), "open_bets": still_open,
+        })
+    return out
+
+
+def write_dashboard(now, summary, bets, sett, in_test, decisions, fs_table=()):
+    """Everything the dashboard page shows, in one small file. It is published as
+    the "dashboard" tag and deliberately not saved in the repository, so the
+    research step can't come across market prices or scores in it."""
     test_no = {b["id"]: i + 1 for i, (b, _) in enumerate(in_test)}
     rows = []
     for b in sorted(bets, key=lambda b: b["placed_at"], reverse=True):
@@ -144,6 +193,8 @@ def write_dashboard(now, summary, bets, sett, in_test, decisions):
             "cost": round(b["cost"] + b["fee"], 2), "bot_chance_pct": round(100 * b["prob_side"], 1),
             "price_paid_cents": round(100 * b["all_in_per_contract"], 1),
             "edge_pts": round(100 * b["edge"], 1), "status": status,
+            "market_chance_pct": round(100 * b["midpoint_side"], 1) if b.get("midpoint_side") is not None else None,
+            "gap_pts": _gap_pts(b),
             "profit": round(s["pnl"], 2) if s else None, "settled": s["settled_at"] if s else None,
             "settles": (b.get("expected_settlement_time") or b.get("close_time") or "")[:10],
             "test_no": test_no.get(b["id"]),
@@ -173,7 +224,7 @@ def write_dashboard(now, summary, bets, sett, in_test, decisions):
         pass
     open_rows = [r for r in rows if r["status"] == "open"]
     dash = {
-        "dashboard_format": 1,
+        "dashboard_format": 2,
         "updated_at": iso(now),
         "summary": [{
             "updated_at": iso(now), "bot_version": summary["bot_version"],
@@ -193,8 +244,16 @@ def write_dashboard(now, summary, bets, sett, in_test, decisions):
             "error_bot": summary["brier_bot"], "error_market": summary["brier_market"],
             "forecasts_checked": sum(v["forecasts_checked"] for v in days.values()),
             "research_runs": research_runs,
+            "forecasts_scored": summary.get("forecasts_scored", 0),
+            "forecasts_waiting": summary.get("forecasts_waiting"),
+            "forecasts_priced_scored": summary.get("forecasts_priced_scored", 0),
+            "forecast_error_bot": summary.get("forecast_error_bot"),
+            "forecast_error_market": summary.get("forecast_error_market"),
+            "forecast_bot_closer_pct": summary.get("forecast_bot_closer_pct"),
         }],
         "bets": rows,
         "activity": [days[k] for k in sorted(days)][-60:],
+        "bet_gaps": bet_gaps(bets, sett, in_test),
+        "forecast_scores": [r for r in fs_table if r.get("priced")],
     }
     write_json(DASHBOARD_JSON, dash)
