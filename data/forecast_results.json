@@ -1,0 +1,3144 @@
+{
+  "KXCLOSERMETXSEN-26DEC07-MESEN": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-07T14:06:46Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCLOSERMETXSEN-26DEC07-TXSEN": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-07T14:06:46Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCLOSERAKTXSEN-26DEC07-AKSEN": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-07T14:07:26Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCLOSERAKTXSEN-26DEC07-TXSEN": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-07T14:07:26Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCAPROP42V40-26DEC11": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-11T14:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXVICTORIA3RD-26NOV28-GRN": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T06:04:31Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXVICTORIA3RD-26NOV28-NAT": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T06:04:31Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXVICTORIA3RD-26NOV28-ALP": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T06:04:31Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXVICTORIA3RD-26NOV28-LIB": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T23:31:54Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXVICTORIA3RD-26NOV28-ON": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T23:31:54Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXVICTORIA3RD-26NOV28-VS": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T23:31:55Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXSPAINTURNOUT-26NOV29-28000000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2027-01-01T15:00:00Z"
+  },
+  "KXSPAINTURNOUT-26NOV29-28500000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2027-01-01T15:00:00Z"
+  },
+  "KXSPAINTURNOUT-26NOV29-29000000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2027-01-01T15:00:00Z"
+  },
+  "KXSPAINTURNOUT-26NOV29-29500000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2027-01-01T15:00:00Z"
+  },
+  "KXRT-VIO-30": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-07T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-VIO-35": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-07T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-VIO-37": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-07T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-VIO-40": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-07T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-VIO-42": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-07T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-VIO-45": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-07T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-VIO-50": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-07T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXEOWEEK-26NOV28-0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T15:04:40Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXEOWEEK-26NOV28-1": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T15:04:40Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXEOWEEK-26NOV28-2": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T15:04:40Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXMSSENRECOUNT-27": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2027-01-01T04:59:00Z"
+  },
+  "KXFEDDECISION-26DEC-H25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXFEDDECISION-26DEC-H0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXFEDDECISION-26DEC-H26": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXFEDDECISION-26DEC-C25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXFEDDECISION-26DEC-C26": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONCANADA-26DEC-H25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T14:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONCANADA-26DEC-H0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T14:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONCANADA-26DEC-H26": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T14:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONCANADA-26DEC-C25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T14:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONCANADA-26DEC-C26": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T14:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPI-26NOV-T-0.3": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPI-26NOV-T-0.2": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPI-26NOV-T-0.1": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPI-26NOV-T0.0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPI-26NOV-T0.1": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPI-26NOV-T0.2": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPICORE-26NOV-T0.0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:25:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPICORE-26NOV-T0.1": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:25:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPICORE-26NOV-T0.2": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:25:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPICORE-26NOV-T0.3": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:25:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPICORE-26NOV-T0.4": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:25:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC10-185000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC10-190000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC10-195000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC10-200000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC10-205000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC10-210000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC10-220000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDSWISS-26DEC10-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T08:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDSWISS-26DEC10-H25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T08:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDSWISS-26DEC10-H25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T08:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDSWISS-26DEC10-C25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T08:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDSWISS-26DEC10-C25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T08:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONNZ-26DEC08-H25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T00:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONNZ-26DEC08-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T00:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONNZ-26DEC08-H25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T00:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONNZ-26DEC08-C25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T00:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONNZ-26DEC08-C25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T00:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXGOVTSHUTDOWN-26DEC12": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-12T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXFOMCDISSENTCOUNT-26DEC-0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXFOMCDISSENTCOUNT-26DEC-1": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXFOMCDISSENTCOUNT-26DEC-2": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXFOMCDISSENTCOUNT-26DEC-3": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXFOMCDISSENTCOUNT-26DEC-4": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXFOMCDISSENTCOUNT-26DEC-5": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDOTPLOT-26DEC-3.9": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:55:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDOTPLOT-26DEC-4.0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:55:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDOTPLOT-26DEC-4.2": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:55:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDOTPLOT-26DEC-4.3": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:55:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDOTPLOT-26DEC-4.4": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:55:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDOTPLOT-26DEC-4.5": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-09T18:55:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDTURKEY-26DEC10-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T11:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDTURKEY-26DEC10-H250P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T11:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDTURKEY-26DEC10-H250": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T11:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDTURKEY-26DEC10-C250": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T11:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDTURKEY-26DEC10-C250P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T11:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPIYOY-26NOV-T3.3": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPIYOY-26NOV-T3.4": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPIYOY-26NOV-T3.5": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPIYOY-26NOV-T3.6": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPIYOY-26NOV-T3.7": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPIYOY-26NOV-T3.8": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPIYOY-26NOV-T3.9": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPIYOY-26NOV-T4.0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXECONSTATCPIYOY-26NOV-T3.4": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXECONSTATCPIYOY-26NOV-T3.5": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXECONSTATCPIYOY-26NOV-T3.6": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXECONSTATCPIYOY-26NOV-T3.7": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXECONSTATCPIYOY-26NOV-T3.8": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXECONSTATCPIYOY-26NOV-T3.9": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXECONSTATCPIYOY-26NOV-T4.0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCPICOREHEADMOM-26DEC10-CVHMOM": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:25:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXEGGS-NOV26-0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-10T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXBRAZILINF-26NOV-T4.70": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-11T12:55:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXBRAZILINF-26NOV-T4.80": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-11T12:55:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXBRAZILINF-26NOV-T4.90": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-11T12:55:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC14-3.3600": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC14-3.3800": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC14-3.4000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC14-3.4200": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC14-3.4400": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC14-3.4600": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC14-3.4800": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC14-3.5000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC14-3.5200": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC14-3.5400": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONEU-26DEC17-H25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T13:14:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONEU-26DEC17-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T13:14:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONEU-26DEC17-H25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T13:14:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONENGLAND-26DEC17-H25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T11:55:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONENGLAND-26DEC17-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T11:55:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONENGLAND-26DEC17-H25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T11:55:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONJAPAN-26DEC17-H25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T03:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONJAPAN-26DEC17-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T03:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONJAPAN-26DEC17-H25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T03:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDNORWAY-26DEC17-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T08:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDNORWAY-26DEC17-H25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T08:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDNORWAY-26DEC17-C25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T08:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDSWEDEN-26DEC16-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T08:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDSWEDEN-26DEC16-H25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T08:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDSWEDEN-26DEC16-C25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T08:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONMEXICO-26DEC17-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T18:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONMEXICO-26DEC17-C25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T18:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONMEXICO-26DEC17-H25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T18:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDHUNGARY-26DEC15-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T12:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDHUNGARY-26DEC15-C25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T12:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDHUNGARY-26DEC15-C25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T12:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDCHILE-26DEC15-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T21:31:28Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDCHILE-26DEC15-H25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T21:31:28Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDCHILE-26DEC15-H25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T21:31:28Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDINDONESIA-26DEC16-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T08:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDINDONESIA-26DEC16-C25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T08:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDINDONESIA-26DEC16-C25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T08:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAW-26DEC13-A2.20": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAW-26DEC13-A2.25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAW-26DEC13-A2.30": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAW-26DEC13-A2.35": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAW-26DEC13-A2.40": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXBWAYATTENDANCEW-26DEC13-A320000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXSPACEXSTARSHIP-16-26DEC15": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXSPACEXSTARSHIP-16-26DEC17": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXSPACEXSTARSHIP-16-26DEC20": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-20T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXSPACEXSTARSHIP-16-26DEC24": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T21:37:24Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXBBSINGLE-26DEC19SAN-1T2": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXBBSINGLE-26DEC19SAN-5T6": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXBBSINGLE-26DEC19SAN-7T10": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXBBSINGLE-26DEC19SAN-16T20": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-ZER-25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-ZER-30": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-ZER-35": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-ZER-40": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-ZER-45": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-ZER-50": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-ZER-55": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-ZER-60": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-ZER-65": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXNETFLIXRANKSHOW-26DEC14-MUR": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXNETFLIXRANKSHOW-26DEC14-TYS": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXNETFLIXRANKSHOW-26DEC14-TRI": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXNETFLIXRANKSHOW-26DEC14-PRI": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXNETFLIXRANKSHOW-26DEC14-THE": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXNETFLIXRANKSHOW-26DEC14-COL": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXNETFLIXRANKSHOW-26DEC14-THET": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXMICHELINEARN-NYC14DEC26THREE-ASKA": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXMICHELINEARN-NYC14DEC26THREE-CESAR": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXMICHELINEARN-NYC14DEC26THREE-BROOKFARE": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCANCPIYOY-26DEC14-T2.3": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCANCPIYOY-26DEC14-T2.4": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCANCPIYOY-26DEC14-T2.5": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCANCPIYOY-26DEC14-T2.6": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCANCPIYOY-26DEC14-T2.7": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCANCPIYOY-26DEC14-T2.8": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCANCPIYOY-26DEC14-T2.9": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCANCPIYOY-26DEC14-T3.0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCANCPIYOY-26DEC14-T3.1": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-14T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUKEAINFL-26DEC17-UKVEA": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T09:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAD-26DEC12-T2000000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-13T11:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC17-180000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC17-185000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC17-190000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC17-200000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC17-205000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSPPI-26DEC15-T0.0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSPPI-26DEC15-T0.1": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSPPI-26DEC15-T0.2": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSPPI-26DEC15-T0.9": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDCHILE-26DEC15-C25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T21:31:28Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDCHILE-26DEC15-C25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T21:31:28Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDHUNGARY-26DEC15-H25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T12:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDHUNGARY-26DEC15-H25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T12:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDSWEDEN-26DEC16-H25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T08:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXOHSENSWORNIN-26": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T15:35:07Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXEFTA2VETO-26": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T04:45:55Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDNORWAY-26DEC17-H25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T08:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDNORWAY-26DEC17-C25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T08:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDPHILIPPINES-26DEC17-H25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T06:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDPHILIPPINES-26DEC17-C25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T06:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDPHILIPPINES-26DEC17-C25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T06:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDCZECH-26DEC17-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDCZECH-26DEC17-H25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDCZECH-26DEC17-H25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDCZECH-26DEC17-C25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSPPIYOY-26DEC15-T5.8": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSPPIYOY-26DEC15-T5.9": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSPPIYOY-26DEC15-T6.0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSPPIYOY-26DEC15-T6.1": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSPPIYOY-26DEC15-T6.2": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSPPIYOY-26DEC15-T6.3": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-15T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUKINFYOY-26DEC16-T3.7": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T06:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUKINFYOY-26DEC16-T3.8": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T06:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUKINFYOY-26DEC16-T3.9": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T06:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSRETAIL-26DEC16-T-0.4": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSRETAIL-26DEC16-T-0.2": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSRETAIL-26DEC16-T0.0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSRETAIL-26DEC16-T0.2": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSRETAIL-26DEC16-T0.4": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSRETAIL-26DEC16-T0.6": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSRETAIL-26DEC16-T1.0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUSRETAIL-26DEC16-T1.6": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-16T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONEU-26DEC17-C25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T13:14:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONEU-26DEC17-C25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T13:14:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUE-AUS26NOV-4.3": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T00:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUE-AUS26NOV-4.4": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T00:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUE-AUS26NOV-4.7": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T00:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUE-AUS26NOV-4.8": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T00:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDTAIWAN-26DEC17-H12.5": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T09:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDTAIWAN-26DEC17-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T09:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDTAIWAN-26DEC17-C12.5": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T09:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDTAIWAN-26DEC17-C12.5P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T09:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONMEXICO-26DEC17-C50": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T18:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONMEXICO-26DEC17-H50": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T18:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONMEXICO-26DEC17-H50P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-17T18:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONJAPAN-26DEC17-C25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T03:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONJAPAN-26DEC17-C25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T03:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONRUSSIA-26DEC18-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T10:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONRUSSIA-26DEC18-H25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T10:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONRUSSIA-26DEC18-H25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T10:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONRUSSIA-26DEC18-C25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T10:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDECISIONRUSSIA-26DEC18-C25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T10:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDCOLOMBIA-26DEC18-HOLD": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T18:39:33Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDCOLOMBIA-26DEC18-H25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T18:39:33Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDCOLOMBIA-26DEC18-H25P": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T18:39:33Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDCOLOMBIA-26DEC18-C25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T18:39:33Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-AVE-38": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-AVE-39": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-AVE-40": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-AVE-41": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-AVE-42": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-AVE-43": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-AVE-44": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-AVE-45": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-AVE-46": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-AVE-47": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-AVE-48": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-AVE-49": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-AVE-50": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-DUNE-70": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-DUNE-72": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-DUNE-75": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-DUNE-77": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-DUNE-78": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-DUNE-79": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-DUNE-80": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXRT-DUNE-82": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXPCECORE-26NOV-T0.0": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:25:00Z"
+  },
+  "KXPCECORE-26NOV-T0.1": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:25:00Z"
+  },
+  "KXPCECORE-26NOV-T0.2": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:25:00Z"
+  },
+  "KXPCECORE-26NOV-T0.3": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:25:00Z"
+  },
+  "KXPCECORE-26NOV-T0.4": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:25:00Z"
+  },
+  "KXNECOF-26DEC18-T2.67": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T19:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUKRETAIL-26DEC18-T-1.5": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T06:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUKRETAIL-26DEC18-T-1.0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T06:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUKRETAIL-26DEC18-T0.0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T06:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUKRETAIL-26DEC18-T0.5": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T06:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXUKRETAIL-26DEC18-T1.0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-18T06:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC21-3.2400": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC21-3.2600": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC21-3.2800": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC21-3.3000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC21-3.3200": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC21-3.3400": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC21-3.3600": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC21-3.3800": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASW-26DEC21-3.4000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXPCEHEAD-26DEC23-T0.0": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:29:00Z"
+  },
+  "KXPCEHEAD-26DEC23-T0.1": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:29:00Z"
+  },
+  "KXPCEHEAD-26DEC23-T0.2": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:29:00Z"
+  },
+  "KXPCEHEAD-26DEC23-T0.3": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:29:00Z"
+  },
+  "KXPCEHEAD-26DEC23-T0.4": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:29:00Z"
+  },
+  "KXPCEHEAD-26DEC23-T0.5": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:29:00Z"
+  },
+  "KXPCEHEAD-26DEC23-T0.6": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:29:00Z"
+  },
+  "KXPCEHEAD-26DEC23-T0.7": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:29:00Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC23-180000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:29:00Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC23-185000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:29:00Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC23-190000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:29:00Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC23-195000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:29:00Z"
+  },
+  "KXCBDTHAILAND-26DEC23-HOLD": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T06:59:00Z"
+  },
+  "KXCBDTHAILAND-26DEC23-C25": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T06:59:00Z"
+  },
+  "KXCBDTHAILAND-26DEC23-C25P": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T06:59:00Z"
+  },
+  "KXCBDTHAILAND-26DEC23-H25P": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T06:59:00Z"
+  },
+  "KXJPSGINFL-26DEC22-JPVSG": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T04:59:00Z"
+  },
+  "KXAAAGASD-26DEC19-3.3250": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASD-26DEC19-3.3300": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASD-26DEC19-3.3350": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASD-26DEC19-3.3400": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASD-26DEC19-3.3450": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASD-26DEC19-3.3500": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASD-26DEC19-3.3550": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASD-26DEC19-3.3600": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXAAAGASD-26DEC19-3.3650": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDIESELD-26DEC19-T5.065": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDIESELD-26DEC19-T5.070": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDIESELD-26DEC19-T5.075": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDIESELD-26DEC19-T5.080": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDIESELD-26DEC19-T5.085": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDIESELD-26DEC19-T5.095": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDIESELD-26DEC19-T5.100": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDIESELD-26DEC19-T5.110": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDIESELD-26DEC19-T5.120": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDIESELD-26DEC19-T5.125": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXDIESELD-26DEC19-T5.130": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-19T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXLORUNDROSTAT-26-Y": {
+    "status": "determined",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-22T19:29:29Z"
+  },
+  "KXTSAD-26DEC19-T2300000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-20T11:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAD-26DEC19-T2400000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-20T11:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAD-26DEC19-T2500000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-20T11:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAD-26DEC19-T2600000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-20T11:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAD-26DEC19-T2700000": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-20T11:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAW-26DEC20-A2.25": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAW-26DEC20-A2.30": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAW-26DEC20-A2.35": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAW-26DEC20-A2.40": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAW-26DEC20-A2.45": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTSAXMASPEAKDAY-26-26DEC18": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2027-01-04T15:00:00Z"
+  },
+  "KXTSAXMASPEAKDAY-26-26DEC20": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2027-01-04T15:00:00Z"
+  },
+  "KXTSAXMASPEAKDAY-26-26DEC22": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2027-01-04T15:00:00Z"
+  },
+  "KXTSAXMASPEAKDAY-26-26DEC23": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2027-01-04T15:00:00Z"
+  },
+  "KXTSAXMASPEAKDAY-26-26DEC24": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2027-01-04T15:00:00Z"
+  },
+  "KXTSAXMASPEAKDAY-26-26DEC25": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2027-01-04T15:00:00Z"
+  },
+  "KXTSAXMASPEAKDAY-26-26DEC26": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2027-01-04T15:00:00Z"
+  },
+  "KXTSAXMASPEAKDAY-26-26DEC27": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2027-01-04T15:00:00Z"
+  },
+  "KXTSAXMASPEAKDAY-26-26DEC28": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2027-01-04T15:00:00Z"
+  },
+  "KXSPRLVL-26DEC23-T259": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T15:29:00Z"
+  },
+  "KXSPRLVL-26DEC23-T260": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T15:29:00Z"
+  },
+  "KXCONTCLAIMS-26DEC23-T1670": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:29:00Z"
+  },
+  "KXTGAW-26DEC21-T725": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T20:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTGAW-26DEC21-T750": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T20:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTGAW-26DEC21-T850": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T20:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTGAW-26DEC21-T875": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T20:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXTGAW-26DEC21-T900": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T20:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCHIBUDGET-27-26DEC21": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCHIBUDGET-27-26DEC25": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-25T04:59:00Z"
+  },
+  "KXCHIBUDGET-27-26DEC30": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-30T04:59:00Z"
+  },
+  "KXHKCPIYOY-26DEC21-T1.9": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T08:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXHKCPIYOY-26DEC21-T2.0": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T08:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXHKCPIYOY-26DEC21-T2.1": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T08:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXHKCPIYOY-26DEC21-T2.3": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T08:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXHKCPIYOY-26DEC21-T2.4": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T08:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXHKCPIYOY-26DEC21-T2.5": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T08:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCFNAI-26DEC21-T-0.30": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCFNAI-26DEC21-T-0.20": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T13:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCFNAI-26DEC21-T-0.10": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCFNAI-26DEC21-T0.00": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCFNAI-26DEC21-T0.10": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCFNAI-26DEC21-T0.20": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCFNAI-26DEC21-T0.30": {
+    "status": "finalized",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-21T13:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-22T19:42:09Z"
+  },
+  "KXCBDTHAILAND-26DEC23-H25": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T06:59:00Z"
+  },
+  "KXNHSALES-26DEC23-T640000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T14:59:00Z"
+  },
+  "KXNHSALES-26DEC23-T660000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T14:59:00Z"
+  },
+  "KXNHSALES-26DEC23-T680000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T14:59:00Z"
+  },
+  "KXUSHOME-26DEC23-T380000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T14:59:00Z"
+  },
+  "KXUSHOME-26DEC23-T395000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T14:59:00Z"
+  },
+  "KXUSHOME-26DEC23-T400000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T14:59:00Z"
+  },
+  "KXUSHOME-26DEC23-T405000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T14:59:00Z"
+  },
+  "KXUSHOME-26DEC23-T410000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T14:59:00Z"
+  },
+  "KXUSHOME-26DEC23-T415000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T14:59:00Z"
+  },
+  "KXTURKEYS-01NOV26-T16000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T19:59:00Z"
+  },
+  "KXTURKEYS-01NOV26-T17000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T19:59:00Z"
+  },
+  "KXUE-MEX26NOV-2.8": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T12:59:00Z"
+  },
+  "KXUE-MEX26NOV-2.9": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T12:59:00Z"
+  },
+  "KXUE-MEX26NOV-3.0": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T12:59:00Z"
+  },
+  "KXUE-MEX26NOV-3.4": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T12:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.06": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.07": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.08": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.12": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.13": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.14": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.15": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.16": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.17": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.18": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.19": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.20": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.21": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.22": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.23": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.24": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KX30YMORTW-26DEC24-T7.25": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-24T16:59:00Z"
+  },
+  "KXTSAW-26DEC27-A2.50": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXTSAW-26DEC27-A2.55": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXTSAW-26DEC27-A2.60": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXTSAW-26DEC27-A2.65": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.1600": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.2200": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.2400": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.2600": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.2800": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.3000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.3200": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.3400": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.3600": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.3800": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.4000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.4200": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.4400": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.4600": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.4800": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.5000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXAAAGASW-26DEC28-3.5200": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXUSHOME-26DEC23-T370000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T14:59:00Z"
+  },
+  "KXUSHOME-26DEC23-T375000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T14:59:00Z"
+  },
+  "KXCONTCLAIMS-26DEC23-T1680": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-23T13:29:00Z"
+  },
+  "KXBWAYATTENDANCEW-26DEC27-A330000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXBWAYATTENDANCEW-26DEC27-A340000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  },
+  "KXBWAYATTENDANCEW-26DEC27-A350000": {
+    "status": "active",
+    "checked_at": "2026-12-22T19:42:09Z",
+    "close_time": "2026-12-28T04:59:00Z"
+  }
+}

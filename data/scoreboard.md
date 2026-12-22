@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-22T18:55:22Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-22T19:42:09Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -53,5 +53,23 @@ Average error on settled bets (lower is better): **bot 0.319** vs **market 0.212
 | v1-0022 | Will the YoY percent change in United States Producer Price  | YES | NO | -$10.35 | yes |
 | v1-0011 | Will average **gas prices** be above $3.4400? | NO | NO | +$29.47 | yes |
 | v1-0014 | Will more than 2250000 people be **screened by the TSA** on  | NO | NO | +$24.76 | yes |
+
+## Every forecast, not just bets
+
+489 forecasts have settled so far (169 still waiting). On the 301 that had a market price to compare, average error (lower is better): **bot 0.120** vs **market 0.084**; the bot was closer on 26% of them. These don't count toward the 150-bet test.
+
+| Group | Forecasts | Events | Bot error | Market error | Bot closer |
+|---|---|---|---|---|---|
+| All forecasts | 301 | 61 | 0.120 | 0.084 | 26% |
+| Economics | 247 | 47 | 0.110 | 0.090 | 28% |
+| Entertainment | 44 | 8 | 0.161 | 0.030 | 14% |
+| Elections | 1 | 1 | 0.001 | 0.000 | 0% |
+| Politics | 8 | 4 | 0.166 | 0.208 | 50% |
+| Science and Technology | 1 | 1 | 0.462 | 0.181 | 0% |
+| Under 15 points | 237 | 57 | 0.079 | 0.075 | 26% |
+| 15 to 30 points | 39 | 20 | 0.167 | 0.159 | 33% |
+| Over 30 points | 25 | 10 | 0.428 | 0.058 | 12% |
+| First look at the event | 230 | 61 | 0.133 | 0.084 | 28% |
+| Repeat look (event seen on an earlier day) | 71 | 20 | 0.075 | 0.084 | 20% |
 
 *674 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
