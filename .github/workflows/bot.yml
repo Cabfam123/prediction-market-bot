@@ -30,6 +30,9 @@ jobs:
           python-version: '3.12'
       - name: Run the bot
         run: python run.py
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
       - name: Save results
         run: |
           git config user.name "prediction-bot"
