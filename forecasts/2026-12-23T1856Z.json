@@ -1,0 +1,454 @@
+{
+ "made_at": "2026-12-23T18:56:52Z",
+ "instructions_version": "v1",
+ "candidates_generated_at": "2026-12-23T17:56:03Z",
+ "dry_run": false,
+ "forecasts": [
+  {
+   "event_ticker": "KXUE-MEX26NOV",
+   "market_ticker": "KXUE-MEX26NOV-2.8",
+   "prob_yes": 0.58,
+   "confidence": "medium",
+   "reasoning": "INEGI releases November ENOE on Dec 24 (not yet out). Oct 2026 rate 3.0% (NSA and SA), up from SA ~2.7% in Sep and 2.6% in Oct 2025; NSA Aug-Oct 2026 = 3.0/2.8/3.0. Nov 2025 was 2.7%. Oct->Nov NSA change in recent years ~0 to +0.1 (points to ~3.0), but Nov usually sits ~0.15 below the Aug-Oct average and the Oct jump looks partly sampling noise (points to ~2.8). Center ~2.9%, sd ~0.2 after rounding.",
+   "key_sources": [
+    "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_11.pdf",
+    "https://www.publimetro.com.mx/noticias/2026/11/27/empleo-mexico-desempleo-octubre-2026-nnegi-enoe/",
+    "https://tradingeconomics.com/mexico/unemployment-rate/news/512390"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXUE-MEX26NOV",
+   "market_ticker": "KXUE-MEX26NOV-2.9",
+   "prob_yes": 0.38,
+   "confidence": "medium",
+   "reasoning": "INEGI releases November ENOE on Dec 24 (not yet out). Oct 2026 rate 3.0% (NSA and SA), up from SA ~2.7% in Sep and 2.6% in Oct 2025; NSA Aug-Oct 2026 = 3.0/2.8/3.0. Nov 2025 was 2.7%. Oct->Nov NSA change in recent years ~0 to +0.1 (points to ~3.0), but Nov usually sits ~0.15 below the Aug-Oct average and the Oct jump looks partly sampling noise (points to ~2.8). Center ~2.9%, sd ~0.2 after rounding.",
+   "key_sources": [
+    "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_11.pdf",
+    "https://www.publimetro.com.mx/noticias/2026/11/27/empleo-mexico-desempleo-octubre-2026-nnegi-enoe/",
+    "https://tradingeconomics.com/mexico/unemployment-rate/news/512390"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXUE-MEX26NOV",
+   "market_ticker": "KXUE-MEX26NOV-3.0",
+   "prob_yes": 0.2,
+   "confidence": "medium",
+   "reasoning": "INEGI releases November ENOE on Dec 24 (not yet out). Oct 2026 rate 3.0% (NSA and SA), up from SA ~2.7% in Sep and 2.6% in Oct 2025; NSA Aug-Oct 2026 = 3.0/2.8/3.0. Nov 2025 was 2.7%. Oct->Nov NSA change in recent years ~0 to +0.1 (points to ~3.0), but Nov usually sits ~0.15 below the Aug-Oct average and the Oct jump looks partly sampling noise (points to ~2.8). Center ~2.9%, sd ~0.2 after rounding.",
+   "key_sources": [
+    "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_11.pdf",
+    "https://www.publimetro.com.mx/noticias/2026/11/27/empleo-mexico-desempleo-octubre-2026-nnegi-enoe/",
+    "https://tradingeconomics.com/mexico/unemployment-rate/news/512390"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXUE-MEX26NOV",
+   "market_ticker": "KXUE-MEX26NOV-3.4",
+   "prob_yes": 0.02,
+   "confidence": "medium",
+   "reasoning": "INEGI releases November ENOE on Dec 24 (not yet out). Oct 2026 rate 3.0% (NSA and SA), up from SA ~2.7% in Sep and 2.6% in Oct 2025; NSA Aug-Oct 2026 = 3.0/2.8/3.0. Nov 2025 was 2.7%. Oct->Nov NSA change in recent years ~0 to +0.1 (points to ~3.0), but Nov usually sits ~0.15 below the Aug-Oct average and the Oct jump looks partly sampling noise (points to ~2.8). Center ~2.9%, sd ~0.2 after rounding.",
+   "key_sources": [
+    "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_11.pdf",
+    "https://www.publimetro.com.mx/noticias/2026/11/27/empleo-mexico-desempleo-octubre-2026-nnegi-enoe/",
+    "https://tradingeconomics.com/mexico/unemployment-rate/news/512390"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXCHIBUDGET-27",
+   "market_ticker": "KXCHIBUDGET-27-26DEC25",
+   "prob_yes": 0.03,
+   "confidence": "medium",
+   "reasoning": "Dec 23: opposition coalition's bid to suspend rules and force a vote on its budget failed (28 votes, 34 needed); no full-council vote on the appropriation ordinance. Next steps: Finance Committee Sunday Dec 27, Budget Committee Dec 28, final council vote planned Tue Dec 29 to avoid a shutdown; no Dec 24 vote reported. Majority (26) exists for some plan, deadline pressure is strong, but the mayor and coalition are far apart and the vote could slip to Dec 30-31 or fail.",
+   "key_sources": [
+    "https://news.wttw.com/2026/12/23/push-opposition-chicago-city-council-members-force-budget-vote-fails",
+    "https://chicago.suntimes.com/city-hall/2026/12/23/city-council-budget-opposition-vote-mayor-johnson",
+    "https://news.wttw.com/2026/12/16/how-mayor-brandon-johnson-and-his-foes-lost-control-debate-over-chicago-s-2027-budget"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXCHIBUDGET-27",
+   "market_ticker": "KXCHIBUDGET-27-26DEC30",
+   "prob_yes": 0.6,
+   "confidence": "medium",
+   "reasoning": "Dec 23: opposition coalition's bid to suspend rules and force a vote on its budget failed (28 votes, 34 needed); no full-council vote on the appropriation ordinance. Next steps: Finance Committee Sunday Dec 27, Budget Committee Dec 28, final council vote planned Tue Dec 29 to avoid a shutdown; no Dec 24 vote reported. Majority (26) exists for some plan, deadline pressure is strong, but the mayor and coalition are far apart and the vote could slip to Dec 30-31 or fail.",
+   "key_sources": [
+    "https://news.wttw.com/2026/12/23/push-opposition-chicago-city-council-members-force-budget-vote-fails",
+    "https://chicago.suntimes.com/city-hall/2026/12/23/city-council-budget-opposition-vote-mayor-johnson",
+    "https://news.wttw.com/2026/12/16/how-mayor-brandon-johnson-and-his-foes-lost-control-debate-over-chicago-s-2027-budget"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBWAYATTENDANCEW-26DEC27",
+   "market_ticker": "KXBWAYATTENDANCEW-26DEC27-A330000",
+   "prob_yes": 0.87,
+   "confidence": "medium",
+   "reasoning": "W/e 12/20/26: attendance +4.8% w/w from 320,122 = ~335.5K (38 shows, +5.7% y/y). No closings listed before Jan 3, so ~38 shows again. Christmas-week change vs prior week, same shows: recent Wed/Thu years ~+2-5% (2025 per-show +4.8%, 2024 +4.2%); older Friday-Christmas years (2015, 2009) rose ~8% vs 12-19% for Wed/Thu years, i.e. about half. Estimate ~+2% -> ~342K, sd ~9K.",
+   "key_sources": [
+    "https://www.broadwaynews.com/grosses-analysis-broadway-tops-50-million-in-the-lead-up-to-the-holiday-season/",
+    "https://www.broadwayworld.com/grossesbyweek.php?week=51",
+    "https://www.broadwayworld.com/grossesbyweek.php?week=53",
+    "https://www.broadwayworld.com/article/Broadway-Grosses-Week-Ending-122825-20251230",
+    "https://www.show-score.com/best-shows-closing-soon-broadway"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBWAYATTENDANCEW-26DEC27",
+   "market_ticker": "KXBWAYATTENDANCEW-26DEC27-A340000",
+   "prob_yes": 0.57,
+   "confidence": "medium",
+   "reasoning": "W/e 12/20/26: attendance +4.8% w/w from 320,122 = ~335.5K (38 shows, +5.7% y/y). No closings listed before Jan 3, so ~38 shows again. Christmas-week change vs prior week, same shows: recent Wed/Thu years ~+2-5% (2025 per-show +4.8%, 2024 +4.2%); older Friday-Christmas years (2015, 2009) rose ~8% vs 12-19% for Wed/Thu years, i.e. about half. Estimate ~+2% -> ~342K, sd ~9K.",
+   "key_sources": [
+    "https://www.broadwaynews.com/grosses-analysis-broadway-tops-50-million-in-the-lead-up-to-the-holiday-season/",
+    "https://www.broadwayworld.com/grossesbyweek.php?week=51",
+    "https://www.broadwayworld.com/grossesbyweek.php?week=53",
+    "https://www.broadwayworld.com/article/Broadway-Grosses-Week-Ending-122825-20251230",
+    "https://www.show-score.com/best-shows-closing-soon-broadway"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBWAYATTENDANCEW-26DEC27",
+   "market_ticker": "KXBWAYATTENDANCEW-26DEC27-A350000",
+   "prob_yes": 0.2,
+   "confidence": "medium",
+   "reasoning": "W/e 12/20/26: attendance +4.8% w/w from 320,122 = ~335.5K (38 shows, +5.7% y/y). No closings listed before Jan 3, so ~38 shows again. Christmas-week change vs prior week, same shows: recent Wed/Thu years ~+2-5% (2025 per-show +4.8%, 2024 +4.2%); older Friday-Christmas years (2015, 2009) rose ~8% vs 12-19% for Wed/Thu years, i.e. about half. Estimate ~+2% -> ~342K, sd ~9K.",
+   "key_sources": [
+    "https://www.broadwaynews.com/grosses-analysis-broadway-tops-50-million-in-the-lead-up-to-the-holiday-season/",
+    "https://www.broadwayworld.com/grossesbyweek.php?week=51",
+    "https://www.broadwayworld.com/grossesbyweek.php?week=53",
+    "https://www.broadwayworld.com/article/Broadway-Grosses-Week-Ending-122825-20251230",
+    "https://www.show-score.com/best-shows-closing-soon-broadway"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBBSINGLE-27JAN02JIN",
+   "market_ticker": "KXBBSINGLE-27JAN02JIN-3T4",
+   "prob_yes": 0.42,
+   "confidence": "medium",
+   "reasoning": "Hot 100: #3 (Dec 19 chart) -> #2 (Dec 26), with the most US streams (40.5M, #1 Streaming Songs). Jan 2 chart tracks Dec 18-24, the peak week. Order is very stable (top 10 ~fixed), but last year in the peak week Brenda Lee passed JBR (2->3) and Last Christmas sits right behind it (it was #2 on Dec 19). ~55% stays 1-2, ~42% slips to 3-4, small tail lower.",
+   "key_sources": [
+    "https://silascritiques.substack.com/p/week-of-december-26th-billboard-update",
+    "https://www.spectrum-pulse.ca/blog/billboard-breakdown-hot-100-december-19-2026",
+    "https://top40weekly.com/chart-commentary-2026-01-03/",
+    "https://www.whtt.com/2026/12/22/mariah-carey-extends-hot-100-record-as-christmas-songs-claim-top-29-spots/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBBSINGLE-27JAN02JIN",
+   "market_ticker": "KXBBSINGLE-27JAN02JIN-5T6",
+   "prob_yes": 0.04,
+   "confidence": "medium",
+   "reasoning": "Hot 100: #3 (Dec 19 chart) -> #2 (Dec 26), with the most US streams (40.5M, #1 Streaming Songs). Jan 2 chart tracks Dec 18-24, the peak week. Order is very stable (top 10 ~fixed), but last year in the peak week Brenda Lee passed JBR (2->3) and Last Christmas sits right behind it (it was #2 on Dec 19). ~55% stays 1-2, ~42% slips to 3-4, small tail lower.",
+   "key_sources": [
+    "https://silascritiques.substack.com/p/week-of-december-26th-billboard-update",
+    "https://www.spectrum-pulse.ca/blog/billboard-breakdown-hot-100-december-19-2026",
+    "https://top40weekly.com/chart-commentary-2026-01-03/",
+    "https://www.whtt.com/2026/12/22/mariah-carey-extends-hot-100-record-as-christmas-songs-claim-top-29-spots/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBBSINGLE-27JAN02JIN",
+   "market_ticker": "KXBBSINGLE-27JAN02JIN-11T15",
+   "prob_yes": 0.01,
+   "confidence": "medium",
+   "reasoning": "Hot 100: #3 (Dec 19 chart) -> #2 (Dec 26), with the most US streams (40.5M, #1 Streaming Songs). Jan 2 chart tracks Dec 18-24, the peak week. Order is very stable (top 10 ~fixed), but last year in the peak week Brenda Lee passed JBR (2->3) and Last Christmas sits right behind it (it was #2 on Dec 19). ~55% stays 1-2, ~42% slips to 3-4, small tail lower.",
+   "key_sources": [
+    "https://silascritiques.substack.com/p/week-of-december-26th-billboard-update",
+    "https://www.spectrum-pulse.ca/blog/billboard-breakdown-hot-100-december-19-2026",
+    "https://top40weekly.com/chart-commentary-2026-01-03/",
+    "https://www.whtt.com/2026/12/22/mariah-carey-extends-hot-100-record-as-christmas-songs-claim-top-29-spots/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBBSINGLE-27JAN02JIN",
+   "market_ticker": "KXBBSINGLE-27JAN02JIN-16T20",
+   "prob_yes": 0.01,
+   "confidence": "medium",
+   "reasoning": "Hot 100: #3 (Dec 19 chart) -> #2 (Dec 26), with the most US streams (40.5M, #1 Streaming Songs). Jan 2 chart tracks Dec 18-24, the peak week. Order is very stable (top 10 ~fixed), but last year in the peak week Brenda Lee passed JBR (2->3) and Last Christmas sits right behind it (it was #2 on Dec 19). ~55% stays 1-2, ~42% slips to 3-4, small tail lower.",
+   "key_sources": [
+    "https://silascritiques.substack.com/p/week-of-december-26th-billboard-update",
+    "https://www.spectrum-pulse.ca/blog/billboard-breakdown-hot-100-december-19-2026",
+    "https://top40weekly.com/chart-commentary-2026-01-03/",
+    "https://www.whtt.com/2026/12/22/mariah-carey-extends-hot-100-record-as-christmas-songs-claim-top-29-spots/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBBSINGLE-27JAN02ROC",
+   "market_ticker": "KXBBSINGLE-27JAN02ROC-1T2",
+   "prob_yes": 0.24,
+   "confidence": "medium",
+   "reasoning": "Brenda Lee is #4 on the Dec 12, 19 and 26 charts, behind Mariah, Jingle Bell Rock and Last Christmas. It typically gains in the final pre-Christmas week (last year 3->2 on the Jan 3, 2026 chart, passing JBR), but here it must pass two songs to reach #2. Santa Tell Me (#5) and Most Wonderful Time (#6) are just behind. ~24% 1-2, ~62% 3-4, ~12% 5-6.",
+   "key_sources": [
+    "https://silascritiques.substack.com/p/week-of-december-26th-billboard-update",
+    "https://www.spectrum-pulse.ca/blog/billboard-breakdown-hot-100-december-19-2026",
+    "https://top40weekly.com/chart-commentary-2026-01-03/",
+    "https://www.whtt.com/2026/12/22/mariah-carey-extends-hot-100-record-as-christmas-songs-claim-top-29-spots/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBBSINGLE-27JAN02ROC",
+   "market_ticker": "KXBBSINGLE-27JAN02ROC-3T4",
+   "prob_yes": 0.62,
+   "confidence": "medium",
+   "reasoning": "Brenda Lee is #4 on the Dec 12, 19 and 26 charts, behind Mariah, Jingle Bell Rock and Last Christmas. It typically gains in the final pre-Christmas week (last year 3->2 on the Jan 3, 2026 chart, passing JBR), but here it must pass two songs to reach #2. Santa Tell Me (#5) and Most Wonderful Time (#6) are just behind. ~24% 1-2, ~62% 3-4, ~12% 5-6.",
+   "key_sources": [
+    "https://silascritiques.substack.com/p/week-of-december-26th-billboard-update",
+    "https://www.spectrum-pulse.ca/blog/billboard-breakdown-hot-100-december-19-2026",
+    "https://top40weekly.com/chart-commentary-2026-01-03/",
+    "https://www.whtt.com/2026/12/22/mariah-carey-extends-hot-100-record-as-christmas-songs-claim-top-29-spots/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBBSINGLE-27JAN02ROC",
+   "market_ticker": "KXBBSINGLE-27JAN02ROC-5T6",
+   "prob_yes": 0.12,
+   "confidence": "medium",
+   "reasoning": "Brenda Lee is #4 on the Dec 12, 19 and 26 charts, behind Mariah, Jingle Bell Rock and Last Christmas. It typically gains in the final pre-Christmas week (last year 3->2 on the Jan 3, 2026 chart, passing JBR), but here it must pass two songs to reach #2. Santa Tell Me (#5) and Most Wonderful Time (#6) are just behind. ~24% 1-2, ~62% 3-4, ~12% 5-6.",
+   "key_sources": [
+    "https://silascritiques.substack.com/p/week-of-december-26th-billboard-update",
+    "https://www.spectrum-pulse.ca/blog/billboard-breakdown-hot-100-december-19-2026",
+    "https://top40weekly.com/chart-commentary-2026-01-03/",
+    "https://www.whtt.com/2026/12/22/mariah-carey-extends-hot-100-record-as-christmas-songs-claim-top-29-spots/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBBSINGLE-27JAN02ROC",
+   "market_ticker": "KXBBSINGLE-27JAN02ROC-11T15",
+   "prob_yes": 0.01,
+   "confidence": "medium",
+   "reasoning": "Brenda Lee is #4 on the Dec 12, 19 and 26 charts, behind Mariah, Jingle Bell Rock and Last Christmas. It typically gains in the final pre-Christmas week (last year 3->2 on the Jan 3, 2026 chart, passing JBR), but here it must pass two songs to reach #2. Santa Tell Me (#5) and Most Wonderful Time (#6) are just behind. ~24% 1-2, ~62% 3-4, ~12% 5-6.",
+   "key_sources": [
+    "https://silascritiques.substack.com/p/week-of-december-26th-billboard-update",
+    "https://www.spectrum-pulse.ca/blog/billboard-breakdown-hot-100-december-19-2026",
+    "https://top40weekly.com/chart-commentary-2026-01-03/",
+    "https://www.whtt.com/2026/12/22/mariah-carey-extends-hot-100-record-as-christmas-songs-claim-top-29-spots/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBBSINGLE-27JAN02ROC",
+   "market_ticker": "KXBBSINGLE-27JAN02ROC-16T20",
+   "prob_yes": 0.01,
+   "confidence": "medium",
+   "reasoning": "Brenda Lee is #4 on the Dec 12, 19 and 26 charts, behind Mariah, Jingle Bell Rock and Last Christmas. It typically gains in the final pre-Christmas week (last year 3->2 on the Jan 3, 2026 chart, passing JBR), but here it must pass two songs to reach #2. Santa Tell Me (#5) and Most Wonderful Time (#6) are just behind. ~24% 1-2, ~62% 3-4, ~12% 5-6.",
+   "key_sources": [
+    "https://silascritiques.substack.com/p/week-of-december-26th-billboard-update",
+    "https://www.spectrum-pulse.ca/blog/billboard-breakdown-hot-100-december-19-2026",
+    "https://top40weekly.com/chart-commentary-2026-01-03/",
+    "https://www.whtt.com/2026/12/22/mariah-carey-extends-hot-100-record-as-christmas-songs-claim-top-29-spots/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXJOBLESSCLAIMS-26DEC31",
+   "market_ticker": "KXJOBLESSCLAIMS-26DEC31-180000",
+   "prob_yes": 0.45,
+   "confidence": "low",
+   "reasoning": "SA claims 181K for weeks ending Dec 12 and Dec 19 (4-wk avg 184.5K, lowest since 1969; NSA 219K). Cyberattacks on UI systems in 17+ states since Dec 4 have depressed filings; a backlog could lift claims when portals reopen. But the week with Christmas has shown SA declines in recent years (2021-2025 roughly -8K to -21K w/w). Net center ~178K, sd ~11K, so ~45% for >=180K.",
+   "key_sources": [
+    "https://gsmglobalnews.com/article/d20261223-gap0557-claims1.html",
+    "https://pro.thestreet.com/market-commentary/hacked-state-systems-cloud-initial-unemployment-claims-data",
+    "https://www.fa-mag.com/news/u-s--jobless-claims-drop-to-1960s-levels-amid-cyberattacks-89624.html",
+    "https://stockanalysis.com/news/jobless-claims-december-17-2026/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBALANCESHEET-EO26",
+   "market_ticker": "KXBALANCESHEET-EO26-6.2",
+   "prob_yes": 0.98,
+   "confidence": "high",
+   "reasoning": "WALCL (H.4.1 total assets): Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7B; bill purchases add ~$5B/wk while MBS paydowns (~mid/late month) subtract. Dec 30 projected ~$6.75-6.77T. Repo use is near zero ($2M on Dec 16; month-end Nov showed no spike); last year's $74.6B repo spike fell on Dec 31 itself, and Dec 30 is before the year-end turn. Above 6.7T near-certain; reaching 6.8T needs ~+$40-50B of repo or other jumps.",
+   "key_sources": [
+    "https://www.federalreserve.gov/releases/h41/20261217/",
+    "https://www.federalreserve.gov/releases/h41/20261210/",
+    "https://www.federalreserve.gov/releases/h41/20261127/",
+    "https://www.federalreserve.gov/releases/h41/20260102/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBALANCESHEET-EO26",
+   "market_ticker": "KXBALANCESHEET-EO26-6.3",
+   "prob_yes": 0.98,
+   "confidence": "high",
+   "reasoning": "WALCL (H.4.1 total assets): Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7B; bill purchases add ~$5B/wk while MBS paydowns (~mid/late month) subtract. Dec 30 projected ~$6.75-6.77T. Repo use is near zero ($2M on Dec 16; month-end Nov showed no spike); last year's $74.6B repo spike fell on Dec 31 itself, and Dec 30 is before the year-end turn. Above 6.7T near-certain; reaching 6.8T needs ~+$40-50B of repo or other jumps.",
+   "key_sources": [
+    "https://www.federalreserve.gov/releases/h41/20261217/",
+    "https://www.federalreserve.gov/releases/h41/20261210/",
+    "https://www.federalreserve.gov/releases/h41/20261127/",
+    "https://www.federalreserve.gov/releases/h41/20260102/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBALANCESHEET-EO26",
+   "market_ticker": "KXBALANCESHEET-EO26-6.4",
+   "prob_yes": 0.98,
+   "confidence": "high",
+   "reasoning": "WALCL (H.4.1 total assets): Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7B; bill purchases add ~$5B/wk while MBS paydowns (~mid/late month) subtract. Dec 30 projected ~$6.75-6.77T. Repo use is near zero ($2M on Dec 16; month-end Nov showed no spike); last year's $74.6B repo spike fell on Dec 31 itself, and Dec 30 is before the year-end turn. Above 6.7T near-certain; reaching 6.8T needs ~+$40-50B of repo or other jumps.",
+   "key_sources": [
+    "https://www.federalreserve.gov/releases/h41/20261217/",
+    "https://www.federalreserve.gov/releases/h41/20261210/",
+    "https://www.federalreserve.gov/releases/h41/20261127/",
+    "https://www.federalreserve.gov/releases/h41/20260102/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBALANCESHEET-EO26",
+   "market_ticker": "KXBALANCESHEET-EO26-6.5",
+   "prob_yes": 0.98,
+   "confidence": "high",
+   "reasoning": "WALCL (H.4.1 total assets): Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7B; bill purchases add ~$5B/wk while MBS paydowns (~mid/late month) subtract. Dec 30 projected ~$6.75-6.77T. Repo use is near zero ($2M on Dec 16; month-end Nov showed no spike); last year's $74.6B repo spike fell on Dec 31 itself, and Dec 30 is before the year-end turn. Above 6.7T near-certain; reaching 6.8T needs ~+$40-50B of repo or other jumps.",
+   "key_sources": [
+    "https://www.federalreserve.gov/releases/h41/20261217/",
+    "https://www.federalreserve.gov/releases/h41/20261210/",
+    "https://www.federalreserve.gov/releases/h41/20261127/",
+    "https://www.federalreserve.gov/releases/h41/20260102/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBALANCESHEET-EO26",
+   "market_ticker": "KXBALANCESHEET-EO26-6.6",
+   "prob_yes": 0.98,
+   "confidence": "high",
+   "reasoning": "WALCL (H.4.1 total assets): Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7B; bill purchases add ~$5B/wk while MBS paydowns (~mid/late month) subtract. Dec 30 projected ~$6.75-6.77T. Repo use is near zero ($2M on Dec 16; month-end Nov showed no spike); last year's $74.6B repo spike fell on Dec 31 itself, and Dec 30 is before the year-end turn. Above 6.7T near-certain; reaching 6.8T needs ~+$40-50B of repo or other jumps.",
+   "key_sources": [
+    "https://www.federalreserve.gov/releases/h41/20261217/",
+    "https://www.federalreserve.gov/releases/h41/20261210/",
+    "https://www.federalreserve.gov/releases/h41/20261127/",
+    "https://www.federalreserve.gov/releases/h41/20260102/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBALANCESHEET-EO26",
+   "market_ticker": "KXBALANCESHEET-EO26-6.7",
+   "prob_yes": 0.97,
+   "confidence": "high",
+   "reasoning": "WALCL (H.4.1 total assets): Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7B; bill purchases add ~$5B/wk while MBS paydowns (~mid/late month) subtract. Dec 30 projected ~$6.75-6.77T. Repo use is near zero ($2M on Dec 16; month-end Nov showed no spike); last year's $74.6B repo spike fell on Dec 31 itself, and Dec 30 is before the year-end turn. Above 6.7T near-certain; reaching 6.8T needs ~+$40-50B of repo or other jumps.",
+   "key_sources": [
+    "https://www.federalreserve.gov/releases/h41/20261217/",
+    "https://www.federalreserve.gov/releases/h41/20261210/",
+    "https://www.federalreserve.gov/releases/h41/20261127/",
+    "https://www.federalreserve.gov/releases/h41/20260102/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBALANCESHEET-EO26",
+   "market_ticker": "KXBALANCESHEET-EO26-6.8",
+   "prob_yes": 0.04,
+   "confidence": "high",
+   "reasoning": "WALCL (H.4.1 total assets): Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7B; bill purchases add ~$5B/wk while MBS paydowns (~mid/late month) subtract. Dec 30 projected ~$6.75-6.77T. Repo use is near zero ($2M on Dec 16; month-end Nov showed no spike); last year's $74.6B repo spike fell on Dec 31 itself, and Dec 30 is before the year-end turn. Above 6.7T near-certain; reaching 6.8T needs ~+$40-50B of repo or other jumps.",
+   "key_sources": [
+    "https://www.federalreserve.gov/releases/h41/20261217/",
+    "https://www.federalreserve.gov/releases/h41/20261210/",
+    "https://www.federalreserve.gov/releases/h41/20261127/",
+    "https://www.federalreserve.gov/releases/h41/20260102/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBALANCESHEET-EO26",
+   "market_ticker": "KXBALANCESHEET-EO26-6.9",
+   "prob_yes": 0.02,
+   "confidence": "high",
+   "reasoning": "WALCL (H.4.1 total assets): Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7B; bill purchases add ~$5B/wk while MBS paydowns (~mid/late month) subtract. Dec 30 projected ~$6.75-6.77T. Repo use is near zero ($2M on Dec 16; month-end Nov showed no spike); last year's $74.6B repo spike fell on Dec 31 itself, and Dec 30 is before the year-end turn. Above 6.7T near-certain; reaching 6.8T needs ~+$40-50B of repo or other jumps.",
+   "key_sources": [
+    "https://www.federalreserve.gov/releases/h41/20261217/",
+    "https://www.federalreserve.gov/releases/h41/20261210/",
+    "https://www.federalreserve.gov/releases/h41/20261127/",
+    "https://www.federalreserve.gov/releases/h41/20260102/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBALANCESHEET-EO26",
+   "market_ticker": "KXBALANCESHEET-EO26-7.0",
+   "prob_yes": 0.02,
+   "confidence": "high",
+   "reasoning": "WALCL (H.4.1 total assets): Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7B; bill purchases add ~$5B/wk while MBS paydowns (~mid/late month) subtract. Dec 30 projected ~$6.75-6.77T. Repo use is near zero ($2M on Dec 16; month-end Nov showed no spike); last year's $74.6B repo spike fell on Dec 31 itself, and Dec 30 is before the year-end turn. Above 6.7T near-certain; reaching 6.8T needs ~+$40-50B of repo or other jumps.",
+   "key_sources": [
+    "https://www.federalreserve.gov/releases/h41/20261217/",
+    "https://www.federalreserve.gov/releases/h41/20261210/",
+    "https://www.federalreserve.gov/releases/h41/20261127/",
+    "https://www.federalreserve.gov/releases/h41/20260102/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBALANCESHEET-EO26",
+   "market_ticker": "KXBALANCESHEET-EO26-7.1",
+   "prob_yes": 0.02,
+   "confidence": "high",
+   "reasoning": "WALCL (H.4.1 total assets): Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7B; bill purchases add ~$5B/wk while MBS paydowns (~mid/late month) subtract. Dec 30 projected ~$6.75-6.77T. Repo use is near zero ($2M on Dec 16; month-end Nov showed no spike); last year's $74.6B repo spike fell on Dec 31 itself, and Dec 30 is before the year-end turn. Above 6.7T near-certain; reaching 6.8T needs ~+$40-50B of repo or other jumps.",
+   "key_sources": [
+    "https://www.federalreserve.gov/releases/h41/20261217/",
+    "https://www.federalreserve.gov/releases/h41/20261210/",
+    "https://www.federalreserve.gov/releases/h41/20261127/",
+    "https://www.federalreserve.gov/releases/h41/20260102/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBALANCESHEET-EO26",
+   "market_ticker": "KXBALANCESHEET-26-7.2",
+   "prob_yes": 0.02,
+   "confidence": "high",
+   "reasoning": "WALCL (H.4.1 total assets): Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7B; bill purchases add ~$5B/wk while MBS paydowns (~mid/late month) subtract. Dec 30 projected ~$6.75-6.77T. Repo use is near zero ($2M on Dec 16; month-end Nov showed no spike); last year's $74.6B repo spike fell on Dec 31 itself, and Dec 30 is before the year-end turn. Above 6.7T near-certain; reaching 6.8T needs ~+$40-50B of repo or other jumps.",
+   "key_sources": [
+    "https://www.federalreserve.gov/releases/h41/20261217/",
+    "https://www.federalreserve.gov/releases/h41/20261210/",
+    "https://www.federalreserve.gov/releases/h41/20261127/",
+    "https://www.federalreserve.gov/releases/h41/20260102/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXBALANCESHEET-EO26",
+   "market_ticker": "KXBALANCESHEET-EO26-7.3",
+   "prob_yes": 0.02,
+   "confidence": "high",
+   "reasoning": "WALCL (H.4.1 total assets): Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7B; bill purchases add ~$5B/wk while MBS paydowns (~mid/late month) subtract. Dec 30 projected ~$6.75-6.77T. Repo use is near zero ($2M on Dec 16; month-end Nov showed no spike); last year's $74.6B repo spike fell on Dec 31 itself, and Dec 30 is before the year-end turn. Above 6.7T near-certain; reaching 6.8T needs ~+$40-50B of repo or other jumps.",
+   "key_sources": [
+    "https://www.federalreserve.gov/releases/h41/20261217/",
+    "https://www.federalreserve.gov/releases/h41/20261210/",
+    "https://www.federalreserve.gov/releases/h41/20261127/",
+    "https://www.federalreserve.gov/releases/h41/20260102/"
+   ],
+   "saw_market_odds": false
+  },
+  {
+   "event_ticker": "KXMEASLES-26",
+   "market_ticker": "KXMEASLES-26-11000",
+   "prob_yes": 0.1,
+   "confidence": "medium",
+   "reasoning": "CDC: 9,210 confirmed 2026 cases as of Dec 17 (+1,382 w/w; prior weeks +885, +904). Due to holidays the next case update is Tue Dec 29 (normally Fri, Thu-noon cutoff), likely the last before settlement; needs +1,790 in ~11 days. The +1,382 was inflated by a Wisconsin catch-up (+957 Dec 8-15); Wisconsin then added only +271 (2,896 on Dec 22). Other states run ~400/wk, so expect ~+1,000-1,300 -> ~10,300-10,500. Risk: holiday catch-up or a later-data interpretation.",
+   "key_sources": [
+    "https://www.contagionlive.com/view/measles-update-december-18-2026",
+    "https://www.cdc.gov/measles/data-research/?mod=article_inline",
+    "https://urbanmilwaukee.com/pressrelease/wisconsin-dhs-provides-update-on-statewide-measles-response-december-15-2026/",
+    "https://www.dhs.wisconsin.gov/news/releases/122226.htm",
+    "https://www.axios.com/2026/12/11/measels-cases-worst-since-1991"
+   ],
+   "saw_market_odds": false
+  }
+ ]
+}
