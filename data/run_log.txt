@@ -284,3 +284,7 @@ bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?li
 [2026-12-23T02:33:26Z] candidates: scanned 116158 markets (complete), 2905 eligible events, 1352 sports skipped among the first 6000, 300 written
 [2026-12-23T02:33:27Z] keys check: FRED missing, EIA missing
 [2026-12-23T02:33:27Z] cycle done (no errors)
+[2026-12-23T10:20:40Z] candidates: scanned 149132 markets (complete), 2766 eligible events, 1243 sports skipped among the first 6000, 300 written
+[2026-12-23T10:20:40Z] forecast scores: checked 6 of 6 markets due
+[2026-12-23T10:20:42Z] keys check: FRED missing, EIA missing
+[2026-12-23T10:20:42Z] cycle done (no errors)
