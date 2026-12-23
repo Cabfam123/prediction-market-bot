@@ -398,5 +398,15 @@
     "fee_type": "quadratic",
     "fee_multiplier": 1.0,
     "category": "Economics"
+  },
+  "KXBALANCESHEET": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXMEASLES": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Science and Technology"
   }
 }

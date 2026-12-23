@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-23T17:56:03Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-23T18:59:14Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -14,7 +14,7 @@
 
 Average error on settled bets (lower is better): **bot 0.312** vs **market 0.199**.
 
-## Open bets (5)
+## Open bets (7)
 
 | Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
 |---|---|---|---|---|---|---|---|---|
@@ -23,6 +23,8 @@ Average error on settled bets (lower is better): **bot 0.312** vs **market 0.199
 | v1-0039 | 2026-12-21 | Will the average U.S. 30-year fixed-rate mortgage rate for D Above 7.16% | NO | 74 | 0.13 | $10.54 | 32% | 2026-12-31 |
 | v1-0040 | 2026-12-22 | Will more than 2500000 people be **screened by the TSA** on  Above 2.5 million | NO | 24 | 0.40 | $10.11 | 62% | 2026-12-28 |
 | v1-0041 | 2026-12-22 | Will average **gas prices** be above $3.4000? Above 3.4000 | YES | 71 | 0.14 | $10.54 | 45% | 2026-12-28 |
+| v1-0043 | 2026-12-23 | Will Chicago's City Council pass its 2027 budget before Dec  Before Dec 30, 2026 | NO | 35 | 0.28 | $10.30 | 40% | 2026-12-30 |
+| v1-0044 | 2026-12-23 | Broadway attendance above 340,000? Above 340,000 | NO | 29 | 0.34 | $10.32 | 43% | 2026-12-28 |
 
 ## Most recent settled bets
 
@@ -51,7 +53,7 @@ Average error on settled bets (lower is better): **bot 0.312** vs **market 0.199
 
 ## Every forecast, not just bets
 
-589 forecasts have settled so far (69 still waiting). On the 370 that had a market price to compare, average error (lower is better): **bot 0.130** vs **market 0.097**; the bot was closer on 27% of them. These don't count toward the 150-bet test.
+589 forecasts have settled so far (101 still waiting). On the 370 that had a market price to compare, average error (lower is better): **bot 0.130** vs **market 0.097**; the bot was closer on 27% of them. These don't count toward the 150-bet test.
 
 | Group | Forecasts | Events | Bot error | Market error | Bot closer |
 |---|---|---|---|---|---|
@@ -68,4 +70,4 @@ Average error on settled bets (lower is better): **bot 0.312** vs **market 0.199
 | First look at the event | 254 | 71 | 0.143 | 0.095 | 29% |
 | Repeat look (event seen on an earlier day) | 116 | 28 | 0.101 | 0.101 | 22% |
 
-*674 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
+*706 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
