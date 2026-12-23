@@ -1,25 +1,24 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-23T19:06:32Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-23T23:09:26Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
-- **Settled bets counted:** 37 of 150
-- **Net result after all costs:** +$63.55  (12 won, 25 lost)
-- **Paper money bet so far:** $381.45  (return +16.7%)
-- **Level 1 - net ahead:** IN PROGRESS - 37 of 150 settled bets so far
-- **Level 2 - luck check:** not there yet - luck bar +$122.55; the bot is ahead of 87.9% of no-skill replays (provisional until bet 150)
+- **Settled bets counted:** 38 of 150
+- **Net result after all costs:** +$53.05  (12 won, 26 lost)
+- **Paper money bet so far:** $391.95  (return +13.5%)
+- **Level 1 - net ahead:** IN PROGRESS - 38 of 150 settled bets so far
+- **Level 2 - luck check:** not there yet - luck bar +$121.05; the bot is ahead of 86.0% of no-skill replays (provisional until bet 150)
 
 ## Were the bot's chances more accurate than the market's?
 
-Average error on settled bets (lower is better): **bot 0.312** vs **market 0.199**.
+Average error on settled bets (lower is better): **bot 0.320** vs **market 0.195**.
 
-## Open bets (7)
+## Open bets (6)
 
 | Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
 |---|---|---|---|---|---|---|---|---|
 | v1-0031 | 2026-12-19 | Will December 27 be the busiest day for Christmas air travel Dec. 27 | NO | 36 | 0.27 | $10.28 | 64% | 2026-12-29 |
-| v1-0038 | 2026-12-21 | US turkey slaughter above 16 million in November 2026? Above 16 million | YES | 57 | 0.17 | $10.50 | 78% | 2026-12-23 |
 | v1-0039 | 2026-12-21 | Will the average U.S. 30-year fixed-rate mortgage rate for D Above 7.16% | NO | 74 | 0.13 | $10.54 | 32% | 2026-12-31 |
 | v1-0040 | 2026-12-22 | Will more than 2500000 people be **screened by the TSA** on  Above 2.5 million | NO | 24 | 0.40 | $10.11 | 62% | 2026-12-28 |
 | v1-0041 | 2026-12-22 | Will average **gas prices** be above $3.4000? Above 3.4000 | YES | 71 | 0.14 | $10.54 | 45% | 2026-12-28 |
@@ -30,6 +29,7 @@ Average error on settled bets (lower is better): **bot 0.312** vs **market 0.199
 
 | Bet | Market | Side | Result | Profit/loss | Counts? |
 |---|---|---|---|---|---|
+| v1-0038 | US turkey slaughter above 16 million in November 2026? | YES | NO | -$10.50 | yes |
 | v1-0027 | How many initial jobless claims will there be the week endin | YES | NO | -$10.62 | yes |
 | v1-0032 | Will US Strategic Petroleum Reserve for the week ending Dece | NO | YES | -$10.22 | yes |
 | v1-0037 | Will headline PCE inflation for November 2026 be above 0.0%? | NO | YES | -$10.06 | yes |
@@ -49,25 +49,24 @@ Average error on settled bets (lower is better): **bot 0.312** vs **market 0.199
 | v1-0019 | How many initial jobless claims will there be the week endin | YES | NO | -$10.42 | yes |
 | v1-0023 | Will Trump veto the Epstein Files Transparency Act II? | YES | YES | +$43.59 | yes |
 | v1-0013 | Will Bank Indonesia maintain the current rate at the Decembe | NO | NO | +$16.84 | yes |
-| v1-0017 | Will The Murder of JonBenet Ramsey: Limited Series : Season  | NO | YES | -$10.20 | yes |
 
 ## Every forecast, not just bets
 
-589 forecasts have settled so far (101 still waiting). On the 370 that had a market price to compare, average error (lower is better): **bot 0.130** vs **market 0.097**; the bot was closer on 27% of them. These don't count toward the 150-bet test.
+591 forecasts have settled so far (99 still waiting). On the 372 that had a market price to compare, average error (lower is better): **bot 0.131** vs **market 0.096**; the bot was closer on 27% of them. These don't count toward the 150-bet test.
 
 | Group | Forecasts | Events | Bot error | Market error | Bot closer |
 |---|---|---|---|---|---|
-| All forecasts | 370 | 71 | 0.130 | 0.097 | 27% |
-| Economics | 314 | 56 | 0.125 | 0.104 | 28% |
+| All forecasts | 372 | 72 | 0.131 | 0.096 | 27% |
+| Economics | 316 | 57 | 0.126 | 0.103 | 28% |
 | Entertainment | 44 | 8 | 0.161 | 0.030 | 14% |
 | Elections | 1 | 1 | 0.001 | 0.000 | 0% |
 | Politics | 8 | 4 | 0.166 | 0.208 | 50% |
 | Science and Technology | 1 | 1 | 0.462 | 0.181 | 0% |
 | Financials | 2 | 1 | 0.036 | 0.010 | 0% |
 | Under 15 points | 299 | 66 | 0.094 | 0.090 | 27% |
-| 15 to 30 points | 44 | 23 | 0.189 | 0.162 | 32% |
-| Over 30 points | 27 | 11 | 0.430 | 0.063 | 11% |
-| First look at the event | 254 | 71 | 0.143 | 0.095 | 29% |
+| 15 to 30 points | 45 | 24 | 0.186 | 0.159 | 31% |
+| Over 30 points | 28 | 12 | 0.436 | 0.061 | 11% |
+| First look at the event | 256 | 72 | 0.145 | 0.094 | 28% |
 | Repeat look (event seen on an earlier day) | 116 | 28 | 0.101 | 0.101 | 22% |
 
 *706 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*

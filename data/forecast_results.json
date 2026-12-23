@@ -3000,14 +3000,20 @@
     "settled_seen_at": "2026-12-23T17:56:03Z"
   },
   "KXTURKEYS-01NOV26-T16000": {
-    "status": "active",
-    "checked_at": "2026-12-22T19:42:09Z",
-    "close_time": "2026-12-23T19:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-23T23:09:26Z",
+    "close_time": "2026-12-23T19:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-23T23:09:26Z"
   },
   "KXTURKEYS-01NOV26-T17000": {
-    "status": "active",
-    "checked_at": "2026-12-22T19:42:09Z",
-    "close_time": "2026-12-23T19:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-23T23:09:26Z",
+    "close_time": "2026-12-23T19:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-23T23:09:26Z"
   },
   "KXUE-MEX26NOV-2.8": {
     "status": "active",
