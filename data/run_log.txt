@@ -288,3 +288,11 @@ bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?li
 [2026-12-23T10:20:40Z] forecast scores: checked 6 of 6 markets due
 [2026-12-23T10:20:42Z] keys check: FRED missing, EIA missing
 [2026-12-23T10:20:42Z] cycle done (no errors)
+[2026-12-23T17:56:03Z] settle: v1-0027 LOST -10.62
+[2026-12-23T17:56:03Z] settle: v1-0032 LOST -10.22
+[2026-12-23T17:56:03Z] settle: v1-0037 LOST -10.06
+[2026-12-23T17:56:04Z] settle: v1-0042 LOST -10.38
+[2026-12-23T17:57:52Z] candidates: scanned 132821 markets (complete), 3049 eligible events, 1507 sports skipped among the first 6000, 300 written
+[2026-12-23T17:57:58Z] forecast scores: checked 38 of 38 markets due
+[2026-12-23T17:58:00Z] keys check: FRED missing, EIA missing
+[2026-12-23T17:58:00Z] cycle done (no errors)
