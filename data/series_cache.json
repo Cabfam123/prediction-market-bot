@@ -408,5 +408,25 @@
     "fee_type": "quadratic",
     "fee_multiplier": 1.0,
     "category": "Science and Technology"
+  },
+  "KXSCFI": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXAAAGASM": {
+    "fee_type": "quadratic_with_maker_fees",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXAAAGASWNJ": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXTRUMPGOLFD": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Politics"
   }
 }

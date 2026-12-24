@@ -313,3 +313,10 @@ bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?li
 [2026-12-24T11:39:30Z] candidates: scanned 146832 markets (complete), 2681 eligible events, 1140 sports skipped among the first 6000, 300 written
 [2026-12-24T11:39:33Z] keys check: FRED ok, EIA ok
 [2026-12-24T11:39:33Z] cycle done (no errors)
+[2026-12-24T18:54:11Z] settle: v1-0039 LOST -10.54
+[2026-12-24T18:54:15Z] trade: BET v1-0045 YES KXAAAGASM-26DEC31-3.30 x13 @ 0.73 + fee 0.18 (edge +0.196)
+[2026-12-24T18:54:16Z] trade: BET v1-0046 YES KXAAAGASWNJ-26DEC28-3.3600 x12 @ 0.81 + fee 0.13 (edge +0.099)
+[2026-12-24T18:55:53Z] candidates: scanned 133123 markets (complete), 2796 eligible events, 1250 sports skipped among the first 6000, 300 written
+[2026-12-24T18:56:02Z] forecast scores: checked 57 of 57 markets due
+[2026-12-24T18:56:04Z] keys check: FRED ok, EIA ok
+[2026-12-24T18:56:04Z] cycle done (no errors)
