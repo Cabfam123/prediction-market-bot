@@ -326,3 +326,5 @@ bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?li
 [2026-12-25T03:26:16Z] keys check: FRED ok, EIA ok
 [2026-12-25T03:26:16Z] cycle done (no errors)
 [2026-12-25T03:35:56Z] cycle done (no errors)
+[2026-12-25T03:54:49Z] facts: test sheet built, 71 events covered, sections {'Economic data (FRED)': 39, 'Energy (EIA)': 18, 'Gas prices (AAA)': 17, 'Airport traffic (TSA)': 1, 'Weather': 13}, 16s
+[2026-12-25T03:54:49Z] cycle done (no errors)

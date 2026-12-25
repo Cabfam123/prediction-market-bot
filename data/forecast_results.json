@@ -3330,7 +3330,10 @@
     "close_time": "2026-12-23T06:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will the Bank of Thailand hike more than 25bps at the December Monetary Policy Committee Meeting?",
+    "yes_means": "Hike more than 25bps",
+    "rules": "If the Bank of Thailand takes the action of hike more than 25bps at its December Monetary Policy Committee Meeting, then the market resolves to Yes."
   },
   "KXJPSGINFL-26DEC22-JPVSG": {
     "status": "finalized",
@@ -3338,7 +3341,10 @@
     "close_time": "2026-12-23T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will Japan Inflation Rate YoY exceed Singapore Inflation Rate YoY for November 2026?",
+    "yes_means": "Japan higher?",
+    "rules": "If Japan Inflation Rate YoY is above Singapore Inflation Rate YoY for November 2026, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC19-3.3250": {
     "status": "finalized",
@@ -3346,7 +3352,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.3250?",
+    "yes_means": "Above 3.3250",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3250 on Dec 19, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC19-3.3300": {
     "status": "finalized",
@@ -3354,7 +3363,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.3300?",
+    "yes_means": "Above 3.3300",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3300 on Dec 19, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC19-3.3350": {
     "status": "finalized",
@@ -3362,7 +3374,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.3350?",
+    "yes_means": "Above 3.3350",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3350 on Dec 19, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC19-3.3400": {
     "status": "finalized",
@@ -3370,7 +3385,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.3400?",
+    "yes_means": "Above 3.3400",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3400 on Dec 19, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC19-3.3450": {
     "status": "finalized",
@@ -3378,7 +3396,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.3450?",
+    "yes_means": "Above 3.3450",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3450 on Dec 19, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC19-3.3500": {
     "status": "finalized",
@@ -3386,7 +3407,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.3500?",
+    "yes_means": "Above 3.3500",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3500 on Dec 19, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC19-3.3550": {
     "status": "finalized",
@@ -3394,7 +3418,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.3550?",
+    "yes_means": "Above 3.3550",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3550 on Dec 19, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC19-3.3600": {
     "status": "finalized",
@@ -3402,7 +3429,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.3600?",
+    "yes_means": "Above 3.3600",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3600 on Dec 19, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC19-3.3650": {
     "status": "finalized",
@@ -3410,7 +3440,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.3650?",
+    "yes_means": "Above 3.3650",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3650 on Dec 19, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXDIESELD-26DEC19-T5.065": {
     "status": "finalized",
@@ -3418,7 +3451,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Diesel Price on December 19, 2026 be above $5.065?",
+    "yes_means": "Above $5.065",
+    "rules": "If the Diesel Price on December 19, 2026 is above $5.065, then the market resolves to Yes."
   },
   "KXDIESELD-26DEC19-T5.070": {
     "status": "finalized",
@@ -3426,7 +3462,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Diesel Price on December 19, 2026 be above $5.070?",
+    "yes_means": "Above $5.070",
+    "rules": "If the Diesel Price on December 19, 2026 is above $5.070, then the market resolves to Yes."
   },
   "KXDIESELD-26DEC19-T5.075": {
     "status": "finalized",
@@ -3434,7 +3473,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Diesel Price on December 19, 2026 be above $5.075?",
+    "yes_means": "Above $5.075",
+    "rules": "If the Diesel Price on December 19, 2026 is above $5.075, then the market resolves to Yes."
   },
   "KXDIESELD-26DEC19-T5.080": {
     "status": "finalized",
@@ -3442,7 +3484,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Diesel Price on December 19, 2026 be above $5.080?",
+    "yes_means": "Above $5.080",
+    "rules": "If the Diesel Price on December 19, 2026 is above $5.080, then the market resolves to Yes."
   },
   "KXDIESELD-26DEC19-T5.085": {
     "status": "finalized",
@@ -3450,7 +3495,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Diesel Price on December 19, 2026 be above $5.085?",
+    "yes_means": "Above $5.085",
+    "rules": "If the Diesel Price on December 19, 2026 is above $5.085, then the market resolves to Yes."
   },
   "KXDIESELD-26DEC19-T5.095": {
     "status": "finalized",
@@ -3458,7 +3506,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Diesel Price on December 19, 2026 be above $5.095?",
+    "yes_means": "Above $5.095",
+    "rules": "If the Diesel Price on December 19, 2026 is above $5.095, then the market resolves to Yes."
   },
   "KXDIESELD-26DEC19-T5.100": {
     "status": "finalized",
@@ -3466,7 +3517,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Diesel Price on December 19, 2026 be above $5.100?",
+    "yes_means": "Above $5.100",
+    "rules": "If the Diesel Price on December 19, 2026 is above $5.100, then the market resolves to Yes."
   },
   "KXDIESELD-26DEC19-T5.110": {
     "status": "finalized",
@@ -3474,7 +3528,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Diesel Price on December 19, 2026 be above $5.110?",
+    "yes_means": "Above $5.110",
+    "rules": "If the Diesel Price on December 19, 2026 is above $5.110, then the market resolves to Yes."
   },
   "KXDIESELD-26DEC19-T5.120": {
     "status": "finalized",
@@ -3482,7 +3539,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Diesel Price on December 19, 2026 be above $5.120?",
+    "yes_means": "Above $5.120",
+    "rules": "If the Diesel Price on December 19, 2026 is above $5.120, then the market resolves to Yes."
   },
   "KXDIESELD-26DEC19-T5.125": {
     "status": "finalized",
@@ -3490,7 +3550,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Diesel Price on December 19, 2026 be above $5.125?",
+    "yes_means": "Above $5.125",
+    "rules": "If the Diesel Price on December 19, 2026 is above $5.125, then the market resolves to Yes."
   },
   "KXDIESELD-26DEC19-T5.130": {
     "status": "finalized",
@@ -3498,7 +3561,10 @@
     "close_time": "2026-12-19T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Diesel Price on December 19, 2026 be above $5.130?",
+    "yes_means": "Above $5.130",
+    "rules": "If the Diesel Price on December 19, 2026 is above $5.130, then the market resolves to Yes."
   },
   "KXLORUNDROSTAT-26-Y": {
     "status": "finalized",
@@ -3506,7 +3572,10 @@
     "close_time": "2026-12-22T19:29:29Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T20:41:47Z"
+    "settled_seen_at": "2026-12-22T20:41:47Z",
+    "title": "What will the FDA's decision be on Lorundrostat by Mineralys Therapeutics on or before December 22, 2026?",
+    "yes_means": "a full approval or an accelerated approval",
+    "rules": "If the FDA's decision on Lorundrostat by Mineralys Therapeutics on or before December 22, 2026 is a full approval or an accelerated approval, the market resolves to Yes."
   },
   "KXTSAD-26DEC19-T2300000": {
     "status": "finalized",
@@ -3514,7 +3583,10 @@
     "close_time": "2026-12-20T11:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "At least 2,300,000 passengers TSA passenger screenings on December 19, 2026?",
+    "yes_means": "At least 2,300,000 passengers",
+    "rules": "If the first published number of nationwide TSA passenger screenings on December 19, 2026 is at least 2,300,000 passengers, then the market resolves to Yes."
   },
   "KXTSAD-26DEC19-T2400000": {
     "status": "finalized",
@@ -3522,7 +3594,10 @@
     "close_time": "2026-12-20T11:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "At least 2,400,000 passengers TSA passenger screenings on December 19, 2026?",
+    "yes_means": "At least 2,400,000 passengers",
+    "rules": "If the first published number of nationwide TSA passenger screenings on December 19, 2026 is at least 2,400,000 passengers, then the market resolves to Yes."
   },
   "KXTSAD-26DEC19-T2500000": {
     "status": "finalized",
@@ -3530,7 +3605,10 @@
     "close_time": "2026-12-20T11:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "At least 2,500,000 passengers TSA passenger screenings on December 19, 2026?",
+    "yes_means": "At least 2,500,000 passengers",
+    "rules": "If the first published number of nationwide TSA passenger screenings on December 19, 2026 is at least 2,500,000 passengers, then the market resolves to Yes."
   },
   "KXTSAD-26DEC19-T2600000": {
     "status": "finalized",
@@ -3538,7 +3616,10 @@
     "close_time": "2026-12-20T11:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "At least 2,600,000 passengers TSA passenger screenings on December 19, 2026?",
+    "yes_means": "At least 2,600,000 passengers",
+    "rules": "If the first published number of nationwide TSA passenger screenings on December 19, 2026 is at least 2,600,000 passengers, then the market resolves to Yes."
   },
   "KXTSAD-26DEC19-T2700000": {
     "status": "finalized",
@@ -3546,7 +3627,10 @@
     "close_time": "2026-12-20T11:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "At least 2,700,000 passengers TSA passenger screenings on December 19, 2026?",
+    "yes_means": "At least 2,700,000 passengers",
+    "rules": "If the first published number of nationwide TSA passenger screenings on December 19, 2026 is at least 2,700,000 passengers, then the market resolves to Yes."
   },
   "KXTSAW-26DEC20-A2.25": {
     "status": "finalized",
@@ -3554,7 +3638,10 @@
     "close_time": "2026-12-21T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will more than 2250000 people be **screened by the TSA** on average this week?",
+    "yes_means": "Above 2.25 million",
+    "rules": "If weekly average TSA airport screenings are above 2.25 million for the week ending December 20, 2026, according to the TSA, then the market resolves to Yes."
   },
   "KXTSAW-26DEC20-A2.30": {
     "status": "finalized",
@@ -3562,7 +3649,10 @@
     "close_time": "2026-12-21T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will more than 2300000 people be **screened by the TSA** on average this week?",
+    "yes_means": "Above 2.3 million",
+    "rules": "If weekly average TSA airport screenings are above 2.3 million for the week ending December 20, 2026, according to the TSA, then the market resolves to Yes."
   },
   "KXTSAW-26DEC20-A2.35": {
     "status": "finalized",
@@ -3570,7 +3660,10 @@
     "close_time": "2026-12-21T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will more than 2350000 people be **screened by the TSA** on average this week?",
+    "yes_means": "Above 2.35 million",
+    "rules": "If weekly average TSA airport screenings are above 2.35 million for the week ending December 20, 2026, according to the TSA, then the market resolves to Yes."
   },
   "KXTSAW-26DEC20-A2.40": {
     "status": "finalized",
@@ -3578,7 +3671,10 @@
     "close_time": "2026-12-21T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will more than 2400000 people be **screened by the TSA** on average this week?",
+    "yes_means": "Above 2.4 million",
+    "rules": "If weekly average TSA airport screenings are above 2.4 million for the week ending December 20, 2026, according to the TSA, then the market resolves to Yes."
   },
   "KXTSAW-26DEC20-A2.45": {
     "status": "finalized",
@@ -3586,7 +3682,10 @@
     "close_time": "2026-12-21T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will more than 2450000 people be **screened by the TSA** on average this week?",
+    "yes_means": "Above 2.45 million",
+    "rules": "If weekly average TSA airport screenings are above 2.45 million for the week ending December 20, 2026, according to the TSA, then the market resolves to Yes."
   },
   "KXTSAXMASPEAKDAY-26-26DEC18": {
     "status": "active",
@@ -3639,7 +3738,10 @@
     "close_time": "2026-12-23T15:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will US Strategic Petroleum Reserve for the week ending December 18, 2026 be above 259M?",
+    "yes_means": "Above 259M",
+    "rules": "If the \u201cStrategic Petroleum Reserve (SPR)\u201d value in the U.S. Petroleum Balance Sheet for the week ending December 18, 2026 is above 259 million barrels, then the market resolves to Yes."
   },
   "KXSPRLVL-26DEC23-T260": {
     "status": "finalized",
@@ -3647,7 +3749,10 @@
     "close_time": "2026-12-23T15:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will US Strategic Petroleum Reserve for the week ending December 18, 2026 be above 260M?",
+    "yes_means": "Above 260M",
+    "rules": "If the \u201cStrategic Petroleum Reserve (SPR)\u201d value in the U.S. Petroleum Balance Sheet for the week ending December 18, 2026 is above 260 million barrels, then the market resolves to Yes."
   },
   "KXCONTCLAIMS-26DEC23-T1670": {
     "status": "finalized",
@@ -3655,7 +3760,10 @@
     "close_time": "2026-12-23T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will U.S. seasonally adjusted continuing unemployment insurance claims for the week ending Dec 12, 2026 be at least 1670K?",
+    "yes_means": "At least 1670K",
+    "rules": "If the U.S. seasonally adjusted continuing unemployment insurance claims for the week ending Dec 12, 2026 is at least 1670K, then the market resolves to Yes."
   },
   "KXTGAW-26DEC21-T725": {
     "status": "finalized",
@@ -3663,7 +3771,10 @@
     "close_time": "2026-12-21T20:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Treasury General Account closing balance for December 18, 2026 be above $725 billion?",
+    "yes_means": "Above $725 billion",
+    "rules": "If the Treasury General Account closing balance for December 18, 2026 is above $725 billion, then the market resolves to Yes."
   },
   "KXTGAW-26DEC21-T750": {
     "status": "finalized",
@@ -3671,7 +3782,10 @@
     "close_time": "2026-12-21T20:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Treasury General Account closing balance for December 18, 2026 be above $750 billion?",
+    "yes_means": "Above $750 billion",
+    "rules": "If the Treasury General Account closing balance for December 18, 2026 is above $750 billion, then the market resolves to Yes."
   },
   "KXTGAW-26DEC21-T850": {
     "status": "finalized",
@@ -3679,7 +3793,10 @@
     "close_time": "2026-12-21T20:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Treasury General Account closing balance for December 18, 2026 be above $850 billion?",
+    "yes_means": "Above $850 billion",
+    "rules": "If the Treasury General Account closing balance for December 18, 2026 is above $850 billion, then the market resolves to Yes."
   },
   "KXTGAW-26DEC21-T875": {
     "status": "finalized",
@@ -3687,7 +3804,10 @@
     "close_time": "2026-12-21T20:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Treasury General Account closing balance for December 18, 2026 be above $875 billion?",
+    "yes_means": "Above $875 billion",
+    "rules": "If the Treasury General Account closing balance for December 18, 2026 is above $875 billion, then the market resolves to Yes."
   },
   "KXTGAW-26DEC21-T900": {
     "status": "finalized",
@@ -3695,7 +3815,10 @@
     "close_time": "2026-12-21T20:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Treasury General Account closing balance for December 18, 2026 be above $900 billion?",
+    "yes_means": "Above $900 billion",
+    "rules": "If the Treasury General Account closing balance for December 18, 2026 is above $900 billion, then the market resolves to Yes."
   },
   "KXCHIBUDGET-27-26DEC21": {
     "status": "finalized",
@@ -3703,7 +3826,10 @@
     "close_time": "2026-12-21T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Chicago's City Council pass its 2027 budget before Dec 21, 2026?",
+    "yes_means": "Before Dec 21, 2026",
+    "rules": "If the Chicago City Council passes the city's 2027 budget after Issuance and before Dec 21, 2026 (ET), then the market resolves to Yes."
   },
   "KXCHIBUDGET-27-26DEC25": {
     "status": "active",
@@ -3721,7 +3847,10 @@
     "close_time": "2026-12-21T08:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Hong Kong\u2019s headline Composite CPI inflation rate (YoY) for November 2026 be above 1.9%?",
+    "yes_means": "Above 1.9%",
+    "rules": "If Hong Kong\u2019s headline Composite CPI inflation rate (YoY) for November 2026 is above 1.9%, then the market resolves to Yes."
   },
   "KXHKCPIYOY-26DEC21-T2.0": {
     "status": "finalized",
@@ -3729,7 +3858,10 @@
     "close_time": "2026-12-21T08:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Hong Kong\u2019s headline Composite CPI inflation rate (YoY) for November 2026 be above 2.0%?",
+    "yes_means": "Above 2.0%",
+    "rules": "If Hong Kong\u2019s headline Composite CPI inflation rate (YoY) for November 2026 is above 2.0%, then the market resolves to Yes."
   },
   "KXHKCPIYOY-26DEC21-T2.1": {
     "status": "finalized",
@@ -3737,7 +3869,10 @@
     "close_time": "2026-12-21T08:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Hong Kong\u2019s headline Composite CPI inflation rate (YoY) for November 2026 be above 2.1%?",
+    "yes_means": "Above 2.1%",
+    "rules": "If Hong Kong\u2019s headline Composite CPI inflation rate (YoY) for November 2026 is above 2.1%, then the market resolves to Yes."
   },
   "KXHKCPIYOY-26DEC21-T2.3": {
     "status": "finalized",
@@ -3745,7 +3880,10 @@
     "close_time": "2026-12-21T08:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Hong Kong\u2019s headline Composite CPI inflation rate (YoY) for November 2026 be above 2.3%?",
+    "yes_means": "Above 2.3%",
+    "rules": "If Hong Kong\u2019s headline Composite CPI inflation rate (YoY) for November 2026 is above 2.3%, then the market resolves to Yes."
   },
   "KXHKCPIYOY-26DEC21-T2.4": {
     "status": "finalized",
@@ -3753,7 +3891,10 @@
     "close_time": "2026-12-21T08:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Hong Kong\u2019s headline Composite CPI inflation rate (YoY) for November 2026 be above 2.4%?",
+    "yes_means": "Above 2.4%",
+    "rules": "If Hong Kong\u2019s headline Composite CPI inflation rate (YoY) for November 2026 is above 2.4%, then the market resolves to Yes."
   },
   "KXHKCPIYOY-26DEC21-T2.5": {
     "status": "finalized",
@@ -3761,7 +3902,10 @@
     "close_time": "2026-12-21T08:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Hong Kong\u2019s headline Composite CPI inflation rate (YoY) for November 2026 be above 2.5%?",
+    "yes_means": "Above 2.5%",
+    "rules": "If Hong Kong\u2019s headline Composite CPI inflation rate (YoY) for November 2026 is above 2.5%, then the market resolves to Yes."
   },
   "KXCFNAI-26DEC21-T-0.30": {
     "status": "finalized",
@@ -3769,7 +3913,10 @@
     "close_time": "2026-12-21T13:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Chicago Fed National Activity Index for November 2026 be above -0.30?",
+    "yes_means": "Above -0.30",
+    "rules": "If the Chicago Fed National Activity Index for November 2026 is above -0.30, then the market resolves to Yes."
   },
   "KXCFNAI-26DEC21-T-0.20": {
     "status": "finalized",
@@ -3777,7 +3924,10 @@
     "close_time": "2026-12-21T13:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Chicago Fed National Activity Index for November 2026 be above -0.20?",
+    "yes_means": "Above -0.20",
+    "rules": "If the Chicago Fed National Activity Index for November 2026 is above -0.20, then the market resolves to Yes."
   },
   "KXCFNAI-26DEC21-T-0.10": {
     "status": "finalized",
@@ -3785,7 +3935,10 @@
     "close_time": "2026-12-21T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Chicago Fed National Activity Index for November 2026 be above -0.10?",
+    "yes_means": "Above -0.10",
+    "rules": "If the Chicago Fed National Activity Index for November 2026 is above -0.10, then the market resolves to Yes."
   },
   "KXCFNAI-26DEC21-T0.00": {
     "status": "finalized",
@@ -3793,7 +3946,10 @@
     "close_time": "2026-12-21T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Chicago Fed National Activity Index for November 2026 be above 0.00?",
+    "yes_means": "Above 0.00",
+    "rules": "If the Chicago Fed National Activity Index for November 2026 is above 0.00, then the market resolves to Yes."
   },
   "KXCFNAI-26DEC21-T0.10": {
     "status": "finalized",
@@ -3801,7 +3957,10 @@
     "close_time": "2026-12-21T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Chicago Fed National Activity Index for November 2026 be above 0.10?",
+    "yes_means": "Above 0.10",
+    "rules": "If the Chicago Fed National Activity Index for November 2026 is above 0.10, then the market resolves to Yes."
   },
   "KXCFNAI-26DEC21-T0.20": {
     "status": "finalized",
@@ -3809,7 +3968,10 @@
     "close_time": "2026-12-21T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Chicago Fed National Activity Index for November 2026 be above 0.20?",
+    "yes_means": "Above 0.20",
+    "rules": "If the Chicago Fed National Activity Index for November 2026 is above 0.20, then the market resolves to Yes."
   },
   "KXCFNAI-26DEC21-T0.30": {
     "status": "finalized",
@@ -3817,7 +3979,10 @@
     "close_time": "2026-12-21T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Chicago Fed National Activity Index for November 2026 be above 0.30?",
+    "yes_means": "Above 0.30",
+    "rules": "If the Chicago Fed National Activity Index for November 2026 is above 0.30, then the market resolves to Yes."
   },
   "KXCBDTHAILAND-26DEC23-H25": {
     "status": "finalized",
@@ -3825,7 +3990,10 @@
     "close_time": "2026-12-23T06:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will the Bank of Thailand hike 1-25bps at the December Monetary Policy Committee Meeting?",
+    "yes_means": "Hike 1-25bps",
+    "rules": "If the Bank of Thailand takes the action of hike 1-25bps at its December Monetary Policy Committee Meeting, then the market resolves to Yes."
   },
   "KXNHSALES-26DEC23-T640000": {
     "status": "finalized",
@@ -3833,7 +4001,10 @@
     "close_time": "2026-12-23T14:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will US new home sales for November 2026 be above 640,000?",
+    "yes_means": "Above 640,000",
+    "rules": "If US new home sales (New Residential Sales) for November 2026 (seasonally adjusted annual rate, SAAR, reported in thousands of homes) is above 640,000, then the market resolves to Yes."
   },
   "KXNHSALES-26DEC23-T660000": {
     "status": "finalized",
@@ -3841,7 +4012,10 @@
     "close_time": "2026-12-23T14:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will US new home sales for November 2026 be above 660,000?",
+    "yes_means": "Above 660,000",
+    "rules": "If US new home sales (New Residential Sales) for November 2026 (seasonally adjusted annual rate, SAAR, reported in thousands of homes) is above 660,000, then the market resolves to Yes."
   },
   "KXNHSALES-26DEC23-T680000": {
     "status": "finalized",
@@ -3849,7 +4023,10 @@
     "close_time": "2026-12-23T14:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will US new home sales for November 2026 be above 680,000?",
+    "yes_means": "Above 680,000",
+    "rules": "If US new home sales (New Residential Sales) for November 2026 (seasonally adjusted annual rate, SAAR, reported in thousands of homes) is above 680,000, then the market resolves to Yes."
   },
   "KXUSHOME-26DEC23-T380000": {
     "status": "finalized",
@@ -3857,7 +4034,10 @@
     "close_time": "2026-12-23T14:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 be above $380,000?",
+    "yes_means": "Above $380,000",
+    "rules": "If the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 is above $380,000, then the market resolves to Yes."
   },
   "KXUSHOME-26DEC23-T395000": {
     "status": "finalized",
@@ -3865,7 +4045,10 @@
     "close_time": "2026-12-23T14:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 be above $395,000?",
+    "yes_means": "Above $395,000",
+    "rules": "If the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 is above $395,000, then the market resolves to Yes."
   },
   "KXUSHOME-26DEC23-T400000": {
     "status": "finalized",
@@ -3873,7 +4056,10 @@
     "close_time": "2026-12-23T14:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 be above $400,000?",
+    "yes_means": "Above $400,000",
+    "rules": "If the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 is above $400,000, then the market resolves to Yes."
   },
   "KXUSHOME-26DEC23-T405000": {
     "status": "finalized",
@@ -3881,7 +4067,10 @@
     "close_time": "2026-12-23T14:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 be above $405,000?",
+    "yes_means": "Above $405,000",
+    "rules": "If the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 is above $405,000, then the market resolves to Yes."
   },
   "KXUSHOME-26DEC23-T410000": {
     "status": "finalized",
@@ -3889,7 +4078,10 @@
     "close_time": "2026-12-23T14:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 be above $410,000?",
+    "yes_means": "Above $410,000",
+    "rules": "If the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 is above $410,000, then the market resolves to Yes."
   },
   "KXUSHOME-26DEC23-T415000": {
     "status": "finalized",
@@ -3897,7 +4089,10 @@
     "close_time": "2026-12-23T14:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 be above $415,000?",
+    "yes_means": "Above $415,000",
+    "rules": "If the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 is above $415,000, then the market resolves to Yes."
   },
   "KXTURKEYS-01NOV26-T16000": {
     "status": "finalized",
@@ -3905,7 +4100,10 @@
     "close_time": "2026-12-23T19:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-23T23:09:26Z"
+    "settled_seen_at": "2026-12-23T23:09:26Z",
+    "title": "US turkey slaughter above 16 million in November 2026?",
+    "yes_means": "Above 16 million",
+    "rules": "If total U.S. federally inspected turkey slaughter for November 2026 is above 16 million turkeys, the market resolves to Yes."
   },
   "KXTURKEYS-01NOV26-T17000": {
     "status": "finalized",
@@ -3913,7 +4111,10 @@
     "close_time": "2026-12-23T19:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-23T23:09:26Z"
+    "settled_seen_at": "2026-12-23T23:09:26Z",
+    "title": "US turkey slaughter above 17 million in November 2026?",
+    "yes_means": "Above 17 million",
+    "rules": "If total U.S. federally inspected turkey slaughter for November 2026 is above 17 million turkeys, the market resolves to Yes."
   },
   "KXUE-MEX26NOV-2.8": {
     "status": "finalized",
@@ -3921,7 +4122,10 @@
     "close_time": "2026-12-24T12:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Mexico unemployment rate in November 2026?",
+    "yes_means": "Above 2.8%",
+    "rules": "If the Mexico unemployment rate is above 2.8% for November 2026, then the market resolves to Yes."
   },
   "KXUE-MEX26NOV-2.9": {
     "status": "finalized",
@@ -3929,7 +4133,10 @@
     "close_time": "2026-12-24T12:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Mexico unemployment rate in November 2026?",
+    "yes_means": "Above 2.9%",
+    "rules": "If the Mexico unemployment rate is above 2.9% for November 2026, then the market resolves to Yes."
   },
   "KXUE-MEX26NOV-3.0": {
     "status": "finalized",
@@ -3937,7 +4144,10 @@
     "close_time": "2026-12-24T12:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Mexico unemployment rate in November 2026?",
+    "yes_means": "Above 3.0%",
+    "rules": "If the Mexico unemployment rate is above 3.0% for November 2026, then the market resolves to Yes."
   },
   "KXUE-MEX26NOV-3.4": {
     "status": "finalized",
@@ -3945,7 +4155,10 @@
     "close_time": "2026-12-24T12:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Mexico unemployment rate in November 2026?",
+    "yes_means": "Above 3.4%",
+    "rules": "If the Mexico unemployment rate is above 3.4% for November 2026, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.06": {
     "status": "finalized",
@@ -3953,7 +4166,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.06%?",
+    "yes_means": "Above 7.06%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.06%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.07": {
     "status": "finalized",
@@ -3961,7 +4177,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.07%?",
+    "yes_means": "Above 7.07%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.07%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.08": {
     "status": "finalized",
@@ -3969,7 +4188,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.08%?",
+    "yes_means": "Above 7.08%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.08%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.12": {
     "status": "finalized",
@@ -3977,7 +4199,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.12%?",
+    "yes_means": "Above 7.12%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.12%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.13": {
     "status": "finalized",
@@ -3985,7 +4210,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.13%?",
+    "yes_means": "Above 7.13%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.13%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.14": {
     "status": "finalized",
@@ -3993,7 +4221,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.14%?",
+    "yes_means": "Above 7.14%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.14%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.15": {
     "status": "finalized",
@@ -4001,7 +4232,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.15%?",
+    "yes_means": "Above 7.15%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.15%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.16": {
     "status": "finalized",
@@ -4009,7 +4243,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.16%?",
+    "yes_means": "Above 7.16%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.16%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.17": {
     "status": "finalized",
@@ -4017,7 +4254,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.17%?",
+    "yes_means": "Above 7.17%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.17%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.18": {
     "status": "finalized",
@@ -4025,7 +4265,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.18%?",
+    "yes_means": "Above 7.18%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.18%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.19": {
     "status": "finalized",
@@ -4033,7 +4276,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.19%?",
+    "yes_means": "Above 7.19%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.19%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.20": {
     "status": "finalized",
@@ -4041,7 +4287,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.20%?",
+    "yes_means": "Above 7.20%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.20%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.21": {
     "status": "finalized",
@@ -4049,7 +4298,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.21%?",
+    "yes_means": "Above 7.21%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.21%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.22": {
     "status": "finalized",
@@ -4057,7 +4309,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.22%?",
+    "yes_means": "Above 7.22%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.22%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.23": {
     "status": "finalized",
@@ -4065,7 +4320,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.23%?",
+    "yes_means": "Above 7.23%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.23%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.24": {
     "status": "finalized",
@@ -4073,7 +4331,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.24%?",
+    "yes_means": "Above 7.24%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.24%, then the market resolves to Yes."
   },
   "KX30YMORTW-26DEC24-T7.25": {
     "status": "finalized",
@@ -4081,7 +4342,10 @@
     "close_time": "2026-12-24T16:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-24T18:54:11Z"
+    "settled_seen_at": "2026-12-24T18:54:11Z",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.25%?",
+    "yes_means": "Above 7.25%",
+    "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.25%, then the market resolves to Yes."
   },
   "KXTSAW-26DEC27-A2.50": {
     "status": "active",
@@ -4194,7 +4458,10 @@
     "close_time": "2026-12-23T14:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 be above $370,000?",
+    "yes_means": "Above $370,000",
+    "rules": "If the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 is above $370,000, then the market resolves to Yes."
   },
   "KXUSHOME-26DEC23-T375000": {
     "status": "finalized",
@@ -4202,7 +4469,10 @@
     "close_time": "2026-12-23T14:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 be above $375,000?",
+    "yes_means": "Above $375,000",
+    "rules": "If the Median Sales Price for New Houses Sold in the United States (MSPNHSUS) for November 2026 is above $375,000, then the market resolves to Yes."
   },
   "KXCONTCLAIMS-26DEC23-T1680": {
     "status": "finalized",
@@ -4210,7 +4480,10 @@
     "close_time": "2026-12-23T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-23T17:56:03Z"
+    "settled_seen_at": "2026-12-23T17:56:03Z",
+    "title": "Will U.S. seasonally adjusted continuing unemployment insurance claims for the week ending Dec 12, 2026 be at least 1680K?",
+    "yes_means": "At least 1680K",
+    "rules": "If the U.S. seasonally adjusted continuing unemployment insurance claims for the week ending Dec 12, 2026 is at least 1680K, then the market resolves to Yes."
   },
   "KXBWAYATTENDANCEW-26DEC27-A330000": {
     "status": "active",
