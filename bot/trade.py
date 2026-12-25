@@ -5,7 +5,7 @@ import os
 from datetime import timedelta
 
 from . import kalshi, pricing
-from .config import (EXCLUDED_CATEGORIES, FORECAST_MAX_AGE_HOURS, MAX_DAYS_TO_SETTLE,
+from .config import (EXCLUDED_CATEGORIES, FORECAST_MAX_AGE_HOURS, GAP_LIMIT, MAX_DAYS_TO_SETTLE,
                      MIN_CONTRACT_PRICE, PROB_CEIL, PROB_FLOOR, SAFETY_MARGIN, VERSION)
 from .candidates import settle_time
 from .info import Info
@@ -147,11 +147,16 @@ def run(now):
                                              "outcome": "skipped: only long shots or nothing on offer"})
                     continue
                 qualifies = best["edge"] >= SAFETY_MARGIN
+                outcome = "qualifies" if qualifies else f"no bet: edge {best['edge']:+.3f} below {SAFETY_MARGIN:.2f}"
+                if qualifies and GAP_LIMIT is not None and best["midpoint_side"] is not None \
+                        and round(best["prob_side"] - best["midpoint_side"], 4) > GAP_LIMIT:
+                    qualifies = False  # rule 14; another market in this event may still qualify
+                    outcome = (f"no bet: gap {100 * (best['prob_side'] - best['midpoint_side']):.0f} points "
+                               f"over the {100 * GAP_LIMIT:.0f}-point limit (rule 14)")
                 append_jsonl(DECISIONS, {
                     **rec, "prob_yes": p, "prob_yes_used": p_used, "market_midpoint_yes": mid_yes,
                     "best_side": best["side"], "all_in_per_contract": best["all_in_per_contract"],
-                    "edge": best["edge"],
-                    "outcome": "qualifies" if qualifies else f"no bet: edge {best['edge']:+.3f} below {SAFETY_MARGIN:.2f}",
+                    "edge": best["edge"], "outcome": outcome,
                 })
                 if qualifies:
                     options.append((best, item, m, p, p_used))

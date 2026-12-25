@@ -44,32 +44,36 @@
           "state": "Done"
         },
         {
-          "text": "Drop dead events (nobody buying or selling on one side)",
-          "state": "To do"
+          "text": "Drop dead events: built, switches on with version 2. Version 1 only counts how many it would drop.",
+          "state": "Done"
         },
         {
-          "text": "Daily fact sheet of official numbers: FRED, EIA, Treasury, TSA, AAA if its site allows it. No Kalshi prices.",
-          "state": "To do"
+          "text": "Big-gap rule (no bet over 30 points apart, with fallback to another market in the same event): built and tested, switches on with version 2",
+          "state": "Done"
         },
         {
-          "text": "Weather forecasts for temperature markets: the range of 31 forecasts, plus the National Weather Service",
-          "state": "To do"
+          "text": "Daily fact sheet of official numbers (FRED, EIA, Treasury, TSA, AAA if its site allows it), no Kalshi prices: built, running as a private test copy",
+          "state": "Testing"
         },
         {
-          "text": "Typical moves from history",
-          "state": "To do"
+          "text": "Weather forecasts for temperature markets: the range of 31 forecasts, the National Weather Service forecast, and today's readings so far",
+          "state": "Testing"
         },
         {
-          "text": "Big-gap rule: no bet when the bot and the market are more than 30 points apart, with fallback to another market in the same event",
-          "state": "To do"
+          "text": "Typical moves from history, plus the robot's own daily AAA history",
+          "state": "Testing"
         },
         {
-          "text": "Research reads the fact sheet before choosing events",
+          "text": "Research reads the fact sheet before choosing events (new research instructions)",
           "state": "To do"
         },
         {
           "text": "Events per day: 8, 12, or a helper per event sized by usage",
           "state": "Waiting on you"
+        },
+        {
+          "text": "Switch bookkeeping: version 2 numbering, version 1's final record on the dashboard, rule 14 in the success rules",
+          "state": "To do"
         },
         {
           "text": "Test everything, then switch with your yes (the count restarts at 0)",
@@ -160,9 +164,9 @@
       "kind": "helper",
       "order": 24,
       "name": "Weekly review",
-      "status": "Being built",
+      "status": "Running",
       "view": null,
-      "what": "Weekly post-mortems and a lessons list, saved only. Nothing uses them yet."
+      "what": "Every Sunday at 1:34 PM Pacific (first run Dec 27): post-mortems and a lessons list, saved only. Nothing uses them yet."
     }
   ]
 }

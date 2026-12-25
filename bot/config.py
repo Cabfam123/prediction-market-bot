@@ -33,6 +33,13 @@ CANDIDATE_REFRESH_HOURS = 3
 # --- Forecasts ---------------------------------------------------------------
 FORECAST_MAX_AGE_HOURS = 24  # forecasts older than this are not bet on
 
+# --- Version 2 (built in advance; all of it stays OFF while VERSION is "v1") --
+V2 = VERSION == "v2"
+DROP_DEAD_EVENTS = V2        # leave out events with nobody buying or selling on one side
+GAP_LIMIT = 0.30 if V2 else None   # rule 14: no bet when the bot and the market are more than 30 points apart
+FACT_SHEET_LIVE = V2         # research reads data/facts.md; before that it is only a test copy
+FACTS_TEST_EVERY_HOURS = 3   # how often the test copy is rebuilt
+
 # --- Scoring (SUCCESS-RULES.md) ---------------------------------------------
 TEST_SIZE = 150
 LUCK_REPLAYS = 10000

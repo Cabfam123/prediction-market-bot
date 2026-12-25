@@ -8,7 +8,7 @@ from datetime import timedelta
 
 from . import kalshi
 from .config import (CANDIDATE_LOOKAHEAD_EVENTS, CANDIDATE_MAX_DAYS, CANDIDATE_MIN_HOURS,
-                     CANDIDATE_REFRESH_HOURS, EXCLUDED_CATEGORIES, MAX_CANDIDATE_EVENTS,
+                     CANDIDATE_REFRESH_HOURS, DROP_DEAD_EVENTS, EXCLUDED_CATEGORIES, MAX_CANDIDATE_EVENTS,
                      MAX_MARKET_PAGES, MAX_MARKETS_PER_EVENT, MIN_MARKET_VOLUME, VERSION)
 from .info import Info
 from .store import (BETS, CANDIDATES, CANDIDATES_INDEX, STATE, iso, log, parse_time, read_json,
@@ -25,6 +25,20 @@ def _clip(text, n):
 
 
 LIST_FORMAT = 4  # bump to force a rebuild after changing how the list is made
+
+
+def two_sided(m):
+    """True when someone is bidding on both YES and NO, so a price exists to bet against.
+    Used only to drop dead events; the price itself never goes on the list (rule 8)."""
+    def bid(side):
+        d = kalshi.dollars(m.get(f"{side}_bid_dollars"))
+        if d is None and m.get(f"{side}_bid") is not None:
+            try:
+                d = float(m.get(f"{side}_bid")) / 100.0
+            except (TypeError, ValueError):
+                d = None
+        return d or 0.0
+    return bid("yes") > 0 and bid("no") > 0
 
 
 def maybe_build(now):
@@ -70,6 +84,13 @@ def build(now):
     by_event = {}
     for m in markets:
         by_event.setdefault(m["event_ticker"], []).append(m)
+    dead = [e for e, ms in by_event.items() if not any(two_sided(m) for m in ms)]
+    if DROP_DEAD_EVENTS:
+        for e in dead:
+            by_event.pop(e, None)
+        log(f"candidates: dropped {len(dead)} dead events (nobody buying or selling on one side)")
+    else:
+        log(f"candidates: {len(dead)} of {len(by_event)} eligible events look dead (version 2 would drop them)")
 
     # Look at the soonest-settling events, sort them into categories, then
     # take one event from each category in turn so the list stays varied.
