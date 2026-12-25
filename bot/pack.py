@@ -1,0 +1,396 @@
+"""The research pack (version 2): one short page with everything research needs.
+
+The robot sorts the candidate list into two lanes:
+- Quick lane: events the fact sheet covers. The pack shows the official numbers,
+  the typical moves, each market's line and how far the latest number is from it.
+  Research forecasts these from the pack alone, without searching the web.
+- Deep lane: events that need news. The pack shows the rules, the markets and a
+  few recent headlines from GDELT's free news index, so research starts ahead.
+
+It NEVER includes Kalshi prices or anything worked out from them (rule 8). The
+only thing it reads from Kalshi is each market's line (its strike), which is in
+the rules anyway. Headlines that mention odds, betting or prediction markets are
+thrown out.
+
+Before the switch to version 2 the pack is a test copy only: the "pack-test"
+git tag, which version 1's research never reads.
+"""
+import glob
+import json
+import os
+import re
+import time
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+
+from . import facts as F
+from . import kalshi
+from .config import (DEEP_LIST, DEEP_PICK, PACK_MIN_HOURS, QUICK_LIST, QUICK_PER_TOPIC, QUICK_PICK,
+                     RELOOK_DAYS)
+from .store import CANDIDATES, DATA, FORECASTS, ROOT, iso, log, parse_time, read_json
+
+FORMAT = 1  # bump to rebuild the pack (and the fact sheet with it) on the next run
+LIVE_MD = os.path.join(DATA, "research_pack.md")
+LIVE_JSON = os.path.join(DATA, "research_pack.json")
+TEST_OUT = os.path.join(ROOT, ".dashboard", "pack_test.md")
+GDELT = "https://api.gdeltproject.org/api/v2/doc/doc"
+HEADLINE_BUDGET_S = 150
+GDELT_GAP_S = 6  # GDELT asks for one request every 5 seconds
+MAX_MARKETS_SHOWN = 16
+
+ODDS = re.compile(r"kalshi|polymarket|predictit|manifold|metaculus|prediction[- ]market|\bodds\b|betting|"
+                  r"\bbettors?\b|\bbets?\b|wager|sportsbook|bookmaker|bookies|draftkings|fanduel|bet365|betmgm|"
+                  r"implied probabilit|fedwatch|\bpric(?:ed|es|ing) in\b|futures (?:imply|show|point)|"
+                  r"traders (?:see|price|bet)", re.I)
+BAD_DOMAINS = ("kalshi", "polymarket", "predictit", "oddschecker", "covers.com", "actionnetwork", "vegasinsider",
+               "oddsshark", "sportsbookreview", "manifold.markets", "metaculus")
+STOP = set("""will would the a an of on in at to for by and or be is are was were with from this that than what which
+who how when where whether more less above below over under end ending close closing price prices rate rates week
+weekly month monthly year yearly annual day daily today tomorrow tonight new top next last first between before after
+during least most much many any each per get gets hit hits reach reaches see sees issue issues make makes take
+announce announces say says said number total count highest lowest high low exceed exceeds yes official officially
+confirm confirmed become becomes""".split())
+CALENDAR = set("""jan january feb february mar march apr april may jun june jul july aug august sep sept september oct
+october nov november dec december mon monday tue tuesday wed wednesday thu thursday fri friday sat saturday sun
+sunday est edt utc""".split())
+
+
+# ------------------------------------------------------------------ helpers
+
+def _settles(ev):
+    ts = [parse_time(m.get("expected_settlement_time") or m.get("close_time")) for m in ev.get("markets", [])]
+    ts = [t for t in ts if t]
+    return min(ts) if ts else None
+
+
+def _when(t, now):
+    return f"{t.strftime('%a %b %d %H:%M')} UTC ({max(0, (t - now).total_seconds()) / 3600:.0f} h left)"
+
+
+def _clip(text, n):
+    text = re.sub(r"\s+", " ", (text or "")).strip()
+    return text if len(text) <= n else text[: n - 3] + "..."
+
+
+def last_looks():
+    """event ticker -> time of its latest real forecast."""
+    out = {}
+    for path in glob.glob(os.path.join(FORECASTS, "*.json")):
+        try:
+            with open(path, encoding="utf-8") as f:
+                d = json.load(f)
+        except (OSError, ValueError):
+            continue
+        if not isinstance(d, dict) or d.get("dry_run"):
+            continue
+        t = parse_time(d.get("made_at"))
+        for fc in d.get("forecasts") or []:
+            et = fc.get("event_ticker") if isinstance(fc, dict) else None
+            if et and t and (et not in out or t > out[et]):
+                out[et] = t
+    return out
+
+
+def subsections(md):
+    """Fact-sheet topic heading -> its lines (without the events list line)."""
+    out, cur = {}, None
+    for line in md.splitlines():
+        if line.startswith("### "):
+            cur = line[4:].strip()
+            out[cur] = []
+        elif line.startswith("## "):
+            cur = None
+        elif cur is not None and line.strip() and not line.startswith("- Events on today's list"):
+            out[cur].append(line)
+    return out
+
+
+def strikes(event_ticker):
+    """market ticker -> its line. Only the strike fields are kept: no prices (rule 8)."""
+    out = {}
+    try:
+        data = kalshi.get("/markets", {"event_ticker": event_ticker, "limit": 200}, retries=2)
+    except kalshi.KalshiError:
+        return out
+    for m in data.get("markets") or []:
+        out[m.get("ticker")] = {k: m.get(k) for k in ("strike_type", "floor_strike", "cap_strike")}
+    return out
+
+
+def _f(x):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return None
+
+
+def _g(x):
+    return f"{x:g}"
+
+
+def distance(value, k, label="latest"):
+    """How far the latest number (or forecast) is from a market's line, in words."""
+    if value is None or not k:
+        return None
+    t, lo, hi = k.get("strike_type"), _f(k.get("floor_strike")), _f(k.get("cap_strike"))
+    if t in ("greater", "greater_or_equal") and lo is not None:
+        d = value - lo
+        return f"{label} is {F._num(abs(d))} {'above' if d >= 0 else 'below'} the line ({_g(lo)})"
+    if t in ("less", "less_or_equal") and hi is not None:
+        d = value - hi
+        return f"{label} is {F._num(abs(d))} {'above' if d >= 0 else 'below'} the line ({_g(hi)})"
+    if t == "between" and lo is not None and hi is not None:
+        if lo <= value <= hi:
+            return f"{label} is inside this range ({_g(lo)} to {_g(hi)})"
+        d = value - hi if value > hi else value - lo
+        return f"{label} is {F._num(abs(d))} {'above' if d > 0 else 'below'} this range ({_g(lo)} to {_g(hi)})"
+    return None
+
+
+# ---------------------------------------------------------------- headlines
+
+class _Clock:
+    def __init__(self):
+        self.start, self.last, self.calls = time.time(), 0.0, 0
+
+    def left(self):
+        return HEADLINE_BUDGET_S - (time.time() - self.start)
+
+
+def query_words(title):
+    """Up to 3 search words from an event title: names first, then the longest other words."""
+    names, other = [], []
+    for i, w in enumerate(re.findall(r"[A-Za-z][A-Za-z0-9']*", title or "")):
+        w = re.sub(r"'s$", "", w).strip("'")
+        lw = w.lower()
+        if "'" in w or lw in STOP or lw in CALENDAR or len(w) < 3 or (len(w) == 3 and not w.isupper()):
+            continue
+        if lw in (x.lower() for x in names + other):
+            continue
+        (names if (w.isupper() or (w[0].isupper() and i > 0)) else other).append(w)
+    other.sort(key=len, reverse=True)
+    return (names[:2] + other)[:3]
+
+
+def headlines(title, clock, since=None, n=4):
+    """Up to n recent English headlines for an event title, newest first, odds stories removed.
+    Returns (list, note). Each item: {"date", "domain", "title"}."""
+    words = query_words(title)
+    if not words:
+        return [], "no search words in the title"
+    if clock.left() < 25:
+        return [], "not fetched this run (out of time)"
+    wait = GDELT_GAP_S - (time.time() - clock.last)
+    if wait > 0:
+        time.sleep(wait)
+    params = {"query": " ".join(words) + " sourcelang:english", "mode": "artlist", "maxrecords": "25",
+              "format": "json", "timespan": "4d", "sort": "datedesc"}
+    req = urllib.request.Request(GDELT + "?" + urllib.parse.urlencode(params), headers={"User-Agent": F.UA})
+    clock.last, clock.calls = time.time(), clock.calls + 1
+    try:
+        with urllib.request.urlopen(req, timeout=min(25, max(5, clock.left() - 5))) as resp:
+            body = resp.read().decode("utf-8", "replace")
+        arts = json.loads(body).get("articles") or []
+    except Exception as e:  # GDELT down, slow, or answered with a text message
+        return [], f"not available this run ({type(e).__name__})"
+    out, seen = [], set()
+    for a in arts:
+        t, dom = _clip(a.get("title"), 120), (a.get("domain") or "").lower()
+        if not t or ODDS.search(t) or any(b in dom for b in BAD_DOMAINS):
+            continue
+        key = t.lower()[:60]
+        if key in seen:
+            continue
+        seen.add(key)
+        try:
+            when = datetime.strptime(a.get("seendate", ""), "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        if since and when <= since:
+            continue
+        out.append({"date": when, "domain": dom, "title": t})
+        if len(out) >= n:
+            break
+    return out, (f"searched for: {' '.join(words)}" if out else f"none found for: {' '.join(words)}")
+
+
+# -------------------------------------------------------------------- build
+
+def stale_days(info, now):
+    """Days old, for a daily number that should be fresh (a live price) but is not; else 0."""
+    if (info or {}).get("freq") != "daily" or not info.get("as_of"):
+        return 0
+    try:
+        age = (now.date() - datetime.strptime(info["as_of"], "%Y-%m-%d").date()).days
+    except ValueError:
+        return 0
+    return age if age > 2 else 0
+
+
+def select(events, covered, looks, now):
+    """Splits the candidate list into the quick lane and the deep lane. No prices are used."""
+    soon = now + timedelta(hours=PACK_MIN_HOURS)
+    recent = now - timedelta(days=RELOOK_DAYS)
+    ok, too_soon = [], 0
+    for e in events:
+        st = _settles(e)
+        if not st:
+            continue
+        if st < soon:
+            too_soon += 1
+            continue
+        ok.append((st, e))
+    ok.sort(key=lambda x: x[0])
+    relook = lambda e: looks.get(e["event_ticker"]) is not None and looks[e["event_ticker"]] > recent
+    # Quick lane: soonest first; up-to-date numbers before stale ones, new events before re-looks;
+    # at most QUICK_PER_TOPIC per topic.
+    quick, per_topic = [], {}
+    pool = [e for _, e in ok if e["event_ticker"] in covered]
+    rank = {e["event_ticker"]: (relook(e), stale_days(covered[e["event_ticker"]], now) > 0, i) for i, e in enumerate(pool)}
+    for e in sorted(pool, key=lambda e: rank[e["event_ticker"]]):
+        topic = covered[e["event_ticker"]]["topic"]
+        if len(quick) < QUICK_LIST and per_topic.get(topic, 0) < QUICK_PER_TOPIC:
+            quick.append(e)
+            per_topic[topic] = per_topic.get(topic, 0) + 1
+    # Deep lane: fresh events, one category at a time so the list stays varied.
+    rest = [e for _, e in ok if e["event_ticker"] not in covered]
+    buckets = {}
+    for e in rest:
+        if not relook(e):
+            buckets.setdefault(e.get("category") or "Other", []).append(e)
+    deep = []
+    while len(deep) < DEEP_LIST and any(buckets.values()):
+        for cat in sorted(buckets, key=lambda c: _settles(buckets[c][0]) if buckets[c] else now + timedelta(days=999)):
+            if buckets[cat] and len(deep) < DEEP_LIST:
+                deep.append(buckets[cat].pop(0))
+    relooks = [e for e in rest if relook(e)]
+    return quick, deep, relooks, too_soon, len(pool), len(rest)
+
+
+def _markets_lines(e, ks=None, value=None, label="latest"):
+    out = []
+    ms = e.get("markets", [])
+    for m in ms[:MAX_MARKETS_SHOWN]:
+        bits = [f"  - `{m.get('market_ticker')}` · YES: {_clip(m.get('yes_means') or m.get('title'), 90)}"]
+        d = distance(value, (ks or {}).get(m.get("market_ticker")), label)
+        if d:
+            bits.append(d)
+        out.append(" · ".join(bits))
+    if len(ms) > MAX_MARKETS_SHOWN:
+        out.append(f"  - ...and {len(ms) - MAX_MARKETS_SHOWN} more markets: print them from data/candidates.json if needed.")
+    return out
+
+
+def _head(e, now, looks):
+    st = _settles(e)
+    src = ", ".join(s for s in (e.get("settlement_sources") or []) if s)[:120]
+    sub = f" ({_clip(e.get('event_sub_title'), 80)})" if e.get("event_sub_title") else ""
+    lines = [f"- **`{e['event_ticker']}`** {_clip(e.get('event_title'), 120)}{sub}",
+             f"  Settles {_when(st, now)}" + (f" · source: {src}" if src else "")
+             + (" · one answer only (the markets are mutually exclusive)" if e.get("mutually_exclusive") else "")]
+    if e["event_ticker"] in looks:
+        lines.append(f"  Looked at before on {looks[e['event_ticker']].strftime('%b %d')}.")
+    ms = e.get("markets", [])
+    if ms:
+        lines.append(f"  Rules (first market): {_clip(ms[0].get('rules_primary'), 320)}")
+    return lines
+
+
+def build(now, md, meta):
+    doc = read_json(CANDIDATES, {})
+    events = doc.get("events", [])
+    covered = meta.get("events") or {}  # events the sheet has numbers for; the rest go to the deep lane
+    looks = last_looks()
+    quick, deep, relooks, too_soon, n_quick_pool, n_rest = select(events, covered, looks, now)
+    subs = subsections(md)
+    own = {ln for info in covered.values() for ln in info.get("lines") or []}  # lines that belong to one event
+
+    out = [f"# Research pack - {iso(now)}", "",
+           "Version 2's short list, made by the robot from today's candidate list and fact sheet. "
+           "No prediction-market prices anywhere on this page (rule 8).", "",
+           f"- **Quick lane:** forecast up to **{QUICK_PICK}** of the {len(quick)} events below from the numbers "
+           "on this page. No web search (see the instructions for the one exception).",
+           f"- **Deep lane:** forecast up to **{DEEP_PICK}** of the events below. These need news: start from "
+           "the headlines, then search the web.",
+           f"- Fact sheet built {meta.get('built_at', '?')}; candidate list {doc.get('generated_at', '?')}.", ""]
+
+    out += ["## Quick lane", ""]
+    if not quick:
+        out += ["No events on today's list are covered by the fact sheet.", ""]
+    by_topic = {}
+    for e in quick:
+        by_topic.setdefault(covered[e["event_ticker"]]["topic"], []).append(e)
+    for topic, evs in by_topic.items():
+        out.append(f"### {topic}")
+        out += [ln for ln in subs.get(topic, []) if ln not in own]
+        out.append("")
+        for e in evs:
+            info = covered[e["event_ticker"]]
+            out += _head(e, now, looks)
+            out += ["  " + ln.lstrip() for ln in info.get("lines") or []]
+            value = info.get("value")
+            if value is not None:
+                out.append(f"  Latest {info.get('what') or 'number'}: **{F._num(value)}**"
+                           + (f" ({info['as_of']})" if info.get("as_of") else "") + ".")
+            old = stale_days(info, now)
+            if old:
+                out.append(f"  Note: this number is {old} days old and the market settles on a live price, "
+                           "so one web search for today's value is allowed.")
+            ks = strikes(e["event_ticker"]) if value is not None else None
+            label = "the forecast" if (info.get("what") or "").startswith("NWS") else "latest"
+            out += _markets_lines(e, ks, value, label)
+            out.append("")
+
+    out += ["## Deep lane", ""]
+    clock = _Clock()
+    shown = 0
+    for e in deep:
+        hs, note = headlines(e.get("event_title"), clock)
+        out += _head(e, now, looks) + _markets_lines(e)
+        out += [f"  Recent headlines ({note}):"] + [f"  - {h['date'].strftime('%b %d')} · {h['domain']} · {h['title']}" for h in hs]
+        out.append("")
+        shown += 1
+    added = 0
+    for e in relooks:  # re-looks only when there is news since the last look
+        if shown >= DEEP_LIST or clock.left() < 25:
+            break
+        hs, note = headlines(e.get("event_title"), clock, since=looks.get(e["event_ticker"]))
+        if not hs:
+            continue
+        out += _head(e, now, looks) + _markets_lines(e)
+        out += [f"  News since the last look ({note}):"] + [f"  - {h['date'].strftime('%b %d')} · {h['domain']} · {h['title']}" for h in hs]
+        out.append("")
+        shown, added = shown + 1, added + 1
+        deep.append(e)
+
+    out += ["## Left out today", "",
+            f"- {too_soon} events settle within {PACK_MIN_HOURS} hours.",
+            f"- {max(0, n_quick_pool - len(quick))} more events the fact sheet covers (the quick lane keeps the "
+            f"soonest {QUICK_LIST}, at most {QUICK_PER_TOPIC} per topic). The full fact sheet is in data/facts.md.",
+            f"- {max(0, n_rest - len(deep))} more events that need news (fresh ones first; {len(relooks) - added} "
+            f"were looked at in the last {RELOOK_DAYS} days with no news found since).",
+            f"- Headlines: {clock.calls} searches of GDELT's free news index.", ""]
+    pack_meta = {"built_at": iso(now), "facts_built_at": meta.get("built_at"),
+                 "candidates_generated_at": doc.get("generated_at"),
+                 "quick": [e["event_ticker"] for e in quick], "deep": [e["event_ticker"] for e in deep],
+                 "limits": {"quick": QUICK_PICK, "deep": DEEP_PICK}}
+    return "\n".join(out) + "\n", pack_meta
+
+
+def run(now, live, md, meta):
+    t0 = time.time()
+    text, pack_meta = build(now, md, meta)
+    if live:
+        with open(LIVE_MD, "w", encoding="utf-8") as f:
+            f.write(text)
+        with open(LIVE_JSON, "w", encoding="utf-8") as f:
+            json.dump(pack_meta, f, indent=1)
+    else:
+        os.makedirs(os.path.dirname(TEST_OUT), exist_ok=True)
+        with open(TEST_OUT, "w", encoding="utf-8") as f:
+            f.write(text)
+        from . import publish
+        publish.tag("pack-test", TEST_OUT)
+    log(f"pack: {'live' if live else 'test'} pack built, {len(pack_meta['quick'])} quick and "
+        f"{len(pack_meta['deep'])} deep events, {len(text) // 1000} KB, {time.time() - t0:.0f}s")
