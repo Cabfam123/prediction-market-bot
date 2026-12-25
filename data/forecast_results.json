@@ -4622,39 +4622,81 @@
     "close_time": "2027-01-01T04:59:00Z"
   },
   "KXSCFI-26DEC25-B2249.995": {
-    "status": "closed",
-    "checked_at": "2026-12-25T14:50:55Z",
-    "close_time": "2026-12-25T06:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-25T06:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-25T18:55:56Z",
+    "title": "Will Shanghai Containerized Freight Index composite index for the final publication designated for calendar year 2026 be between 2,000 and 2,499.99?",
+    "yes_means": "2,000 to 2,499.99",
+    "rules": "If the Shanghai Containerized Freight Index composite index for the final publication designated for calendar year 2026 is between 2,000 and 2,499.99, then the market resolves to Yes."
   },
   "KXSCFI-26DEC25-B2749.995": {
-    "status": "closed",
-    "checked_at": "2026-12-25T14:50:55Z",
-    "close_time": "2026-12-25T06:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-25T06:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-25T18:55:56Z",
+    "title": "Will Shanghai Containerized Freight Index composite index for the final publication designated for calendar year 2026 be between 2,500 and 2,999.99?",
+    "yes_means": "2,500 to 2,999.99",
+    "rules": "If the Shanghai Containerized Freight Index composite index for the final publication designated for calendar year 2026 is between 2,500 and 2,999.99, then the market resolves to Yes."
   },
   "KXSCFI-26DEC25-B3249.995": {
-    "status": "closed",
-    "checked_at": "2026-12-25T14:50:55Z",
-    "close_time": "2026-12-25T06:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-25T06:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-25T18:55:56Z",
+    "title": "Will Shanghai Containerized Freight Index composite index for the final publication designated for calendar year 2026 be between 3,000 and 3,499.99?",
+    "yes_means": "3,000 to 3,499.99",
+    "rules": "If the Shanghai Containerized Freight Index composite index for the final publication designated for calendar year 2026 is between 3,000 and 3,499.99, then the market resolves to Yes."
   },
   "KXSCFI-26DEC25-B3749.995": {
-    "status": "closed",
-    "checked_at": "2026-12-25T14:50:55Z",
-    "close_time": "2026-12-25T06:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-25T06:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-25T18:55:56Z",
+    "title": "Will Shanghai Containerized Freight Index composite index for the final publication designated for calendar year 2026 be between 3,500 and 3,999.99?",
+    "yes_means": "3,500 to 3,999.99",
+    "rules": "If the Shanghai Containerized Freight Index composite index for the final publication designated for calendar year 2026 is between 3,500 and 3,999.99, then the market resolves to Yes."
   },
   "KXSCFI-26DEC25-B4249.995": {
-    "status": "closed",
-    "checked_at": "2026-12-25T14:50:55Z",
-    "close_time": "2026-12-25T06:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-25T06:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-25T18:55:56Z",
+    "title": "Will Shanghai Containerized Freight Index composite index for the final publication designated for calendar year 2026 be between 4,000 and 4,499.99?",
+    "yes_means": "4,000 to 4,499.99",
+    "rules": "If the Shanghai Containerized Freight Index composite index for the final publication designated for calendar year 2026 is between 4,000 and 4,499.99, then the market resolves to Yes."
   },
   "KXSCFI-26DEC25-B4749.995": {
-    "status": "closed",
-    "checked_at": "2026-12-25T14:50:55Z",
-    "close_time": "2026-12-25T06:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-25T06:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-25T18:55:56Z",
+    "title": "Will Shanghai Containerized Freight Index composite index for the final publication designated for calendar year 2026 be between 4,500 and 4,999.99?",
+    "yes_means": "4,500 to 4,999.99",
+    "rules": "If the Shanghai Containerized Freight Index composite index for the final publication designated for calendar year 2026 is between 4,500 and 4,999.99, then the market resolves to Yes."
   },
   "KXSCFI-26DEC25-T5000": {
-    "status": "closed",
-    "checked_at": "2026-12-25T14:50:55Z",
-    "close_time": "2026-12-25T06:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-25T06:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-25T18:55:56Z",
+    "title": "Will Shanghai Containerized Freight Index composite index for the final publication designated for calendar year 2026 be at least 5,000?",
+    "yes_means": "5,000 or Above",
+    "rules": "If the Shanghai Containerized Freight Index composite index for the final publication designated for calendar year 2026 is at least 5,000, then the market resolves to Yes."
   },
   "KXAAAGASM-26DEC31-2.50": {
     "status": "active",
@@ -4800,5 +4842,445 @@
     "status": "active",
     "checked_at": "2026-12-24T18:54:11Z",
     "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-45": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-50": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-55": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-60": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-65": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-67": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-69": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-70": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-72": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-75": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-77": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-80": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-82": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-85": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-87": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-WER-90": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-30": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-35": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-40": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-42": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-45": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-47": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-50": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-52": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-55": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-60": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-65": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-70": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-75": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-80": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-85": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-JUM-90": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-3": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-20": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-22": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-25": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-27": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-30": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-32": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-35": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-37": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-40": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-45": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-50": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-55": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-60": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-65": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-70": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-75": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-80": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-85": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-ANG-90": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-MRI-45": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-MRI-50": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-MRI-55": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-MRI-60": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-MRI-65": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-MRI-70": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-MRI-75": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-MRI-80": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-MRI-82": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-MRI-85": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-MRI-87": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-MRI-90": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRT-MRI-95": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRTTV-HAR-45": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRTTV-HAR-50": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRTTV-HAR-55": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRTTV-HAR-60": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRTTV-HAR-65": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRTTV-HAR-70": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRTTV-HAR-75": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRTTV-HAR-80": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRTTV-HAR-85": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXRTTV-HAR-90": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-28T15:00:00Z"
+  },
+  "KXAAAGASD-26DEC26-3.3350": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-26T04:59:00Z"
+  },
+  "KXAAAGASD-26DEC26-3.3400": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-26T04:59:00Z"
+  },
+  "KXAAAGASD-26DEC26-3.3450": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-26T04:59:00Z"
+  },
+  "KXAAAGASD-26DEC26-3.3500": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-26T04:59:00Z"
+  },
+  "KXAAAGASD-26DEC26-3.3550": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-26T04:59:00Z"
+  },
+  "KXAAAGASD-26DEC26-3.3600": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-26T04:59:00Z"
+  },
+  "KXSTABLETOTAL-26-220": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-31T15:00:00Z"
+  },
+  "KXSTABLETOTAL-26-240": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-31T15:00:00Z"
+  },
+  "KXSTABLETOTAL-26-250": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-31T15:00:00Z"
+  },
+  "KXSTABLETOTAL-26-260": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-31T15:00:00Z"
+  },
+  "KXSTABLETOTAL-26-270": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-31T15:00:00Z"
+  },
+  "KXSTABLETOTAL-26-350": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2026-12-31T15:00:00Z"
+  },
+  "KXREACTOR-26DEC31": {
+    "status": "active",
+    "checked_at": "2026-12-25T18:55:56Z",
+    "close_time": "2027-01-01T04:59:00Z"
   }
 }

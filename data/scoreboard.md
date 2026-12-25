@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-25T14:50:55Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-25T18:55:56Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -14,7 +14,7 @@
 
 Average error on settled bets (lower is better): **bot 0.314** vs **market 0.190**.
 
-## Open bets (7)
+## Open bets (13)
 
 | Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
 |---|---|---|---|---|---|---|---|---|
@@ -25,6 +25,12 @@ Average error on settled bets (lower is better): **bot 0.314** vs **market 0.190
 | v1-0044 | 2026-12-23 | Broadway attendance above 340,000? Above 340,000 | NO | 29 | 0.34 | $10.32 | 43% | 2026-12-28 |
 | v1-0045 | 2026-12-24 | Will average **gas prices** be above $3.30? Above 3.30 | YES | 13 | 0.73 | $9.67 | 94% | 2026-12-31 |
 | v1-0046 | 2026-12-24 | Will average **gas prices** be above $3.3600? Above 3.3600 | YES | 12 | 0.81 | $9.85 | 92% | 2026-12-28 |
+| v1-0047 | 2026-12-25 | Werwulf Rotten Tomatoes score? Above 80 | YES | 27 | 0.37 | $10.44 | 50% | 2026-12-28 |
+| v1-0048 | 2026-12-25 | Jumanji: Open World Rotten Tomatoes score? Above 42 | NO | 47 | 0.21 | $10.51 | 50% | 2026-12-28 |
+| v1-0049 | 2026-12-25 | The Angry Birds Movie 3 Rotten Tomatoes score? Above 22 | NO | 26 | 0.38 | $10.31 | 50% | 2026-12-28 |
+| v1-0050 | 2026-12-25 | Mr. Irrelevant Rotten Tomatoes score? Above 87 | NO | 65 | 0.15 | $10.54 | 25% | 2026-12-28 |
+| v1-0051 | 2026-12-25 | Harry Potter and the Philosopher's Stone Rotten Tomatoes sco Above 80 | NO | 32 | 0.31 | $10.27 | 38% | 2026-12-28 |
+| v1-0052 | 2026-12-25 | Will average **gas prices** be above $3.3500? Above 3.3500 | NO | 20 | 0.50 | $10.35 | 87% | 2026-12-26 |
 
 ## Most recent settled bets
 
@@ -53,21 +59,21 @@ Average error on settled bets (lower is better): **bot 0.314** vs **market 0.190
 
 ## Every forecast, not just bets
 
-623 forecasts have settled so far (112 still waiting). On the 401 that had a market price to compare, average error (lower is better): **bot 0.129** vs **market 0.094**; the bot was closer on 27% of them. These don't count toward the 150-bet test.
+630 forecasts have settled so far (198 still waiting). On the 405 that had a market price to compare, average error (lower is better): **bot 0.128** vs **market 0.093**; the bot was closer on 27% of them. These don't count toward the 150-bet test.
 
 | Group | Forecasts | Events | Bot error | Market error | Bot closer |
 |---|---|---|---|---|---|
-| All forecasts | 401 | 74 | 0.129 | 0.094 | 27% |
-| Economics | 343 | 59 | 0.124 | 0.100 | 29% |
+| All forecasts | 405 | 75 | 0.128 | 0.093 | 27% |
+| Economics | 347 | 60 | 0.123 | 0.099 | 28% |
 | Entertainment | 44 | 8 | 0.161 | 0.030 | 14% |
 | Politics | 10 | 4 | 0.142 | 0.176 | 60% |
 | Elections | 1 | 1 | 0.001 | 0.000 | 0% |
 | Science and Technology | 1 | 1 | 0.462 | 0.181 | 0% |
 | Financials | 2 | 1 | 0.036 | 0.010 | 0% |
-| Under 15 points | 316 | 68 | 0.093 | 0.089 | 29% |
+| Under 15 points | 320 | 69 | 0.093 | 0.088 | 29% |
 | 15 to 30 points | 57 | 25 | 0.173 | 0.136 | 26% |
 | Over 30 points | 28 | 12 | 0.436 | 0.061 | 11% |
-| First look at the event | 280 | 74 | 0.141 | 0.091 | 29% |
+| First look at the event | 284 | 75 | 0.139 | 0.090 | 28% |
 | Repeat look (event seen on an earlier day) | 121 | 30 | 0.101 | 0.100 | 25% |
 
 ## The bot's own track record (saved only, not used)
@@ -76,27 +82,27 @@ How the bot's chances turned out on every settled forecast. Nothing reads this y
 
 | Bot said | Forecasts | Avg chance | Happened |
 |---|---|---|---|
-| 0-10% | 255 | 2% | 1% |
-| 10-20% | 53 | 14% | 8% |
+| 0-10% | 260 | 2% | 1% |
+| 10-20% | 54 | 14% | 7% |
 | 20-30% | 31 | 24% | 29% |
 | 30-40% | 34 | 33% | 32% |
 | 40-50% | 30 | 44% | 20% |
 | 50-60% | 12 | 54% | 33% |
 | 60-70% | 28 | 65% | 39% |
 | 70-80% | 24 | 75% | 71% |
-| 80-90% | 55 | 85% | 86% |
+| 80-90% | 56 | 85% | 86% |
 | 90-100% | 101 | 95% | 98% |
 
 | Group | Forecasts | How sure (avg) | Right |
 |---|---|---|---|
-| Economics | 533 | 87% | 89% |
+| Economics | 540 | 87% | 89% |
 | Entertainment | 60 | 86% | 82% |
 | Politics | 13 | 85% | 85% |
 | Elections | 11 | 96% | 100% |
 | Science and Technology | 4 | 87% | 75% |
 | Financials | 2 | 81% | 100% |
-| Labelled high | 194 | 97% | 100% |
-| Labelled medium | 324 | 86% | 86% |
+| Labelled high | 199 | 97% | 100% |
+| Labelled medium | 326 | 86% | 86% |
 | Labelled low | 105 | 73% | 73% |
 
-*751 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
+*844 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*

@@ -428,5 +428,20 @@
     "fee_type": "quadratic",
     "fee_multiplier": 1.0,
     "category": "Politics"
+  },
+  "KXRTTV": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Entertainment"
+  },
+  "KXSTABLETOTAL": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Financials"
+  },
+  "KXREACTOR": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Science and Technology"
   }
 }
