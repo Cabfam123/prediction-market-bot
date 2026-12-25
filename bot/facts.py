@@ -41,6 +41,22 @@ class Missing(Exception):
     pass
 
 
+# What the sheet knows about each event it covers, for version 2's research pack:
+# the topic heading, the latest number and its date, and any line that is about
+# that event alone. Official numbers only, never prices.
+_REG = {}
+
+
+def _note(evs, topic, value=None, as_of=None, what=None, lines=None, freq=None):
+    for e in evs:
+        t = e["event_ticker"] if isinstance(e, dict) else e
+        _REG[t] = {"topic": topic, "value": value, "as_of": as_of, "what": what, "lines": lines or [], "freq": freq}
+
+
+def _short(name):
+    return name.split(",")[0].split(" (")[0]
+
+
 def _left():
     return TIME_BUDGET_S - (time.time() - _started[0])
 
@@ -255,6 +271,7 @@ def fred_section(events, now):
         lines.append("- Events on today's list: " + ", ".join(e["event_ticker"] for e in evs[:8]))
         lines.append("")
         covered.update(e["event_ticker"] for e in evs)
+        _note(evs, name, last_v, last_d.isoformat(), _short(name), freq=freq)
     # The Fed's target range
     evs = [e for e in events if _series_of(e["event_ticker"]).startswith(FED_PREFIXES)]
     if evs:
@@ -270,6 +287,7 @@ def fred_section(events, now):
                       "- Changes in the last 3 years: " + ("; ".join(changes[-6:]) if changes else "none") + ".",
                       "- Events on today's list: " + ", ".join(e["event_ticker"] for e in evs[:8]), ""]
             covered.update(e["event_ticker"] for e in evs)
+            _note(evs, "The Federal Reserve's target range")
         except Missing as m:
             lines += ["### The Federal Reserve's target range", f"- Not available this run ({m}).", ""]
     # Monthly releases
@@ -306,6 +324,7 @@ def fred_section(events, now):
         lines.append("- Events on today's list: " + ", ".join(e["event_ticker"] for e in evs[:8]))
         lines.append("")
         covered.update(e["event_ticker"] for e in evs)
+        _note(evs, name)
     return lines, covered
 
 
@@ -333,12 +352,14 @@ def eia_section(events, now, states_needed):
     if gas_evs:
         areas = ["US"] + [s for s in sorted(states_needed) if s in EIA_GAS_AREAS]
         lines.append("### Weekly retail gasoline, regular, $ per gallon (EIA, published Mondays)")
+        got = 0
         for a in areas:
             try:
                 s = eia(f"PET.EMM_EPMR_PTE_{EIA_GAS_AREAS[a]}_DPG.W")
             except Missing as m:
                 lines.append(f"- {a}: not available this run ({m}).")
                 continue
+            got += 1
             lines.append(f"- {'US average' if a == 'US' else STATE_NAMES[a]}: **${s[-1][1]:.3f}** week of {s[-1][0].isoformat()}; "
                          "last 4 weeks " + ", ".join(f"${v:.3f}" for _, v in s[-5:-1]) + ".")
             if a == "US":
@@ -347,6 +368,8 @@ def eia_section(events, now, states_needed):
                      "and the stand-in for history until the robot has saved enough AAA days.")
         lines.append("")
         covered.update(e["event_ticker"] for e in gas_evs)
+        if got:
+            _note(gas_evs, "Weekly retail gasoline, regular, $ per gallon (EIA, published Mondays)")
     extra = [
         (("KXDIESEL",), "PET.EMD_EPD2D_PTE_NUS_DPG.W", "Weekly retail diesel, US average, $ per gallon (EIA)", "c"),
         (("KXBARRELS", "KXOILPROD"), "PET.WCRFPUS2.W", "US crude oil field production, thousand barrels per day, weekly (EIA)", "k"),
@@ -368,6 +391,7 @@ def eia_section(events, now, states_needed):
         lines += moves_lines(s, days, unit, "weekly")
         lines += ["- Events on today's list: " + ", ".join(e["event_ticker"] for e in evs[:8]), ""]
         covered.update(e["event_ticker"] for e in evs)
+        _note(evs, name, s[-1][1], s[-1][0].isoformat(), _short(name), freq="weekly")
     return lines, covered
 
 
@@ -397,7 +421,9 @@ def aaa_section(events, now, states_needed):
     evs = [e for e in events if _series_of(e["event_ticker"]).startswith("KXAAAGAS")]
     if not evs:
         return [], set()
-    lines = ["### AAA daily average, regular gasoline, $ per gallon (the gas markets settle on these)"]
+    heading = "AAA daily average, regular gasoline, $ per gallon (the gas markets settle on these)"
+    lines = ["### " + heading]
+    by_state = {}
     base = "https://gasprices.aaa.com"
     if not _robots_ok(base, "/"):
         return lines + ["- AAA's site asks robots not to read it, so the robot skipped it. Use EIA above and look AAA up as usual.", ""], set()
@@ -421,6 +447,7 @@ def aaa_section(events, now, states_needed):
                      + (f" (**{day:+.1f}¢** in a day)" if day is not None else "")
                      + (f"; a week ago ${t['week_ago']:.3f}" if "week_ago" in t else "")
                      + (f"; a month ago ${t['month_ago']:.3f}" if "month_ago" in t else "") + ".")
+        by_state[st] = {"value": t["current"], "lines": [lines[-1]], "name": name}
         rows.append({"date": today, "area": st, **t})
     # Keep the robot's own daily history, to work out typical day-to-day moves later.
     have = {(r.get("date"), r.get("area")) for r in read_jsonl(AAA_HISTORY)}
@@ -437,15 +464,29 @@ def aaa_section(events, now, states_needed):
         for st in ["US"] + sorted(states_needed):
             h = sorted(hist.get(st, {}).items())
             ch = [100 * (h[i][1] - h[i - 1][1]) for i in range(1, len(h))]
-            if len(ch) >= 20:
+            if len(ch) >= 20 and st in by_state:
                 lines.append(f"  - {st} typical day-to-day move ({len(ch)} saved days): 8 in 10 between "
                              f"{_pct(ch, .1):+.1f}¢ and {_pct(ch, .9):+.1f}¢; middle half {_pct(ch, .25):+.1f}¢ to {_pct(ch, .75):+.1f}¢.")
+                by_state[st]["lines"].append(lines[-1])
     else:
         lines.append(f"- The robot has saved {days_saved} day(s) of AAA averages so far; day-to-day typical moves "
                      "appear once it has 30.")
     lines.append("- Events on today's list: " + ", ".join(e["event_ticker"] for e in evs[:12]))
     lines.append("")
+    for e in evs:
+        b = by_state.get(_gas_state(e)) or by_state.get("US")
+        if b:
+            _note([e], heading, b["value"], today, f"AAA {b['name']} regular gas", b["lines"], freq="daily")
     return lines, {e["event_ticker"] for e in evs}
+
+
+NATIONAL_GAS = ("KXAAAGASMAX", "KXAAAGASMIN", "KXAAAGASW", "KXAAAGASD")
+
+
+def _gas_state(e):
+    s = _series_of(e["event_ticker"])
+    tail = s[-2:]
+    return tail if tail in STATE_NAMES and s not in NATIONAL_GAS else "US"
 
 
 def gas_states(events):
@@ -455,7 +496,7 @@ def gas_states(events):
         s = _series_of(e["event_ticker"])
         if s.startswith("KXAAAGAS"):
             tail = s[-2:]
-            if tail in STATE_NAMES and s not in ("KXAAAGASMAX", "KXAAAGASMIN", "KXAAAGASW", "KXAAAGASD"):
+            if tail in STATE_NAMES and s not in NATIONAL_GAS:
                 out.add(tail)
     return out
 
@@ -564,7 +605,8 @@ def weather_section(events, now):
                 evs.append((e, st, day, "low" if s.startswith("KXLOWT") else "high"))
     if not evs:
         return [], set()
-    lines = ["### Temperatures for the weather markets",
+    heading = "Temperatures for the weather markets"
+    lines = ["### " + heading,
              "Each line: the National Weather Service forecast for the station's area (use this as the main number), "
              "the spread of the 31 GFS ensemble forecasts (Open-Meteo), and, for today, the station's readings so far. "
              "The ensemble is raw model output on a coarse grid, read hourly: at a single station it can be several "
@@ -609,10 +651,11 @@ def weather_section(events, now):
                             f"{_pct(vals, .25):.0f}–{_pct(vals, .75):.0f}°F, median {_pct(vals, .5):.0f}°F.")
             else:
                 part.append("ensemble not available for this day.")
-            nws = []
+            nws, nws_high = [], None
             for p in fc:
                 ps = datetime.fromisoformat(p["startTime"]).date()
                 if kind == "high" and p.get("isDaytime") and ps == day:
+                    nws_high = p.get("temperature")
                     nws.append(f"NWS {p['name']}: high {p['temperature']}°{p.get('temperatureUnit', 'F')} ({p.get('shortForecast', '')})")
                 if kind == "low" and not p.get("isDaytime") and ps in (day - timedelta(days=1), day):
                     nws.append(f"NWS {p['name']}: low {p['temperature']}°{p.get('temperatureUnit', 'F')}")
@@ -633,6 +676,8 @@ def weather_section(events, now):
                     pass
             lines.append(" ".join(part))
             covered.add(e["event_ticker"])
+            _note([e], heading, nws_high if isinstance(nws_high, (int, float)) else None, day.isoformat(),
+                  "NWS forecast high" if nws_high is not None else None, [lines[-1]])
         except (Missing, KeyError, TypeError, ValueError) as m:
             lines.append(f"- {st} {kind} on {day}: not available this run ({type(m).__name__}: {str(m)[:60]}).")
     lines.append("")
@@ -641,8 +686,29 @@ def weather_section(events, now):
 
 # --------------------------------------------------------------------- build
 
+def _fallback_topics(lines, cov):
+    """Topic heading for the covered events of sections that don't note events themselves
+    (Treasury, TSA). Skipped when the section got no data this run."""
+    data = [ln for ln in lines if ln.startswith("- ") and not ln.startswith("- Events on today's list")]
+    if not data or all("not available" in ln.lower() for ln in data):
+        return
+    head, first = None, None
+    for ln in lines:
+        if ln.startswith("### "):
+            head = ln[4:].strip()
+            first = first or head
+            continue
+        for t in cov:
+            if t not in _REG and t in ln and head:
+                _note([t], head)
+    for t in cov:
+        if t not in _REG and first:
+            _note([t], first)
+
+
 def build(now):
     _started[0] = time.time()
+    _REG.clear()
     doc = read_json(CANDIDATES, {})
     events = doc.get("events", [])
     states = gas_states(events)
@@ -664,15 +730,18 @@ def build(now):
         if lines:
             md += [f"## {name}", ""] + lines
             sources[name] = len(cov)
+            if name in ("Treasury", "Airport traffic (TSA)"):
+                _fallback_topics(lines, cov)
         covered |= cov
     md += ["## Events this sheet covers", "", ", ".join(sorted(covered)) or "None today.", ""]
-    return "\n".join(md) + "\n", {"built_at": iso(now), "covered_events": sorted(covered), "sections": sources}
+    return "\n".join(md) + "\n", {"built_at": iso(now), "covered_events": sorted(covered), "sections": sources,
+                                  "events": {t: _REG[t] for t in sorted(covered) if t in _REG}}
 
 
 def run(now, live=False):
     """Test mode (version 1): publish as the facts-test tag only. Live (version 2): data/facts.md."""
     if not live and os.environ.get("GITHUB_ACTIONS") != "true":
-        return
+        return None
     md, meta = build(now)
     if live:
         with open(LIVE_MD, "w", encoding="utf-8") as f:
@@ -687,3 +756,4 @@ def run(now, live=False):
         publish.tag("facts-test", TEST_OUT)
     log(f"facts: {'live' if live else 'test'} sheet built, {len(meta['covered_events'])} events covered, "
         f"sections {meta['sections']}, {time.time() - _started[0]:.0f}s")
+    return md, meta
