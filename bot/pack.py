@@ -153,7 +153,7 @@ def distance(value, k, label="latest"):
 
 class _Clock:
     def __init__(self):
-        self.start, self.last, self.calls = time.time(), 0.0, 0
+        self.start, self.last, self.calls, self.busy = time.time(), 0.0, 0, False
 
     def left(self):
         return HEADLINE_BUDGET_S - (time.time() - self.start)
@@ -186,6 +186,8 @@ def _gdelt(params, clock):
     """One GDELT request, spaced at least GDELT_GAP_S after the previous one finished;
     one retry after a pause if GDELT says to slow down (HTTP 429)."""
     for attempt in (1, 2):
+        if clock.busy:
+            raise TimeoutError("the news index was busy earlier in this run")
         if clock.left() < 25:
             raise TimeoutError("out of time this run")
         wait = (GDELT_GAP_S if attempt == 1 else 15) - (time.time() - clock.last)
@@ -198,6 +200,8 @@ def _gdelt(params, clock):
                 body = resp.read().decode("utf-8", "replace")
             return json.loads(body).get("articles") or []
         except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt == 2:
+                clock.busy = True  # GitHub's computers share addresses; when GDELT turns them away, stop asking
             if e.code != 429 or attempt == 2:
                 raise
         finally:
@@ -216,7 +220,9 @@ def headlines(title, clock, since=None, n=4, category=None):
         arts = _gdelt(params, clock)
     except urllib.error.HTTPError as e:
         return [], f"not available this run (HTTP {e.code})"
-    except Exception as e:  # GDELT down, slow, out of time, or answered with a text message
+    except TimeoutError as e:
+        return [], f"not fetched: {e}"
+    except Exception as e:  # GDELT down, slow, or answered with a text message
         return [], f"not available this run ({type(e).__name__})"
     out, seen = [], set()
     for a in arts:
@@ -394,7 +400,8 @@ def build(now, md, meta):
             f"soonest {QUICK_LIST}, at most {QUICK_PER_TOPIC} per topic). The full fact sheet is in data/facts.md.",
             f"- {max(0, n_rest - len(deep))} more events that need news (fresh ones first; {len(relooks) - added} "
             f"were looked at in the last {RELOOK_DAYS} days with no news found since).",
-            f"- Headlines: {clock.calls} searches of GDELT's free news index.", ""]
+            f"- Headlines: {clock.calls} searches of GDELT's free news index"
+            + (" (it turned the robot away this run, so some events have none: search as usual)." if clock.busy else "."), ""]
     pack_meta = {"built_at": iso(now), "facts_built_at": meta.get("built_at"),
                  "candidates_generated_at": doc.get("generated_at"),
                  "quick": [e["event_ticker"] for e in quick], "deep": [e["event_ticker"] for e in deep],
