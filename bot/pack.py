@@ -20,6 +20,7 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -30,7 +31,7 @@ from .config import (DEEP_LIST, DEEP_PICK, PACK_MIN_HOURS, QUICK_LIST, QUICK_PER
                      RELOOK_DAYS)
 from .store import CANDIDATES, DATA, FORECASTS, ROOT, iso, log, parse_time, read_json
 
-FORMAT = 1  # bump to rebuild the pack (and the fact sheet with it) on the next run
+FORMAT = 2  # bump to rebuild the pack (and the fact sheet with it) on the next run
 LIVE_MD = os.path.join(DATA, "research_pack.md")
 LIVE_JSON = os.path.join(DATA, "research_pack.json")
 TEST_OUT = os.path.join(ROOT, ".dashboard", "pack_test.md")
@@ -158,8 +159,13 @@ class _Clock:
         return HEADLINE_BUDGET_S - (time.time() - self.start)
 
 
-def query_words(title):
-    """Up to 3 search words from an event title: names first, then the longest other words."""
+PRICE_CATEGORIES = ("Commodities", "Financials", "Crypto")
+
+
+def query_words(title, category=None):
+    """Up to 3 search words from an event title: names first, then the longest other words.
+    One word alone finds mostly unrelated stories, so it gets "price" for price markets
+    and is otherwise not searched."""
     names, other = [], []
     for i, w in enumerate(re.findall(r"[A-Za-z][A-Za-z0-9']*", title or "")):
         w = re.sub(r"'s$", "", w).strip("'")
@@ -170,29 +176,47 @@ def query_words(title):
             continue
         (names if (w.isupper() or (w[0].isupper() and i > 0)) else other).append(w)
     other.sort(key=len, reverse=True)
-    return (names[:2] + other)[:3]
+    words = (names[:2] + other)[:3]
+    if len(words) == 1:
+        return words + ["price"] if category in PRICE_CATEGORIES else []
+    return words
 
 
-def headlines(title, clock, since=None, n=4):
+def _gdelt(params, clock):
+    """One GDELT request, spaced at least GDELT_GAP_S after the previous one finished;
+    one retry after a pause if GDELT says to slow down (HTTP 429)."""
+    for attempt in (1, 2):
+        if clock.left() < 25:
+            raise TimeoutError("out of time this run")
+        wait = (GDELT_GAP_S if attempt == 1 else 15) - (time.time() - clock.last)
+        if wait > 0:
+            time.sleep(wait)
+        req = urllib.request.Request(GDELT + "?" + urllib.parse.urlencode(params), headers={"User-Agent": F.UA})
+        clock.calls += 1
+        try:
+            with urllib.request.urlopen(req, timeout=min(25, max(5, clock.left() - 5))) as resp:
+                body = resp.read().decode("utf-8", "replace")
+            return json.loads(body).get("articles") or []
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 2:
+                raise
+        finally:
+            clock.last = time.time()
+
+
+def headlines(title, clock, since=None, n=4, category=None):
     """Up to n recent English headlines for an event title, newest first, odds stories removed.
     Returns (list, note). Each item: {"date", "domain", "title"}."""
-    words = query_words(title)
+    words = query_words(title, category)
     if not words:
-        return [], "no search words in the title"
-    if clock.left() < 25:
-        return [], "not fetched this run (out of time)"
-    wait = GDELT_GAP_S - (time.time() - clock.last)
-    if wait > 0:
-        time.sleep(wait)
+        return [], "the title is too vague to search"
     params = {"query": " ".join(words) + " sourcelang:english", "mode": "artlist", "maxrecords": "25",
               "format": "json", "timespan": "4d", "sort": "datedesc"}
-    req = urllib.request.Request(GDELT + "?" + urllib.parse.urlencode(params), headers={"User-Agent": F.UA})
-    clock.last, clock.calls = time.time(), clock.calls + 1
     try:
-        with urllib.request.urlopen(req, timeout=min(25, max(5, clock.left() - 5))) as resp:
-            body = resp.read().decode("utf-8", "replace")
-        arts = json.loads(body).get("articles") or []
-    except Exception as e:  # GDELT down, slow, or answered with a text message
+        arts = _gdelt(params, clock)
+    except urllib.error.HTTPError as e:
+        return [], f"not available this run (HTTP {e.code})"
+    except Exception as e:  # GDELT down, slow, out of time, or answered with a text message
         return [], f"not available this run ({type(e).__name__})"
     out, seen = [], set()
     for a in arts:
@@ -346,7 +370,7 @@ def build(now, md, meta):
     clock = _Clock()
     shown = 0
     for e in deep:
-        hs, note = headlines(e.get("event_title"), clock)
+        hs, note = headlines(e.get("event_title"), clock, category=e.get("category"))
         out += _head(e, now, looks) + _markets_lines(e)
         out += [f"  Recent headlines ({note}):"] + [f"  - {h['date'].strftime('%b %d')} · {h['domain']} · {h['title']}" for h in hs]
         out.append("")
@@ -355,7 +379,7 @@ def build(now, md, meta):
     for e in relooks:  # re-looks only when there is news since the last look
         if shown >= DEEP_LIST or clock.left() < 25:
             break
-        hs, note = headlines(e.get("event_title"), clock, since=looks.get(e["event_ticker"]))
+        hs, note = headlines(e.get("event_title"), clock, since=looks.get(e["event_ticker"]), category=e.get("category"))
         if not hs:
             continue
         out += _head(e, now, looks) + _markets_lines(e)
