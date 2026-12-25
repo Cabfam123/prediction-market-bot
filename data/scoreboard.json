@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:32:46Z",
+  "updated_at": "2026-12-25T03:24:45Z",
   "bot_version": "v1",
   "settled_in_test": 39,
   "test_size": 150,
@@ -193,6 +193,179 @@
       "error_market": 0.1011,
       "bot_closer_pct": 24.2,
       "ties": 2
+    }
+  ],
+  "track_record": [
+    {
+      "dimension": "chance",
+      "group": "0-10%",
+      "order": 0,
+      "forecasts": 254,
+      "events": 57,
+      "avg_bot_chance_pct": 2.5,
+      "happened_pct": 1.2
+    },
+    {
+      "dimension": "chance",
+      "group": "10-20%",
+      "order": 1,
+      "forecasts": 53,
+      "events": 31,
+      "avg_bot_chance_pct": 14.3,
+      "happened_pct": 7.5
+    },
+    {
+      "dimension": "chance",
+      "group": "20-30%",
+      "order": 2,
+      "forecasts": 31,
+      "events": 20,
+      "avg_bot_chance_pct": 24.5,
+      "happened_pct": 29.0
+    },
+    {
+      "dimension": "chance",
+      "group": "30-40%",
+      "order": 3,
+      "forecasts": 33,
+      "events": 25,
+      "avg_bot_chance_pct": 33.5,
+      "happened_pct": 33.3
+    },
+    {
+      "dimension": "chance",
+      "group": "40-50%",
+      "order": 4,
+      "forecasts": 30,
+      "events": 21,
+      "avg_bot_chance_pct": 44.4,
+      "happened_pct": 20.0
+    },
+    {
+      "dimension": "chance",
+      "group": "50-60%",
+      "order": 5,
+      "forecasts": 12,
+      "events": 12,
+      "avg_bot_chance_pct": 54.5,
+      "happened_pct": 33.3
+    },
+    {
+      "dimension": "chance",
+      "group": "60-70%",
+      "order": 6,
+      "forecasts": 28,
+      "events": 20,
+      "avg_bot_chance_pct": 64.8,
+      "happened_pct": 39.3
+    },
+    {
+      "dimension": "chance",
+      "group": "70-80%",
+      "order": 7,
+      "forecasts": 24,
+      "events": 21,
+      "avg_bot_chance_pct": 74.8,
+      "happened_pct": 70.8
+    },
+    {
+      "dimension": "chance",
+      "group": "80-90%",
+      "order": 8,
+      "forecasts": 55,
+      "events": 25,
+      "avg_bot_chance_pct": 84.8,
+      "happened_pct": 85.5
+    },
+    {
+      "dimension": "chance",
+      "group": "90-100%",
+      "order": 9,
+      "forecasts": 101,
+      "events": 39,
+      "avg_bot_chance_pct": 94.8,
+      "happened_pct": 98.0
+    },
+    {
+      "dimension": "category",
+      "group": "Economics",
+      "order": 0,
+      "forecasts": 533,
+      "events": 62,
+      "avg_sure_pct": 86.9,
+      "right_pct": 88.6
+    },
+    {
+      "dimension": "category",
+      "group": "Entertainment",
+      "order": 1,
+      "forecasts": 60,
+      "events": 8,
+      "avg_sure_pct": 86.0,
+      "right_pct": 81.7
+    },
+    {
+      "dimension": "category",
+      "group": "Elections",
+      "order": 2,
+      "forecasts": 11,
+      "events": 4,
+      "avg_sure_pct": 95.9,
+      "right_pct": 100.0
+    },
+    {
+      "dimension": "category",
+      "group": "Politics",
+      "order": 3,
+      "forecasts": 11,
+      "events": 5,
+      "avg_sure_pct": 85.5,
+      "right_pct": 81.8
+    },
+    {
+      "dimension": "category",
+      "group": "Science and Technology",
+      "order": 4,
+      "forecasts": 4,
+      "events": 1,
+      "avg_sure_pct": 86.8,
+      "right_pct": 75.0
+    },
+    {
+      "dimension": "category",
+      "group": "Financials",
+      "order": 5,
+      "forecasts": 2,
+      "events": 1,
+      "avg_sure_pct": 81.0,
+      "right_pct": 100.0
+    },
+    {
+      "dimension": "confidence",
+      "group": "high",
+      "order": 0,
+      "forecasts": 194,
+      "events": 41,
+      "avg_sure_pct": 96.7,
+      "right_pct": 100.0
+    },
+    {
+      "dimension": "confidence",
+      "group": "medium",
+      "order": 1,
+      "forecasts": 322,
+      "events": 61,
+      "avg_sure_pct": 85.6,
+      "right_pct": 85.4
+    },
+    {
+      "dimension": "confidence",
+      "group": "low",
+      "order": 2,
+      "forecasts": 105,
+      "events": 31,
+      "avg_sure_pct": 73.0,
+      "right_pct": 73.3
     }
   ]
 }

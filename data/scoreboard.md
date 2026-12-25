@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-24T23:32:46Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-25T03:24:45Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -69,5 +69,34 @@ Average error on settled bets (lower is better): **bot 0.314** vs **market 0.190
 | Over 30 points | 28 | 12 | 0.436 | 0.061 | 11% |
 | First look at the event | 279 | 74 | 0.141 | 0.091 | 28% |
 | Repeat look (event seen on an earlier day) | 120 | 29 | 0.102 | 0.101 | 24% |
+
+## The bot's own track record (saved only, not used)
+
+How the bot's chances turned out on every settled forecast. Nothing reads this yet.
+
+| Bot said | Forecasts | Avg chance | Happened |
+|---|---|---|---|
+| 0-10% | 254 | 2% | 1% |
+| 10-20% | 53 | 14% | 8% |
+| 20-30% | 31 | 24% | 29% |
+| 30-40% | 33 | 34% | 33% |
+| 40-50% | 30 | 44% | 20% |
+| 50-60% | 12 | 54% | 33% |
+| 60-70% | 28 | 65% | 39% |
+| 70-80% | 24 | 75% | 71% |
+| 80-90% | 55 | 85% | 86% |
+| 90-100% | 101 | 95% | 98% |
+
+| Group | Forecasts | How sure (avg) | Right |
+|---|---|---|---|
+| Economics | 533 | 87% | 89% |
+| Entertainment | 60 | 86% | 82% |
+| Elections | 11 | 96% | 100% |
+| Politics | 11 | 86% | 82% |
+| Science and Technology | 4 | 87% | 75% |
+| Financials | 2 | 81% | 100% |
+| Labelled high | 194 | 97% | 100% |
+| Labelled medium | 322 | 86% | 85% |
+| Labelled low | 105 | 73% | 73% |
 
 *751 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*

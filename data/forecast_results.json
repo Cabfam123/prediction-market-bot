@@ -5,7 +5,10 @@
     "close_time": "2026-12-07T14:06:46Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Maine US Senate have the smallest margin of victory in the November 3, 2026 general elections for Maine US Senate and Texas US Senate?",
+    "yes_means": "Maine US Senate",
+    "rules": "If Maine US Senate has the smallest margin of victory among all elections in the November 3, 2026 general elections for Maine US Senate and Texas US Senate as of Dec 7, 2026, then the market resolves to Yes."
   },
   "KXCLOSERMETXSEN-26DEC07-TXSEN": {
     "status": "finalized",
@@ -13,7 +16,10 @@
     "close_time": "2026-12-07T14:06:46Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Texas US Senate have the smallest margin of victory in the November 3, 2026 general elections for Maine US Senate and Texas US Senate?",
+    "yes_means": "Texas US Senate",
+    "rules": "If Texas US Senate has the smallest margin of victory among all elections in the November 3, 2026 general elections for Maine US Senate and Texas US Senate as of Dec 7, 2026, then the market resolves to Yes."
   },
   "KXCLOSERAKTXSEN-26DEC07-AKSEN": {
     "status": "finalized",
@@ -21,7 +27,10 @@
     "close_time": "2026-12-07T14:07:26Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Alaska US Senate have the smallest margin of victory in the November 3, 2026 general elections for Alaska US Senate and Texas US Senate?",
+    "yes_means": "Alaska US Senate",
+    "rules": "If Alaska US Senate has the smallest margin of victory among all elections in the November 3, 2026 general elections for Alaska US Senate and Texas US Senate as of Dec 7, 2026, then the market resolves to Yes."
   },
   "KXCLOSERAKTXSEN-26DEC07-TXSEN": {
     "status": "finalized",
@@ -29,7 +38,10 @@
     "close_time": "2026-12-07T14:07:26Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Texas US Senate have the smallest margin of victory in the November 3, 2026 general elections for Alaska US Senate and Texas US Senate?",
+    "yes_means": "Texas US Senate",
+    "rules": "If Texas US Senate has the smallest margin of victory among all elections in the November 3, 2026 general elections for Alaska US Senate and Texas US Senate as of Dec 7, 2026, then the market resolves to Yes."
   },
   "KXCAPROP42V40-26DEC11": {
     "status": "finalized",
@@ -37,7 +49,10 @@
     "close_time": "2026-12-11T14:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the difference between the number of Yes votes for Proposition 42 and the number of Yes votes for Proposition 40 be above 0 votes in the November 3, 2026 California general election?",
+    "yes_means": "Yes",
+    "rules": "If the difference between the number of Yes votes for California Proposition 42 and the number of Yes votes for California Proposition 40 is above 0 as measured in the November 3, 2026 California general election, then the market resolves to Yes."
   },
   "KXVICTORIA3RD-26NOV28-GRN": {
     "status": "finalized",
@@ -45,7 +60,10 @@
     "close_time": "2026-12-16T06:04:31Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Greens hold the third-most seats in the Victorian Legislative Assembly after the 2026 state election?",
+    "yes_means": "Greens",
+    "rules": "If the third-most total seats in the Victorian Legislative Assembly are held by the Greens following the 2026 Victorian state election, then the market resolves to Yes."
   },
   "KXVICTORIA3RD-26NOV28-NAT": {
     "status": "finalized",
@@ -53,7 +71,10 @@
     "close_time": "2026-12-16T06:04:31Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Nationals hold the third-most seats in the Victorian Legislative Assembly after the 2026 state election?",
+    "yes_means": "Nationals",
+    "rules": "If the third-most total seats in the Victorian Legislative Assembly are held by the Nationals following the 2026 Victorian state election, then the market resolves to Yes."
   },
   "KXVICTORIA3RD-26NOV28-ALP": {
     "status": "finalized",
@@ -61,7 +82,10 @@
     "close_time": "2026-12-16T06:04:31Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Labor hold the third-most seats in the Victorian Legislative Assembly after the 2026 state election?",
+    "yes_means": "Labor",
+    "rules": "If the third-most total seats in the Victorian Legislative Assembly are held by Labor following the 2026 Victorian state election, then the market resolves to Yes."
   },
   "KXVICTORIA3RD-26NOV28-LIB": {
     "status": "finalized",
@@ -69,7 +93,10 @@
     "close_time": "2026-12-15T23:31:54Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Liberal hold the third-most seats in the Victorian Legislative Assembly after the 2026 state election?",
+    "yes_means": "Liberal",
+    "rules": "If the third-most total seats in the Victorian Legislative Assembly are held by Liberal following the 2026 Victorian state election, then the market resolves to Yes."
   },
   "KXVICTORIA3RD-26NOV28-ON": {
     "status": "finalized",
@@ -77,7 +104,10 @@
     "close_time": "2026-12-15T23:31:54Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will One Nation hold the third-most seats in the Victorian Legislative Assembly after the 2026 state election?",
+    "yes_means": "One Nation",
+    "rules": "If the third-most total seats in the Victorian Legislative Assembly are held by One Nation following the 2026 Victorian state election, then the market resolves to Yes."
   },
   "KXVICTORIA3RD-26NOV28-VS": {
     "status": "finalized",
@@ -85,7 +115,10 @@
     "close_time": "2026-12-15T23:31:55Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Victorian Socialists hold the third-most seats in the Victorian Legislative Assembly after the 2026 state election?",
+    "yes_means": "Victorian Socialists",
+    "rules": "If the third-most total seats in the Victorian Legislative Assembly are held by Victorian Socialists following the 2026 Victorian state election, then the market resolves to Yes."
   },
   "KXSPAINTURNOUT-26NOV29-28000000": {
     "status": "active",
@@ -113,7 +146,10 @@
     "close_time": "2026-12-07T15:00:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Violent Night 2 Rotten Tomatoes score?",
+    "yes_means": "Above 30",
+    "rules": "If Violent Night 2 has a Tomatometer score of above 30 on Dec 7, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-VIO-35": {
     "status": "finalized",
@@ -121,7 +157,10 @@
     "close_time": "2026-12-07T15:00:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Violent Night 2 Rotten Tomatoes score?",
+    "yes_means": "Above 35",
+    "rules": "If Violent Night 2 has a Tomatometer score of above 35 on Dec 7, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-VIO-37": {
     "status": "finalized",
@@ -129,7 +168,10 @@
     "close_time": "2026-12-07T15:00:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Violent Night 2 Rotten Tomatoes score?",
+    "yes_means": "Above 37",
+    "rules": "If Violent Night 2 has a Tomatometer score of above 37 on Dec 7, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-VIO-40": {
     "status": "finalized",
@@ -137,7 +179,10 @@
     "close_time": "2026-12-07T15:00:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Violent Night 2 Rotten Tomatoes score?",
+    "yes_means": "Above 40",
+    "rules": "If Violent Night 2 has a Tomatometer score of above 40 on Dec 7, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-VIO-42": {
     "status": "finalized",
@@ -145,7 +190,10 @@
     "close_time": "2026-12-07T15:00:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Violent Night 2 Rotten Tomatoes score?",
+    "yes_means": "Above 42",
+    "rules": "If Violent Night 2 has a Tomatometer score of above 42 on Dec 7, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-VIO-45": {
     "status": "finalized",
@@ -153,7 +201,10 @@
     "close_time": "2026-12-07T15:00:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Violent Night 2 Rotten Tomatoes score?",
+    "yes_means": "Above 45",
+    "rules": "If Violent Night 2 has a Tomatometer score of above 45 on Dec 7, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-VIO-50": {
     "status": "finalized",
@@ -161,7 +212,10 @@
     "close_time": "2026-12-07T15:00:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Violent Night 2 Rotten Tomatoes score?",
+    "yes_means": "Above 50",
+    "rules": "If Violent Night 2 has a Tomatometer score of above 50 on Dec 7, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXEOWEEK-26NOV28-0": {
     "status": "finalized",
@@ -169,7 +223,10 @@
     "close_time": "2026-12-09T15:04:40Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the President sign more than 0 Executive Orders between Nov 22, 2026 and Nov 28, 2026?",
+    "yes_means": "Above 0",
+    "rules": "If the President signs above 0 executive orders during Nov 22, 2026 to Nov 28, 2026, then the market resolves to Yes."
   },
   "KXEOWEEK-26NOV28-1": {
     "status": "finalized",
@@ -177,7 +234,10 @@
     "close_time": "2026-12-09T15:04:40Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the President sign more than 1 Executive Orders between Nov 22, 2026 and Nov 28, 2026?",
+    "yes_means": "Above 1",
+    "rules": "If the President signs above 1 executive orders during Nov 22, 2026 to Nov 28, 2026, then the market resolves to Yes."
   },
   "KXEOWEEK-26NOV28-2": {
     "status": "finalized",
@@ -185,7 +245,10 @@
     "close_time": "2026-12-09T15:04:40Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the President sign more than 2 Executive Orders between Nov 22, 2026 and Nov 28, 2026?",
+    "yes_means": "Above 2",
+    "rules": "If the President signs above 2 executive orders during Nov 22, 2026 to Nov 28, 2026, then the market resolves to Yes."
   },
   "KXMSSENRECOUNT-27": {
     "status": "active",
@@ -198,7 +261,10 @@
     "close_time": "2026-12-09T18:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Federal Reserve Hike rates by 25bps at their December 2026 meeting?",
+    "yes_means": "Hike 25bps",
+    "rules": "If the Federal Reserve does a Hike of 25bps on December 09, 2026, then the market resolves to Yes."
   },
   "KXFEDDECISION-26DEC-H0": {
     "status": "finalized",
@@ -206,7 +272,10 @@
     "close_time": "2026-12-09T18:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Federal Reserve Hike rates by 0bps at their December 2026 meeting?",
+    "yes_means": "Fed maintains rate",
+    "rules": "If the Federal Reserve does a Hike of 0bps on December 09, 2026, then the market resolves to Yes."
   },
   "KXFEDDECISION-26DEC-H26": {
     "status": "finalized",
@@ -214,7 +283,10 @@
     "close_time": "2026-12-09T18:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Federal Reserve Hike rates by >25bps at their December 2026 meeting?",
+    "yes_means": "Hike >25bps",
+    "rules": "If the Federal Reserve does a Hike of more than 25bps on December 09, 2026, then the market resolves to Yes."
   },
   "KXFEDDECISION-26DEC-C25": {
     "status": "finalized",
@@ -222,7 +294,10 @@
     "close_time": "2026-12-09T18:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Federal Reserve Cut rates by 25bps at their December 2026 meeting?",
+    "yes_means": "Cut 25bps",
+    "rules": "If the Federal Reserve does a Cut of 25bps on December 09, 2026, then the market resolves to Yes."
   },
   "KXFEDDECISION-26DEC-C26": {
     "status": "finalized",
@@ -230,7 +305,10 @@
     "close_time": "2026-12-09T18:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Federal Reserve Cut rates by >25bps at their December 2026 meeting?",
+    "yes_means": "Cut >25bps",
+    "rules": "If the Federal Reserve does a Cut of more than 25bps on December 09, 2026, then the market resolves to Yes."
   },
   "KXCBDECISIONCANADA-26DEC-H25": {
     "status": "finalized",
@@ -238,7 +316,10 @@
     "close_time": "2026-12-09T14:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Bank of Canada hike rates by 25bps at their December 2026 meeting?",
+    "yes_means": "Hike 25bps",
+    "rules": "If the Bank of Canada takes the action of hike 25bps at its Dec 9, 2026 meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONCANADA-26DEC-H0": {
     "status": "finalized",
@@ -246,7 +327,10 @@
     "close_time": "2026-12-09T14:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Bank of Canada maintain the current rate at their December 2026 meeting?",
+    "yes_means": "Maintains rate",
+    "rules": "If the Bank of Canada takes the action of maintain the current rate at its Dec 9, 2026 meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONCANADA-26DEC-H26": {
     "status": "finalized",
@@ -254,7 +338,10 @@
     "close_time": "2026-12-09T14:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Bank of Canada hike rates by >25bps at their December 2026 meeting?",
+    "yes_means": "Hike >25bps",
+    "rules": "If the Bank of Canada takes the action of hike greater than 25bps at its Dec 9, 2026 meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONCANADA-26DEC-C25": {
     "status": "finalized",
@@ -262,7 +349,10 @@
     "close_time": "2026-12-09T14:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Bank of Canada cut rates by 25bps at their December 2026 meeting?",
+    "yes_means": "Cut 25bps",
+    "rules": "If the Bank of Canada takes the action of cut 25bps at its Dec 9, 2026 meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONCANADA-26DEC-C26": {
     "status": "finalized",
@@ -270,7 +360,10 @@
     "close_time": "2026-12-09T14:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Bank of Canada cut rates by >25bps at their December 2026 meeting?",
+    "yes_means": "Cut >25bps",
+    "rules": "If the Bank of Canada takes the action of cut greater than 25bps at its Dec 9, 2026 meeting, then the market resolves to Yes."
   },
   "KXCPI-26NOV-T-0.3": {
     "status": "finalized",
@@ -278,7 +371,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will CPI rise more than -0.3% in November 2026?",
+    "yes_means": "Above -0.3%",
+    "rules": "If the Consumer Price Index (CPI) increases by more than -0.3% (single-decimal) in November 2026, then the market resolves to Yes."
   },
   "KXCPI-26NOV-T-0.2": {
     "status": "finalized",
@@ -286,7 +382,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will CPI rise more than -0.2% in November 2026?",
+    "yes_means": "Above -0.2%",
+    "rules": "If the Consumer Price Index (CPI) increases by more than -0.2% (single-decimal) in November 2026, then the market resolves to Yes."
   },
   "KXCPI-26NOV-T-0.1": {
     "status": "finalized",
@@ -294,7 +393,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will CPI rise more than -0.1% in November 2026?",
+    "yes_means": "Above -0.1%",
+    "rules": "If the Consumer Price Index (CPI) increases by more than -0.1% (single-decimal) in November 2026, then the market resolves to Yes."
   },
   "KXCPI-26NOV-T0.0": {
     "status": "finalized",
@@ -302,7 +404,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will CPI rise more than 0.0% in November 2026?",
+    "yes_means": "Above 0.0%",
+    "rules": "If the Consumer Price Index (CPI) increases by more than 0.0% (single-decimal) in November 2026, then the market resolves to Yes."
   },
   "KXCPI-26NOV-T0.1": {
     "status": "finalized",
@@ -310,7 +415,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will CPI rise more than 0.1% in November 2026?",
+    "yes_means": "Above 0.1%",
+    "rules": "If the Consumer Price Index (CPI) increases by more than 0.1% (single-decimal) in November 2026, then the market resolves to Yes."
   },
   "KXCPI-26NOV-T0.2": {
     "status": "finalized",
@@ -318,7 +426,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will CPI rise more than 0.2% in November 2026?",
+    "yes_means": "Above 0.2%",
+    "rules": "If the Consumer Price Index (CPI) increases by more than 0.2% (single-decimal) in November 2026, then the market resolves to Yes."
   },
   "KXCPICORE-26NOV-T0.0": {
     "status": "finalized",
@@ -326,7 +437,10 @@
     "close_time": "2026-12-10T13:25:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will CPI Core rise more than 0.0% in November?",
+    "yes_means": "Above 0.0%",
+    "rules": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.0%, then the market resolves to Yes."
   },
   "KXCPICORE-26NOV-T0.1": {
     "status": "finalized",
@@ -334,7 +448,10 @@
     "close_time": "2026-12-10T13:25:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will CPI Core rise more than 0.1% in November?",
+    "yes_means": "Above 0.1%",
+    "rules": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.1%, then the market resolves to Yes."
   },
   "KXCPICORE-26NOV-T0.2": {
     "status": "finalized",
@@ -342,7 +459,10 @@
     "close_time": "2026-12-10T13:25:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will CPI Core rise more than 0.2% in November?",
+    "yes_means": "Above 0.2%",
+    "rules": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.2%, then the market resolves to Yes."
   },
   "KXCPICORE-26NOV-T0.3": {
     "status": "finalized",
@@ -350,7 +470,10 @@
     "close_time": "2026-12-10T13:25:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will CPI Core rise more than 0.3% in November?",
+    "yes_means": "Above 0.3%",
+    "rules": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.3%, then the market resolves to Yes."
   },
   "KXCPICORE-26NOV-T0.4": {
     "status": "finalized",
@@ -358,7 +481,10 @@
     "close_time": "2026-12-10T13:25:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will CPI Core rise more than 0.4% in November?",
+    "yes_means": "Above 0.4%",
+    "rules": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.4%, then the market resolves to Yes."
   },
   "KXJOBLESSCLAIMS-26DEC10-185000": {
     "status": "finalized",
@@ -366,7 +492,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "How many initial jobless claims will there be the week ending Dec 5, 2026?",
+    "yes_means": "At least 185,000",
+    "rules": "If there are at least 185,000 seasonally adjusted initial jobless claims for the week ending Dec 5, 2026, then the market resolves to Yes."
   },
   "KXJOBLESSCLAIMS-26DEC10-190000": {
     "status": "finalized",
@@ -374,7 +503,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "How many initial jobless claims will there be the week ending Dec 5, 2026?",
+    "yes_means": "At least 190,000",
+    "rules": "If there are at least 190,000 seasonally adjusted initial jobless claims for the week ending Dec 5, 2026, then the market resolves to Yes."
   },
   "KXJOBLESSCLAIMS-26DEC10-195000": {
     "status": "finalized",
@@ -382,7 +514,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "How many initial jobless claims will there be the week ending Dec 5, 2026?",
+    "yes_means": "At least 195,000",
+    "rules": "If there are at least 195,000 seasonally adjusted initial jobless claims for the week ending Dec 5, 2026, then the market resolves to Yes."
   },
   "KXJOBLESSCLAIMS-26DEC10-200000": {
     "status": "finalized",
@@ -390,7 +525,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "How many initial jobless claims will there be the week ending Dec 5, 2026?",
+    "yes_means": "At least 200,000",
+    "rules": "If there are at least 200,000 seasonally adjusted initial jobless claims for the week ending Dec 5, 2026, then the market resolves to Yes."
   },
   "KXJOBLESSCLAIMS-26DEC10-205000": {
     "status": "finalized",
@@ -398,7 +536,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "How many initial jobless claims will there be the week ending Dec 5, 2026?",
+    "yes_means": "At least 205,000",
+    "rules": "If there are at least 205,000 seasonally adjusted initial jobless claims for the week ending Dec 5, 2026, then the market resolves to Yes."
   },
   "KXJOBLESSCLAIMS-26DEC10-210000": {
     "status": "finalized",
@@ -406,7 +547,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "How many initial jobless claims will there be the week ending Dec 5, 2026?",
+    "yes_means": "At least 210,000",
+    "rules": "If there are at least 210,000 seasonally adjusted initial jobless claims for the week ending Dec 5, 2026, then the market resolves to Yes."
   },
   "KXJOBLESSCLAIMS-26DEC10-220000": {
     "status": "finalized",
@@ -414,7 +558,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "How many initial jobless claims will there be the week ending Dec 5, 2026?",
+    "yes_means": "At least 220,000",
+    "rules": "If there are at least 220,000 seasonally adjusted initial jobless claims for the week ending Dec 5, 2026, then the market resolves to Yes."
   },
   "KXCBDSWISS-26DEC10-HOLD": {
     "status": "finalized",
@@ -422,7 +569,10 @@
     "close_time": "2026-12-10T08:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Swiss National Bank maintain the current rate at the December monetary policy assessment?",
+    "yes_means": "Maintain current rate",
+    "rules": "If the Swiss National Bank takes the action of maintain current rate at its December monetary policy assessment, then the market resolves to Yes."
   },
   "KXCBDSWISS-26DEC10-H25": {
     "status": "finalized",
@@ -430,7 +580,10 @@
     "close_time": "2026-12-10T08:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Swiss National Bank hike 1-25bps at the December monetary policy assessment?",
+    "yes_means": "Hike 1-25bps",
+    "rules": "If the Swiss National Bank takes the action of hike 1-25bps at its December monetary policy assessment, then the market resolves to Yes."
   },
   "KXCBDSWISS-26DEC10-H25P": {
     "status": "finalized",
@@ -438,7 +591,10 @@
     "close_time": "2026-12-10T08:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Swiss National Bank hike more than 25bps at the December monetary policy assessment?",
+    "yes_means": "Hike more than 25bps",
+    "rules": "If the Swiss National Bank takes the action of hike more than 25bps at its December monetary policy assessment, then the market resolves to Yes."
   },
   "KXCBDSWISS-26DEC10-C25": {
     "status": "finalized",
@@ -446,7 +602,10 @@
     "close_time": "2026-12-10T08:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Swiss National Bank cut 1-25bps at the December monetary policy assessment?",
+    "yes_means": "Cut 1-25bps",
+    "rules": "If the Swiss National Bank takes the action of cut 1-25bps at its December monetary policy assessment, then the market resolves to Yes."
   },
   "KXCBDSWISS-26DEC10-C25P": {
     "status": "finalized",
@@ -454,7 +613,10 @@
     "close_time": "2026-12-10T08:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Swiss National Bank cut more than 25bps at the December monetary policy assessment?",
+    "yes_means": "Cut more than 25bps",
+    "rules": "If the Swiss National Bank takes the action of cut more than 25bps at its December monetary policy assessment, then the market resolves to Yes."
   },
   "KXCBDECISIONNZ-26DEC08-H25": {
     "status": "finalized",
@@ -462,7 +624,10 @@
     "close_time": "2026-12-09T00:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Reserve Bank of New Zealand hike 1-25bps at the December Monetary Policy Review meeting?",
+    "yes_means": "Hike 1-25bps",
+    "rules": "If the Reserve Bank of New Zealand takes the action of hike 1-25bps at its December Monetary Policy Review meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONNZ-26DEC08-HOLD": {
     "status": "finalized",
@@ -470,7 +635,10 @@
     "close_time": "2026-12-09T00:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Reserve Bank of New Zealand maintain the current rate at the December Monetary Policy Review meeting?",
+    "yes_means": "Maintain current rate",
+    "rules": "If the Reserve Bank of New Zealand takes the action of maintain current rate at its December Monetary Policy Review meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONNZ-26DEC08-H25P": {
     "status": "finalized",
@@ -478,7 +646,10 @@
     "close_time": "2026-12-09T00:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Reserve Bank of New Zealand hike more than 25bps at the December Monetary Policy Review meeting?",
+    "yes_means": "Hike more than 25bps",
+    "rules": "If the Reserve Bank of New Zealand takes the action of hike more than 25bps at its December Monetary Policy Review meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONNZ-26DEC08-C25": {
     "status": "finalized",
@@ -486,7 +657,10 @@
     "close_time": "2026-12-09T00:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Reserve Bank of New Zealand cut 1-25bps at the December Monetary Policy Review meeting?",
+    "yes_means": "Cut 1-25bps",
+    "rules": "If the Reserve Bank of New Zealand takes the action of cut 1-25bps at its December Monetary Policy Review meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONNZ-26DEC08-C25P": {
     "status": "finalized",
@@ -494,7 +668,10 @@
     "close_time": "2026-12-09T00:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Reserve Bank of New Zealand cut more than 25bps at the December Monetary Policy Review meeting?",
+    "yes_means": "Cut more than 25bps",
+    "rules": "If the Reserve Bank of New Zealand takes the action of cut more than 25bps at its December Monetary Policy Review meeting, then the market resolves to Yes."
   },
   "KXGOVTSHUTDOWN-26DEC12": {
     "status": "finalized",
@@ -502,7 +679,10 @@
     "close_time": "2026-12-12T15:00:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the US government be shut down on Dec 12, 2026?",
+    "yes_means": "Yes",
+    "rules": "If the United States federal government is at least partially shut down due to a lapse of appropriations at 10:00 AM ET on Dec 12, 2026, then the market resolves to Yes."
   },
   "KXFOMCDISSENTCOUNT-26DEC-0": {
     "status": "finalized",
@@ -510,7 +690,10 @@
     "close_time": "2026-12-09T18:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "How many dissenting votes at the next Fed meeting?",
+    "yes_means": "0",
+    "rules": "If there are exactly 0 dissenting votes at the next scheduled FOMC meeting (scheduled for Dec 9, 2026), then the market resolves to Yes."
   },
   "KXFOMCDISSENTCOUNT-26DEC-1": {
     "status": "finalized",
@@ -518,7 +701,10 @@
     "close_time": "2026-12-09T18:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "How many dissenting votes at the next Fed meeting?",
+    "yes_means": "1",
+    "rules": "If there are exactly 1 dissenting votes at the next scheduled FOMC meeting (scheduled for Dec 9, 2026), then the market resolves to Yes."
   },
   "KXFOMCDISSENTCOUNT-26DEC-2": {
     "status": "finalized",
@@ -526,7 +712,10 @@
     "close_time": "2026-12-09T18:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "How many dissenting votes at the next Fed meeting?",
+    "yes_means": "2",
+    "rules": "If there are exactly 2 dissenting votes at the next scheduled FOMC meeting (scheduled for Dec 9, 2026), then the market resolves to Yes."
   },
   "KXFOMCDISSENTCOUNT-26DEC-3": {
     "status": "finalized",
@@ -534,7 +723,10 @@
     "close_time": "2026-12-09T18:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "How many dissenting votes at the next Fed meeting?",
+    "yes_means": "3",
+    "rules": "If there are exactly 3 dissenting votes at the next scheduled FOMC meeting (scheduled for Dec 9, 2026), then the market resolves to Yes."
   },
   "KXFOMCDISSENTCOUNT-26DEC-4": {
     "status": "finalized",
@@ -542,7 +734,10 @@
     "close_time": "2026-12-09T18:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "How many dissenting votes at the next Fed meeting?",
+    "yes_means": "4",
+    "rules": "If there are exactly 4 dissenting votes at the next scheduled FOMC meeting (scheduled for Dec 9, 2026), then the market resolves to Yes."
   },
   "KXFOMCDISSENTCOUNT-26DEC-5": {
     "status": "finalized",
@@ -550,7 +745,10 @@
     "close_time": "2026-12-09T18:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "How many dissenting votes at the next Fed meeting?",
+    "yes_means": "5",
+    "rules": "If there are exactly 5 dissenting votes at the next scheduled FOMC meeting (scheduled for Dec 9, 2026), then the market resolves to Yes."
   },
   "KXDOTPLOT-26DEC-3.9": {
     "status": "finalized",
@@ -558,7 +756,10 @@
     "close_time": "2026-12-09T18:55:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "What will the median be in the Fed's Dec 9, 2026 dot plot?",
+    "yes_means": "Above 3.9%",
+    "rules": "If the median projected appropriate level of the federal funds rate for year-end 2026, as shown in the Federal Reserve\u2019s Summary of Economic Projections, is above 3.9% at the Fed's Dec 9, 2026 meeting, then the market resolves to Yes."
   },
   "KXDOTPLOT-26DEC-4.0": {
     "status": "finalized",
@@ -566,7 +767,10 @@
     "close_time": "2026-12-09T18:55:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "What will the median be in the Fed's Dec 9, 2026 dot plot?",
+    "yes_means": "Above 4.0%",
+    "rules": "If the median projected appropriate level of the federal funds rate for year-end 2026, as shown in the Federal Reserve\u2019s Summary of Economic Projections, is above 4.0% at the Fed's Dec 9, 2026 meeting, then the market resolves to Yes."
   },
   "KXDOTPLOT-26DEC-4.2": {
     "status": "finalized",
@@ -574,7 +778,10 @@
     "close_time": "2026-12-09T18:55:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "What will the median be in the Fed's Dec 9, 2026 dot plot?",
+    "yes_means": "Above 4.2%",
+    "rules": "If the median projected appropriate level of the federal funds rate for year-end 2026, as shown in the Federal Reserve\u2019s Summary of Economic Projections, is above 4.2% at the Fed's Dec 9, 2026 meeting, then the market resolves to Yes."
   },
   "KXDOTPLOT-26DEC-4.3": {
     "status": "finalized",
@@ -582,7 +789,10 @@
     "close_time": "2026-12-09T18:55:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "What will the median be in the Fed's Dec 9, 2026 dot plot?",
+    "yes_means": "Above 4.3%",
+    "rules": "If the median projected appropriate level of the federal funds rate for year-end 2026, as shown in the Federal Reserve\u2019s Summary of Economic Projections, is above 4.3% at the Fed's Dec 9, 2026 meeting, then the market resolves to Yes."
   },
   "KXDOTPLOT-26DEC-4.4": {
     "status": "finalized",
@@ -590,7 +800,10 @@
     "close_time": "2026-12-09T18:55:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "What will the median be in the Fed's Dec 9, 2026 dot plot?",
+    "yes_means": "Above 4.4%",
+    "rules": "If the median projected appropriate level of the federal funds rate for year-end 2026, as shown in the Federal Reserve\u2019s Summary of Economic Projections, is above 4.4% at the Fed's Dec 9, 2026 meeting, then the market resolves to Yes."
   },
   "KXDOTPLOT-26DEC-4.5": {
     "status": "finalized",
@@ -598,7 +811,10 @@
     "close_time": "2026-12-09T18:55:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "What will the median be in the Fed's Dec 9, 2026 dot plot?",
+    "yes_means": "Above 4.5%",
+    "rules": "If the median projected appropriate level of the federal funds rate for year-end 2026, as shown in the Federal Reserve\u2019s Summary of Economic Projections, is above 4.5% at the Fed's Dec 9, 2026 meeting, then the market resolves to Yes."
   },
   "KXCBDTURKEY-26DEC10-HOLD": {
     "status": "finalized",
@@ -606,7 +822,10 @@
     "close_time": "2026-12-10T11:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Central Bank of the Republic of T\u00fcrkiye maintain the current rate at the December Monetary Policy Committee Meeting?",
+    "yes_means": "Maintain current rate",
+    "rules": "If the Central Bank of the Republic of T\u00fcrkiye takes the action of maintain current rate at its December Monetary Policy Committee Meeting, then the market resolves to Yes."
   },
   "KXCBDTURKEY-26DEC10-H250P": {
     "status": "finalized",
@@ -614,7 +833,10 @@
     "close_time": "2026-12-10T11:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Central Bank of the Republic of T\u00fcrkiye hike more than 250bps at the December Monetary Policy Committee Meeting?",
+    "yes_means": "Hike more than 250bps",
+    "rules": "If the Central Bank of the Republic of T\u00fcrkiye takes the action of hike more than 250bps at its December Monetary Policy Committee Meeting, then the market resolves to Yes."
   },
   "KXCBDTURKEY-26DEC10-H250": {
     "status": "finalized",
@@ -622,7 +844,10 @@
     "close_time": "2026-12-10T11:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Central Bank of the Republic of T\u00fcrkiye hike 1-250bps at the December Monetary Policy Committee Meeting?",
+    "yes_means": "Hike 1-250bps",
+    "rules": "If the Central Bank of the Republic of T\u00fcrkiye takes the action of hike 1-250bps at its December Monetary Policy Committee Meeting, then the market resolves to Yes."
   },
   "KXCBDTURKEY-26DEC10-C250": {
     "status": "finalized",
@@ -630,7 +855,10 @@
     "close_time": "2026-12-10T11:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Central Bank of the Republic of T\u00fcrkiye cut 1-250bps at the December Monetary Policy Committee Meeting?",
+    "yes_means": "Cut 1-250bps",
+    "rules": "If the Central Bank of the Republic of T\u00fcrkiye takes the action of cut 1-250bps at its December Monetary Policy Committee Meeting, then the market resolves to Yes."
   },
   "KXCBDTURKEY-26DEC10-C250P": {
     "status": "finalized",
@@ -638,7 +866,10 @@
     "close_time": "2026-12-10T11:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Central Bank of the Republic of T\u00fcrkiye cut more than 250bps at the December Monetary Policy Committee Meeting?",
+    "yes_means": "Cut more than 250bps",
+    "rules": "If the Central Bank of the Republic of T\u00fcrkiye takes the action of cut more than 250bps at its December Monetary Policy Committee Meeting, then the market resolves to Yes."
   },
   "KXCPIYOY-26NOV-T3.3": {
     "status": "finalized",
@@ -646,7 +877,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the rate of CPI inflation be above 3.3% for the year ending in November 2026?",
+    "yes_means": "Above 3.3%",
+    "rules": "If the Consumer Price Index (CPI) increases by more than 3.3% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes."
   },
   "KXCPIYOY-26NOV-T3.4": {
     "status": "finalized",
@@ -654,7 +888,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the rate of CPI inflation be above 3.4% for the year ending in November 2026?",
+    "yes_means": "Above 3.4%",
+    "rules": "If the Consumer Price Index (CPI) increases by more than 3.4% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes."
   },
   "KXCPIYOY-26NOV-T3.5": {
     "status": "finalized",
@@ -662,7 +899,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the rate of CPI inflation be above 3.5% for the year ending in November 2026?",
+    "yes_means": "Above 3.5%",
+    "rules": "If the Consumer Price Index (CPI) increases by more than 3.5% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes."
   },
   "KXCPIYOY-26NOV-T3.6": {
     "status": "finalized",
@@ -670,7 +910,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the rate of CPI inflation be above 3.6% for the year ending in November 2026?",
+    "yes_means": "Above 3.6%",
+    "rules": "If the Consumer Price Index (CPI) increases by more than 3.6% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes."
   },
   "KXCPIYOY-26NOV-T3.7": {
     "status": "finalized",
@@ -678,7 +921,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the rate of CPI inflation be above 3.7% for the year ending in November 2026?",
+    "yes_means": "Above 3.7%",
+    "rules": "If the Consumer Price Index (CPI) increases by more than 3.7% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes."
   },
   "KXCPIYOY-26NOV-T3.8": {
     "status": "finalized",
@@ -686,7 +932,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the rate of CPI inflation be above 3.8% for the year ending in November 2026?",
+    "yes_means": "Above 3.8%",
+    "rules": "If the Consumer Price Index (CPI) increases by more than 3.8% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes."
   },
   "KXCPIYOY-26NOV-T3.9": {
     "status": "finalized",
@@ -694,7 +943,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the rate of CPI inflation be above 3.9% for the year ending in November 2026?",
+    "yes_means": "Above 3.9%",
+    "rules": "If the Consumer Price Index (CPI) increases by more than 3.9% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes."
   },
   "KXCPIYOY-26NOV-T4.0": {
     "status": "finalized",
@@ -702,7 +954,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the rate of CPI inflation be above 4.0% for the year ending in November 2026?",
+    "yes_means": "Above 4.0%",
+    "rules": "If the Consumer Price Index (CPI) increases by more than 4.0% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes."
   },
   "KXECONSTATCPIYOY-26NOV-T3.4": {
     "status": "finalized",
@@ -710,7 +965,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "CPI year-over-year in Nov 2026?",
+    "yes_means": "Exactly 3.4%",
+    "rules": "If the CPI year-over-year is exactly 3.4% in Nov 2026, then the market resolves to Yes."
   },
   "KXECONSTATCPIYOY-26NOV-T3.5": {
     "status": "finalized",
@@ -718,7 +976,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "CPI year-over-year in Nov 2026?",
+    "yes_means": "Exactly 3.5%",
+    "rules": "If the CPI year-over-year is exactly 3.5% in Nov 2026, then the market resolves to Yes."
   },
   "KXECONSTATCPIYOY-26NOV-T3.6": {
     "status": "finalized",
@@ -726,7 +987,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "CPI year-over-year in Nov 2026?",
+    "yes_means": "Exactly 3.6%",
+    "rules": "If the CPI year-over-year is exactly 3.6% in Nov 2026, then the market resolves to Yes."
   },
   "KXECONSTATCPIYOY-26NOV-T3.7": {
     "status": "finalized",
@@ -734,7 +998,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "CPI year-over-year in Nov 2026?",
+    "yes_means": "Exactly 3.7%",
+    "rules": "If the CPI year-over-year is exactly 3.7% in Nov 2026, then the market resolves to Yes."
   },
   "KXECONSTATCPIYOY-26NOV-T3.8": {
     "status": "finalized",
@@ -742,7 +1009,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "CPI year-over-year in Nov 2026?",
+    "yes_means": "Exactly 3.8%",
+    "rules": "If the CPI year-over-year is exactly 3.8% in Nov 2026, then the market resolves to Yes."
   },
   "KXECONSTATCPIYOY-26NOV-T3.9": {
     "status": "finalized",
@@ -750,7 +1020,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "CPI year-over-year in Nov 2026?",
+    "yes_means": "Exactly 3.9%",
+    "rules": "If the CPI year-over-year is exactly 3.9% in Nov 2026, then the market resolves to Yes."
   },
   "KXECONSTATCPIYOY-26NOV-T4.0": {
     "status": "finalized",
@@ -758,7 +1031,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "CPI year-over-year in Nov 2026?",
+    "yes_means": "Exactly 4.0%",
+    "rules": "If the CPI year-over-year is exactly 4.0% in Nov 2026, then the market resolves to Yes."
   },
   "KXCPICOREHEADMOM-26DEC10-CVHMOM": {
     "status": "finalized",
@@ -766,7 +1042,10 @@
     "close_time": "2026-12-10T13:25:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will core CPI inflation MoM exceed headline CPI inflation MoM for November 2026?",
+    "yes_means": "In November 2026",
+    "rules": "If core CPI inflation MoM is above headline CPI inflation MoM for November 2026, then the market resolves to Yes."
   },
   "KXEGGS-NOV26-0": {
     "status": "finalized",
@@ -774,7 +1053,10 @@
     "close_time": "2026-12-10T13:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will egg prices rise by more than 0% in Nov 2026?",
+    "yes_means": "Above 0%",
+    "rules": "If the price of eggs rises by Above 0% in Nov 2026, then the market resolves to Yes."
   },
   "KXBRAZILINF-26NOV-T4.70": {
     "status": "finalized",
@@ -782,7 +1064,10 @@
     "close_time": "2026-12-11T12:55:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will inflation in Brazil be above 4.70% in Nov 2026?",
+    "yes_means": "Above 4.70%",
+    "rules": "If the annual inflation rate in Brazil is above 4.70% in Nov 2026, then the market resolves to Yes."
   },
   "KXBRAZILINF-26NOV-T4.80": {
     "status": "finalized",
@@ -790,7 +1075,10 @@
     "close_time": "2026-12-11T12:55:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will inflation in Brazil be above 4.80% in Nov 2026?",
+    "yes_means": "Above 4.80%",
+    "rules": "If the annual inflation rate in Brazil is above 4.80% in Nov 2026, then the market resolves to Yes."
   },
   "KXBRAZILINF-26NOV-T4.90": {
     "status": "finalized",
@@ -798,7 +1086,10 @@
     "close_time": "2026-12-11T12:55:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will inflation in Brazil be above 4.90% in Nov 2026?",
+    "yes_means": "Above 4.90%",
+    "rules": "If the annual inflation rate in Brazil is above 4.90% in Nov 2026, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC14-3.3600": {
     "status": "finalized",
@@ -806,7 +1097,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.3600?",
+    "yes_means": "Above 3.3600",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3600 on Dec 14, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC14-3.3800": {
     "status": "finalized",
@@ -814,7 +1108,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.3800?",
+    "yes_means": "Above 3.3800",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3800 on Dec 14, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC14-3.4000": {
     "status": "finalized",
@@ -822,7 +1119,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.4000?",
+    "yes_means": "Above 3.4000",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.4000 on Dec 14, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC14-3.4200": {
     "status": "finalized",
@@ -830,7 +1130,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.4200?",
+    "yes_means": "Above 3.4200",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.4200 on Dec 14, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC14-3.4400": {
     "status": "finalized",
@@ -838,7 +1141,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.4400?",
+    "yes_means": "Above 3.4400",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.4400 on Dec 14, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC14-3.4600": {
     "status": "finalized",
@@ -846,7 +1152,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.4600?",
+    "yes_means": "Above 3.4600",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.4600 on Dec 14, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC14-3.4800": {
     "status": "finalized",
@@ -854,7 +1163,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.4800?",
+    "yes_means": "Above 3.4800",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.4800 on Dec 14, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC14-3.5000": {
     "status": "finalized",
@@ -862,7 +1174,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.5000?",
+    "yes_means": "Above 3.5000",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.5000 on Dec 14, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC14-3.5200": {
     "status": "finalized",
@@ -870,7 +1185,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.5200?",
+    "yes_means": "Above 3.5200",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.5200 on Dec 14, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC14-3.5400": {
     "status": "finalized",
@@ -878,7 +1196,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will average **gas prices** be above $3.5400?",
+    "yes_means": "Above 3.5400",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.5400 on Dec 14, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXCBDECISIONEU-26DEC17-H25": {
     "status": "finalized",
@@ -886,7 +1207,10 @@
     "close_time": "2026-12-17T13:14:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the European Central Bank Hike 1-25bps at the December ECB Governing Council monetary policy meeting?",
+    "yes_means": "Hike 1-25bps",
+    "rules": "If the European Central Bank takes the action of Hike 1-25bps at December ECB Governing Council monetary policy meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONEU-26DEC17-HOLD": {
     "status": "finalized",
@@ -894,7 +1218,10 @@
     "close_time": "2026-12-17T13:14:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the European Central Bank Maintain current rate at the December ECB Governing Council monetary policy meeting?",
+    "yes_means": "Maintain current rate",
+    "rules": "If the European Central Bank takes the action of Maintain current rate at December ECB Governing Council monetary policy meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONEU-26DEC17-H25P": {
     "status": "finalized",
@@ -902,7 +1229,10 @@
     "close_time": "2026-12-17T13:14:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the European Central Bank Hike more than 25bps at the December ECB Governing Council monetary policy meeting?",
+    "yes_means": "Hike more than 25bps",
+    "rules": "If the European Central Bank takes the action of Hike more than 25bps at December ECB Governing Council monetary policy meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONENGLAND-26DEC17-H25": {
     "status": "finalized",
@@ -910,7 +1240,10 @@
     "close_time": "2026-12-17T11:55:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Bank of England Hike 1-25bps at the December Monetary Policy Committee meeting?",
+    "yes_means": "Hike 1-25bps",
+    "rules": "If the Bank of England takes the action of Hike 1-25bps at December Monetary Policy Committee meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONENGLAND-26DEC17-HOLD": {
     "status": "finalized",
@@ -918,7 +1251,10 @@
     "close_time": "2026-12-17T11:55:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Bank of England Maintain current rate at the December Monetary Policy Committee meeting?",
+    "yes_means": "Maintain current rate",
+    "rules": "If the Bank of England takes the action of Maintain current rate at December Monetary Policy Committee meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONENGLAND-26DEC17-H25P": {
     "status": "finalized",
@@ -926,7 +1262,10 @@
     "close_time": "2026-12-17T11:55:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Bank of England Hike more than 25bps at the December Monetary Policy Committee meeting?",
+    "yes_means": "Hike more than 25bps",
+    "rules": "If the Bank of England takes the action of Hike more than 25bps at December Monetary Policy Committee meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONJAPAN-26DEC17-H25": {
     "status": "finalized",
@@ -934,7 +1273,10 @@
     "close_time": "2026-12-18T03:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Bank of Japan Hike 25bps at the December 2026 Monetary Policy Meeting?",
+    "yes_means": "Hike 25bps",
+    "rules": "If the Bank of Japan takes the action of Hike 25bps at December 2026 Monetary Policy Meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONJAPAN-26DEC17-HOLD": {
     "status": "finalized",
@@ -942,7 +1284,10 @@
     "close_time": "2026-12-18T03:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Bank of Japan Maintain current rate at the December 2026 Monetary Policy Meeting?",
+    "yes_means": "Maintain current rate",
+    "rules": "If the Bank of Japan takes the action of Maintain current rate at December 2026 Monetary Policy Meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONJAPAN-26DEC17-H25P": {
     "status": "finalized",
@@ -950,7 +1295,10 @@
     "close_time": "2026-12-18T03:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Bank of Japan Hike more than 25bps at the December 2026 Monetary Policy Meeting?",
+    "yes_means": "Hike more than 25bps",
+    "rules": "If the Bank of Japan takes the action of Hike more than 25bps at December 2026 Monetary Policy Meeting, then the market resolves to Yes."
   },
   "KXCBDNORWAY-26DEC17-HOLD": {
     "status": "finalized",
@@ -958,7 +1306,10 @@
     "close_time": "2026-12-17T08:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Norges Bank maintain the current rate at the December monetary policy meeting?",
+    "yes_means": "Maintain current rate",
+    "rules": "If Norges Bank takes the action of maintain current rate at its December monetary policy meeting, then the market resolves to Yes."
   },
   "KXCBDNORWAY-26DEC17-H25": {
     "status": "finalized",
@@ -966,7 +1317,10 @@
     "close_time": "2026-12-17T08:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Norges Bank hike 1-25bps at the December monetary policy meeting?",
+    "yes_means": "Hike 1-25bps",
+    "rules": "If Norges Bank takes the action of hike 1-25bps at its December monetary policy meeting, then the market resolves to Yes."
   },
   "KXCBDNORWAY-26DEC17-C25": {
     "status": "finalized",
@@ -974,7 +1328,10 @@
     "close_time": "2026-12-17T08:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Norges Bank cut 1-25bps at the December monetary policy meeting?",
+    "yes_means": "Cut 1-25bps",
+    "rules": "If Norges Bank takes the action of cut 1-25bps at its December monetary policy meeting, then the market resolves to Yes."
   },
   "KXCBDSWEDEN-26DEC16-HOLD": {
     "status": "finalized",
@@ -982,7 +1339,10 @@
     "close_time": "2026-12-16T08:29:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Sveriges Riksbank maintain the current rate at the December monetary policy meeting?",
+    "yes_means": "Maintain current rate",
+    "rules": "If Sveriges Riksbank takes the action of maintain current rate at its December monetary policy meeting, then the market resolves to Yes."
   },
   "KXCBDSWEDEN-26DEC16-H25": {
     "status": "finalized",
@@ -990,7 +1350,10 @@
     "close_time": "2026-12-16T08:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Sveriges Riksbank hike 1-25bps at the December monetary policy meeting?",
+    "yes_means": "Hike 1-25bps",
+    "rules": "If Sveriges Riksbank takes the action of hike 1-25bps at its December monetary policy meeting, then the market resolves to Yes."
   },
   "KXCBDSWEDEN-26DEC16-C25": {
     "status": "finalized",
@@ -998,7 +1361,10 @@
     "close_time": "2026-12-16T08:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Sveriges Riksbank cut 1-25bps at the December monetary policy meeting?",
+    "yes_means": "Cut 1-25bps",
+    "rules": "If Sveriges Riksbank takes the action of cut 1-25bps at its December monetary policy meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONMEXICO-26DEC17-HOLD": {
     "status": "finalized",
@@ -1006,7 +1372,10 @@
     "close_time": "2026-12-17T18:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Bank of Mexico Maintain current rate at the December Bank of Mexico Governing Board meeting?",
+    "yes_means": "Maintain current rate",
+    "rules": "If the Bank of Mexico takes the action of Maintain current rate at December Bank of Mexico Governing Board meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONMEXICO-26DEC17-C25": {
     "status": "finalized",
@@ -1014,7 +1383,10 @@
     "close_time": "2026-12-17T18:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Bank of Mexico Cut 25bps at the December Bank of Mexico Governing Board meeting?",
+    "yes_means": "Cut 25bps",
+    "rules": "If the Bank of Mexico takes the action of Cut 25bps at December Bank of Mexico Governing Board meeting, then the market resolves to Yes."
   },
   "KXCBDECISIONMEXICO-26DEC17-H25P": {
     "status": "finalized",
@@ -1022,7 +1394,10 @@
     "close_time": "2026-12-17T18:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Bank of Mexico Hike 25bps at the December Bank of Mexico Governing Board meeting?",
+    "yes_means": "Hike 25bps",
+    "rules": "If the Bank of Mexico takes the action of Hike 25bps at December Bank of Mexico Governing Board meeting, then the market resolves to Yes."
   },
   "KXCBDHUNGARY-26DEC15-HOLD": {
     "status": "finalized",
@@ -1030,7 +1405,10 @@
     "close_time": "2026-12-15T12:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Magyar Nemzeti Bank maintain the current rate at the December Monetary Council policy meeting?",
+    "yes_means": "Maintain current rate",
+    "rules": "If the Magyar Nemzeti Bank takes the action of maintain current rate at its December Monetary Council policy meeting, then the market resolves to Yes."
   },
   "KXCBDHUNGARY-26DEC15-C25": {
     "status": "finalized",
@@ -1038,7 +1416,10 @@
     "close_time": "2026-12-15T12:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Magyar Nemzeti Bank cut 1-25bps at the December Monetary Council policy meeting?",
+    "yes_means": "Cut 1-25bps",
+    "rules": "If the Magyar Nemzeti Bank takes the action of cut 1-25bps at its December Monetary Council policy meeting, then the market resolves to Yes."
   },
   "KXCBDHUNGARY-26DEC15-C25P": {
     "status": "finalized",
@@ -1046,7 +1427,10 @@
     "close_time": "2026-12-15T12:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Magyar Nemzeti Bank cut more than 25bps at the December Monetary Council policy meeting?",
+    "yes_means": "Cut more than 25bps",
+    "rules": "If the Magyar Nemzeti Bank takes the action of cut more than 25bps at its December Monetary Council policy meeting, then the market resolves to Yes."
   },
   "KXCBDCHILE-26DEC15-HOLD": {
     "status": "finalized",
@@ -1054,7 +1438,10 @@
     "close_time": "2026-12-15T21:31:28Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Central Bank of Chile maintain the current rate at the December Monetary Policy Meeting?",
+    "yes_means": "Maintain current rate",
+    "rules": "If the Central Bank of Chile takes the action of maintain current rate at its December Monetary Policy Meeting, then the market resolves to Yes."
   },
   "KXCBDCHILE-26DEC15-H25": {
     "status": "finalized",
@@ -1062,7 +1449,10 @@
     "close_time": "2026-12-15T21:31:28Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Central Bank of Chile hike 1-25bps at the December Monetary Policy Meeting?",
+    "yes_means": "Hike 1-25bps",
+    "rules": "If the Central Bank of Chile takes the action of hike 1-25bps at its December Monetary Policy Meeting, then the market resolves to Yes."
   },
   "KXCBDCHILE-26DEC15-H25P": {
     "status": "finalized",
@@ -1070,7 +1460,10 @@
     "close_time": "2026-12-15T21:31:28Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will the Central Bank of Chile hike more than 25bps at the December Monetary Policy Meeting?",
+    "yes_means": "Hike more than 25bps",
+    "rules": "If the Central Bank of Chile takes the action of hike more than 25bps at its December Monetary Policy Meeting, then the market resolves to Yes."
   },
   "KXCBDINDONESIA-26DEC16-HOLD": {
     "status": "finalized",
@@ -1078,7 +1471,10 @@
     "close_time": "2026-12-16T08:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Bank Indonesia maintain the current rate at the December Board of Governors Meeting?",
+    "yes_means": "Maintain current rate",
+    "rules": "If Bank Indonesia takes the action of maintain current rate at its December Board of Governors Meeting, then the market resolves to Yes."
   },
   "KXCBDINDONESIA-26DEC16-C25": {
     "status": "finalized",
@@ -1086,7 +1482,10 @@
     "close_time": "2026-12-16T08:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Bank Indonesia cut 1-25bps at the December Board of Governors Meeting?",
+    "yes_means": "Cut 1-25bps",
+    "rules": "If Bank Indonesia takes the action of cut 1-25bps at its December Board of Governors Meeting, then the market resolves to Yes."
   },
   "KXCBDINDONESIA-26DEC16-C25P": {
     "status": "finalized",
@@ -1094,7 +1493,10 @@
     "close_time": "2026-12-16T08:29:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will Bank Indonesia cut more than 25bps at the December Board of Governors Meeting?",
+    "yes_means": "Cut more than 25bps",
+    "rules": "If Bank Indonesia takes the action of cut more than 25bps at its December Board of Governors Meeting, then the market resolves to Yes."
   },
   "KXTSAW-26DEC13-A2.20": {
     "status": "finalized",
@@ -1102,7 +1504,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will more than 2200000 people be **screened by the TSA** on average this week?",
+    "yes_means": "Above 2.2 million",
+    "rules": "If weekly average TSA airport screenings are above 2.2 million for the week ending December 13, 2026, according to the TSA, then the market resolves to Yes."
   },
   "KXTSAW-26DEC13-A2.25": {
     "status": "finalized",
@@ -1110,7 +1515,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will more than 2250000 people be **screened by the TSA** on average this week?",
+    "yes_means": "Above 2.25 million",
+    "rules": "If weekly average TSA airport screenings are above 2.25 million for the week ending December 13, 2026, according to the TSA, then the market resolves to Yes."
   },
   "KXTSAW-26DEC13-A2.30": {
     "status": "finalized",
@@ -1118,7 +1526,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will more than 2300000 people be **screened by the TSA** on average this week?",
+    "yes_means": "Above 2.3 million",
+    "rules": "If weekly average TSA airport screenings are above 2.3 million for the week ending December 13, 2026, according to the TSA, then the market resolves to Yes."
   },
   "KXTSAW-26DEC13-A2.35": {
     "status": "finalized",
@@ -1126,7 +1537,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will more than 2350000 people be **screened by the TSA** on average this week?",
+    "yes_means": "Above 2.35 million",
+    "rules": "If weekly average TSA airport screenings are above 2.35 million for the week ending December 13, 2026, according to the TSA, then the market resolves to Yes."
   },
   "KXTSAW-26DEC13-A2.40": {
     "status": "finalized",
@@ -1134,7 +1548,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will more than 2400000 people be **screened by the TSA** on average this week?",
+    "yes_means": "Above 2.4 million",
+    "rules": "If weekly average TSA airport screenings are above 2.4 million for the week ending December 13, 2026, according to the TSA, then the market resolves to Yes."
   },
   "KXBWAYATTENDANCEW-26DEC13-A320000": {
     "status": "finalized",
@@ -1142,7 +1559,10 @@
     "close_time": "2026-12-14T04:59:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Broadway attendance above 320,000?",
+    "yes_means": "Above 320,000",
+    "rules": "If the number of people who enter Broadway performances in New York City during the Monday-through-Sunday week ending December 13, 2026 is above 320,000, then the market resolves to Yes."
   },
   "KXSPACEXSTARSHIP-16-26DEC15": {
     "status": "finalized",
@@ -1150,7 +1570,10 @@
     "close_time": "2026-12-15T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will SpaceX launch another Starship before Dec 15, 2026?",
+    "yes_means": "Before Dec 15, 2026",
+    "rules": "If SpaceX launches Starship flight test number 16 After issuance and before Dec 15, 2026, then the market resolves to Yes."
   },
   "KXSPACEXSTARSHIP-16-26DEC17": {
     "status": "finalized",
@@ -1158,7 +1581,10 @@
     "close_time": "2026-12-17T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will SpaceX launch another Starship before Dec 17, 2026?",
+    "yes_means": "Before Dec 17, 2026",
+    "rules": "If SpaceX launches Starship flight test number 16 After issuance and before Dec 17, 2026, then the market resolves to Yes."
   },
   "KXSPACEXSTARSHIP-16-26DEC20": {
     "status": "finalized",
@@ -1166,7 +1592,10 @@
     "close_time": "2026-12-20T04:59:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will SpaceX launch another Starship before Dec 20, 2026?",
+    "yes_means": "Before Dec 20, 2026",
+    "rules": "If SpaceX launches Starship flight test number 16 After issuance and before Dec 20, 2026, then the market resolves to Yes."
   },
   "KXSPACEXSTARSHIP-16-26DEC24": {
     "status": "finalized",
@@ -1174,7 +1603,10 @@
     "close_time": "2026-12-21T21:37:24Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will SpaceX launch another Starship before Dec 24, 2026?",
+    "yes_means": "Before Dec 24, 2026",
+    "rules": "If SpaceX launches Starship flight test number 16 After issuance and before Dec 24, 2026, then the market resolves to Yes."
   },
   "KXBBSINGLE-26DEC19SAN-1T2": {
     "status": "finalized",
@@ -1182,7 +1614,10 @@
     "close_time": "2026-12-14T15:00:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will \"Santa Tell Me\" rank No. 1\u20132 on Billboard Hot 100?",
+    "yes_means": "Rank 1 to 2",
+    "rules": "If \"Santa Tell Me\" by Ariana Grande ranks between No. 1 and No. 2, inclusive, on the Billboard Hot 100 for the chart dated Dec 19, 2026, then the market resolves to Yes."
   },
   "KXBBSINGLE-26DEC19SAN-5T6": {
     "status": "finalized",
@@ -1190,7 +1625,10 @@
     "close_time": "2026-12-14T15:00:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will \"Santa Tell Me\" rank No. 5\u20136 on Billboard Hot 100?",
+    "yes_means": "Rank 5 to 6",
+    "rules": "If \"Santa Tell Me\" by Ariana Grande ranks between No. 5 and No. 6, inclusive, on the Billboard Hot 100 for the chart dated Dec 19, 2026, then the market resolves to Yes."
   },
   "KXBBSINGLE-26DEC19SAN-7T10": {
     "status": "finalized",
@@ -1198,7 +1636,10 @@
     "close_time": "2026-12-14T15:00:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will \"Santa Tell Me\" rank No. 7\u201310 on Billboard Hot 100?",
+    "yes_means": "Rank 7 to 10",
+    "rules": "If \"Santa Tell Me\" by Ariana Grande ranks between No. 7 and No. 10, inclusive, on the Billboard Hot 100 for the chart dated Dec 19, 2026, then the market resolves to Yes."
   },
   "KXBBSINGLE-26DEC19SAN-16T20": {
     "status": "finalized",
@@ -1206,7 +1647,10 @@
     "close_time": "2026-12-14T15:00:00Z",
     "final": true,
     "result": "no",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "Will \"Santa Tell Me\" rank No. 16\u201320 on Billboard Hot 100?",
+    "yes_means": "Rank 16 to 20",
+    "rules": "If \"Santa Tell Me\" by Ariana Grande ranks between No. 16 and No. 20, inclusive, on the Billboard Hot 100 for the chart dated Dec 19, 2026, then the market resolves to Yes."
   },
   "KXRT-ZER-25": {
     "status": "finalized",
@@ -1214,7 +1658,10 @@
     "close_time": "2026-12-14T15:00:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "ZERO A.D.: The Birth of Christ Rotten Tomatoes score?",
+    "yes_means": "Above 25",
+    "rules": "If ZERO A.D.: The Birth of Christ has a Tomatometer score of above 25 on Dec 14, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ZER-30": {
     "status": "finalized",
@@ -1222,7 +1669,10 @@
     "close_time": "2026-12-14T15:00:00Z",
     "final": true,
     "result": "yes",
-    "settled_seen_at": "2026-12-22T19:42:09Z"
+    "settled_seen_at": "2026-12-22T19:42:09Z",
+    "title": "ZERO A.D.: The Birth of Christ Rotten Tomatoes score?",
+    "yes_means": "Above 30",
+    "rules": "If ZERO A.D.: The Birth of Christ has a Tomatometer score of above 30 on Dec 14, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ZER-35": {
     "status": "finalized",
