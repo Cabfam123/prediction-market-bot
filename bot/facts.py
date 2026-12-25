@@ -30,6 +30,7 @@ TIME_BUDGET_S = 240
 HISTORY_DIR = os.path.join(DATA, "facts_history")
 AAA_HISTORY = os.path.join(HISTORY_DIR, "aaa.jsonl")
 TEST_OUT = os.path.join(ROOT, ".dashboard", "facts_test.md")
+REQUEST = os.path.join(ROOT, "tests", "facts_request.txt")  # research writes the time it asked for a fresh sheet
 LIVE_MD = os.path.join(DATA, "facts.md")
 LIVE_JSON = os.path.join(DATA, "facts.json")
 
@@ -505,6 +506,10 @@ def tsa_section(events, now):
     lines = ["### TSA checkpoint passenger counts (tsa.gov)"]
     try:
         html = _get("https://www.tsa.gov/travel/passenger-volumes", as_json=False)
+        try:  # last year's page, for the same-weekday comparison
+            html += _get(f"https://www.tsa.gov/travel/passenger-volumes/{now.year - 1}", as_json=False)
+        except Missing:
+            pass
         pairs = re.findall(r"(\d{1,2}/\d{1,2}/\d{4})\s*</td>\s*<td[^>]*>\s*([\d,]+)", html)
         pts = sorted({datetime.strptime(d, "%m/%d/%Y").date(): int(n.replace(",", "")) for d, n in pairs}.items())
         if not pts:
@@ -560,10 +565,11 @@ def weather_section(events, now):
     if not evs:
         return [], set()
     lines = ["### Temperatures for the weather markets",
-             "Each line: the 31 GFS ensemble forecasts (Open-Meteo, hourly values, so true highs can be a degree or two "
-             "warmer and lows cooler), the National Weather Service forecast for the station's area, and, for today, "
-             "the station's readings so far. Ensemble ranges are often too narrow: outcomes land outside them more "
-             "often than 1 time in 31.", ""]
+             "Each line: the National Weather Service forecast for the station's area (use this as the main number), "
+             "the spread of the 31 GFS ensemble forecasts (Open-Meteo), and, for today, the station's readings so far. "
+             "The ensemble is raw model output on a coarse grid, read hourly: at a single station it can be several "
+             "degrees off (coasts, valleys and deserts most of all), and its range is usually too narrow. Use it mainly "
+             "for how much the forecasts disagree, not as the forecast itself.", ""]
     covered, cache = set(), {}
     for e, st, day, kind in sorted(evs, key=lambda x: (x[2], x[1]))[:40]:
         if _left() < 20:

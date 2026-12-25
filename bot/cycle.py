@@ -9,16 +9,23 @@ import os
 
 
 def fact_sheet(now):
-    """Version 1: a test copy every few hours, published as the facts-test tag only."""
-    if FACT_SHEET_LIVE:
-        return  # in version 2 the sheet is built before research instead
+    """Version 1: a private test copy every few hours (the facts-test tag only).
+    Version 2: data/facts.md for research, rebuilt when research asks for a fresh
+    one (tests/facts_request.txt) and otherwise every 6 hours."""
     state = read_json(STATE, {})
-    last = parse_time(state.get("facts_test_built_at"))
-    if last and (now - last).total_seconds() < FACTS_TEST_EVERY_HOURS * 3600:
+    key = "facts_built_at" if FACT_SHEET_LIVE else "facts_test_built_at"
+    last = parse_time(state.get(key))
+    every = 6 if FACT_SHEET_LIVE else FACTS_TEST_EVERY_HOURS
+    asked = None
+    if FACT_SHEET_LIVE and os.path.exists(facts.REQUEST):
+        with open(facts.REQUEST, encoding="utf-8") as f:
+            asked = parse_time(f.read().strip())
+    fresh = last and (now - last).total_seconds() < every * 3600
+    if fresh and not (asked and asked > last):
         return
-    facts.run(now, live=False)
+    facts.run(now, live=FACT_SHEET_LIVE)
     state = read_json(STATE, {})
-    state["facts_test_built_at"] = iso(now)
+    state[key] = iso(now)
     write_json(STATE, state)
 
 
