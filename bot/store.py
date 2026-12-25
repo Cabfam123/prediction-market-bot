@@ -21,6 +21,8 @@ SCOREBOARD_JSON = os.path.join(DATA, "scoreboard.json")
 # Not in data/: the robot only saves data/ to the repository, and this file holds
 # market prices and scores that the research step must not come across.
 DASHBOARD_JSON = os.path.join(ROOT, ".dashboard", "dashboard.json")
+# The list of bots on the dashboard's home page (edited by hand).
+BOTS_REGISTRY = os.path.join(ROOT, "bot", "bots.json")
 
 
 def utcnow():

@@ -5,7 +5,7 @@ from . import forecast_scores
 
 from .config import LUCK_PERCENTILE, LUCK_REPLAYS, LUCK_SEED, TEST_SIZE, VERSION
 from .store import (BETS, DASHBOARD_JSON, DECISIONS, FORECASTS, SCOREBOARD_JSON, SCOREBOARD_MD,
-                    SETTLEMENTS, iso, read_jsonl, write_json)
+                    SETTLEMENTS, iso, read_json, read_jsonl, write_json, BOTS_REGISTRY)
 
 
 def luck_check(rows, replays=LUCK_REPLAYS, seed=LUCK_SEED):
@@ -93,7 +93,8 @@ def build(now):
         "total_bets_placed": len(bets), "decisions_logged": len(decisions),
         **fs_summary,
     }
-    write_json(SCOREBOARD_JSON, {**summary, "forecast_scores": fs_table})
+    track = summary.pop("track_record", [])
+    write_json(SCOREBOARD_JSON, {**summary, "forecast_scores": fs_table, "track_record": track})
 
     L = [f"# Scoreboard - Bot 1 ({VERSION})", "",
          f"*Updated {iso(now)} (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*", "",
@@ -139,6 +140,18 @@ def build(now):
                          f"{r['error_market']:.3f} | {r['bot_closer_pct']:.0f}% |")
     else:
         L.append("No forecast markets have settled yet.")
+    L += ["", "## The bot's own track record (saved only, not used)", "",
+          "How the bot's chances turned out on every settled forecast. Nothing reads this yet.", ""]
+    if track:
+        L += ["| Bot said | Forecasts | Avg chance | Happened |", "|---|---|---|---|"]
+        for r in [t for t in track if t["dimension"] == "chance"]:
+            L.append(f"| {r['group']} | {r['forecasts']} | {r['avg_bot_chance_pct']:.0f}% | {r['happened_pct']:.0f}% |")
+        L += ["", "| Group | Forecasts | How sure (avg) | Right |", "|---|---|---|---|"]
+        for r in [t for t in track if t["dimension"] in ("category", "confidence")]:
+            name = r["group"] if r["dimension"] == "category" else f"Labelled {r['group']}"
+            L.append(f"| {name} | {r['forecasts']} | {r['avg_sure_pct']:.0f}% | {r['right_pct']:.0f}% |")
+    else:
+        L.append("Nothing settled yet.")
     L += ["", f"*{len(decisions)} research forecasts have been checked against live prices so far "
           f"(see data/decisions.jsonl). Most do not become bets.*", ""]
     with open(SCOREBOARD_MD, "w", encoding="utf-8") as f:
@@ -253,6 +266,7 @@ def write_dashboard(now, summary, bets, sett, in_test, decisions, fs_table=()):
         }],
         "bets": rows,
         "activity": [days[k] for k in sorted(days)][-60:],
+        "bots": read_json(BOTS_REGISTRY, {}),
         "bet_gaps": bet_gaps(bets, sett, in_test),
         "forecast_scores": [r for r in fs_table if r.get("priced")],
     }

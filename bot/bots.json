@@ -1,0 +1,57 @@
+{
+  "updated": "2026-12-25",
+  "note": "The list of bots shown on the dashboard's home page. Edited by hand; it changes no decision.",
+  "waiting_on_you": [
+    {"text": "Decide how many events research checks per day in version 2: 8 (as today), 12 (8 plus up to 4 the fact sheet covers), or a helper per event sized by your plan usage.", "bot": "bot1-v2"},
+    {"text": "Check Settings \u203a Usage just before and after a daily research run (10:43 AM Pacific) and tell Claude the two numbers. Until January 3, a holiday promotion makes usage go twice as far.", "bot": "bot1-v2"},
+    {"text": "Approve the switch to version 2 once it is built and tested. Switching restarts the 150-bet count at 0.", "bot": "bot1-v2"},
+    {"text": "Approve Bot 2's rules, only if you decide to build it.", "bot": "bot2"}
+  ],
+  "bots": [
+    {"id": "bot1-v1", "kind": "bot", "order": 0, "name": "Bot 1 \u00b7 version 1", "status": "Running", "view": "bot1",
+     "what": "Researches up to 8 events a day and places $10 paper bets at the asking price when its chance beats the all-in price by at least 5 points.",
+     "items": []},
+    {"id": "bot1-v2", "kind": "bot", "order": 1, "name": "Bot 1 \u00b7 version 2", "status": "Being built", "view": null,
+     "what": "Bot 1 with a daily fact sheet of official data, weather forecasts and typical moves, dead events dropped and the 30-point gap rule. Starts a new 150-bet test when you approve the switch.",
+     "items": [
+       {"text": "FRED and EIA access keys saved and checked", "state": "Done"},
+       {"text": "Drop dead events (nobody buying or selling on one side)", "state": "To do"},
+       {"text": "Daily fact sheet of official numbers: FRED, EIA, Treasury, TSA, AAA if its site allows it. No Kalshi prices.", "state": "To do"},
+       {"text": "Weather forecasts for temperature markets: the range of 31 forecasts, plus the National Weather Service", "state": "To do"},
+       {"text": "Typical moves from history", "state": "To do"},
+       {"text": "Big-gap rule: no bet when the bot and the market are more than 30 points apart, with fallback to another market in the same event", "state": "To do"},
+       {"text": "Research reads the fact sheet before choosing events", "state": "To do"},
+       {"text": "Events per day: 8, 12, or a helper per event sized by usage", "state": "Waiting on you"},
+       {"text": "Test everything, then switch with your yes (the count restarts at 0)", "state": "To do"}
+     ]},
+    {"id": "bot2", "kind": "bot", "order": 2, "name": "Bot 2 \u00b7 names its own price", "status": "On hold", "view": null,
+     "what": "Would use Bot 1's daily forecasts but post its own buy offers instead of paying the asking price, with its own 150-bet test. Flat $10 bets at first.",
+     "items": [
+       {"text": "Approve its rules: the offer price, how long offers stay up, and when an offer counts as accepted", "state": "Waiting on you"},
+       {"text": "Main risk to measure: offers tend to get taken when someone knows something the bot doesn't", "state": "Note"},
+       {"text": "Bet sizing waits for the track record", "state": "On hold"}
+     ]},
+    {"id": "robot-forecasts", "kind": "bot", "order": 3, "name": "Robot-made forecasts", "status": "Idea", "view": null,
+     "what": "The robot would turn fact-sheet numbers into chances by itself, with no Claude usage, as its own test. It would show whether Claude's research beats plain numbers.",
+     "items": [
+       {"text": "Waits until version 2's fact sheet is running", "state": "On hold"},
+       {"text": "Likely to struggle in weather and finance, where other bots use the same data", "state": "Note"}
+     ]},
+    {"id": "stock", "kind": "bot", "order": 8, "name": "Stock paper-trading bot", "status": "Retired", "view": null,
+     "what": "The earlier stock bot. Six strategies were tested and none found an edge, so it was deleted in favor of prediction markets.",
+     "items": []},
+    {"id": "crypto", "kind": "bot", "order": 9, "name": "Crypto paper-trading bot", "status": "Retired", "view": null,
+     "what": "The earlier crypto bot, deleted along with the stock bot.",
+     "items": []},
+    {"id": "research", "kind": "helper", "order": 20, "name": "Daily research", "status": "Running", "view": null,
+     "what": "Claude scheduled task at 10:43 AM Pacific. Picks up to 8 events and writes a chance for each market, then starts the robot."},
+    {"id": "robot", "kind": "helper", "order": 21, "name": "GitHub robot", "status": "Running", "view": null,
+     "what": "Free computer that checks prices, places and settles paper bets, rebuilds the event list and publishes this page's data."},
+    {"id": "scoring", "kind": "helper", "order": 22, "name": "Forecast scoring", "status": "Running", "view": null,
+     "what": "Scores every forecast, not just bets, against how its market settled."},
+    {"id": "track", "kind": "helper", "order": 23, "name": "Track record", "status": "Running", "view": null,
+     "what": "Saves how the bot's own chances turned out. Nothing uses it yet."},
+    {"id": "review", "kind": "helper", "order": 24, "name": "Weekly review", "status": "Being built", "view": null,
+     "what": "Weekly post-mortems and a lessons list, saved only. Nothing uses them yet."}
+  ]
+}

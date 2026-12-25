@@ -1,7 +1,7 @@
 """One full bot cycle. GitHub runs this every hour."""
 import traceback
 
-from . import candidates, forecast_scores, keys_check, publish, scoreboard, settle, trade
+from . import candidates, forecast_scores, keys_check, publish, review_packet, scoreboard, settle, trade
 from .store import DATA, iso, log, utcnow, write_json
 import os
 
@@ -12,6 +12,7 @@ def run():
     errors = []
     for name, fn in (("settle", settle.run), ("trade", trade.run),
                      ("candidates", candidates.maybe_build), ("forecast scores", forecast_scores.run),
+                     ("review packet", review_packet.run),
                      ("scoreboard", scoreboard.build),
                      ("publish", publish.run), ("keys check", keys_check.run)):
         try:
