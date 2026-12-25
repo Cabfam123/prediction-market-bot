@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-25T06:19:00Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-25T14:50:55Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -53,22 +53,22 @@ Average error on settled bets (lower is better): **bot 0.314** vs **market 0.190
 
 ## Every forecast, not just bets
 
-621 forecasts have settled so far (114 still waiting). On the 399 that had a market price to compare, average error (lower is better): **bot 0.129** vs **market 0.094**; the bot was closer on 27% of them. These don't count toward the 150-bet test.
+623 forecasts have settled so far (112 still waiting). On the 401 that had a market price to compare, average error (lower is better): **bot 0.129** vs **market 0.094**; the bot was closer on 27% of them. These don't count toward the 150-bet test.
 
 | Group | Forecasts | Events | Bot error | Market error | Bot closer |
 |---|---|---|---|---|---|
-| All forecasts | 399 | 74 | 0.129 | 0.094 | 27% |
+| All forecasts | 401 | 74 | 0.129 | 0.094 | 27% |
 | Economics | 343 | 59 | 0.124 | 0.100 | 29% |
 | Entertainment | 44 | 8 | 0.161 | 0.030 | 14% |
+| Politics | 10 | 4 | 0.142 | 0.176 | 60% |
 | Elections | 1 | 1 | 0.001 | 0.000 | 0% |
-| Politics | 8 | 4 | 0.166 | 0.208 | 50% |
 | Science and Technology | 1 | 1 | 0.462 | 0.181 | 0% |
 | Financials | 2 | 1 | 0.036 | 0.010 | 0% |
-| Under 15 points | 314 | 68 | 0.094 | 0.090 | 29% |
+| Under 15 points | 316 | 68 | 0.093 | 0.089 | 29% |
 | 15 to 30 points | 57 | 25 | 0.173 | 0.136 | 26% |
 | Over 30 points | 28 | 12 | 0.436 | 0.061 | 11% |
-| First look at the event | 279 | 74 | 0.141 | 0.091 | 28% |
-| Repeat look (event seen on an earlier day) | 120 | 29 | 0.102 | 0.101 | 24% |
+| First look at the event | 280 | 74 | 0.141 | 0.091 | 29% |
+| Repeat look (event seen on an earlier day) | 121 | 30 | 0.101 | 0.100 | 25% |
 
 ## The bot's own track record (saved only, not used)
 
@@ -76,10 +76,10 @@ How the bot's chances turned out on every settled forecast. Nothing reads this y
 
 | Bot said | Forecasts | Avg chance | Happened |
 |---|---|---|---|
-| 0-10% | 254 | 2% | 1% |
+| 0-10% | 255 | 2% | 1% |
 | 10-20% | 53 | 14% | 8% |
 | 20-30% | 31 | 24% | 29% |
-| 30-40% | 33 | 34% | 33% |
+| 30-40% | 34 | 33% | 32% |
 | 40-50% | 30 | 44% | 20% |
 | 50-60% | 12 | 54% | 33% |
 | 60-70% | 28 | 65% | 39% |
@@ -91,12 +91,12 @@ How the bot's chances turned out on every settled forecast. Nothing reads this y
 |---|---|---|---|
 | Economics | 533 | 87% | 89% |
 | Entertainment | 60 | 86% | 82% |
+| Politics | 13 | 85% | 85% |
 | Elections | 11 | 96% | 100% |
-| Politics | 11 | 86% | 82% |
 | Science and Technology | 4 | 87% | 75% |
 | Financials | 2 | 81% | 100% |
 | Labelled high | 194 | 97% | 100% |
-| Labelled medium | 322 | 86% | 85% |
+| Labelled medium | 324 | 86% | 86% |
 | Labelled low | 105 | 73% | 73% |
 
 *751 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*

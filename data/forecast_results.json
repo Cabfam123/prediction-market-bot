@@ -3832,9 +3832,15 @@
     "rules": "If the Chicago City Council passes the city's 2027 budget after Issuance and before Dec 21, 2026 (ET), then the market resolves to Yes."
   },
   "KXCHIBUDGET-27-26DEC25": {
-    "status": "determined",
-    "checked_at": "2026-12-25T06:19:00Z",
-    "close_time": "2026-12-25T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-25T14:50:55Z",
+    "close_time": "2026-12-25T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-25T14:50:55Z",
+    "title": "Will Chicago's City Council pass its 2027 budget before Dec 25, 2026?",
+    "yes_means": "Before Dec 25, 2026",
+    "rules": "If the Chicago City Council passes the city's 2027 budget after Issuance and before Dec 25, 2026 (ET), then the market resolves to Yes."
   },
   "KXCHIBUDGET-27-26DEC30": {
     "status": "active",
@@ -4616,38 +4622,38 @@
     "close_time": "2027-01-01T04:59:00Z"
   },
   "KXSCFI-26DEC25-B2249.995": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-25T14:50:55Z",
     "close_time": "2026-12-25T06:59:00Z"
   },
   "KXSCFI-26DEC25-B2749.995": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-25T14:50:55Z",
     "close_time": "2026-12-25T06:59:00Z"
   },
   "KXSCFI-26DEC25-B3249.995": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-25T14:50:55Z",
     "close_time": "2026-12-25T06:59:00Z"
   },
   "KXSCFI-26DEC25-B3749.995": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-25T14:50:55Z",
     "close_time": "2026-12-25T06:59:00Z"
   },
   "KXSCFI-26DEC25-B4249.995": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-25T14:50:55Z",
     "close_time": "2026-12-25T06:59:00Z"
   },
   "KXSCFI-26DEC25-B4749.995": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-25T14:50:55Z",
     "close_time": "2026-12-25T06:59:00Z"
   },
   "KXSCFI-26DEC25-T5000": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-25T14:50:55Z",
     "close_time": "2026-12-25T06:59:00Z"
   },
   "KXAAAGASM-26DEC31-2.50": {

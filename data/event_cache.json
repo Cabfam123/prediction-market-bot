@@ -358757,5 +358757,2305 @@
     "settlement_sources": [
       "Truflation"
     ]
+  },
+  "KXDOTA2MAP-26DEC250700LEGSPIRITAC-2": {
+    "title": "Legends Gaming vs. Spirit Academy: Map 2 Winner",
+    "sub_title": "Map 2: LEG vs. SPIRITAC (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXDOTA2MAP",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "BO3",
+      "DLTV",
+      "Gamers World"
+    ]
+  },
+  "KXDOTA2TOTALMAPS-26DEC250700LEGSPIRITAC": {
+    "title": "Legends Gaming vs. Spirit Academy: Total Maps",
+    "sub_title": "LEG vs. SPIRITAC (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXDOTA2TOTALMAPS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "DLTV",
+      "Gamers World"
+    ]
+  },
+  "KXDOTA2GAME-26DEC250700LEGSPIRITAC": {
+    "title": "Legends Gaming vs. Spirit Academy",
+    "sub_title": "Legends Gaming vs. Spirit Academy (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXDOTA2GAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "BO3",
+      "Dota 2 ",
+      "DLTV",
+      "Gamers World"
+    ]
+  },
+  "KXCS2TOTALMAPS-26DEC250700LUNWW": {
+    "title": "LUNTIKI vs. WW Team: Total Maps",
+    "sub_title": "LUN vs. WW (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXCS2TOTALMAPS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "HLTV",
+      "Gamers World"
+    ]
+  },
+  "KXEBASKETBALLGAME-26DEC250925TATUTIM": {
+    "title": "eBasketball: Indiana Pacers (Tatum) vs New Orleans Pelicans (Tim)",
+    "sub_title": "TATU vs TIM (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXEBASKETBALLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "DRAFTED.GG"
+    ]
+  },
+  "KXEBASKETBALLGAME-26DEC250925BRYCJALE": {
+    "title": "eBasketball: Dallas Mavericks (Bryce) vs Denver Nuggets (Jalen)",
+    "sub_title": "BRYC vs JALE (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXEBASKETBALLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "DRAFTED.GG"
+    ]
+  },
+  "KXVTBTOTAL-26DEC250930MBAPPK": {
+    "title": "MBA Moscow vs Parma Permsky Kray: Total Points",
+    "sub_title": "MBA vs PPK (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXVTBTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "365 Scores",
+      "Sofascore",
+      "Flashscore"
+    ]
+  },
+  "KXVTBSPREAD-26DEC250930MBAPPK": {
+    "title": "MBA Moscow vs Parma Permsky Kray: Spread",
+    "sub_title": "MBA vs PPK (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXVTBSPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "365 Scores",
+      "Sofascore",
+      "Flashscore"
+    ]
+  },
+  "KXVTBGAME-26DEC250930MBAPPK": {
+    "title": "MBA Moscow vs Parma Permsky Kray",
+    "sub_title": "MBA vs PPK (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXVTBGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "365 Scores",
+      "Sofascore",
+      "Flashscore"
+    ]
+  },
+  "KXKHLGAME-26DEC250930TRAHCB": {
+    "title": "Traktor Chelyabinsk vs HC Barys",
+    "sub_title": "TRA vs HCB (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXKHLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "KHL",
+      "Sofascore"
+    ]
+  },
+  "KXESOCCERGAME-26DEC250936ENDRLUIS": {
+    "title": "eSoccer: Toulouse FC (Endrick) vs Stade Brestois 29 (Luis)",
+    "sub_title": "ENDR vs LUIS (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC250936CASTBRAD": {
+    "title": "eSoccer: AS Monaco (Castle) vs Nantes (Bradley)",
+    "sub_title": "CAST vs BRAD (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC250937KITARACH": {
+    "title": "eSoccer: Spurs (Kitana) vs Manchester City (Rachel)",
+    "sub_title": "KITA vs RACH (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXEFOOTBALLGAME-26DEC250938JOSHSHEE": {
+    "title": "eFootball: Philadelphia (Joshua) vs Buffalo (Sheerpy)",
+    "sub_title": "JOSH vs SHEE (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXEFOOTBALLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC250940DZENSILE": {
+    "title": "eSoccer: Leverkusen (Dzen) vs FC Bayern (SilentShooter)",
+    "sub_title": "DZEN vs SILE (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC250949ALICKATE": {
+    "title": "eSoccer: Chelsea (Alicia) vs Manchester Utd (Kate)",
+    "sub_title": "ALIC vs KATE (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC250950VINILUIS": {
+    "title": "eSoccer: Toulouse FC (Vini) vs Rennes (Luis)",
+    "sub_title": "VINI vs LUIS (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC250950HECTBRAD": {
+    "title": "eSoccer: AS Monaco (Hector) vs Stade Brestois 29 (Bradley)",
+    "sub_title": "HECT vs BRAD (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC250951KITAMOAN": {
+    "title": "eSoccer: Spurs (Kitana) vs Everton (Moana)",
+    "sub_title": "KITA vs MOAN (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXEBASKETBALLGAME-26DEC250952DIRKJALE": {
+    "title": "eBasketball: Dallas Mavericks (Dirk) vs Denver Nuggets (Jalen)",
+    "sub_title": "DIRK vs JALE (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXEBASKETBALLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "DRAFTED.GG"
+    ]
+  },
+  "KXEBASKETBALLGAME-26DEC250952CONOTIM": {
+    "title": "eBasketball: Indiana Pacers (Conor) vs New Orleans Pelicans (Tim)",
+    "sub_title": "CONO vs TIM (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXEBASKETBALLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC250954ECHOSILE": {
+    "title": "eSoccer: FC Koln (Echo) vs Hoffenheim (SilentShooter)",
+    "sub_title": "ECHO vs SILE (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXITFWDOUBLES-26DEC25GARSEMCHEREN": {
+    "title": "Garakani / Semenistaja vs Chen / Ren",
+    "sub_title": "Garakani / Semenistaja vs Chen / Ren (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXITFWDOUBLES",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ITF"
+    ]
+  },
+  "KXEFOOTBALLGAME-26DEC251002KNOXJOSH": {
+    "title": "eFootball: Detroit (Knox) vs Seattle (Joshua)",
+    "sub_title": "KNOX vs JOSH (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXEFOOTBALLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC251005MOANRACH": {
+    "title": "eSoccer: Everton (Moana) vs Manchester City (Rachel)",
+    "sub_title": "MOAN vs RACH (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC251017ALICADRI": {
+    "title": "eSoccer: Chelsea (Alicia) vs Arsenal (Adri)",
+    "sub_title": "ALIC vs ADRI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC251019KITARACH": {
+    "title": "eSoccer: Spurs (Kitana) vs Manchester City (Rachel)",
+    "sub_title": "KITA vs RACH (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXABATOTAL-26DEC251030BOSDUB": {
+    "title": "KK Bosna Royal Sarajevo vs Dubai Basketball: Total Points",
+    "sub_title": "BOS vs DUB (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXABATOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Flashscore",
+      "365 Scores",
+      "Sofascore"
+    ]
+  },
+  "KXABASPREAD-26DEC251030BOSDUB": {
+    "title": "KK Bosna Royal Sarajevo vs Dubai Basketball: Spread",
+    "sub_title": "BOS vs DUB (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXABASPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Flashscore",
+      "365 Scores",
+      "Sofascore"
+    ]
+  },
+  "KXESOCCERGAME-26DEC251031ALICKATE": {
+    "title": "eSoccer: Chelsea (Alicia) vs Manchester Utd (Kate)",
+    "sub_title": "ALIC vs KATE (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC251059ALICADRI": {
+    "title": "eSoccer: Chelsea (Alicia) vs Arsenal (Adri)",
+    "sub_title": "ALIC vs ADRI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXKHLGAME-26DEC251100AKBNEF": {
+    "title": "Ak Bars Kazan vs Neftekhimik Nizhnekamsk",
+    "sub_title": "AKB vs NEF (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXKHLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "KHL",
+      "Sofascore"
+    ]
+  },
+  "KXDOTA2MAP-26DEC251100GPKNSC-2": {
+    "title": "GPK Club vs. NS Club: Map 2 Winner",
+    "sub_title": "Map 2: GPK vs. NSC (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXDOTA2MAP",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "BO3",
+      "DLTV",
+      "Gamers World"
+    ]
+  },
+  "KXCS2TOTALMAPS-26DEC251000YOUNEM": {
+    "title": "Young27 vs. Team Nemesis: Total Maps",
+    "sub_title": "YOU vs. NEM (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXCS2TOTALMAPS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "HLTV",
+      "Gamers World"
+    ]
+  },
+  "KXESOCCERGAME-26DEC251113ALICKATE": {
+    "title": "eSoccer: Chelsea (Alicia) vs Manchester Utd (Kate)",
+    "sub_title": "ALIC vs KATE (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC251141ALICADRI": {
+    "title": "eSoccer: Paris Saint-Germain (Alicia) vs OL Lyonnes (Adri)",
+    "sub_title": "ALIC vs ADRI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXESOCCERGAME-26DEC251155ALICKATE": {
+    "title": "eSoccer: Paris Saint-Germain (Alicia) vs RC Lens (Kate)",
+    "sub_title": "ALIC vs KATE (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXESOCCERGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EA Sports FC Pro",
+      "DRAFTED.GG"
+    ]
+  },
+  "KXT20MATCH-26DEC251100DUBROYGHKP": {
+    "title": "UAE-GHK Properties vs Dubai Royals",
+    "sub_title": "GHKP vs DUBROY (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXT20MATCH",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Cricbuzz",
+      "ESPN cricinfo",
+      "ICC"
+    ]
+  },
+  "KXNBATOTALPRECISE-26DEC25SASNYK": {
+    "title": "San Antonio vs New York: Total Points",
+    "sub_title": "SAS vs NYK (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBATOTALPRECISE",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League",
+      "ESPN"
+    ]
+  },
+  "KXNBASTOCKPROT-26DEC25SASNYK": {
+    "title": "San Antonio vs New York: Steals + Blocks",
+    "sub_title": "SAS vs NYK (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBASTOCKPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League",
+      "ESPN"
+    ]
+  },
+  "KXNBASTL-26DEC25SASNYK": {
+    "title": "San Antonio vs New York: Steals",
+    "sub_title": "SAS vs NYK (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBASTL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBARACE-26DEC25SASNYK-30": {
+    "title": "San Antonio vs New York: Race to 30 Points",
+    "sub_title": "SAS vs NYK (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBARACE",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBARACE-26DEC25SASNYK-20": {
+    "title": "San Antonio vs New York: Race to 20 Points",
+    "sub_title": "SAS vs NYK (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBARACE",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBAESCALATORPTS-26DEC25SASNYK": {
+    "title": "San Antonio vs New York: Points Escalator",
+    "sub_title": "SAS vs NYK (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBAESCALATORPTS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBAESCALATOR3PT-26DEC25SASNYK": {
+    "title": "San Antonio vs New York: Threes Escalator",
+    "sub_title": "SAS vs NYK (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBAESCALATOR3PT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBA2QTOTAL-26DEC25SASNYK": {
+    "title": "San Antonio vs New York: 2nd Quarter Total",
+    "sub_title": "SAS vs NYK (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBA2QTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBA2QSPREAD-26DEC25SASNYK": {
+    "title": "San Antonio vs New York: 2nd Quarter Spread",
+    "sub_title": "SAS vs NYK (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBA2QSPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBA2DPROT-26DEC25SASNYK": {
+    "title": "San Antonio vs New York: Double Double",
+    "sub_title": "SAS vs NYK (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBA2DPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League",
+      "ESPN"
+    ]
+  },
+  "KXDOTA2TOTALMAPS-26DEC251100GPKNSC": {
+    "title": "GPK Club vs. NS Club: Total Maps",
+    "sub_title": "GPK vs. NSC (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXDOTA2TOTALMAPS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "DLTV",
+      "Gamers World"
+    ]
+  },
+  "KXDOTA2GAME-26DEC251100GPKNSC": {
+    "title": "GPK Club vs. NS Club",
+    "sub_title": "GPK Club vs. NS Club (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXDOTA2GAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "BO3",
+      "Dota 2 ",
+      "DLTV",
+      "Gamers World"
+    ]
+  },
+  "KXNFLRRYDSPROT-26DEC25GBCHI": {
+    "title": "Green Bay vs Chicago: Rushing + Receiving Yards",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLRRYDSPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNFLRRYDS-26DEC25GBCHI": {
+    "title": "Green Bay vs Chicago: Rushing + Receiving Yards",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLRRYDS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLRACE-26DEC25GBCHI-35": {
+    "title": "Green Bay vs Chicago: Race to 35 Points",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLRACE",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLLONGRSH-26DEC25GBCHI": {
+    "title": "Green Bay vs Chicago: Player Longest Rush",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLLONGRSH",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLLADDERRSHYDS-26DEC25GBCHI": {
+    "title": "Green Bay vs Chicago: Rushing Yards Ladder",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLLADDERRSHYDS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNFLLADDERRECYDS-26DEC25GBCHI": {
+    "title": "Green Bay vs Chicago: Receiving Yards Ladder",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLLADDERRECYDS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNFLFFPTSLADDER-26DEC25GBCHI": {
+    "title": "Green Bay vs Chicago: Fantasy Ladder",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLFFPTSLADDER",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Sleeper"
+    ]
+  },
+  "KXNFLEQBTTS-26DEC25GBCHI": {
+    "title": "Green Bay vs Chicago: Both Teams to Score in Every Quarter",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLEQBTTS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFL4QTOTAL-26DEC25GBCHI": {
+    "title": "Green Bay vs Chicago: 4th Quarter Total",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFL4QTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFL4QBTTS-26DEC25GBCHI": {
+    "title": "Green Bay vs Chicago: 4th Quarter Both Teams to Score",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFL4QBTTS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFL4Q-26DEC25GBCHI": {
+    "title": "Green Bay vs Chicago: 4th Quarter Winner",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFL4Q",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFL3Q-26DEC25GBCHI": {
+    "title": "Green Bay vs Chicago: 3rd Quarter Winner",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFL3Q",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFL2Q-26DEC25GBCHI": {
+    "title": "Green Bay vs Chicago: 2nd Quarter Winner",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFL2Q",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFL2HTOTAL-26DEC25GBCHI": {
+    "title": "Green Bay vs Chicago: 2nd Half Total",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFL2HTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFL2H-26DEC25GBCHI": {
+    "title": "Green Bay vs Chicago: 2nd Half Winner",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFL2H",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFL1QBTTS-26DEC25GBCHI": {
+    "title": "Green Bay vs Chicago: 1st Quarter Both Teams to Score",
+    "sub_title": "GB vs CHI (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFL1QBTTS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXDOTA2GAME-26DEC251300PANLEG": {
+    "title": "Pandilo Brothers vs. Legends Gaming",
+    "sub_title": "Pandilo Brothers vs. Legends Gaming (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXDOTA2GAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "BO3",
+      "Dota 2 ",
+      "DLTV",
+      "Gamers World"
+    ]
+  },
+  "KXBRENTTHRESHOLD-25DEC26": {
+    "title": "Where will Brent crude oil end on Dec 25?",
+    "sub_title": "5 PM ET on Dec 25, 2026",
+    "category": "Commodities",
+    "series_ticker": "KXBRENTTHRESHOLD",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Pyth - Brent"
+    ]
+  },
+  "KXDOGE-26DEC2517": {
+    "title": "Dogecoin price range on Dec 25, 2026 at 5pm EST?",
+    "sub_title": "On Dec 25, 2026 at 5pm EST",
+    "category": "Crypto",
+    "series_ticker": "KXDOGE",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "CF Benchmarks"
+    ]
+  },
+  "KXNBAPRAPROT-26DEC25MIABOS": {
+    "title": "Miami vs Boston: Pts + Reb + Ast",
+    "sub_title": "MIA vs BOS (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBAPRAPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League",
+      "ESPN"
+    ]
+  },
+  "KXNBAASTPROT-26DEC25MIABOS": {
+    "title": "Miami vs Boston: Assists",
+    "sub_title": "MIA vs BOS (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBAASTPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBA2D-26DEC25MIABOS": {
+    "title": "Miami vs Boston: Double Double",
+    "sub_title": "MIA vs BOS (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBA2D",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBA1HTEAMTOTAL-26DEC25MIABOS": {
+    "title": "Miami vs Boston: 1st Half Team Total",
+    "sub_title": "MIA vs BOS (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBA1HTEAMTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXBOTOLATOTAL-26DEC25KACA1D4FUS": {
+    "title": "Kawkab vs FUS Rabat: Total Goals",
+    "sub_title": "KACA1D4 vs FUS (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXBOTOLATOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Fox Sports",
+      "ESPN"
+    ]
+  },
+  "KXBOTOLASPREAD-26DEC25KACA1D4FUS": {
+    "title": "Kawkab vs FUS Rabat: Spread",
+    "sub_title": "KACA1D4 vs FUS (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXBOTOLASPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "Fox Sports"
+    ]
+  },
+  "KXNFLTEAMYDS-26DEC25BUFDEN": {
+    "title": "Buffalo vs Denver: Team Total Yards",
+    "sub_title": "BUF vs DEN (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLTEAMYDS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLRACE-26DEC25BUFDEN-14": {
+    "title": "Buffalo vs Denver: Race to 14 Points",
+    "sub_title": "BUF vs DEN (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLRACE",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLRACE-26DEC25BUFDEN-10": {
+    "title": "Buffalo vs Denver: Race to 10 Points",
+    "sub_title": "BUF vs DEN (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLRACE",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLLONGESTTD-26DEC25BUFDEN": {
+    "title": "Buffalo vs Denver: Longest Touchdown",
+    "sub_title": "BUF vs DEN (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLLONGESTTD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLFFPTSLADDER-26DEC25BUFDEN": {
+    "title": "Buffalo vs Denver: Fantasy Ladder",
+    "sub_title": "BUF vs DEN (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLFFPTSLADDER",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Sleeper"
+    ]
+  },
+  "KXNFLEQBTTS-26DEC25BUFDEN": {
+    "title": "Buffalo vs Denver: Both Teams to Score in Every Quarter",
+    "sub_title": "BUF vs DEN (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLEQBTTS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLBOTH-26DEC25BUFDEN": {
+    "title": "Buffalo vs Denver: Both Teams to Score",
+    "sub_title": "BUF vs DEN (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLBOTH",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFL3QTOTAL-26DEC25BUFDEN": {
+    "title": "Buffalo vs Denver: 3rd Quarter Total",
+    "sub_title": "BUF vs DEN (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFL3QTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNBASTLPROT-26DEC25PHILAL": {
+    "title": "Philadelphia vs Los Angeles L: Steals",
+    "sub_title": "PHI vs LAL (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBASTLPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League",
+      "ESPN"
+    ]
+  },
+  "KXNBASTL-26DEC25PHILAL": {
+    "title": "Philadelphia vs Los Angeles L: Steals",
+    "sub_title": "PHI vs LAL (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBASTL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBAREBPROT-26DEC25PHILAL": {
+    "title": "Philadelphia vs Los Angeles L: Rebounds",
+    "sub_title": "PHI vs LAL (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBAREBPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBAPTSLEADER-26DEC25PHILAL": {
+    "title": "Philadelphia vs Los Angeles L: Points Leader",
+    "sub_title": "PHI vs LAL (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBAPTSLEADER",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League",
+      "ESPN"
+    ]
+  },
+  "KXNBAPRAPROT-26DEC25PHILAL": {
+    "title": "Philadelphia vs Los Angeles L: Pts + Reb + Ast",
+    "sub_title": "PHI vs LAL (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBAPRAPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League",
+      "ESPN"
+    ]
+  },
+  "KXNBAASTPROT-26DEC25PHILAL": {
+    "title": "Philadelphia vs Los Angeles L: Assists",
+    "sub_title": "PHI vs LAL (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBAASTPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBA2D-26DEC25PHILAL": {
+    "title": "Philadelphia vs Los Angeles L: Double Double",
+    "sub_title": "PHI vs LAL (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBA2D",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBA1HTEAMTOTAL-26DEC25PHILAL": {
+    "title": "Philadelphia vs Los Angeles L: 1st Half Team Total",
+    "sub_title": "PHI vs LAL (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBA1HTEAMTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXITFMATCH-26DEC25WEBSTR": {
+    "title": "Weber vs Strombachs",
+    "sub_title": "Weber vs Strombachs (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXITFMATCH",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ITF"
+    ]
+  },
+  "KXITFMATCH-26DEC25MATBOO": {
+    "title": "Matsuda vs Boogaard",
+    "sub_title": "Matsuda vs Boogaard (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXITFMATCH",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ITF"
+    ]
+  },
+  "KXNBAREBPROT-26DEC25OKCMIN": {
+    "title": "Oklahoma City vs Minnesota: Rebounds",
+    "sub_title": "OKC vs MIN (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBAREBPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBAPTSPROT-26DEC25OKCMIN": {
+    "title": "Oklahoma City vs Minnesota: Points",
+    "sub_title": "OKC vs MIN (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBAPTSPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBAPTSLEADER-26DEC25OKCMIN": {
+    "title": "Oklahoma City vs Minnesota: Points Leader",
+    "sub_title": "OKC vs MIN (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBAPTSLEADER",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League",
+      "ESPN"
+    ]
+  },
+  "KXNBA3PTPROT-26DEC25OKCMIN": {
+    "title": "Oklahoma City vs Minnesota: Threes",
+    "sub_title": "OKC vs MIN (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBA3PTPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBA2D-26DEC25OKCMIN": {
+    "title": "Oklahoma City vs Minnesota: Double Double",
+    "sub_title": "OKC vs MIN (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBA2D",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBA1Q-26DEC25OKCMIN": {
+    "title": "Oklahoma City vs Minnesota: 1st Quarter Winner",
+    "sub_title": "OKC vs MIN (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBA1Q",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXLMPTOTAL-26DEC251900GSVMAZ": {
+    "title": "Algodoneros de Guasave vs Venados de Mazatlan: Total Runs",
+    "sub_title": "GSV vs MAZ (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXLMPTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Liga Mexicana del Pac\u00edfico"
+    ]
+  },
+  "KXNFLMOSTRECYDS-26DEC25LARSEA": {
+    "title": "Los Angeles R vs Seattle: Most Receiving Yards",
+    "sub_title": "LAR vs SEA (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLMOSTRECYDS",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLRACE-26DEC25LARSEA-10": {
+    "title": "Los Angeles R vs Seattle: Race to 10 Points",
+    "sub_title": "LAR vs SEA (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLRACE",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLPASSTDSPROT-26DEC25LARSEA": {
+    "title": "Los Angeles R vs Seattle: Passing Touchdowns",
+    "sub_title": "LAR vs SEA (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLPASSTDSPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNFLLADDERRECYDS-26DEC25LARSEA": {
+    "title": "Los Angeles R vs Seattle: Receiving Yards Ladder",
+    "sub_title": "LAR vs SEA (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLLADDERRECYDS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNFLESCALATORRSHYDS-26DEC25LARSEA": {
+    "title": "Los Angeles R vs Seattle: Rushing Yards Escalator",
+    "sub_title": "LAR vs SEA (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLESCALATORRSHYDS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNFLDSTTD-26DEC25LARSEA": {
+    "title": "Los Angeles R vs Seattle: D/ST Touchdown",
+    "sub_title": "LAR vs SEA (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFLDSTTD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFL1Q-26DEC25LARSEA": {
+    "title": "Los Angeles R vs Seattle: 1st Quarter Winner",
+    "sub_title": "LAR vs SEA (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFL1Q",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25LARSEA": {
+    "title": "Los Angeles R vs Seattle: 1st Half Team Total",
+    "sub_title": "LAR vs SEA (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNFL1HTEAMTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXLMPGAME-26DEC252000CULMOC": {
+    "title": "Tomateros de Culiacan vs Caneros de los Mochis",
+    "sub_title": "CUL vs MOC (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXLMPGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Flashscore",
+      "the Governing League"
+    ]
+  },
+  "KXTRUTHSOCIALD-26DEC25": {
+    "title": "Trump Truth Social posts on Dec 25, 2026?",
+    "sub_title": "On Dec 25, 2026",
+    "category": "Politics",
+    "series_ticker": "KXTRUTHSOCIALD",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Roll Call"
+    ]
+  },
+  "KXBTCTHRESHOLD-25DEC26": {
+    "title": "Where will Bitcoin end today?",
+    "sub_title": "11:59 PM ET on Dec 25, 2026",
+    "category": "Crypto",
+    "series_ticker": "KXBTCTHRESHOLD",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "CF Benchmarks"
+    ]
+  },
+  "KXITFDOUBLES-26DEC25CHAMUKMATTAG": {
+    "title": "Chang / Mukund vs Matsuda / Taguchi",
+    "sub_title": "Chang / Mukund vs Matsuda / Taguchi (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXITFDOUBLES",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ITF"
+    ]
+  },
+  "KXWT20MATCH-26DEC252100PRLPNTFRBRDS": {
+    "title": "Firebirds vs Pearl Panthers",
+    "sub_title": "FRBRDS vs PRLPNT (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXWT20MATCH",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Cricbuzz",
+      "Fox Sports",
+      "ESPNcricinfo",
+      "ICC"
+    ]
+  },
+  "KXNBAREBPROT-26DEC25DENGSW": {
+    "title": "Denver vs Golden State: Rebounds",
+    "sub_title": "DEN vs GSW (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBAREBPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBAPTSDAYLEADER-26DEC25": {
+    "title": "Pro Basketball Daily Points Leader: Dec 25, 2026",
+    "sub_title": "Dec 25",
+    "category": "Sports",
+    "series_ticker": "KXNBAPTSDAYLEADER",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League",
+      "ESPN"
+    ]
+  },
+  "KXNBAASTPROT-26DEC25DENGSW": {
+    "title": "Denver vs Golden State: Assists",
+    "sub_title": "DEN vs GSW (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBAASTPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNBA3DPROT-26DEC25DENGSW": {
+    "title": "Denver vs Golden State: Triple Double",
+    "sub_title": "DEN vs GSW (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBA3DPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League",
+      "ESPN"
+    ]
+  },
+  "KXNBA2DPROT-26DEC25DENGSW": {
+    "title": "Denver vs Golden State: Double Double",
+    "sub_title": "DEN vs GSW (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBA2DPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League",
+      "ESPN"
+    ]
+  },
+  "KXNBA1HTEAMTOTAL-26DEC25DENGSW": {
+    "title": "Denver vs Golden State: 1st Half Team Total",
+    "sub_title": "DEN vs GSW (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXNBA1HTEAMTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXBLEAGUEONEGAME-26DEC252305HACNII": {
+    "title": "Tokyo Hachioji Bee Trains vs Niigata Albirex BB",
+    "sub_title": "HAC vs NII (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXBLEAGUEONEGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Asia-Basket",
+      "Japan Professional Basketball League",
+      "Sofascore",
+      "Flashscore"
+    ]
+  },
+  "KXITFWMATCH-26DEC25YAMSZI": {
+    "title": "Yamalapalli vs Sziedat",
+    "sub_title": "Yamalapalli vs Sziedat (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXITFWMATCH",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ITF"
+    ]
+  },
+  "KXITFWMATCH-26DEC25SEIMIL": {
+    "title": "Seidel vs Milovanova",
+    "sub_title": "Seidel vs Milovanova (Dec 25)",
+    "category": "Sports",
+    "series_ticker": "KXITFWMATCH",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ITF"
+    ]
+  },
+  "KXKBLGAME-26DEC260000ANYWON": {
+    "title": "Anyang Jungkwanjang Red Boosters vs Wonju DB Promy",
+    "sub_title": "ANY vs WON (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXKBLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Flashscore",
+      "Sofascore"
+    ]
+  },
+  "KXJBLEAGUEGAME-26DEC260205GOLHAN": {
+    "title": "Ryukyu Golden Kings Okinawa vs Kyoto Hannaryz",
+    "sub_title": "GOL vs HAN (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXJBLEAGUEGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Sofascore",
+      "Flashscore",
+      "Japan Professional Basketball League"
+    ]
+  },
+  "KXWT20MATCH-26DEC260130SPRSTRWLFWND": {
+    "title": "Wolf Wonders vs Super Strikers (THA)",
+    "sub_title": "WLFWND vs SPRSTR (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXWT20MATCH",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Cricbuzz",
+      "Fox Sports",
+      "ESPNcricinfo",
+      "ICC"
+    ]
+  },
+  "KXIDNSLSPREAD-26DEC26BAUPER": {
+    "title": "Bali United vs Persebaya: Spread",
+    "sub_title": "BAU vs PER (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXIDNSLSPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Fox Sports",
+      "ESPN"
+    ]
+  },
+  "KXCS2GAME-26DEC260400KOMEAC": {
+    "title": "KOMANDA vs. Esport Academy Copenhagen",
+    "sub_title": "KOMANDA vs. Esport Academy Copenhagen (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXCS2GAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "B03",
+      "HLTV",
+      "Gamers World"
+    ]
+  },
+  "KXCBAGAME-26DEC260635QINSHAX": {
+    "title": "Qingdao Eagles vs Shanxi Loongs",
+    "sub_title": "QIN vs SHAX (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXCBAGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Sofascore",
+      "CBA"
+    ]
+  },
+  "KXCBAGAME-26DEC260635GSTBED": {
+    "title": "Guangdong Southern Tigers vs Beijing Ducks",
+    "sub_title": "GST vs BED (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXCBAGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Sofascore",
+      "CBA"
+    ]
+  },
+  "KXIDNSLGAME-26DEC26PJEMAK": {
+    "title": "Persijap Jepara vs Makassar",
+    "sub_title": "PJE vs MAK (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXIDNSLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Fox Sports"
+    ]
+  },
+  "KXIDNSLGAME-26DEC26GARADB": {
+    "title": "Garuda Yaksa vs Adhyaksa",
+    "sub_title": "GAR vs ADB (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXIDNSLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Fox Sports"
+    ]
+  },
+  "KXTRUMPACTD-26DEC25": {
+    "title": "Will Trump issue a presidential action on Dec 25, 2026?",
+    "sub_title": "On Dec 25, 2026",
+    "category": "Politics",
+    "series_ticker": "KXTRUMPACTD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the White House"
+    ]
+  },
+  "KXAAAGASD-26DEC26": {
+    "title": "US gas prices tomorrow",
+    "sub_title": "On Dec 26, 2026",
+    "category": "Economics",
+    "series_ticker": "KXAAAGASD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "AAA"
+    ]
+  },
+  "KXVLEAGUE1GAME-26DEC26HCMTTD": {
+    "title": "Cong an TP Ho Chi Minh vs Truong Tuoi Dong Nai",
+    "sub_title": "HCM vs TTD (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXVLEAGUE1GAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Fox Sports"
+    ]
+  },
+  "KXENGNLGAME-26DEC26EFCWOR": {
+    "title": "Eastleigh vs Worthing",
+    "sub_title": "EFC vs WOR (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXENGNLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Fox Sports"
+    ]
+  },
+  "KXTHAIL1TOTAL-26DEC26PRAAYU": {
+    "title": "Prachuap FC vs Ayutthaya Utd: Total Goals",
+    "sub_title": "PRA vs AYU (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXTHAIL1TOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "FIFA"
+    ]
+  },
+  "KXVLEAGUE1TOTAL-26DEC26HCMTTD": {
+    "title": "Cong an TP Ho Chi Minh vs Truong Tuoi Dong Nai: Total Goals",
+    "sub_title": "HCM vs TTD (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXVLEAGUE1TOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Fox Sports",
+      "ESPN"
+    ]
+  },
+  "KXEFLCHAMPIONSHIPSPREAD-26DEC26SHUMID": {
+    "title": "Sheffield United vs Middlesbrough: Spread",
+    "sub_title": "SHU vs MID (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXEFLCHAMPIONSHIPSPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Fox Sports",
+      "ESPN"
+    ]
+  },
+  "KXBELGIANPLTOTAL-26DEC26BRURCH": {
+    "title": "Club Brugge vs Royal Charleroi: Total Goals",
+    "sub_title": "BRU vs RCH (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXBELGIANPLTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "FIFA"
+    ]
+  },
+  "KXBBLGAME-26DEC260900BAYHAG": {
+    "title": "Bayern Munich vs Phoenix Hagen",
+    "sub_title": "BAY vs HAG (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXBBLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EuroBasket",
+      "easyCredit BBL",
+      "365 Scores",
+      "Sofascore"
+    ]
+  },
+  "KXEPLSCORE-26DEC26IPSBRE": {
+    "title": "Ipswich Town vs Brentford FC: Correct Score",
+    "sub_title": "IPS vs BRE (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXEPLSCORE",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN"
+    ]
+  },
+  "KXEFLCHAMPIONSHIPGAME-26DEC26BLABC": {
+    "title": "Blackburn vs Birmingham",
+    "sub_title": "BLA vs BC (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXEFLCHAMPIONSHIPGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Fox Sports"
+    ]
+  },
+  "KXEFLL1SPREAD-26DEC26LEIWIM": {
+    "title": "Leicester vs Wimbledon: Spread",
+    "sub_title": "LEI vs WIM (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXEFLL1SPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Fox Sports",
+      "ESPN"
+    ]
+  },
+  "KXEFLCHAMPIONSHIPSPREAD-26DEC26WOLSWA": {
+    "title": "Wolverhampton vs Swansea: Spread",
+    "sub_title": "WOL vs SWA (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXEFLCHAMPIONSHIPSPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Fox Sports",
+      "ESPN"
+    ]
+  },
+  "KXEFLCHAMPIONSHIPSPREAD-26DEC26PNEDER": {
+    "title": "Preston vs Derby: Spread",
+    "sub_title": "PNE vs DER (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXEFLCHAMPIONSHIPSPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Fox Sports",
+      "ESPN"
+    ]
+  },
+  "KXNCAAF2Q-26DEC26UVANW": {
+    "title": "Virginia vs Northwestern: 2nd Quarter Winner",
+    "sub_title": "UVA vs NW (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNCAAF2Q",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Kalshi using information originating from the NCAA"
+    ]
+  },
+  "KXNCAAF1Q-26DEC26UVANW": {
+    "title": "Virginia vs Northwestern: 1st Quarter Winner",
+    "sub_title": "UVA vs NW (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNCAAF1Q",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Kalshi using information originating from the NCAA"
+    ]
+  },
+  "KXNCAAF1HTOTAL-26DEC26UVANW": {
+    "title": "Virginia vs Northwestern: 1st Half Total",
+    "sub_title": "UVA vs NW (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNCAAF1HTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "Kalshi using information originating from the NCAA"
+    ]
+  },
+  "KXNCAAF1HSPREAD-26DEC26UVANW": {
+    "title": "Virginia vs Northwestern: 1st Half Spread",
+    "sub_title": "UVA vs NW (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNCAAF1HSPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "Kalshi using information originating from the NCAA"
+    ]
+  },
+  "KXNCAAF1H-26DEC26UVANW": {
+    "title": "Virginia vs Northwestern: 1st Half Winner",
+    "sub_title": "UVA vs NW (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNCAAF1H",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Kalshi using information originating from the NCAA"
+    ]
+  },
+  "KXBIHD1GAME-26DEC261200BORMRG": {
+    "title": "KK Borac WWIN vs KK Mladost Mrkonjic Grad",
+    "sub_title": "BOR vs MRG (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXBIHD1GAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Sofascore",
+      "EuroBasket",
+      "Flashscore"
+    ]
+  },
+  "KXLOWTSFO-26DEC25": {
+    "title": "Lowest temperature in San Francisco on Dec 25, 2026?",
+    "sub_title": "On Dec 25, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXLOWTSFO",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXLOWCSBGR-26DEC25": {
+    "title": "Lowest temperature in S\u00e3o Paulo on Dec 25, 2026?",
+    "sub_title": "On Dec 25, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXLOWCSBGR",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXLOWCEGLL-26DEC25": {
+    "title": "Lowest temperature in London on Dec 25, 2026?",
+    "sub_title": "On Dec 25, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXLOWCEGLL",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXHIGHCEDDB-26DEC25": {
+    "title": "Highest temperature in Berlin on Dec 25, 2026?",
+    "sub_title": "On Dec 25, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXHIGHCEDDB",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXEPL1H-26DEC26HULLFC": {
+    "title": "Hull City vs Liverpool: First Half Winner",
+    "sub_title": "HUL vs LFC (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXEPL1H",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Fox Sports"
+    ]
+  },
+  "KXEPL1HSPREAD-26DEC26HULLFC": {
+    "title": "Hull City vs Liverpool: First Half Spread",
+    "sub_title": "HUL vs LFC (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXEPL1HSPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Fox Sports",
+      "ESPN"
+    ]
+  },
+  "KXNCAAFFIRSTTDTEAM-26DEC26JMUPITT": {
+    "title": "James Madison vs Pittsburgh: First Team to Score a TD",
+    "sub_title": "JMU vs PITT (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNCAAFFIRSTTDTEAM",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Kalshi using information originating from the NCAA"
+    ]
+  },
+  "KXNCAAF2QTOTAL-26DEC26JMUPITT": {
+    "title": "James Madison vs Pittsburgh: 2nd Quarter Total",
+    "sub_title": "JMU vs PITT (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNCAAF2QTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "Kalshi using information originating from the NCAA"
+    ]
+  },
+  "KXNCAAF1HTOTAL-26DEC26JMUPITT": {
+    "title": "James Madison vs Pittsburgh: 1st Half Total",
+    "sub_title": "JMU vs PITT (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNCAAF1HTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "Kalshi using information originating from the NCAA"
+    ]
+  },
+  "KXNCAAF1HSPREAD-26DEC26JMUPITT": {
+    "title": "James Madison vs Pittsburgh: 1st Half Spread",
+    "sub_title": "JMU vs PITT (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNCAAF1HSPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "Kalshi using information originating from the NCAA"
+    ]
+  },
+  "KXEPLTEAMTOTAL-26DEC26NEWMCI": {
+    "title": "Newcastle vs Manchester City: Team Total",
+    "sub_title": "NEW vs MCI (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXEPLTEAMTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN"
+    ]
+  },
+  "KXNFLRECYDSPROT-26DEC26CININD": {
+    "title": "Cincinnati vs Indianapolis: Receiving Yards",
+    "sub_title": "CIN vs IND (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNFLRECYDSPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNFLESCALATORRECYDS-26DEC26CININD": {
+    "title": "Cincinnati vs Indianapolis: Receiving Yards Escalator",
+    "sub_title": "CIN vs IND (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNFLESCALATORRECYDS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNFL3QTOTAL-26DEC26CININD": {
+    "title": "Cincinnati vs Indianapolis: 3rd Quarter Total",
+    "sub_title": "CIN vs IND (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNFL3QTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNCAAFOT-26DEC26MRSHCMU": {
+    "title": "Marshall vs Central Michigan: Overtime",
+    "sub_title": "MRSH vs CMU (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNCAAFOT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "Kalshi using information originating from the NCAA"
+    ]
+  },
+  "KXNHL3PTOTAL-26DEC26DETNSH": {
+    "title": "Detroit vs Nashville: 3rd Period Total",
+    "sub_title": "DET vs NSH (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNHL3PTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "NHL"
+    ]
+  },
+  "KXNFLPASSINTPROT-26DEC26WASMIN": {
+    "title": "Washington vs Minnesota: Passing Interceptions",
+    "sub_title": "WAS vs MIN (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNFLPASSINTPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNFL1Q-26DEC26WASMIN": {
+    "title": "Washington vs Minnesota: 1st Quarter Winner",
+    "sub_title": "WAS vs MIN (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNFL1Q",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNHLSPREAD-26DEC26VGKSJ": {
+    "title": "Vegas vs San Jose: Spread",
+    "sub_title": "VGK vs SJ (Dec 26)",
+    "category": "Sports",
+    "series_ticker": "KXNHLSPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "NHL"
+    ]
+  },
+  "KXKBLGAME-26DEC270230GOYSAK": {
+    "title": "Goyang Skygunners vs LG Sakers",
+    "sub_title": "GOY vs SAK (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXKBLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Flashscore",
+      "Sofascore"
+    ]
+  },
+  "KXSBLGAME-26DEC270600NITINT": {
+    "title": "Nitra Blue Wings vs Inter Basket",
+    "sub_title": "NIT vs INT (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXSBLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Basketball24",
+      "Flashscore",
+      "Sofascore"
+    ]
+  },
+  "KXPLKGAME-26DEC270630DABGDY": {
+    "title": "MKS Dabrowa Gornicza vs Arka Gdynia",
+    "sub_title": "DAB vs GDY (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXPLKGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Flashscore",
+      "Sofascore"
+    ]
+  },
+  "KXT20MATCH-26DEC270830SRIIND": {
+    "title": "India vs Sri Lanka",
+    "sub_title": "IND vs SRI (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXT20MATCH",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Cricbuzz",
+      "ESPN cricinfo",
+      "ICC"
+    ]
+  },
+  "KXACBGAME-26DEC271030ZARSPB": {
+    "title": "Basket Zaragoza 2002 vs CB San Pablo Burgos",
+    "sub_title": "ZAR vs SPB (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXACBGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Sofascore",
+      "ESPN",
+      "365 Scores",
+      "Flashscore"
+    ]
+  },
+  "KXSESBLGAME-26DEC271200KOPNOR": {
+    "title": "Koping Stars vs Norrkoping Dolphins",
+    "sub_title": "KOP vs NOR (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXSESBLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "EuroBasket",
+      "Sofascore",
+      "Flashscore"
+    ]
+  },
+  "KXSBLGAME-26DEC271200LEVBKM": {
+    "title": "BK Levicki Patrioti vs Bkm Lucenec",
+    "sub_title": "LEV vs BKM (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXSBLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Basketball24",
+      "Flashscore",
+      "Sofascore"
+    ]
+  },
+  "KXNFLTDPROT-26DEC27LACMIA": {
+    "title": "Los Angeles C vs Miami: Touchdowns",
+    "sub_title": "LAC vs MIA (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXNFLTDPROT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNFLRSHATT-26DEC27LACMIA": {
+    "title": "Los Angeles C vs Miami: Rushing Attempts",
+    "sub_title": "LAC vs MIA (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXNFLRSHATT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLPASSCOMP-26DEC27CLEBAL": {
+    "title": "Cleveland vs Baltimore: Passing Completions",
+    "sub_title": "CLE vs BAL (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXNFLPASSCOMP",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLPASSCOMP-26DEC27ARINO": {
+    "title": "Arizona vs New Orleans: Passing Completions",
+    "sub_title": "ARI vs NO (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXNFLPASSCOMP",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLFFPTSLADDER-26DEC27CARPIT": {
+    "title": "Carolina vs Pittsburgh: Fantasy Ladder",
+    "sub_title": "CAR vs PIT (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXNFLFFPTSLADDER",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Sleeper"
+    ]
+  },
+  "KXNFLOT-26DEC27TENLV": {
+    "title": "Tennessee vs Las Vegas: Overtime",
+    "sub_title": "TEN vs LV (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXNFLOT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLLONGREC-26DEC27TENLV": {
+    "title": "Tennessee vs Las Vegas: Player Longest Reception",
+    "sub_title": "TEN vs LV (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXNFLLONGREC",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLWINMARGIN-26DEC27SFKC": {
+    "title": "San Francisco vs Kansas City: Winning Margin",
+    "sub_title": "SF vs KC (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXNFLWINMARGIN",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLRSHATT-26DEC27SFKC": {
+    "title": "San Francisco vs Kansas City: Rushing Attempts",
+    "sub_title": "SF vs KC (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXNFLRSHATT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLESCALATORRSHYDS-26DEC27SFKC": {
+    "title": "San Francisco vs Kansas City: Rushing Yards Escalator",
+    "sub_title": "SF vs KC (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXNFLESCALATORRSHYDS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNFLESCALATORRECYDS-26DEC27SFKC": {
+    "title": "San Francisco vs Kansas City: Receiving Yards Escalator",
+    "sub_title": "SF vs KC (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXNFLESCALATORRECYDS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "the Governing League"
+    ]
+  },
+  "KXNFL3QSPREAD-26DEC27SFKC": {
+    "title": "San Francisco vs Kansas City: 3rd Quarter Spread ",
+    "sub_title": "SF vs KC (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXNFL3QSPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLWINMARGIN-26DEC27JACDAL": {
+    "title": "Jacksonville vs Dallas: Winning Margin",
+    "sub_title": "JAC vs DAL (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXNFLWINMARGIN",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNFLRSHATT-26DEC27JACDAL": {
+    "title": "Jacksonville vs Dallas: Rushing Attempts",
+    "sub_title": "JAC vs DAL (Dec 27)",
+    "category": "Sports",
+    "series_ticker": "KXNFLRSHATT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXRAIN-26DEC26": {
+    "title": "Where will it rain on Dec 26, 2026?",
+    "sub_title": "On Dec 26, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXRAIN",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXTSAD-26DEC25": {
+    "title": "TSA passenger screenings on Dec 25, 2026",
+    "sub_title": "December 25, 2026",
+    "category": "Economics",
+    "series_ticker": "KXTSAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Transportation Security Administration"
+    ]
+  },
+  "KXNCAAMBGAME-26DEC28CHSOODU": {
+    "title": "Charleston Southern vs Old Dominion",
+    "sub_title": "CHSO vs ODU (Dec 28)",
+    "category": "Sports",
+    "series_ticker": "KXNCAAMBGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Kalshi using information originating from the NCAA"
+    ]
+  },
+  "KXNCAAWBGAME-26DEC28SYRDUKE": {
+    "title": "Syracuse vs Duke",
+    "sub_title": "SYR vs DUKE (Dec 28)",
+    "category": "Sports",
+    "series_ticker": "KXNCAAWBGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Kalshi using information originating from the NCAA"
+    ]
+  },
+  "KXNFL4QTOTAL-26DEC28NYGDET": {
+    "title": "New York G vs Detroit: 4th Quarter Total",
+    "sub_title": "NYG vs DET (Dec 28)",
+    "category": "Sports",
+    "series_ticker": "KXNFL4QTOTAL",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "the Governing League"
+    ]
+  },
+  "KXNBAGAME-26DEC28GSWPHX": {
+    "title": "Golden State vs Phoenix",
+    "sub_title": "GSW vs PHX (Dec 28)",
+    "category": "Sports",
+    "series_ticker": "KXNBAGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "the Governing League",
+      "ESPN"
+    ]
+  },
+  "KXNCAAMBGAME-26DEC28CORWASH": {
+    "title": "Cornell vs Washington",
+    "sub_title": "COR vs WASH (Dec 28)",
+    "category": "Sports",
+    "series_ticker": "KXNCAAMBGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Kalshi using information originating from the NCAA"
+    ]
+  },
+  "KXUAEPLGAME-26DEC29AINAJM": {
+    "title": "Al Ain vs Ajman",
+    "sub_title": "AIN vs AJM (Dec 29)",
+    "category": "Sports",
+    "series_ticker": "KXUAEPLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Fox Sports"
+    ]
+  },
+  "KXNCAAFSPREAD-26DEC31SMUUCLA": {
+    "title": "SMU vs UCLA: Spread",
+    "sub_title": "SMU vs UCLA (Dec 31)",
+    "category": "Sports",
+    "series_ticker": "KXNCAAFSPREAD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "ESPN",
+      "Kalshi using information originating from the NCAA"
+    ]
+  },
+  "KXARTWORKPRICE-31DEC26CEZANNE": {
+    "title": "Will a Paul C\u00e9zanne artwork break his auction record this year?",
+    "sub_title": "in 2026",
+    "category": "Entertainment",
+    "series_ticker": "KXARTWORKPRICE",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Artnet"
+    ]
+  },
+  "KXNYEPRECIPNYC-31DEC26-31DEC26": {
+    "title": "How much will it rain in NYC on December 31, 2026?",
+    "sub_title": "December 31, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXNYEPRECIPNYC",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXSAUDIPLGAME-27JAN01ABHFAT": {
+    "title": "Abha vs Al-Fateh",
+    "sub_title": "ABH vs FAT (Jan 1)",
+    "category": "Sports",
+    "series_ticker": "KXSAUDIPLGAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Fox Sports"
+    ]
+  },
+  "KXRAINDBOS-261231": {
+    "title": "Rain in Boston on Dec 31, 2026?",
+    "sub_title": "On Dec 31, 2026",
+    "category": "Climate and Weather",
+    "series_ticker": "KXRAINDBOS",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "The Weather Company"
+    ]
+  },
+  "KXTXERCOTPEAKD-26DEC26": {
+    "title": "Texas ERCOT peak electricity demand on Dec 25, 2026",
+    "sub_title": "December 25, 2026",
+    "category": "Economics",
+    "series_ticker": "KXTXERCOTPEAKD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Electric Reliability Council of Texas (ERCOT)"
+    ]
+  },
+  "KXDIESELD-26DEC26": {
+    "title": "Diesel prices tomorrow",
+    "sub_title": "December 26, 2026",
+    "category": "Economics",
+    "series_ticker": "KXDIESELD",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "AAA"
+    ]
+  },
+  "KXLIGUE1GAME-27JAN02TFCANG": {
+    "title": "Toulouse vs Angers",
+    "sub_title": "TFC vs ANG (Jan 2)",
+    "category": "Sports",
+    "series_ticker": "KXLIGUE1GAME",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Fox Sports"
+    ]
+  },
+  "KXNCAAF1H-27JAN02ISULSU": {
+    "title": "Iowa St. vs LSU: 1st Half Winner",
+    "sub_title": "ISU vs LSU (Jan 2)",
+    "category": "Sports",
+    "series_ticker": "KXNCAAF1H",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "ESPN",
+      "Kalshi using information originating from the NCAA"
+    ]
+  },
+  "KX30YMORTW-26DEC31": {
+    "title": "30-year mortgage rate this week",
+    "sub_title": "Dec 31, 2026",
+    "category": "Economics",
+    "series_ticker": "KX30YMORTW",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Freddie Mac"
+    ]
+  },
+  "KXOER-27JAN13": {
+    "title": "Owners' equivalent rent for December",
+    "sub_title": "December 2026",
+    "category": "Economics",
+    "series_ticker": "KXOER",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Bureau of Labor Statistics"
+    ]
+  },
+  "KXCBDECISIONJAPAN-27JAN21": {
+    "title": "Bank of Japan rate decision in January",
+    "sub_title": "Jan 21, 2027 meeting",
+    "category": "Economics",
+    "series_ticker": "KXCBDECISIONJAPAN",
+    "mutually_exclusive": true,
+    "settlement_sources": [
+      "Bank of Japan",
+      "Trading Economics"
+    ]
+  },
+  "KXUSDJPYEVENT-22JAN270300": {
+    "title": "USD/JPY at 3:00am ET \u00b7 BOJ decision",
+    "sub_title": "Jan 22, 2027 at 3:00am ET",
+    "category": "Financials",
+    "series_ticker": "KXUSDJPYEVENT",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "Pyth - USDJPY"
+    ]
+  },
+  "KXCANHOME-27JAN15": {
+    "title": "Canada home price above C$700K in December?",
+    "sub_title": "December, 2026",
+    "category": "Economics",
+    "series_ticker": "KXCANHOME",
+    "mutually_exclusive": false,
+    "settlement_sources": [
+      "The Canadian Real Estate Association"
+    ]
   }
 }
