@@ -1,0 +1,809 @@
+{
+  "made_at": "2026-12-26T18:55:00Z",
+  "instructions_version": "v1",
+  "candidates_generated_at": "2026-12-26T14:56:53Z",
+  "dry_run": false,
+  "forecasts": [
+    {
+      "event_ticker": "KXJOBLESSCLAIMS-26DEC31",
+      "market_ticker": "KXJOBLESSCLAIMS-26DEC31-180000",
+      "prob_yes": 0.62,
+      "confidence": "medium",
+      "reasoning": "SA initial claims: 181k (wk Dec 19), 181k, 195k, 181k, 191k; 4-wk avg 184.5k, lowest since 1969; consensus has run 9-14k too high. Christmas-week SA prints usually fall vs the prior week (2021-2025: -8k to -21k), though 2015 (Christmas Fri) rose. Centre ~183k, sd ~10k, fat right tail for holiday noise. P(>= 180k)=0.62.",
+      "key_sources": [
+        "https://stockanalysis.com/news/jobless-claims-december-23-2026/",
+        "https://www.rttnews.com/3725291/u-s-weekly-jobless-claims-unexpectedly-hold-at-multi-decade-low.aspx?type=alleco"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXJOBLESSCLAIMS-26DEC31",
+      "market_ticker": "KXJOBLESSCLAIMS-26DEC31-185000",
+      "prob_yes": 0.43,
+      "confidence": "medium",
+      "reasoning": "SA initial claims: 181k (wk Dec 19), 181k, 195k, 181k, 191k; 4-wk avg 184.5k, lowest since 1969; consensus has run 9-14k too high. Christmas-week SA prints usually fall vs the prior week (2021-2025: -8k to -21k), though 2015 (Christmas Fri) rose. Centre ~183k, sd ~10k, fat right tail for holiday noise. P(>= 185k)=0.43.",
+      "key_sources": [
+        "https://stockanalysis.com/news/jobless-claims-december-23-2026/",
+        "https://www.rttnews.com/3725291/u-s-weekly-jobless-claims-unexpectedly-hold-at-multi-decade-low.aspx?type=alleco"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXJOBLESSCLAIMS-26DEC31",
+      "market_ticker": "KXJOBLESSCLAIMS-26DEC31-190000",
+      "prob_yes": 0.26,
+      "confidence": "medium",
+      "reasoning": "SA initial claims: 181k (wk Dec 19), 181k, 195k, 181k, 191k; 4-wk avg 184.5k, lowest since 1969; consensus has run 9-14k too high. Christmas-week SA prints usually fall vs the prior week (2021-2025: -8k to -21k), though 2015 (Christmas Fri) rose. Centre ~183k, sd ~10k, fat right tail for holiday noise. P(>= 190k)=0.26.",
+      "key_sources": [
+        "https://stockanalysis.com/news/jobless-claims-december-23-2026/",
+        "https://www.rttnews.com/3725291/u-s-weekly-jobless-claims-unexpectedly-hold-at-multi-decade-low.aspx?type=alleco"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXJOBLESSCLAIMS-26DEC31",
+      "market_ticker": "KXJOBLESSCLAIMS-26DEC31-195000",
+      "prob_yes": 0.13,
+      "confidence": "medium",
+      "reasoning": "SA initial claims: 181k (wk Dec 19), 181k, 195k, 181k, 191k; 4-wk avg 184.5k, lowest since 1969; consensus has run 9-14k too high. Christmas-week SA prints usually fall vs the prior week (2021-2025: -8k to -21k), though 2015 (Christmas Fri) rose. Centre ~183k, sd ~10k, fat right tail for holiday noise. P(>= 195k)=0.13.",
+      "key_sources": [
+        "https://stockanalysis.com/news/jobless-claims-december-23-2026/",
+        "https://www.rttnews.com/3725291/u-s-weekly-jobless-claims-unexpectedly-hold-at-multi-decade-low.aspx?type=alleco"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXJOBLESSCLAIMS-26DEC31",
+      "market_ticker": "KXJOBLESSCLAIMS-26DEC31-210000",
+      "prob_yes": 0.03,
+      "confidence": "medium",
+      "reasoning": "SA initial claims: 181k (wk Dec 19), 181k, 195k, 181k, 191k; 4-wk avg 184.5k, lowest since 1969; consensus has run 9-14k too high. Christmas-week SA prints usually fall vs the prior week (2021-2025: -8k to -21k), though 2015 (Christmas Fri) rose. Centre ~183k, sd ~10k, fat right tail for holiday noise. P(>= 210k)=0.03.",
+      "key_sources": [
+        "https://stockanalysis.com/news/jobless-claims-december-23-2026/",
+        "https://www.rttnews.com/3725291/u-s-weekly-jobless-claims-unexpectedly-hold-at-multi-decade-low.aspx?type=alleco"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.2",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "H.4.1 total assets (WALCL) $6,749.7B on Dec 16, rising ~$5-7B/wk from bill purchases; repo ~0 and SRF take-up 0 on Dec 24. Dec 30 baseline ~$6.75-6.77T. Year-end SRF spikes land mostly on Dec 31 (2025: ~$75B on Dec 31, ~0 days earlier), so >$6.8T needs ~$40B+ repo on Dec 30.",
+      "key_sources": [
+        "https://www.federalreserve.gov/RELEASES/H41/Current/h41.pdf",
+        "https://www.federalreserve.gov/releases/h41/20261210/h41.pdf",
+        "https://wolfstreet.com/2026/01/02/year-end-liquidity-turmoil-on-the-feds-balance-sheet-plus-38-billion-in-t-bills-replace-15-billion-in-mbs-and-add-23-billion-in-rmps/",
+        "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ae8"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.3",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "H.4.1 total assets (WALCL) $6,749.7B on Dec 16, rising ~$5-7B/wk from bill purchases; repo ~0 and SRF take-up 0 on Dec 24. Dec 30 baseline ~$6.75-6.77T. Year-end SRF spikes land mostly on Dec 31 (2025: ~$75B on Dec 31, ~0 days earlier), so >$6.8T needs ~$40B+ repo on Dec 30.",
+      "key_sources": [
+        "https://www.federalreserve.gov/RELEASES/H41/Current/h41.pdf",
+        "https://www.federalreserve.gov/releases/h41/20261210/h41.pdf",
+        "https://wolfstreet.com/2026/01/02/year-end-liquidity-turmoil-on-the-feds-balance-sheet-plus-38-billion-in-t-bills-replace-15-billion-in-mbs-and-add-23-billion-in-rmps/",
+        "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ae8"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.4",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "H.4.1 total assets (WALCL) $6,749.7B on Dec 16, rising ~$5-7B/wk from bill purchases; repo ~0 and SRF take-up 0 on Dec 24. Dec 30 baseline ~$6.75-6.77T. Year-end SRF spikes land mostly on Dec 31 (2025: ~$75B on Dec 31, ~0 days earlier), so >$6.8T needs ~$40B+ repo on Dec 30.",
+      "key_sources": [
+        "https://www.federalreserve.gov/RELEASES/H41/Current/h41.pdf",
+        "https://www.federalreserve.gov/releases/h41/20261210/h41.pdf",
+        "https://wolfstreet.com/2026/01/02/year-end-liquidity-turmoil-on-the-feds-balance-sheet-plus-38-billion-in-t-bills-replace-15-billion-in-mbs-and-add-23-billion-in-rmps/",
+        "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ae8"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.5",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "H.4.1 total assets (WALCL) $6,749.7B on Dec 16, rising ~$5-7B/wk from bill purchases; repo ~0 and SRF take-up 0 on Dec 24. Dec 30 baseline ~$6.75-6.77T. Year-end SRF spikes land mostly on Dec 31 (2025: ~$75B on Dec 31, ~0 days earlier), so >$6.8T needs ~$40B+ repo on Dec 30.",
+      "key_sources": [
+        "https://www.federalreserve.gov/RELEASES/H41/Current/h41.pdf",
+        "https://www.federalreserve.gov/releases/h41/20261210/h41.pdf",
+        "https://wolfstreet.com/2026/01/02/year-end-liquidity-turmoil-on-the-feds-balance-sheet-plus-38-billion-in-t-bills-replace-15-billion-in-mbs-and-add-23-billion-in-rmps/",
+        "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ae8"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.6",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "H.4.1 total assets (WALCL) $6,749.7B on Dec 16, rising ~$5-7B/wk from bill purchases; repo ~0 and SRF take-up 0 on Dec 24. Dec 30 baseline ~$6.75-6.77T. Year-end SRF spikes land mostly on Dec 31 (2025: ~$75B on Dec 31, ~0 days earlier), so >$6.8T needs ~$40B+ repo on Dec 30.",
+      "key_sources": [
+        "https://www.federalreserve.gov/RELEASES/H41/Current/h41.pdf",
+        "https://www.federalreserve.gov/releases/h41/20261210/h41.pdf",
+        "https://wolfstreet.com/2026/01/02/year-end-liquidity-turmoil-on-the-feds-balance-sheet-plus-38-billion-in-t-bills-replace-15-billion-in-mbs-and-add-23-billion-in-rmps/",
+        "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ae8"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.7",
+      "prob_yes": 0.97,
+      "confidence": "high",
+      "reasoning": "H.4.1 total assets (WALCL) $6,749.7B on Dec 16, rising ~$5-7B/wk from bill purchases; repo ~0 and SRF take-up 0 on Dec 24. Dec 30 baseline ~$6.75-6.77T. Year-end SRF spikes land mostly on Dec 31 (2025: ~$75B on Dec 31, ~0 days earlier), so >$6.8T needs ~$40B+ repo on Dec 30.",
+      "key_sources": [
+        "https://www.federalreserve.gov/RELEASES/H41/Current/h41.pdf",
+        "https://www.federalreserve.gov/releases/h41/20261210/h41.pdf",
+        "https://wolfstreet.com/2026/01/02/year-end-liquidity-turmoil-on-the-feds-balance-sheet-plus-38-billion-in-t-bills-replace-15-billion-in-mbs-and-add-23-billion-in-rmps/",
+        "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ae8"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.8",
+      "prob_yes": 0.08,
+      "confidence": "medium",
+      "reasoning": "H.4.1 total assets (WALCL) $6,749.7B on Dec 16, rising ~$5-7B/wk from bill purchases; repo ~0 and SRF take-up 0 on Dec 24. Dec 30 baseline ~$6.75-6.77T. Year-end SRF spikes land mostly on Dec 31 (2025: ~$75B on Dec 31, ~0 days earlier), so >$6.8T needs ~$40B+ repo on Dec 30.",
+      "key_sources": [
+        "https://www.federalreserve.gov/RELEASES/H41/Current/h41.pdf",
+        "https://www.federalreserve.gov/releases/h41/20261210/h41.pdf",
+        "https://wolfstreet.com/2026/01/02/year-end-liquidity-turmoil-on-the-feds-balance-sheet-plus-38-billion-in-t-bills-replace-15-billion-in-mbs-and-add-23-billion-in-rmps/",
+        "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ae8"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.9",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "H.4.1 total assets (WALCL) $6,749.7B on Dec 16, rising ~$5-7B/wk from bill purchases; repo ~0 and SRF take-up 0 on Dec 24. Dec 30 baseline ~$6.75-6.77T. Year-end SRF spikes land mostly on Dec 31 (2025: ~$75B on Dec 31, ~0 days earlier), so >$6.8T needs ~$40B+ repo on Dec 30.",
+      "key_sources": [
+        "https://www.federalreserve.gov/RELEASES/H41/Current/h41.pdf",
+        "https://www.federalreserve.gov/releases/h41/20261210/h41.pdf",
+        "https://wolfstreet.com/2026/01/02/year-end-liquidity-turmoil-on-the-feds-balance-sheet-plus-38-billion-in-t-bills-replace-15-billion-in-mbs-and-add-23-billion-in-rmps/",
+        "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ae8"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-7.0",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "H.4.1 total assets (WALCL) $6,749.7B on Dec 16, rising ~$5-7B/wk from bill purchases; repo ~0 and SRF take-up 0 on Dec 24. Dec 30 baseline ~$6.75-6.77T. Year-end SRF spikes land mostly on Dec 31 (2025: ~$75B on Dec 31, ~0 days earlier), so >$6.8T needs ~$40B+ repo on Dec 30.",
+      "key_sources": [
+        "https://www.federalreserve.gov/RELEASES/H41/Current/h41.pdf",
+        "https://www.federalreserve.gov/releases/h41/20261210/h41.pdf",
+        "https://wolfstreet.com/2026/01/02/year-end-liquidity-turmoil-on-the-feds-balance-sheet-plus-38-billion-in-t-bills-replace-15-billion-in-mbs-and-add-23-billion-in-rmps/",
+        "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ae8"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-7.1",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "H.4.1 total assets (WALCL) $6,749.7B on Dec 16, rising ~$5-7B/wk from bill purchases; repo ~0 and SRF take-up 0 on Dec 24. Dec 30 baseline ~$6.75-6.77T. Year-end SRF spikes land mostly on Dec 31 (2025: ~$75B on Dec 31, ~0 days earlier), so >$6.8T needs ~$40B+ repo on Dec 30.",
+      "key_sources": [
+        "https://www.federalreserve.gov/RELEASES/H41/Current/h41.pdf",
+        "https://www.federalreserve.gov/releases/h41/20261210/h41.pdf",
+        "https://wolfstreet.com/2026/01/02/year-end-liquidity-turmoil-on-the-feds-balance-sheet-plus-38-billion-in-t-bills-replace-15-billion-in-mbs-and-add-23-billion-in-rmps/",
+        "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ae8"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-26-7.2",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "H.4.1 total assets (WALCL) $6,749.7B on Dec 16, rising ~$5-7B/wk from bill purchases; repo ~0 and SRF take-up 0 on Dec 24. Dec 30 baseline ~$6.75-6.77T. Year-end SRF spikes land mostly on Dec 31 (2025: ~$75B on Dec 31, ~0 days earlier), so >$6.8T needs ~$40B+ repo on Dec 30.",
+      "key_sources": [
+        "https://www.federalreserve.gov/RELEASES/H41/Current/h41.pdf",
+        "https://www.federalreserve.gov/releases/h41/20261210/h41.pdf",
+        "https://wolfstreet.com/2026/01/02/year-end-liquidity-turmoil-on-the-feds-balance-sheet-plus-38-billion-in-t-bills-replace-15-billion-in-mbs-and-add-23-billion-in-rmps/",
+        "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ae8"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-7.3",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "H.4.1 total assets (WALCL) $6,749.7B on Dec 16, rising ~$5-7B/wk from bill purchases; repo ~0 and SRF take-up 0 on Dec 24. Dec 30 baseline ~$6.75-6.77T. Year-end SRF spikes land mostly on Dec 31 (2025: ~$75B on Dec 31, ~0 days earlier), so >$6.8T needs ~$40B+ repo on Dec 30.",
+      "key_sources": [
+        "https://www.federalreserve.gov/RELEASES/H41/Current/h41.pdf",
+        "https://www.federalreserve.gov/releases/h41/20261210/h41.pdf",
+        "https://wolfstreet.com/2026/01/02/year-end-liquidity-turmoil-on-the-feds-balance-sheet-plus-38-billion-in-t-bills-replace-15-billion-in-mbs-and-add-23-billion-in-rmps/",
+        "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ae8"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-RAI",
+      "prob_yes": 0.6,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US daily: Raising the Cannons #1 every day Dec 21-25; Emily in Paris S6 (released Dec 24) only #2 on Dec 25 in the US though #1 worldwide; Gabriel Iglesias special #3, JonBenet #5. Cannons has a 5-day lead; Emily needs a dominant Dec 26-27 to overtake.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://www.whats-on-netflix.com/whats-new/new-releases-on-netflix-this-week-and-top-10-movies-series-december-26-2026/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-EMI",
+      "prob_yes": 0.28,
+      "confidence": "low",
+      "reasoning": "FlixPatrol US daily: Raising the Cannons #1 every day Dec 21-25; Emily in Paris S6 (released Dec 24) only #2 on Dec 25 in the US though #1 worldwide; Gabriel Iglesias special #3, JonBenet #5. Cannons has a 5-day lead; Emily needs a dominant Dec 26-27 to overtake.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://www.whats-on-netflix.com/whats-new/new-releases-on-netflix-this-week-and-top-10-movies-series-december-26-2026/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-GAB",
+      "prob_yes": 0.05,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US daily: Raising the Cannons #1 every day Dec 21-25; Emily in Paris S6 (released Dec 24) only #2 on Dec 25 in the US though #1 worldwide; Gabriel Iglesias special #3, JonBenet #5. Cannons has a 5-day lead; Emily needs a dominant Dec 26-27 to overtake.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://www.whats-on-netflix.com/whats-new/new-releases-on-netflix-this-week-and-top-10-movies-series-december-26-2026/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-THE",
+      "prob_yes": 0.03,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US daily: Raising the Cannons #1 every day Dec 21-25; Emily in Paris S6 (released Dec 24) only #2 on Dec 25 in the US though #1 worldwide; Gabriel Iglesias special #3, JonBenet #5. Cannons has a 5-day lead; Emily needs a dominant Dec 26-27 to overtake.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://www.whats-on-netflix.com/whats-new/new-releases-on-netflix-this-week-and-top-10-movies-series-december-26-2026/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-MSR",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US daily: Raising the Cannons #1 every day Dec 21-25; Emily in Paris S6 (released Dec 24) only #2 on Dec 25 in the US though #1 worldwide; Gabriel Iglesias special #3, JonBenet #5. Cannons has a 5-day lead; Emily needs a dominant Dec 26-27 to overtake.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://www.whats-on-netflix.com/whats-new/new-releases-on-netflix-this-week-and-top-10-movies-series-december-26-2026/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-PRI",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US daily: Raising the Cannons #1 every day Dec 21-25; Emily in Paris S6 (released Dec 24) only #2 on Dec 25 in the US though #1 worldwide; Gabriel Iglesias special #3, JonBenet #5. Cannons has a 5-day lead; Emily needs a dominant Dec 26-27 to overtake.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://www.whats-on-netflix.com/whats-new/new-releases-on-netflix-this-week-and-top-10-movies-series-december-26-2026/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-THEH",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US daily: Raising the Cannons #1 every day Dec 21-25; Emily in Paris S6 (released Dec 24) only #2 on Dec 25 in the US though #1 worldwide; Gabriel Iglesias special #3, JonBenet #5. Cannons has a 5-day lead; Emily needs a dominant Dec 26-27 to overtake.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://www.whats-on-netflix.com/whats-new/new-releases-on-netflix-this-week-and-top-10-movies-series-december-26-2026/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-WWE",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US daily: Raising the Cannons #1 every day Dec 21-25; Emily in Paris S6 (released Dec 24) only #2 on Dec 25 in the US though #1 worldwide; Gabriel Iglesias special #3, JonBenet #5. Cannons has a 5-day lead; Emily needs a dominant Dec 26-27 to overtake.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://www.whats-on-netflix.com/whats-new/new-releases-on-netflix-this-week-and-top-10-movies-series-december-26-2026/",
+        "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIE-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIE-26DEC28-DRS",
+      "prob_yes": 0.65,
+      "confidence": "low",
+      "reasoning": "FlixPatrol US daily #1 movie: Give Me Some Sugah Dec 21, The Grinch Dec 22-25 (still #1 at noon ET Dec 26 per Tom's Guide). Cliff Booth (Dec 23) is #1 worldwide but only #2 in the US on Dec 25. Grinch has Christmas-peak volume and a short runtime (views = hours/runtime); Cliff Booth is the main threat via Dec 26-27.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://screenstat.in/grinch-tops-netflix-us-christmas-week-with-78-points/",
+        "https://www.tomsguide.com/entertainment/netflix/netflix-top-10-movies-3-fantastic-options-worth-watching-this-weekend-dec-26-27",
+        "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIE-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIE-26DEC28-FUR",
+      "prob_yes": 0.27,
+      "confidence": "low",
+      "reasoning": "FlixPatrol US daily #1 movie: Give Me Some Sugah Dec 21, The Grinch Dec 22-25 (still #1 at noon ET Dec 26 per Tom's Guide). Cliff Booth (Dec 23) is #1 worldwide but only #2 in the US on Dec 25. Grinch has Christmas-peak volume and a short runtime (views = hours/runtime); Cliff Booth is the main threat via Dec 26-27.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://screenstat.in/grinch-tops-netflix-us-christmas-week-with-78-points/",
+        "https://www.tomsguide.com/entertainment/netflix/netflix-top-10-movies-3-fantastic-options-worth-watching-this-weekend-dec-26-27",
+        "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIE-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIE-26DEC28-GIV",
+      "prob_yes": 0.05,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US daily #1 movie: Give Me Some Sugah Dec 21, The Grinch Dec 22-25 (still #1 at noon ET Dec 26 per Tom's Guide). Cliff Booth (Dec 23) is #1 worldwide but only #2 in the US on Dec 25. Grinch has Christmas-peak volume and a short runtime (views = hours/runtime); Cliff Booth is the main threat via Dec 26-27.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://screenstat.in/grinch-tops-netflix-us-christmas-week-with-78-points/",
+        "https://www.tomsguide.com/entertainment/netflix/netflix-top-10-movies-3-fantastic-options-worth-watching-this-weekend-dec-26-27",
+        "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIE-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIE-26DEC28-BAD",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US daily #1 movie: Give Me Some Sugah Dec 21, The Grinch Dec 22-25 (still #1 at noon ET Dec 26 per Tom's Guide). Cliff Booth (Dec 23) is #1 worldwide but only #2 in the US on Dec 25. Grinch has Christmas-peak volume and a short runtime (views = hours/runtime); Cliff Booth is the main threat via Dec 26-27.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://screenstat.in/grinch-tops-netflix-us-christmas-week-with-78-points/",
+        "https://www.tomsguide.com/entertainment/netflix/netflix-top-10-movies-3-fantastic-options-worth-watching-this-weekend-dec-26-27",
+        "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIE-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIE-26DEC28-ADE",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US daily #1 movie: Give Me Some Sugah Dec 21, The Grinch Dec 22-25 (still #1 at noon ET Dec 26 per Tom's Guide). Cliff Booth (Dec 23) is #1 worldwide but only #2 in the US on Dec 25. Grinch has Christmas-peak volume and a short runtime (views = hours/runtime); Cliff Booth is the main threat via Dec 26-27.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://screenstat.in/grinch-tops-netflix-us-christmas-week-with-78-points/",
+        "https://www.tomsguide.com/entertainment/netflix/netflix-top-10-movies-3-fantastic-options-worth-watching-this-weekend-dec-26-27",
+        "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIE-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIE-26DEC28-THES",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US daily #1 movie: Give Me Some Sugah Dec 21, The Grinch Dec 22-25 (still #1 at noon ET Dec 26 per Tom's Guide). Cliff Booth (Dec 23) is #1 worldwide but only #2 in the US on Dec 25. Grinch has Christmas-peak volume and a short runtime (views = hours/runtime); Cliff Booth is the main threat via Dec 26-27.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://screenstat.in/grinch-tops-netflix-us-christmas-week-with-78-points/",
+        "https://www.tomsguide.com/entertainment/netflix/netflix-top-10-movies-3-fantastic-options-worth-watching-this-weekend-dec-26-27",
+        "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSTEAMTOPSELLER-26DEC29",
+      "market_ticker": "KXSTEAMTOPSELLER-26DEC29-PAT",
+      "prob_yes": 0.66,
+      "confidence": "medium",
+      "reasoning": "Steam US weekly chart: Path of Exile 2 #1 for Dec 8-15 and Dec 15-22 (Steam Deck #2, CS2 #3). Daily top sellers Dec 22-25 have PoE2 #1 on 3 of 4 days (#2 behind Steam Machine, which is not on weekly charts); Marvel Rivals up to #2 on Dec 25; Steam Deck sliding from #3 to #8 after Christmas.",
+      "key_sources": [
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-15",
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-8",
+        "https://trendoday.com/steam/top-sellers/2026/12/25",
+        "https://trendoday.com/steam/top-sellers/2026/12/24",
+        "https://steamdb.info/topsellers/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSTEAMTOPSELLER-26DEC29",
+      "market_ticker": "KXSTEAMTOPSELLER-26DEC29-COU",
+      "prob_yes": 0.11,
+      "confidence": "low",
+      "reasoning": "Steam US weekly chart: Path of Exile 2 #1 for Dec 8-15 and Dec 15-22 (Steam Deck #2, CS2 #3). Daily top sellers Dec 22-25 have PoE2 #1 on 3 of 4 days (#2 behind Steam Machine, which is not on weekly charts); Marvel Rivals up to #2 on Dec 25; Steam Deck sliding from #3 to #8 after Christmas.",
+      "key_sources": [
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-15",
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-8",
+        "https://trendoday.com/steam/top-sellers/2026/12/25",
+        "https://trendoday.com/steam/top-sellers/2026/12/24",
+        "https://steamdb.info/topsellers/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSTEAMTOPSELLER-26DEC29",
+      "market_ticker": "KXSTEAMTOPSELLER-26DEC29-MAR",
+      "prob_yes": 0.1,
+      "confidence": "low",
+      "reasoning": "Steam US weekly chart: Path of Exile 2 #1 for Dec 8-15 and Dec 15-22 (Steam Deck #2, CS2 #3). Daily top sellers Dec 22-25 have PoE2 #1 on 3 of 4 days (#2 behind Steam Machine, which is not on weekly charts); Marvel Rivals up to #2 on Dec 25; Steam Deck sliding from #3 to #8 after Christmas.",
+      "key_sources": [
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-15",
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-8",
+        "https://trendoday.com/steam/top-sellers/2026/12/25",
+        "https://trendoday.com/steam/top-sellers/2026/12/24",
+        "https://steamdb.info/topsellers/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSTEAMTOPSELLER-26DEC29",
+      "market_ticker": "KXSTEAMTOPSELLER-26DEC29-STE",
+      "prob_yes": 0.05,
+      "confidence": "low",
+      "reasoning": "Steam US weekly chart: Path of Exile 2 #1 for Dec 8-15 and Dec 15-22 (Steam Deck #2, CS2 #3). Daily top sellers Dec 22-25 have PoE2 #1 on 3 of 4 days (#2 behind Steam Machine, which is not on weekly charts); Marvel Rivals up to #2 on Dec 25; Steam Deck sliding from #3 to #8 after Christmas.",
+      "key_sources": [
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-15",
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-8",
+        "https://trendoday.com/steam/top-sellers/2026/12/25",
+        "https://trendoday.com/steam/top-sellers/2026/12/24",
+        "https://steamdb.info/topsellers/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSTEAMTOPSELLER-26DEC29",
+      "market_ticker": "KXSTEAMTOPSELLER-26DEC29-CYB",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "Steam US weekly chart: Path of Exile 2 #1 for Dec 8-15 and Dec 15-22 (Steam Deck #2, CS2 #3). Daily top sellers Dec 22-25 have PoE2 #1 on 3 of 4 days (#2 behind Steam Machine, which is not on weekly charts); Marvel Rivals up to #2 on Dec 25; Steam Deck sliding from #3 to #8 after Christmas.",
+      "key_sources": [
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-15",
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-8",
+        "https://trendoday.com/steam/top-sellers/2026/12/25",
+        "https://trendoday.com/steam/top-sellers/2026/12/24",
+        "https://steamdb.info/topsellers/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSTEAMTOPSELLER-26DEC29",
+      "market_ticker": "KXSTEAMTOPSELLER-26DEC29-HEL",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "Steam US weekly chart: Path of Exile 2 #1 for Dec 8-15 and Dec 15-22 (Steam Deck #2, CS2 #3). Daily top sellers Dec 22-25 have PoE2 #1 on 3 of 4 days (#2 behind Steam Machine, which is not on weekly charts); Marvel Rivals up to #2 on Dec 25; Steam Deck sliding from #3 to #8 after Christmas.",
+      "key_sources": [
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-15",
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-8",
+        "https://trendoday.com/steam/top-sellers/2026/12/25",
+        "https://trendoday.com/steam/top-sellers/2026/12/24",
+        "https://steamdb.info/topsellers/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSTEAMTOPSELLER-26DEC29",
+      "market_ticker": "KXSTEAMTOPSELLER-26DEC29-MAP",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "Steam US weekly chart: Path of Exile 2 #1 for Dec 8-15 and Dec 15-22 (Steam Deck #2, CS2 #3). Daily top sellers Dec 22-25 have PoE2 #1 on 3 of 4 days (#2 behind Steam Machine, which is not on weekly charts); Marvel Rivals up to #2 on Dec 25; Steam Deck sliding from #3 to #8 after Christmas.",
+      "key_sources": [
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-15",
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-8",
+        "https://trendoday.com/steam/top-sellers/2026/12/25",
+        "https://trendoday.com/steam/top-sellers/2026/12/24",
+        "https://steamdb.info/topsellers/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSTEAMTOPSELLER-26DEC29",
+      "market_ticker": "KXSTEAMTOPSELLER-26DEC29-WARH",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "Steam US weekly chart: Path of Exile 2 #1 for Dec 8-15 and Dec 15-22 (Steam Deck #2, CS2 #3). Daily top sellers Dec 22-25 have PoE2 #1 on 3 of 4 days (#2 behind Steam Machine, which is not on weekly charts); Marvel Rivals up to #2 on Dec 25; Steam Deck sliding from #3 to #8 after Christmas.",
+      "key_sources": [
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-15",
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-8",
+        "https://trendoday.com/steam/top-sellers/2026/12/25",
+        "https://trendoday.com/steam/top-sellers/2026/12/24",
+        "https://steamdb.info/topsellers/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSTEAMTOPSELLER-26DEC29",
+      "market_ticker": "KXSTEAMTOPSELLER-26DEC29-ACE",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "Steam US weekly chart: Path of Exile 2 #1 for Dec 8-15 and Dec 15-22 (Steam Deck #2, CS2 #3). Daily top sellers Dec 22-25 have PoE2 #1 on 3 of 4 days (#2 behind Steam Machine, which is not on weekly charts); Marvel Rivals up to #2 on Dec 25; Steam Deck sliding from #3 to #8 after Christmas.",
+      "key_sources": [
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-15",
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-8",
+        "https://trendoday.com/steam/top-sellers/2026/12/25",
+        "https://trendoday.com/steam/top-sellers/2026/12/24",
+        "https://steamdb.info/topsellers/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXSTEAMTOPSELLER-26DEC29",
+      "market_ticker": "KXSTEAMTOPSELLER-26DEC29-DIR",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "Steam US weekly chart: Path of Exile 2 #1 for Dec 8-15 and Dec 15-22 (Steam Deck #2, CS2 #3). Daily top sellers Dec 22-25 have PoE2 #1 on 3 of 4 days (#2 behind Steam Machine, which is not on weekly charts); Marvel Rivals up to #2 on Dec 25; Steam Deck sliding from #3 to #8 after Christmas.",
+      "key_sources": [
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-15",
+        "https://store.steampowered.com/charts/topsellers/US/2026-12-8",
+        "https://trendoday.com/steam/top-sellers/2026/12/25",
+        "https://trendoday.com/steam/top-sellers/2026/12/24",
+        "https://steamdb.info/topsellers/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-45",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 45)=0.98.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-50",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 50)=0.98.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-55",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 55)=0.98.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-60",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 60)=0.98.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-65",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 65)=0.98.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-70",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 70)=0.98.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-75",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 75)=0.98.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-80",
+      "prob_yes": 0.96,
+      "confidence": "medium",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 80)=0.96.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-85",
+      "prob_yes": 0.76,
+      "confidence": "medium",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 85)=0.76.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-86",
+      "prob_yes": 0.66,
+      "confidence": "medium",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 86)=0.66.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-87",
+      "prob_yes": 0.54,
+      "confidence": "medium",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 87)=0.54.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-88",
+      "prob_yes": 0.41,
+      "confidence": "medium",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 88)=0.41.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-89",
+      "prob_yes": 0.27,
+      "confidence": "medium",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 89)=0.27.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-90",
+      "prob_yes": 0.16,
+      "confidence": "medium",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 90)=0.16.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-91",
+      "prob_yes": 0.08,
+      "confidence": "medium",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 91)=0.08.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-92",
+      "prob_yes": 0.03,
+      "confidence": "medium",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 92)=0.03.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXRT-ART",
+      "market_ticker": "KXRT-ART-95",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "Tomatometer 89% from 92 reviews on Dec 25 (92% at 12 reviews after NYFF in Oct, so slow drift). Wide release Jan 8; resolves Jan 11. Simulated ~30-120 more reviews at ~84-88% fresh: final median ~87-88, sd ~1.5. P(above 95)=0.01.",
+      "key_sources": [
+        "https://www.rottentomatoes.com/m/artificial_2026",
+        "https://fictionhorizon.com/luca-guadagninos-artificial-lands-a-91-rotten-tomatoes-score-after-its-nyff-debut/",
+        "https://bdnews24.com/entertainment/reikhk6h6o"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXMEASLES-26",
+      "market_ticker": "KXMEASLES-26-11000",
+      "prob_yes": 0.5,
+      "confidence": "low",
+      "reasoning": "CDC: 9,210 cases as of Dec 17 (weekly gains +904, +885, +1,382). Next CDC update Tue Dec 29 (~11 days of data, holiday-slowed reporting): needs +1,791; at 150-200/day that lands ~10,850-11,400, roughly a coin flip. If settlement instead uses a later full-year count, YES is very likely; rules are unclear, so 0.50.",
+      "key_sources": [
+        "https://www.cdc.gov/measles/data-research/index.html",
+        "https://www.contagionlive.com/view/measles-update-december-18-2026",
+        "https://www.beckershospitalreview.com/quality/public-health/measles-cases-jump-18-in-a-week-as-flu-admissions-fall-for-1st-time-this-season-10-notes/"
+      ],
+      "saw_market_odds": false
+    }
+  ],
+  "note": "Skipped Dec 26 events (TSA, weather, crypto, gas Dec 27) because they are decided within 12 hours."
+}
