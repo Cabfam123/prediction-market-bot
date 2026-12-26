@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-26T14:56:53Z",
+  "built_at": "2026-12-26T18:55:44Z",
   "note": "Settled events for the weekly review. No market prices on purpose: judge the method, not the result. Errors are the bot's own (0 = perfect, 1 = completely wrong).",
-  "events_waiting": 81,
+  "events_waiting": 82,
   "events": [
     {
       "event_ticker": "KXTSAD-26DEC12",
@@ -909,6 +909,104 @@
       ]
     },
     {
+      "event_ticker": "KXAAAGASD-26DEC26",
+      "title": "US gas prices tomorrow",
+      "category": "Economics",
+      "was_bet_on": {
+        "market_ticker": "KXAAAGASD-26DEC26-3.3500",
+        "side": "NO",
+        "result": "lost"
+      },
+      "markets_forecast": 6,
+      "average_error": 0.1707,
+      "markets": [
+        {
+          "market_ticker": "KXAAAGASD-26DEC26-3.3500",
+          "question": "Will average **gas prices** be above $3.3500?",
+          "yes_means": "Above 3.3500",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3500 on Dec 26, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 13.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "AAA regular: Dec 21 3.3403, Dec 22 3.3506, Dec 23 3.3592 (Midwest-style cycle bump), Dec 24 3.3541, Dec 25 3.3492 (-0.49c, -0.51c the last two days). Decay continuing at -0.3 to -0.6c gives Dec 26 about 3.343-3.346, right on the 3.345 line; Christmas Day usually means fewer station price changes (smaller move). Wholesale RBOB is up ~14c since mid-Dec, so margins are thin and a new hike is possible (~10%).",
+          "sources": [
+            "https://gasprices.aaa.com/"
+          ],
+          "researched_at": "2026-12-25T18:55:00Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-26DEC26-3.3450",
+          "question": "Will average **gas prices** be above $3.3450?",
+          "yes_means": "Above 3.3450",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3450 on Dec 26, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 50.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "AAA regular: Dec 21 3.3403, Dec 22 3.3506, Dec 23 3.3592 (Midwest-style cycle bump), Dec 24 3.3541, Dec 25 3.3492 (-0.49c, -0.51c the last two days). Decay continuing at -0.3 to -0.6c gives Dec 26 about 3.343-3.346, right on the 3.345 line; Christmas Day usually means fewer station price changes (smaller move). Wholesale RBOB is up ~14c since mid-Dec, so margins are thin and a new hike is possible (~10%).",
+          "sources": [
+            "https://gasprices.aaa.com/"
+          ],
+          "researched_at": "2026-12-25T18:55:00Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-26DEC26-3.3400",
+          "question": "Will average **gas prices** be above $3.3400?",
+          "yes_means": "Above 3.3400",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3400 on Dec 26, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 90.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "AAA regular: Dec 21 3.3403, Dec 22 3.3506, Dec 23 3.3592 (Midwest-style cycle bump), Dec 24 3.3541, Dec 25 3.3492 (-0.49c, -0.51c the last two days). Decay continuing at -0.3 to -0.6c gives Dec 26 about 3.343-3.346, right on the 3.345 line; Christmas Day usually means fewer station price changes (smaller move). Wholesale RBOB is up ~14c since mid-Dec, so margins are thin and a new hike is possible (~10%).",
+          "sources": [
+            "https://gasprices.aaa.com/"
+          ],
+          "researched_at": "2026-12-25T18:55:00Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-26DEC26-3.3550",
+          "question": "Will average **gas prices** be above $3.3550?",
+          "yes_means": "Above 3.3550",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3550 on Dec 26, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 7.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA regular: Dec 21 3.3403, Dec 22 3.3506, Dec 23 3.3592 (Midwest-style cycle bump), Dec 24 3.3541, Dec 25 3.3492 (-0.49c, -0.51c the last two days). Decay continuing at -0.3 to -0.6c gives Dec 26 about 3.343-3.346, right on the 3.345 line; Christmas Day usually means fewer station price changes (smaller move). Wholesale RBOB is up ~14c since mid-Dec, so margins are thin and a new hike is possible (~10%).",
+          "sources": [
+            "https://gasprices.aaa.com/"
+          ],
+          "researched_at": "2026-12-25T18:55:00Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-26DEC26-3.3600",
+          "question": "Will average **gas prices** be above $3.3600?",
+          "yes_means": "Above 3.3600",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3600 on Dec 26, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 4.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA regular: Dec 21 3.3403, Dec 22 3.3506, Dec 23 3.3592 (Midwest-style cycle bump), Dec 24 3.3541, Dec 25 3.3492 (-0.49c, -0.51c the last two days). Decay continuing at -0.3 to -0.6c gives Dec 26 about 3.343-3.346, right on the 3.345 line; Christmas Day usually means fewer station price changes (smaller move). Wholesale RBOB is up ~14c since mid-Dec, so margins are thin and a new hike is possible (~10%).",
+          "sources": [
+            "https://gasprices.aaa.com/"
+          ],
+          "researched_at": "2026-12-25T18:55:00Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-26DEC26-3.3350",
+          "question": "Will average **gas prices** be above $3.3350?",
+          "yes_means": "Above 3.3350",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3350 on Dec 26, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 97.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "Tail strike. AAA national regular $3.3492 on Dec 25, falling ~0.5c/day; Dec 26 expected ~3.343-3.346. See the 3.3450 entry for full reasoning.",
+          "sources": [
+            "https://gasprices.aaa.com/"
+          ],
+          "researched_at": "2026-12-25T18:55:00Z"
+        }
+      ]
+    },
+    {
       "event_ticker": "KXAAAGASW-26DEC21",
       "title": "US gas prices this week",
       "category": "Economics",
@@ -1630,107 +1728,6 @@
             "https://journalarta.com/en/2026/12/15/us-10-year-treasury-yield-mortgage-rates-outlook/"
           ],
           "researched_at": "2026-12-21T18:50:06Z"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXFOMCDISSENTCOUNT-26DEC",
-      "title": "How many dissenting votes at the December Fed meeting?",
-      "category": "Economics",
-      "was_bet_on": {
-        "market_ticker": "KXFOMCDISSENTCOUNT-26DEC-0",
-        "side": "NO",
-        "result": "lost"
-      },
-      "markets_forecast": 6,
-      "average_error": 0.0896,
-      "markets": [
-        {
-          "market_ticker": "KXFOMCDISSENTCOUNT-26DEC-0",
-          "question": "How many dissenting votes at the next Fed meeting?",
-          "yes_means": "0",
-          "rules": "If there are exactly 0 dissenting votes at the next scheduled FOMC meeting (scheduled for Dec 9, 2026), then the market resolves to Yes.",
-          "bot_chance_yes_pct": 38.0,
-          "confidence": "low",
-          "outcome": "YES",
-          "reasoning": "2026 committee dissents often (Jan 2, Mar 1, Apr 4, Jul 3, Oct 2) but Sept hike was 12-0. Waller wants 50bp unless a January hike is signaled -> ~45% he dissents; Natixis sees Waller (maybe Cook), Cestrian up to two (Waller, Logan); JPM and REX expect unanimity. Small chance a dove dissents for hold after Nov job losses. Exactly 0: 0.38.",
-          "sources": [
-            "http://www.kitco.com/news/article/2026-12-08/fed-will-deliver-25bps-hike-economic-weakness-could-make-december-end-cycle",
-            "https://www.cestriancapitalresearch.com/the-december-2026-fomc-preview/",
-            "https://finance.yahoo.com/news/feds-waller-calls-50-basis-181602048.html",
-            "https://fattail.ai/fomc-voters-2026/"
-          ],
-          "researched_at": "2026-12-08T18:51:15Z"
-        },
-        {
-          "market_ticker": "KXFOMCDISSENTCOUNT-26DEC-1",
-          "question": "How many dissenting votes at the next Fed meeting?",
-          "yes_means": "1",
-          "rules": "If there are exactly 1 dissenting votes at the next scheduled FOMC meeting (scheduled for Dec 9, 2026), then the market resolves to Yes.",
-          "bot_chance_yes_pct": 34.0,
-          "confidence": "low",
-          "outcome": "NO",
-          "reasoning": "Waller ~45% to dissent for 50bp; Logan/Cook possible; JPM/REX expect unanimity; Sept hike was 12-0. Full reasoning on -0. Exactly 1: 0.34.",
-          "sources": [
-            "http://www.kitco.com/news/article/2026-12-08/fed-will-deliver-25bps-hike-economic-weakness-could-make-december-end-cycle"
-          ],
-          "researched_at": "2026-12-08T18:51:15Z"
-        },
-        {
-          "market_ticker": "KXFOMCDISSENTCOUNT-26DEC-2",
-          "question": "How many dissenting votes at the next Fed meeting?",
-          "yes_means": "2",
-          "rules": "If there are exactly 2 dissenting votes at the next scheduled FOMC meeting (scheduled for Dec 9, 2026), then the market resolves to Yes.",
-          "bot_chance_yes_pct": 18.0,
-          "confidence": "low",
-          "outcome": "NO",
-          "reasoning": "Waller ~45% to dissent for 50bp; Logan/Cook possible; JPM/REX expect unanimity; Sept hike was 12-0. Full reasoning on -0. Exactly 2: 0.18.",
-          "sources": [
-            "http://www.kitco.com/news/article/2026-12-08/fed-will-deliver-25bps-hike-economic-weakness-could-make-december-end-cycle"
-          ],
-          "researched_at": "2026-12-08T18:51:15Z"
-        },
-        {
-          "market_ticker": "KXFOMCDISSENTCOUNT-26DEC-3",
-          "question": "How many dissenting votes at the next Fed meeting?",
-          "yes_means": "3",
-          "rules": "If there are exactly 3 dissenting votes at the next scheduled FOMC meeting (scheduled for Dec 9, 2026), then the market resolves to Yes.",
-          "bot_chance_yes_pct": 7.0,
-          "confidence": "low",
-          "outcome": "NO",
-          "reasoning": "Waller ~45% to dissent for 50bp; Logan/Cook possible; JPM/REX expect unanimity; Sept hike was 12-0. Full reasoning on -0. Exactly 3: 0.07.",
-          "sources": [
-            "http://www.kitco.com/news/article/2026-12-08/fed-will-deliver-25bps-hike-economic-weakness-could-make-december-end-cycle"
-          ],
-          "researched_at": "2026-12-08T18:51:15Z"
-        },
-        {
-          "market_ticker": "KXFOMCDISSENTCOUNT-26DEC-4",
-          "question": "How many dissenting votes at the next Fed meeting?",
-          "yes_means": "4",
-          "rules": "If there are exactly 4 dissenting votes at the next scheduled FOMC meeting (scheduled for Dec 9, 2026), then the market resolves to Yes.",
-          "bot_chance_yes_pct": 2.0,
-          "confidence": "low",
-          "outcome": "NO",
-          "reasoning": "Waller ~45% to dissent for 50bp; Logan/Cook possible; JPM/REX expect unanimity; Sept hike was 12-0. Full reasoning on -0. Exactly 4: 0.02.",
-          "sources": [
-            "http://www.kitco.com/news/article/2026-12-08/fed-will-deliver-25bps-hike-economic-weakness-could-make-december-end-cycle"
-          ],
-          "researched_at": "2026-12-08T18:51:15Z"
-        },
-        {
-          "market_ticker": "KXFOMCDISSENTCOUNT-26DEC-5",
-          "question": "How many dissenting votes at the next Fed meeting?",
-          "yes_means": "5",
-          "rules": "If there are exactly 5 dissenting votes at the next scheduled FOMC meeting (scheduled for Dec 9, 2026), then the market resolves to Yes.",
-          "bot_chance_yes_pct": 1.0,
-          "confidence": "low",
-          "outcome": "NO",
-          "reasoning": "Waller ~45% to dissent for 50bp; Logan/Cook possible; JPM/REX expect unanimity; Sept hike was 12-0. Full reasoning on -0. Exactly 5: 0.01.",
-          "sources": [
-            "http://www.kitco.com/news/article/2026-12-08/fed-will-deliver-25bps-hike-economic-weakness-could-make-december-end-cycle"
-          ],
-          "researched_at": "2026-12-08T18:51:15Z"
         }
       ]
     }

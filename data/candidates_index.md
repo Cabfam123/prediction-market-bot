@@ -1,32 +1,21 @@
-# Research candidates - 2026-12-26T14:56:53Z
+# Research candidates - 2026-12-26T18:55:44Z
 
 One line per event: category | event ticker | title | markets | expected settlement (UTC).
 Full rules for each market are in data/candidates.json. No prices here on purpose (rule 8).
 
-- Crypto | KXXRPD-26DEC2617 |  XRP price at Dec 26, 2026 at 5pm EST?
- - On Dec 26, 2026 at 5pm EST| 9 | 2026-12-26T22:05
-- Crypto | KXXRP-26DEC2617 |  XRP price range at Dec 26, 2026 at 5pm EST?  - On Dec 26, 2026 at 5pm EST| 2 | 2026-12-26T22:05
-- Crypto | KXSOLD-26DEC2617 | SOL price on Dec 26, 2026 at 5pm EST? - On Dec 26, 2026 at 5pm EST| 8 | 2026-12-26T22:05
-- Crypto | KXSHIBAD-26DEC2617 | Shiba Inu price on Dec 26, 2026 at 5pm EST? - On Dec 26, 2026 at 5pm EST| 2 | 2026-12-26T22:05
-- Crypto | KXSHIBA-26DEC2617 | Shiba Inu price range on Dec 26, 2026 at 5pm EST? - On Dec 26, 2026 at 5pm EST| 1 | 2026-12-26T22:05
-- Crypto | KXHYPED-26DEC2617 | HYPE price on Dec 26, 2026 at 5pm EST? - On Dec 26, 2026 at 5pm EST| 6 | 2026-12-26T22:05
-- Crypto | KXHYPE-26DEC2617 | HYPE price range on Dec 26, 2026 at 5pm EST? - On Dec 26, 2026 at 5pm EST| 1 | 2026-12-26T22:05
-- Crypto | KXETHD-26DEC2617 | ETH price on Dec 26, 2026 at 5pm EST? - On Dec 26, 2026 at 5pm EST| 8 | 2026-12-26T22:05
-- Crypto | KXETH-26DEC2617 | ETH price range on Dec 26, 2026 at 5pm EST? - On Dec 26, 2026 at 5pm EST| 6 | 2026-12-26T22:05
-- Crypto | KXDOGED-26DEC2617 | Dogecoin price  on Dec 26, 2026 at 5pm EST? - On Dec 26, 2026 at 5pm EST| 5 | 2026-12-26T22:05
-- Crypto | KXBTCD-26DEC2617 | BTC price on Dec 26, 2026 at 5pm EST? - On Dec 26, 2026 at 5pm EST| 32 | 2026-12-26T22:05
-- Crypto | KXBTC-26DEC2617 | BTC price range on Dec 26, 2026 at 5pm EST? - On Dec 26, 2026 at 5pm EST| 25 | 2026-12-26T22:05
-- Climate and Weather | KXBIGGESTQUAKE-26DEC26 | What will the biggest earthquake be on Dec 26, 2026? - Worldwide on Dec 26, 2026| 7 | 2026-12-27T05:00
-- Politics | KXTRUTHSOCIALD-26DEC26 | Trump Truth Social posts on Dec 26, 2026? - On Dec 26, 2026| 3 | 2026-12-27T05:00
-- Crypto | KXBTCTHRESHOLD-26DEC26 | Where will Bitcoin end today? - 11:59 PM ET on Dec 26, 2026| 1 | 2026-12-27T05:04
-- Economics | KXAAAGASCDNJ-26DEC27 | New Jersey gas price tomorrow - On Dec 27, 2026| 1 | 2026-12-27T15:00
+- Politics | KXTRUTHSOCIALD-26DEC26 | Trump Truth Social posts on Dec 26, 2026? - On Dec 26, 2026| 4 | 2026-12-27T05:00
+- Crypto | KXBTCTHRESHOLD-26DEC26 | Where will Bitcoin end today? - 11:59 PM ET on Dec 26, 2026| 2 | 2026-12-27T05:04
 - Climate and Weather | KXSNOW-26DEC26 | Where will it snow on Dec 26, 2026? - On Dec 26, 2026| 4 | 2026-12-27T15:00
+- Economics | KXAAAGASCDNJ-26DEC27 | New Jersey gas price tomorrow - On Dec 27, 2026| 1 | 2026-12-27T15:00
 - Economics | KXAAAGASCDNH-26DEC27 | New Hampshire gas price tomorrow - On Dec 27, 2026| 1 | 2026-12-27T15:00
 - Politics | KXTRUMPNOMNUM-26DEC20 | How many nominations will Trump send to the Senate this week? (12/20-12/26) - 12/20-12/26| 5 | 2026-12-27T15:00
-- Economics | KXAAAGASD-26DEC27 | US gas prices tomorrow - On Dec 27, 2026| 6 | 2026-12-27T15:00
+- Economics | KXAAAGASCDHI-26DEC27 | Hawaii gas price tomorrow - On Dec 27, 2026| 1 | 2026-12-27T15:00
 - Politics | KXTRUMPACTD-26DEC26 | Will Trump issue a presidential action on Dec 26, 2026? - On Dec 26, 2026| 1 | 2026-12-27T15:00
+- Economics | KXAAAGASD-26DEC27 | US gas prices tomorrow - On Dec 27, 2026| 10 | 2026-12-27T15:00
 - Politics | KXTRUMPACT-26DEC20 | How many presidential actions will Trump take this week? (12/20-12/26) - 12/20-12/26| 3 | 2026-12-27T15:00
 - Politics | KXTRUTHSOCIAL-26DEC26 | Trump Truth Social posts this week? (12/20-12/26) - Dec 20, 2026 to Dec 26, 2026| 7 | 2026-12-27T15:00
+- Politics | KXTRUMPPHOTOD-26DEC27 | Will Trump be photographed today? - 12/21-12/27| 1 | 2026-12-27T15:00
+- Politics | KXTRUMPAPPROVE-26DEC27 | Trump's RCP approval average on Dec 27, 2026? - On Dec 27, 2026| 2 | 2026-12-27T17:59
 - Climate and Weather | KXLOWTSFO-26DEC26 | Lowest temperature in San Francisco on Dec 26, 2026? - On Dec 26, 2026| 6 | 2026-12-27T20:00
 - Climate and Weather | KXLOWTSEA-26DEC26 | Lowest temperature in Seattle on Dec 26, 2026? - On Dec 26, 2026| 4 | 2026-12-27T20:00
 - Climate and Weather | KXLOWTSAN-26DEC26 | Lowest temperature in San Diego on Dec 26, 2026? - On Dec 26, 2026| 3 | 2026-12-27T20:00
@@ -42,57 +31,57 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Climate and Weather | KXHIGHTPHX-26DEC26 | Highest temperature in Phoenix on Dec 26, 2026? - On Dec 26, 2026| 6 | 2026-12-27T20:00
 - Climate and Weather | KXHIGHDEN-26DEC26 | Highest temperature in Denver on Dec 26, 2026? - On Dec 26, 2026| 4 | 2026-12-27T20:00
 - Climate and Weather | KXLOWTSATX-26DEC26 | Lowest temperature in San Antonio on Dec 26, 2026? - On Dec 26, 2026| 1 | 2026-12-27T20:00
-- Climate and Weather | KXLOWTOKC-26DEC26 | Lowest temperature in Oklahoma City on Dec 26, 2026? - On Dec 26, 2026| 1 | 2026-12-27T20:00
+- Climate and Weather | KXLOWTOKC-26DEC26 | Lowest temperature in Oklahoma City on Dec 26, 2026? - On Dec 26, 2026| 2 | 2026-12-27T20:00
 - Climate and Weather | KXLOWTNOLA-26DEC26 | Lowest temperature in New Orleans on Dec 26, 2026? - On Dec 26, 2026| 4 | 2026-12-27T20:00
 - Climate and Weather | KXLOWTMIN-26DEC26 | Lowest temperature in Minneapolis on Dec 26, 2026? - On Dec 26, 2026| 6 | 2026-12-27T20:00
 - Climate and Weather | KXLOWTHOU-26DEC26 | Lowest temperature in Houston on Dec 26, 2026? - On Dec 26, 2026| 6 | 2026-12-27T20:00
 - Climate and Weather | KXLOWTDAL-26DEC26 | Lowest temperature in Dallas on Dec 26, 2026? - On Dec 26, 2026| 5 | 2026-12-27T20:00
 - Climate and Weather | KXLOWTCHI-26DEC26 | Lowest temperature in Chicago on Dec 26, 2026? - On Dec 26, 2026| 6 | 2026-12-27T20:00
 - Climate and Weather | KXLOWTAUS-26DEC26 | Lowest temperature in Austin on Dec 26, 2026? - On Dec 26, 2026| 6 | 2026-12-27T20:00
-- Climate and Weather | KXHIGHTSATX-26DEC26 | Highest temperature in San Antonio on Dec 26, 2026? - On Dec 26, 2026| 5 | 2026-12-27T20:00
+- Climate and Weather | KXHIGHTSATX-26DEC26 | Highest temperature in San Antonio on Dec 26, 2026? - On Dec 26, 2026| 6 | 2026-12-27T20:00
 - Climate and Weather | KXHIGHTOKC-26DEC26 | Highest temperature in Oklahoma City on Dec 26, 2026? - On Dec 26, 2026| 4 | 2026-12-27T20:00
 - Climate and Weather | KXHIGHTNOLA-26DEC26 | Highest temperature in New Orleans on Dec 26, 2026? - On Dec 26, 2026| 4 | 2026-12-27T20:00
 - Climate and Weather | KXHIGHTMIN-26DEC26 | Highest temperature in Minneapolis on Dec 26, 2026? - On Dec 26, 2026| 6 | 2026-12-27T20:00
-- Climate and Weather | KXHIGHTHOU-26DEC26 | Highest temperature in Houston on Dec 26, 2026? - On Dec 26, 2026| 5 | 2026-12-27T20:00
+- Climate and Weather | KXHIGHTHOU-26DEC26 | Highest temperature in Houston on Dec 26, 2026? - On Dec 26, 2026| 6 | 2026-12-27T20:00
 - Climate and Weather | KXHIGHTDAL-26DEC26 | Highest temperature in Dallas on Dec 26, 2026? - On Dec 26, 2026| 6 | 2026-12-27T20:00
+- Climate and Weather | KXHIGHCHI-26DEC26 | Highest temperature in Chicago on Dec 26, 2026? - On Dec 26, 2026| 6 | 2026-12-27T20:00
 - Financials | KXUSDJPYEVENT-27DEC261950 | USD/JPY at 7:50pm ET · BOJ Summary of Opinions - Dec 27, 2026 at 7:50pm ET| 2 | 2026-12-28T00:50
-- Financials | KXUSDBRLH-28DEC260900 | USD/BRL price on Dec 28 at 9:00 AM ET - December 28, 2026 at 9:00 AM ET (11:00 AM São Paulo time)| 11 | 2026-12-28T14:00
-- Financials | KXUSDMXNEVENT-28DEC260930 | USD/MXN at 9:30am ET · US advance trade and inventories - Dec 28, 2026 at 9:30am ET| 3 | 2026-12-28T14:30
-- Economics | KXTSAD-26DEC26 | TSA passenger screenings on Dec 26, 2026 - December 26, 2026| 1 | 2026-12-28T14:30
+- Financials | KXUSDBRLH-28DEC260900 | USD/BRL price on Dec 28 at 9:00 AM ET - December 28, 2026 at 9:00 AM ET (11:00 AM São Paulo time)| 14 | 2026-12-28T14:00
 - Crypto | KXBTCEVENT-28DEC260930 | Bitcoin at 9:30am ET · US advance trade report - Dec 28, 2026 · 9:30am EST · 60 minutes after the scheduled 8:30 AM ET release of US advance goods trade and inventories| 7 | 2026-12-28T14:30
-- Entertainment | KXRT-ART | Artificial · Rotten Tomatoes score - Artificial| 17 | 2026-12-28T15:00
+- Financials | KXUSDMXNEVENT-28DEC260930 | USD/MXN at 9:30am ET · US advance trade and inventories - Dec 28, 2026 at 9:30am ET| 3 | 2026-12-28T14:30
+- Economics | KXTSAD-26DEC26 | TSA passenger screenings on Dec 26, 2026 - December 26, 2026| 3 | 2026-12-28T14:30
 - Science and Technology | KXOPENSOURCESHAREOR-26DEC28 | Open source token share Dec 21–27 (OpenRouter) - Week of Dec 21, 2026 (UTC)| 3 | 2026-12-28T15:00
 - Science and Technology | KXOPENSOURCESHARE-27DEC26 | Open-weight share of token volume for Dec 27, 2026 (Vercel) - Dec 27, 2026| 1 | 2026-12-28T15:00
 - Science and Technology | KXOPENSHARE-26DEC28 | OpenAI market share this week (OpenRouter) - Week of Dec 21, 2026| 9 | 2026-12-28T15:00
 - Financials | KXNASDAQ100U-26DEC28H1000 | Nasdaq-100 price on Dec 28, 2026 at 10am EST? - On Dec 28, 2026 at 10am EST| 1 | 2026-12-28T15:00
 - Science and Technology | KXGOOGSHARE-26DEC28 | Google market share this week (OpenRouter) - Week of Dec 21, 2026| 9 | 2026-12-28T15:00
-- Financials | KXINXU-26DEC28H1000 | S&P price on Dec 28, 2026 at 10am EST? - On Dec 28, 2026 at 10am EST| 1 | 2026-12-28T15:00
+- Financials | KXINXU-26DEC28H1000 | S&P price on Dec 28, 2026 at 10am EST? - On Dec 28, 2026 at 10am EST| 2 | 2026-12-28T15:00
 - Science and Technology | KXDEEPSHARE-26DEC28 | DeepSeek market share this week (OpenRouter) - Week of Dec 21, 2026| 9 | 2026-12-28T15:00
-- Politics | KXTRUMPGOLFD-26DEC25 | When will Trump golf this weekend? (12/25-12/27) - 12/25-12/27| 2 | 2026-12-28T15:00
 - Science and Technology | KXANTHSHARE-26DEC28 | Anthropic market share this week (OpenRouter) - Week of Dec 21, 2026| 9 | 2026-12-28T15:00
 - Politics | KXTRUMPPHOTO-26DEC27 | How many days will Trump be photographed this week? (12/21-12/27) - Dec 21, 2026 to Dec 27, 2026| 6 | 2026-12-28T15:00
 - Financials | KX5YRRATEEVENT-28DEC261315 | US 5Y Treasury yield at 1:15pm ET · 5Y note auction - Dec 28, 2026 at 1:15pm ET| 1 | 2026-12-28T18:15
-- Commodities | KXSILVERD-26DEC2817 | Silver price on Dec 28, 2026 at 5:00 PM EST? - Dec 28, 2026 at 5:00 PM EST| 7 | 2026-12-28T22:00
-- Commodities | KXGOLDD-26DEC2817 | Gold price on Dec 28, 2026 at 5:00 PM EST? - Dec 28, 2026 at 5:00 PM EST| 7 | 2026-12-28T22:00
-- Commodities | KXBRENTD-26DEC2817 | Brent crude oil price on Dec 28, 2026 at 5:00 PM EST? - Dec 28, 2026 at 5:00 PM EST| 6 | 2026-12-28T22:00
+- Commodities | KXSILVERD-26DEC2817 | Silver price on Dec 28, 2026 at 5:00 PM EST? - Dec 28, 2026 at 5:00 PM EST| 9 | 2026-12-28T22:00
+- Commodities | KXNATGASD-26DEC2817 | Natural gas price on Dec 28, 2026 at 5:00 PM EST? - Dec 28, 2026 at 5:00 PM EST| 2 | 2026-12-28T22:00
+- Commodities | KXGOLDD-26DEC2817 | Gold price on Dec 28, 2026 at 5:00 PM EST? - Dec 28, 2026 at 5:00 PM EST| 11 | 2026-12-28T22:00
+- Commodities | KXBRENTD-26DEC2817 | Brent crude oil price on Dec 28, 2026 at 5:00 PM EST? - Dec 28, 2026 at 5:00 PM EST| 7 | 2026-12-28T22:00
 - Commodities | KXWTI-26DEC2818 | Oil Price (WTI) on Dec 28, 2026? - Dec 28, 2026| 9 | 2026-12-28T23:30
 - Financials | KXINX-26DEC28H1600 | S&P price range on Dec 28, 2026 at 4pm EST? - On Dec 28, 2026 at 4pm EST| 1 | 2026-12-29T00:00
-- Entertainment | KXSTEAMTOPSELLER-26DEC29 | Steam: Weekly Top Seller - Dec 22 - Dec 29, 2026| 10 | 2026-12-29T15:00
 - Entertainment | KXNETFLIXTOPVIEWSTV-26DEC28 | How many views will the #1 Show on Netflix have this week? - The chart published on Dec 29, 2026| 11 | 2026-12-29T15:00
 - Entertainment | KXNETFLIXTOPVIEWSMOVIE-26DEC28 | How many views will the #1 Movie on Netflix have this week? - The chart published on Dec 29, 2026| 11 | 2026-12-29T15:00
 - Entertainment | KXNETFLIXRANKSHOWRUNNERUP-26DEC28 | #2 US Netflix Show this week? - The chart published on Dec 29, 2026| 5 | 2026-12-29T15:00
 - Entertainment | KXNETFLIXRANKSHOWGLOBAL-26DEC28 | Top Global Netflix Show this week? - The chart published on Dec 29, 2026| 5 | 2026-12-29T15:00
 - Entertainment | KXNETFLIXRANKSHOWGLOBAL2-26DEC28 | #2 Global Netflix Show this week? - The chart published on Dec 29, 2026| 3 | 2026-12-29T15:00
-- Science and Technology | KXOPENVSPEND-28DEC26 | OpenAI’s share of spend for Dec 28, 2026 (Vercel) - Dec 28, 2026| 1 | 2026-12-29T15:00
 - Entertainment | KXNETFLIXRANKSHOW-26DEC28 | Top US Netflix Show this week? - The chart published on Dec 29, 2026| 8 | 2026-12-29T15:00
-- Science and Technology | KXOPENVREQ-28DEC26 | OpenAI’s share of requests for Dec 28, 2026 (Vercel) - Dec 28, 2026| 1 | 2026-12-29T15:00
 - Entertainment | KXNETFLIXRANKMOVIERUNNERUP-26DEC28 | #2 US Netflix Movie this week? - The chart published on Dec 29, 2026| 9 | 2026-12-29T15:00
-- Science and Technology | KXOPENSOURCESHARE-28DEC26 | Open-weight share of token volume for Dec 28, 2026 (Vercel) - Dec 28, 2026| 1 | 2026-12-29T15:00
+- Science and Technology | KXOPENVSPEND-28DEC26 | OpenAI’s share of spend for Dec 28, 2026 (Vercel) - Dec 28, 2026| 1 | 2026-12-29T15:00
 - Entertainment | KXNETFLIXRANKMOVIEGLOBAL-26DEC28 | Top Global Netflix Movie this week? - The chart published on Dec 29, 2026| 5 | 2026-12-29T15:00
-- Science and Technology | KXANTHVSPEND-28DEC26 | Anthropic’s share of spend for Dec 28, 2026 (Vercel) - Dec 28, 2026| 1 | 2026-12-29T15:00
+- Science and Technology | KXOPENVREQ-28DEC26 | OpenAI’s share of requests for Dec 28, 2026 (Vercel) - Dec 28, 2026| 1 | 2026-12-29T15:00
 - Entertainment | KXNETFLIXRANKMOVIEGLOBAL2-26DEC28 | #2 Global Netflix Movie this week? - The chart published on Dec 29, 2026| 3 | 2026-12-29T15:00
-- Science and Technology | KXANTHVREQ-28DEC26 | Anthropic’s share of requests for Dec 28, 2026 (Vercel) - Dec 28, 2026| 1 | 2026-12-29T15:00
+- Politics | KXTRUMPGOLFD-26DEC25 | When will Trump golf this weekend? (12/25-12/27) - 12/25-12/27| 1 | 2026-12-29T15:00
+- Science and Technology | KXOPENSOURCESHARE-28DEC26 | Open-weight share of token volume for Dec 28, 2026 (Vercel) - Dec 28, 2026| 1 | 2026-12-29T15:00
 - Entertainment | KXNETFLIXRANKMOVIE-26DEC28 | Top US Netflix Movie this week? - The chart published on Dec 29, 2026| 6 | 2026-12-29T15:00
+- Science and Technology | KXANTHVSPEND-28DEC26 | Anthropic’s share of spend for Dec 28, 2026 (Vercel) - Dec 28, 2026| 1 | 2026-12-29T15:00
+- Science and Technology | KXANTHVREQ-28DEC26 | Anthropic’s share of requests for Dec 28, 2026 (Vercel) - Dec 28, 2026| 1 | 2026-12-29T15:00
 - Entertainment | KXBBSINGLE-27JAN02UND | "Underneath the Tree" · Billboard Hot 100 rank (Jan 2, 2027) - Underneath the Tree | Jan 2, 2027| 11 | 2026-12-29T18:00
 - Entertainment | KXBBSINGLE-27JAN02THE | "The Christmas Song" · Billboard Hot 100 rank (Jan 2, 2027) - The Christmas Song | Jan 2, 2027| 3 | 2026-12-29T18:00
 - Entertainment | KXBBSINGLE-27JAN02SLE | "Sleigh Ride" · Billboard Hot 100 rank (Jan 2, 2027) - Sleigh Ride | Jan 2, 2027| 7 | 2026-12-29T18:00
@@ -125,42 +114,44 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Economics | KXJOBLESSCLAIMS-26DEC31 | Initial jobless claims for the week ending December 26, 2026 - For the week ending Dec 26, 2026| 5 | 2026-12-31T14:59
 - Elections | KXVENEZUELALEADER-26DEC31 | Who will officially lead Venezuela at the end of 2026? - Dec 31, 2026| 18 | 2026-12-31T15:00
 - World | KXINTERSTELLAR-26 | Will a new interstellar visitor be confirmed before 2027? - Before 2027| 1 | 2026-12-31T15:00
+- Crypto | KXCRYPTORETURNY-26 | Which of these cryptocurrencies will have a positive return in 2026? - In 2026| 10 | 2026-12-31T15:00
 - Economics | KXRATECUTCOUNT-26DEC31 | Number of rate cuts in 2026? - In 2026| 21 | 2026-12-31T15:00
 - Economics | KXEMERCUTS-26 | Number of emergency rate cuts in 2026? - In 2026| 5 | 2026-12-31T15:00
 - Economics | KXNWSAYLOR-26 | Michael Saylor net worth on Dec 31, 2026 - On Dec 31, 2026| 11 | 2026-12-31T15:00
-- Economics | KXNBERRECESSQ | When will the next US recession start? - Next recession| 6 | 2026-12-31T15:00
 - Financials | KXJENSENOUT-26 | Jensen out as NVIDIA CEO? - In 2026| 1 | 2026-12-31T15:00
-- Economics | KXAAAGASMTX-26DEC31 | Texas gas prices in Dec 2026 - On Dec 31, 2026| 11 | 2026-12-31T15:00
+- Economics | KXNBERRECESSQ | When will the next US recession start? - Next recession| 6 | 2026-12-31T15:00
 - Financials | KXCEOANTHROPIC-26 | Dario Amodei out as Anthropic CEO this year? - In 2026| 1 | 2026-12-31T15:00
 - Science and Technology | KXNEWOUTBREAKEBOLA-26 | Ebola pandemic in 2026? - In 2026| 1 | 2026-12-31T15:00
-- Economics | KXAAAGASEOYNJ-26DEC31 | New Jersey gas price at year-end 2026 - On Dec 31, 2026| 19 | 2026-12-31T15:00
+- Economics | KXAAAGASMTX-26DEC31 | Texas gas prices in Dec 2026 - On Dec 31, 2026| 11 | 2026-12-31T15:00
 - Financials | KXSTABLETOTAL-26 | USDC + USDT market cap at year end 2026? - On Dec 31, 2026| 6 | 2026-12-31T15:00
 - Science and Technology | KXREACTOR-26DEC31 | US grants license for new nuclear reactor before 2027? - Before 2027| 1 | 2026-12-31T15:00
-- Science and Technology | KXMEASLES-26 | Measles cases in 2026? - In 2026| 1 | 2026-12-31T15:00
-- Crypto | KXCRYPTORETURNY-26 | Which of these cryptocurrencies will have a positive return in 2026? - In 2026| 10 | 2026-12-31T15:00
+- Economics | KXAAAGASEOYNJ-26DEC31 | New Jersey gas price at year-end 2026 - On Dec 31, 2026| 19 | 2026-12-31T15:00
 - Science and Technology | KXTECHRANKLISTAICODE-26DEC31 | Top coding AI this month (Arena.ai) - On Dec 31, 2026| 9 | 2026-12-31T15:00
 - Science and Technology | KXMATHAI-26DEC31 | Top Math AI this month - On Dec 31, 2026| 7 | 2026-12-31T15:00
 - Science and Technology | KXLLMH2H-26DEC31METAOPEN | Meta vs OpenAI: Highest Arena Score at the end of 2026 - On Dec 31, 2026| 2 | 2026-12-31T15:00
-- Politics | KXGOVTSHUTLENGTH-26DEC02 | How many days will the government be shut down again in 2026? - Through Dec 31, 2026| 3 | 2026-12-31T15:00
 - Science and Technology | KXLLMH2H-26DEC31ANTHGOOG | Anthropic vs Google: Highest Arena Score at the end of 2026 - On Dec 31, 2026| 2 | 2026-12-31T15:00
-- Politics | KXNYCBILLIONAIRES-26 | How many billionaires will New York City lose this year? - Before 2026| 6 | 2026-12-31T15:00
 - Science and Technology | KXLLMH2H-26DEC31ALIBXIAO | Alibaba vs Xiaomi: Highest Arena Score at the end of 2026 - On Dec 31, 2026| 2 | 2026-12-31T15:00
-- Politics | KXCONGRESSTRADES-25 | Which member of Congress will have the biggest returns in 2025? - In 2025| 9 | 2026-12-31T15:00
 - Science and Technology | KXLLM1-26DEC31 | Best AI at the end of 2026? - On Dec 31, 2026| 8 | 2026-12-31T15:00
+- Politics | KXGOVTSHUTLENGTH-26DEC02 | How many days will the government be shut down again in 2026? - Through Dec 31, 2026| 3 | 2026-12-31T15:00
 - Science and Technology | KXCODINGMODEL-26DEC | Which AI company will have the best coding model at the end of 2026? - On Dec 31, 2026| 9 | 2026-12-31T15:00
+- Politics | KXNYCBILLIONAIRES-26 | How many billionaires will New York City lose this year? - Before 2026| 6 | 2026-12-31T15:00
 - Science and Technology | KXCHINAAI-26DEC31 | Top Chinese AI company on December 31st - On Dec 31, 2026| 10 | 2026-12-31T15:00
+- Politics | KXCONGRESSTRADES-25 | Which member of Congress will have the biggest returns in 2025? - In 2025| 9 | 2026-12-31T15:00
 - Science and Technology | KXAIPARETO-26DEC31 | Which AI companies will have a Pareto efficient model at the end of 2026? - On Dec 31, 2026| 13 | 2026-12-31T15:00
 - Science and Technology | TESLAOPTIMUS-26DEC31 | Tesla Optimus released this year? - Before 2027| 1 | 2026-12-31T15:00
 - Entertainment | KXPS6-26 | PS6 announced this year? - Before 2027| 1 | 2026-12-31T15:00
 - Entertainment | KXJUMANJI3DELAY-26DEC31 | Will Jumanji 3 be delayed past Dec 31, 2026? - Past Dec 31, 2026| 1 | 2026-12-31T15:00
 - Entertainment | KXTOTALPRODSALES-26 | Music Industry: Total USA Pure Album Sales in 2026 - 2026| 5 | 2026-12-31T15:00
-- Entertainment | KXTOTALALBEQUIV-26 | Music Industry: Total USA Album Equivalent Units in 2026 - : Jan 02, 2026 - Dec 31, 2026| 3 | 2026-12-31T15:00
+- Entertainment | KXTOTALALBEQUIV-26 | Music Industry: Total USA Album Equivalent Units in 2026 - : Jan 02, 2026 - Dec 31, 2026| 4 | 2026-12-31T15:00
+- Entertainment | KXMOSTEXPENSIVEART-26 | Most expensive auction work sold in 2026? - 2026| 8 | 2026-12-31T15:00
+- Entertainment | KXACTORELONMUSK-26 | Next Superman film: Will Elon Musk be cast? - Before Dec 31, 2026| 1 | 2026-12-31T15:00
 - Financials | KXUST7AM-26DEC31 | 7Y US Treasury yield on Dec 31, 2026? - On Dec 31, 2026| 1 | 2026-12-31T19:00
 - Financials | KXUST5AM-26DEC31 | 5Y US Treasury yield on Dec 31, 2026? - On Dec 31, 2026| 4 | 2026-12-31T19:00
 - Financials | KXUST30AM-26DEC31 | 30Y US Treasury yield on Dec 31, 2026? - On Dec 31, 2026| 3 | 2026-12-31T19:00
 - Financials | KXUST2AM-26DEC31 | 2Y US Treasury yield on Dec 31, 2026? - On Dec 31, 2026| 6 | 2026-12-31T19:00
 - Financials | KXUST10AM-26DEC31 | 10Y US Treasury yield on Dec 31, 2026? - On Dec 31, 2026| 24 | 2026-12-31T19:00
 - Financials | KXNOTE10Y-26DEC31 | 10Y US Treasury yield at year-end? - On Dec 31, 2026| 8 | 2026-12-31T19:00
+- Commodities | KXWTIW-26DEC3114 | Oil Price (WTI) on Dec 31, 2026? - Dec 31, 2026| 1 | 2026-12-31T19:30
 - Commodities | KXWTIDIRY-26DEC31H1430 | WTI price at year end? - On December 31, 2026 at 02:30 PM EST| 11 | 2026-12-31T19:30
 - Financials | KX7YRDIRLM-26DEC31L | How low will the 7-year US Treasury yield get in Dec 2026? - In Dec 2026| 15 | 2026-12-31T20:30
 - Financials | KX7YRDIRHM-26DEC31H | How high will the 7-year US Treasury yield get in Dec 2026? - In Dec 2026| 13 | 2026-12-31T20:30
@@ -176,7 +167,7 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Commodities | KXSILVERMON-26DEC3117 | Silver price on Dec 31, 2026 at 5:00 PM EST? - Dec 31, 2026 at 5:00 PM EST| 25 | 2026-12-31T22:00
 - Commodities | KXNATGASW-26DEC3117 | Natural gas price on Dec 31, 2026 at 5:00 PM EST? - Dec 31, 2026 at 5:00 PM EST| 2 | 2026-12-31T22:00
 - Commodities | KXNATGASMON-26DEC3117 | Natural gas price on Dec 31, 2026 at 5:00 PM EST? - Dec 31, 2026 at 5:00 PM EST| 24 | 2026-12-31T22:00
-- Commodities | KXGOLDW-26DEC3117 | Gold price on Dec 31, 2026 at 5:00 PM EST? - Dec 31, 2026 at 5:00 PM EST| 8 | 2026-12-31T22:00
+- Commodities | KXGOLDW-26DEC3117 | Gold price on Dec 31, 2026 at 5:00 PM EST? - Dec 31, 2026 at 5:00 PM EST| 9 | 2026-12-31T22:00
 - Commodities | KXGOLDMON-26DEC3117 | Gold price on Dec 31, 2026 at 5:00 PM EST? - Dec 31, 2026 at 5:00 PM EST| 27 | 2026-12-31T22:00
 - Commodities | KXGOLDDIRY-26DEC31H1700 | Gold price at year end? - On December 31, 2026 at 05:00 PM EST| 24 | 2026-12-31T22:00
 - Commodities | KXCOPPERMON-26DEC3117 | Copper price on Dec 31, 2026 at 5:00 PM EST? - Dec 31, 2026 at 5:00 PM EST| 9 | 2026-12-31T22:00
@@ -184,56 +175,65 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Commodities | KXBRENTMON-26DEC3117 | Brent crude oil price on Dec 31, 2026 at 5:00 PM EST? - Dec 31, 2026 at 5:00 PM EST| 20 | 2026-12-31T22:00
 - Companies | KXOPENAICEOCHANGE-26 | Sam Altman replaced as OpenAI CEO this year? - 2026| 1 | 2027-01-01T04:59
 -  | KXGOLDVSSILVER-26DEC31 | Annual Return: Gold vs. Silver - 2026| 2 | 2027-01-01T04:59
+- Crypto | KXBTCMAXY-26DEC31 | How high will Bitcoin get in 2026? - Before Dec 31, 2026 at 11:59 PM ET| 7 | 2027-01-01T04:59
 - Economics | KXTOP3WEALTH-26DEC31 | Who will be the three wealthiest people in the world? - On Dec 31, 2026| 8 | 2027-01-01T04:59
 - Economics | KXFERT-26 | How high will the price of fertilizer get this year? - In 2026| 7 | 2027-01-01T04:59
-- Crypto | KXBTCMAXY-26DEC31 | How high will Bitcoin get in 2026? - Before Dec 31, 2026 at 11:59 PM ET| 7 | 2027-01-01T04:59
 - Economics | KXBARRELS-26 | U.S. oil production per day in 2026 - In 2026| 4 | 2027-01-01T04:59
 - Politics | KXWHPRESSBRIEFING | Who will attend a White House Press Briefing in 2026? - Before 2027| 9 | 2027-01-01T04:59
 - Politics | KXTRUMPFLAVIOMEET-26DEC01 | When will Trump and Flávio Bolsonaro meet? - Donald Trump and Flávio Bolsonaro| 1 | 2027-01-01T04:59
+- Science and Technology | MOON | NASA lands on the moon? - Moon landing| 1 | 2027-01-01T04:59
 - Politics | KXTREASBUYBTC-26AUG | Will the Treasury purchase Bitcoin? - Before Jan 1, 2028| 1 | 2027-01-01T04:59
+- Science and Technology | KXNEWOUTBREAKHANTA-26 | Will WHO declare Hantavirus a Public Health Emergency of International Concern this Year? - In 2026| 1 | 2027-01-01T04:59
 - Politics | KXFTCAIBOOKS-26AUG | FTC investigation into AI book destruction in 2026? - Before Jan 1, 2027| 1 | 2027-01-01T04:59
 - Politics | KXCHIEFSKANSAS-26AUG | Will the Chiefs' Kansas stadium deal become binding in 2026? - Before Jan 1, 2027| 1 | 2027-01-01T04:59
-- Science and Technology | MOON | NASA lands on the moon? - Moon landing| 1 | 2027-01-01T04:59
-- Science and Technology | KXNEWOUTBREAKHANTA-26 | Will WHO declare Hantavirus a Public Health Emergency of International Concern this Year? - In 2026| 1 | 2027-01-01T04:59
-- Commodities | KXWTILOWM-31DEC26 | How low will WTI crude get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 7 | 2027-01-01T04:59
 - Crypto | KXZECMINY-ZEC-26DEC31 | How low will ZEC get in 2026? - 2026| 2 | 2027-01-01T04:59
-- Commodities | KXWTIHIGHM-31DEC26 | How high will WTI crude get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 6 | 2027-01-01T04:59
 - Crypto | KXZECMINMON-ZEC-26DEC31 | How low will ZEC get in December? - December| 7 | 2027-01-01T04:59
-- Commodities | KXSILVERLOWM-31DEC26 | How low will silver get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
 - Crypto | KXZECMAXMON-ZEC-26DEC31 | How high will ZEC get in December? - December| 15 | 2027-01-01T04:59
-- Commodities | KXSILVERHIGHM-31DEC26 | How high will silver get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 2 | 2027-01-01T04:59
 - Crypto | KXXRPMINY-XRP-26DEC31 | How low will XRP get in 2026? - 2026| 2 | 2027-01-01T04:59
-- Commodities | KXPLATINUMLOWM-31DEC26 | How low will platinum get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
 - Crypto | KXXRPMINMON-XRP-26DEC31 | How low will XRP get in December? - December| 5 | 2027-01-01T04:59
-- Commodities | KXPALLADIUMHIGHM-31DEC26 | How high will palladium get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
 - Crypto | KXXRPMAXY-XRP-26DEC31 | How high will XRP get in 2026? - 2026| 11 | 2027-01-01T04:59
-- Commodities | KXNATGASLOWM-31DEC26 | How low will natural gas get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
 - Crypto | KXXRPMAXMON-XRP-26DEC31 | How high will XRP get in December? - December| 8 | 2027-01-01T04:59
-- Commodities | KXNATGASHIGHM-31DEC26 | How high will natural gas get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 3 | 2027-01-01T04:59
 - Crypto | KXSOLMINY-SOL-26DEC31 | How low will SOL get in 2026? - 2026| 4 | 2027-01-01T04:59
-- Commodities | KXGOLDLOWM-31DEC26 | How low will gold get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 5 | 2027-01-01T04:59
 - Crypto | KXSOLMINMON-SOL-26DEC31 | How low will SOL get in December? - December| 4 | 2027-01-01T04:59
-- Commodities | KXGOLDHIGHM-31DEC26 | How high will gold get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 2 | 2027-01-01T04:59
 - Crypto | KXSOLMAXMON-SOL-26DEC31 | How high will SOL get in December? - December| 8 | 2027-01-01T04:59
-- Commodities | KXEUBEEFQ-31DEC26 | EU beef price by Dec 31, 2026? - Observation window: Oct 1, 2026 through Dec 31, 2026| 5 | 2027-01-01T04:59
 - Crypto | KXNEARMINY-NEAR-26DEC31 | How low will NEAR get in 2026? - 2026| 3 | 2027-01-01T04:59
-- Science and Technology | KXVADATACENTERS-26DEC31 | Number of data centers in Virginia this year? - December 31, 2026 at 11:59 PM ET| 2 | 2027-01-01T04:59
-- Commodities | KXCOPPERLOWM-31DEC26 | How low will copper get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
 - Crypto | KXHYPEMINMON-HYPE-26DEC31 | How low will HYPE get in December? - December| 5 | 2027-01-01T04:59
-- Science and Technology | KXTXDATACENTERS-26DEC31 | Number of data centers in Texas this year? - December 31, 2026 at 11:59 PM ET| 2 | 2027-01-01T04:59
-- Commodities | KXBRENTLOWM-31DEC26 | How low will Brent crude get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 5 | 2027-01-01T04:59
 - Crypto | KXHYPEMAXMON-HYPE-26DEC31 | How high will HYPE get in December? - December| 6 | 2027-01-01T04:59
-- Science and Technology | KXOHDATACENTERS-26DEC31 | Number of data centers in Ohio this year? - December 31, 2026 at 11:59 PM ET| 1 | 2027-01-01T04:59
-- Commodities | KXBRENTHIGHM-31DEC26 | How high will Brent crude get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 4 | 2027-01-01T04:59
 - Crypto | KXETHMINMON-ETH-26DEC31 | How low will ETH get in December? - December| 5 | 2027-01-01T04:59
+- Commodities | KXWTILOWM-31DEC26 | How low will WTI crude get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 7 | 2027-01-01T04:59
+- Crypto | KXETHMAXMON-ETH-26DEC31 | How high will ETH get in December? - December| 8 | 2027-01-01T04:59
+- Commodities | KXWTIHIGHM-31DEC26 | How high will WTI crude get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 6 | 2027-01-01T04:59
+- Crypto | KXDOGEMINY-DOGE-26DEC31 | How low will DOGE get in 2026? - 2026| 4 | 2027-01-01T04:59
+- Commodities | KXSILVERLOWM-31DEC26 | How low will silver get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
+- Crypto | KXDOGEMINMON-DOGE-26DEC31 | How low will DOGE get in December? - December| 4 | 2027-01-01T04:59
+- Commodities | KXSILVERHIGHM-31DEC26 | How high will silver get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 2 | 2027-01-01T04:59
+- Crypto | KXDOGEMAXY-DOGE-26DEC31 | How high will DOGE get in 2026? - 2026| 5 | 2027-01-01T04:59
+- Commodities | KXPLATINUMLOWM-31DEC26 | How low will platinum get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
+- Crypto | KXDOGEMAXMON-DOGE-26DEC31 | How high will DOGE get in December? - December| 5 | 2027-01-01T04:59
+- Commodities | KXPALLADIUMHIGHM-31DEC26 | How high will palladium get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
+- Crypto | KXBTCMINMON-BTC-26DEC31 | How low will BTC get in December? - December| 10 | 2027-01-01T04:59
+- Commodities | KXNATGASLOWM-31DEC26 | How low will natural gas get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 2 | 2027-01-01T04:59
+- Crypto | KXBTCMAXMON-BTC-26DEC31 | How high will BTC get in December? - December| 8 | 2027-01-01T04:59
+- Commodities | KXNATGASHIGHM-31DEC26 | How high will natural gas get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 3 | 2027-01-01T04:59
+- Crypto | KXBNBMINMON-BNB-26DEC31 | How low will BNB get in December? - December| 7 | 2027-01-01T04:59
+- Science and Technology | KXVADATACENTERS-26DEC31 | Number of data centers in Virginia this year? - December 31, 2026 at 11:59 PM ET| 2 | 2027-01-01T04:59
+- Commodities | KXGOLDLOWM-31DEC26 | How low will gold get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 5 | 2027-01-01T04:59
+- Crypto | KXBNBMAXMON-BNB-26DEC31 | How high will BNB get in December? - December| 3 | 2027-01-01T04:59
+- Science and Technology | KXTXDATACENTERS-26DEC31 | Number of data centers in Texas this year? - December 31, 2026 at 11:59 PM ET| 2 | 2027-01-01T04:59
+- Commodities | KXGOLDHIGHM-31DEC26 | How high will gold get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 2 | 2027-01-01T04:59
+- Crypto | KXBTCDIFFICULTY-31DEC26 | Will Bitcoin mining difficulty exceed these levels in 2026? - At any point in 2026| 3 | 2027-01-01T04:59
+- Science and Technology | KXOHDATACENTERS-26DEC31 | Number of data centers in Ohio this year? - December 31, 2026 at 11:59 PM ET| 1 | 2027-01-01T04:59
+- Commodities | KXEUBEEFQ-31DEC26 | EU beef price by Dec 31, 2026? - Observation window: Oct 1, 2026 through Dec 31, 2026| 5 | 2027-01-01T04:59
+- Crypto | KXADAMAXM-31DEC26 | How high will Cardano get by the end of December 2026? - From issuance through December 2026| 2 | 2027-01-01T04:59
+- Science and Technology | KXNYDATACENTERS-26DEC31 | Number of data centers in New York this year? - December 31, 2026 at 11:59 PM ET| 3 | 2027-01-01T04:59
+- Commodities | KXCOPPERLOWM-31DEC26 | How low will copper get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
 - Companies | KXBOARDNVDA-01JAN27 | Who will leave Nvidia's board before 2027? - Before Jan 1, 2027| 11 | 2027-01-01T05:00
 - Politics | KXTRUMPAIPAUSE-27JAN01 | Will Trump publicly call for a global AI slowdown? - Before Jan 1, 2027| 1 | 2027-01-01T05:00
 - Politics | KXOMARCITIZENSHIP-27 | Will Ilhan Omar's citizenship be revoked in 2026? - Before 2027| 1 | 2027-01-01T05:00
-- Politics | KXCHINACARBAN-26NOV | Will the U.S. enact a Chinese car ban in 2026? - Before Jan 1, 2027| 1 | 2027-01-01T05:00
+- Crypto | KXSOLABOVEBY-01JAN270000-12500 | Will Solana exceed $125 before 2027? - After listing · before Jan 1, 2027 at 12:00 AM EST| 1 | 2027-01-01T05:00
 - Economics | KXAAAGASMAXM-26DEC31 | How high will US gas prices get in Dec 2026? - In Dec 2026| 12 | 2027-01-01T05:15
 - Economics | KXAAAGASMIN-26DEC31 | How low will US gas prices get in 2026? - In 2026| 7 | 2027-01-01T06:45
 - Economics | KXAAAGASMAX-26DEC31 | How high will US gas prices get in 2026? - In 2026| 13 | 2027-01-01T06:45
-- Politics | KXCASOCIALBLOCK-AB170927 | Will a court block California's under-16 feed law in 2026? - Before 2027| 1 | 2027-01-01T14:00
 - AI | KXBUCKMASTERSUE-26SEP | Will Tristan Buckmaster sue OpenAI or Bubeck? - Before Jan 1, 2027| 1 | 2027-01-01T15:00
 - Health | KXNEWOUTBREAK-P-26 | Pandemic in 2026? - In 2026| 1 | 2027-01-01T15:00
 - Social | KXTWITCHSUBSNINJA-27JAN01 | Will Ninja reach at least 10k Twitch subscribers this year? - Before Jan 1, 2027| 1 | 2027-01-01T15:00
@@ -276,13 +276,13 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Companies | KXBEZELR-GMTM | Will Rolex release a steel GMT-Master II with a black and red Bezel this year? - a steel GMT-Master II with a black and red Bezel| 1 | 2027-01-01T15:00
 - Elections | KXPOILIEVREOUT-26FEB15 | Pierre Poilievre out as Conservative Party leader? - Before 2028| 1 | 2027-01-01T15:00
 - Companies | KXBEZELP-NAUT | Will Patek release a steel Nautilus reference this year? - a steel Nautilus reference| 1 | 2027-01-01T15:00
-- Economics | KXZERORATE-2026 | Will rates hit zero in 2026? - In 2026| 1 | 2027-01-01T15:00
 - Elections | KXMSSENRECOUNT-27 | Will a recount be ordered in the Mississippi Senate race in 2026? - Before Jan 1, 2027| 1 | 2027-01-01T15:00
 - Companies | KXACQANNOUNCEANNUAL-27JAN01 | Which companies will be acquired this year? - Before Jan 1, 2027| 20 | 2027-01-01T15:00
-- Economics | KXNYSECIRCUIT-27 | Will a NYSE marketwide circuitbreaker happen this year? - In 2026| 1 | 2027-01-01T15:00
+- Economics | KXZERORATE-2026 | Will rates hit zero in 2026? - In 2026| 1 | 2027-01-01T15:00
 - Elections | KXGREENLANDSNAP-28 | When will Greenland call a snap election? - Before Jan 1, 2028| 1 | 2027-01-01T15:00
-- Economics | KXMUSKWEALTH-27 | How rich will Elon Musk get before 2027? - Before 2027| 9 | 2027-01-01T15:00
+- Economics | KXNYSECIRCUIT-27 | Will a NYSE marketwide circuitbreaker happen this year? - In 2026| 1 | 2027-01-01T15:00
 - Elections | KXBALLOTAMERICAPARTY-27 | Will any America Party candidate be on a federal or gubernatorial ballot before 2027? - Before 2027| 1 | 2027-01-01T15:00
+- Economics | KXMUSKWEALTH-27 | How rich will Elon Musk get before 2027? - Before 2027| 9 | 2027-01-01T15:00
 - Economics | KXLARGECUT-26 | Will the Fed do a rate cut greater than 25bps this year? - In 2026| 1 | 2027-01-01T15:00
 - Economics | KXIMFRECESS-27 | Will the IMF declare a global recession before 2027? - Before 2027| 1 | 2027-01-01T15:00
 - Economics | KXMORTGAGERATE-26DEC | How high will the 30-year mortgage rate get in 2026? - In 2026| 7 | 2027-01-01T15:00
@@ -290,7 +290,6 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Economics | KXUSDX-26 | How high will DXY get in 2026? - In 2026| 6 | 2027-01-01T15:00
 - Economics | KXRATECUT-26DEC31 | Fed rate cut before 2027? - Before 2027| 1 | 2027-01-01T15:00
 - Economics | KXLUMBERPPIHIGH-31DEC26 | How high will softwood lumber PPI get before 2027? - After issuance; before January 1, 2027| 6 | 2027-01-01T15:00
-- Economics | KXHKANEKNIGHT-26 | Harry Kane Knighted in 2026 - In 2026| 1 | 2027-01-01T15:00
 - Elections | KXSNAPELECTIONSWE-27JAN01 | Will Sweden announce a snap election? - Sweden snap election| 1 | 2027-01-02T15:00
 - Elections | KXLEGISLATIVECOMBO-27JAN | 119th Congress legislative combo - Before Jan 2027| 1 | 2027-01-03T15:00
 - Elections | KXUNSEC-27JAN | Who will be the next UN Secretary-General? - In 2027| 18 | 2027-01-05T15:00

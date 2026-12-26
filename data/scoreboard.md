@@ -1,20 +1,20 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-26T14:56:53Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-26T18:55:44Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
-- **Settled bets counted:** 39 of 150
-- **Net result after all costs:** +$42.51  (12 won, 27 lost)
-- **Paper money bet so far:** $402.49  (return +10.6%)
-- **Level 1 - net ahead:** IN PROGRESS - 39 of 150 settled bets so far
-- **Level 2 - luck check:** not there yet - luck bar +$117.51; the bot is ahead of 84.5% of no-skill replays (provisional until bet 150)
+- **Settled bets counted:** 40 of 150
+- **Net result after all costs:** +$32.16  (12 won, 28 lost)
+- **Paper money bet so far:** $412.84  (return +7.8%)
+- **Level 1 - net ahead:** IN PROGRESS - 40 of 150 settled bets so far
+- **Level 2 - luck check:** not there yet - luck bar +$121.16; the bot is ahead of 82.2% of no-skill replays (provisional until bet 150)
 
 ## Were the bot's chances more accurate than the market's?
 
-Average error on settled bets (lower is better): **bot 0.314** vs **market 0.190**.
+Average error on settled bets (lower is better): **bot 0.325** vs **market 0.191**.
 
-## Open bets (13)
+## Open bets (15)
 
 | Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
 |---|---|---|---|---|---|---|---|---|
@@ -30,12 +30,15 @@ Average error on settled bets (lower is better): **bot 0.314** vs **market 0.190
 | v1-0049 | 2026-12-25 | The Angry Birds Movie 3 Rotten Tomatoes score? Above 22 | NO | 26 | 0.38 | $10.31 | 50% | 2026-12-28 |
 | v1-0050 | 2026-12-25 | Mr. Irrelevant Rotten Tomatoes score? Above 87 | NO | 65 | 0.15 | $10.54 | 25% | 2026-12-28 |
 | v1-0051 | 2026-12-25 | Harry Potter and the Philosopher's Stone Rotten Tomatoes sco Above 80 | NO | 32 | 0.31 | $10.27 | 38% | 2026-12-28 |
-| v1-0052 | 2026-12-25 | Will average **gas prices** be above $3.3500? Above 3.3500 | NO | 20 | 0.50 | $10.35 | 87% | 2026-12-26 |
+| v1-0053 | 2026-12-26 | Will Path of Exile 2 be #1 on Steam's Weekly Top Sellers - T Path of Exile 2 | NO | 45 | 0.22 | $10.48 | 34% | 2026-12-29 |
+| v1-0054 | 2026-12-26 | Artificial Rotten Tomatoes score? Above 85 | NO | 62 | 0.16 | $10.51 | 24% | 2026-12-28 |
+| v1-0055 | 2026-12-26 | Will there be more than 11000 measles cases in 2026? Above 11000 | YES | 100 | 0.10 | $10.63 | 50% | 2026-12-31 |
 
 ## Most recent settled bets
 
 | Bet | Market | Side | Result | Profit/loss | Counts? |
 |---|---|---|---|---|---|
+| v1-0052 | Will average **gas prices** be above $3.3500? | NO | YES | -$10.35 | yes |
 | v1-0039 | Will the average U.S. 30-year fixed-rate mortgage rate for D | NO | YES | -$10.54 | yes |
 | v1-0038 | US turkey slaughter above 16 million in November 2026? | YES | NO | -$10.50 | yes |
 | v1-0027 | How many initial jobless claims will there be the week endin | YES | NO | -$10.62 | yes |
@@ -55,25 +58,24 @@ Average error on settled bets (lower is better): **bot 0.314** vs **market 0.190
 | v1-0029 | Will Diesel Price on December 19, 2026 be above $5.075? | NO | YES | -$10.44 | yes |
 | v1-0012 | Will the Bank of England Hike 1-25bps at the December Moneta | NO | NO | +$39.44 | yes |
 | v1-0019 | How many initial jobless claims will there be the week endin | YES | NO | -$10.42 | yes |
-| v1-0023 | Will Trump veto the Epstein Files Transparency Act II? | YES | YES | +$43.59 | yes |
 
 ## Every forecast, not just bets
 
-630 forecasts have settled so far (198 still waiting). On the 405 that had a market price to compare, average error (lower is better): **bot 0.128** vs **market 0.093**; the bot was closer on 27% of them. These don't count toward the 150-bet test.
+637 forecasts have settled so far (256 still waiting). On the 409 that had a market price to compare, average error (lower is better): **bot 0.130** vs **market 0.093**; the bot was closer on 27% of them. These don't count toward the 150-bet test.
 
 | Group | Forecasts | Events | Bot error | Market error | Bot closer |
 |---|---|---|---|---|---|
-| All forecasts | 405 | 75 | 0.128 | 0.093 | 27% |
-| Economics | 347 | 60 | 0.123 | 0.099 | 28% |
+| All forecasts | 409 | 76 | 0.130 | 0.093 | 27% |
+| Economics | 351 | 61 | 0.125 | 0.099 | 28% |
 | Entertainment | 44 | 8 | 0.161 | 0.030 | 14% |
 | Politics | 10 | 4 | 0.142 | 0.176 | 60% |
 | Elections | 1 | 1 | 0.001 | 0.000 | 0% |
 | Science and Technology | 1 | 1 | 0.462 | 0.181 | 0% |
 | Financials | 2 | 1 | 0.036 | 0.010 | 0% |
-| Under 15 points | 320 | 69 | 0.093 | 0.088 | 29% |
+| Under 15 points | 321 | 70 | 0.092 | 0.088 | 29% |
 | 15 to 30 points | 57 | 25 | 0.173 | 0.136 | 26% |
-| Over 30 points | 28 | 12 | 0.436 | 0.061 | 11% |
-| First look at the event | 284 | 75 | 0.139 | 0.090 | 28% |
+| Over 30 points | 31 | 13 | 0.435 | 0.064 | 10% |
+| First look at the event | 288 | 76 | 0.141 | 0.090 | 28% |
 | Repeat look (event seen on an earlier day) | 121 | 30 | 0.101 | 0.100 | 25% |
 
 ## The bot's own track record (saved only, not used)
@@ -82,27 +84,27 @@ How the bot's chances turned out on every settled forecast. Nothing reads this y
 
 | Bot said | Forecasts | Avg chance | Happened |
 |---|---|---|---|
-| 0-10% | 260 | 2% | 1% |
-| 10-20% | 54 | 14% | 7% |
+| 0-10% | 262 | 2% | 1% |
+| 10-20% | 55 | 14% | 9% |
 | 20-30% | 31 | 24% | 29% |
 | 30-40% | 34 | 33% | 32% |
 | 40-50% | 30 | 44% | 20% |
-| 50-60% | 12 | 54% | 33% |
+| 50-60% | 14 | 54% | 43% |
 | 60-70% | 28 | 65% | 39% |
 | 70-80% | 24 | 75% | 71% |
 | 80-90% | 56 | 85% | 86% |
-| 90-100% | 101 | 95% | 98% |
+| 90-100% | 103 | 95% | 98% |
 
 | Group | Forecasts | How sure (avg) | Right |
 |---|---|---|---|
-| Economics | 540 | 87% | 89% |
+| Economics | 547 | 87% | 89% |
 | Entertainment | 60 | 86% | 82% |
 | Politics | 13 | 85% | 85% |
 | Elections | 11 | 96% | 100% |
 | Science and Technology | 4 | 87% | 75% |
 | Financials | 2 | 81% | 100% |
 | Labelled high | 199 | 97% | 100% |
-| Labelled medium | 326 | 86% | 86% |
+| Labelled medium | 333 | 86% | 86% |
 | Labelled low | 105 | 73% | 73% |
 
-*844 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
+*909 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*

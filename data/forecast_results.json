@@ -5219,34 +5219,70 @@
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXAAAGASD-26DEC26-3.3350": {
-    "status": "closed",
-    "checked_at": "2026-12-26T14:56:53Z",
-    "close_time": "2026-12-26T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-26T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-26T18:55:44Z",
+    "title": "Will average **gas prices** be above $3.3350?",
+    "yes_means": "Above 3.3350",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3350 on Dec 26, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC26-3.3400": {
-    "status": "closed",
-    "checked_at": "2026-12-26T14:56:53Z",
-    "close_time": "2026-12-26T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-26T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-26T18:55:44Z",
+    "title": "Will average **gas prices** be above $3.3400?",
+    "yes_means": "Above 3.3400",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3400 on Dec 26, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC26-3.3450": {
-    "status": "closed",
-    "checked_at": "2026-12-26T14:56:53Z",
-    "close_time": "2026-12-26T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-26T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-26T18:55:44Z",
+    "title": "Will average **gas prices** be above $3.3450?",
+    "yes_means": "Above 3.3450",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3450 on Dec 26, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC26-3.3500": {
-    "status": "closed",
-    "checked_at": "2026-12-26T14:56:53Z",
-    "close_time": "2026-12-26T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-26T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-26T18:55:44Z",
+    "title": "Will average **gas prices** be above $3.3500?",
+    "yes_means": "Above 3.3500",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3500 on Dec 26, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC26-3.3550": {
-    "status": "closed",
-    "checked_at": "2026-12-26T14:56:53Z",
-    "close_time": "2026-12-26T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-26T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-26T18:55:44Z",
+    "title": "Will average **gas prices** be above $3.3550?",
+    "yes_means": "Above 3.3550",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3550 on Dec 26, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC26-3.3600": {
-    "status": "closed",
-    "checked_at": "2026-12-26T14:56:53Z",
-    "close_time": "2026-12-26T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-26T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-26T18:55:44Z",
+    "title": "Will average **gas prices** be above $3.3600?",
+    "yes_means": "Above 3.3600",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3600 on Dec 26, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXSTABLETOTAL-26-220": {
     "status": "active",
@@ -5282,5 +5318,230 @@
     "status": "active",
     "checked_at": "2026-12-25T18:55:56Z",
     "close_time": "2027-01-01T04:59:00Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC31-185000": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-31T13:29:00Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC31-190000": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-31T13:29:00Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC31-195000": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-31T13:29:00Z"
+  },
+  "KXJOBLESSCLAIMS-26DEC31-210000": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-31T13:29:00Z"
+  },
+  "KXNETFLIXRANKSHOW-26DEC28-RAI": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKSHOW-26DEC28-EMI": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKSHOW-26DEC28-GAB": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKSHOW-26DEC28-THE": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKSHOW-26DEC28-MSR": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKSHOW-26DEC28-PRI": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKSHOW-26DEC28-THEH": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKSHOW-26DEC28-WWE": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKMOVIE-26DEC28-DRS": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKMOVIE-26DEC28-FUR": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKMOVIE-26DEC28-GIV": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKMOVIE-26DEC28-BAD": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKMOVIE-26DEC28-ADE": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKMOVIE-26DEC28-THES": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXSTEAMTOPSELLER-26DEC29-PAT": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-30T15:00:00Z"
+  },
+  "KXSTEAMTOPSELLER-26DEC29-COU": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-30T15:00:00Z"
+  },
+  "KXSTEAMTOPSELLER-26DEC29-MAR": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-30T15:00:00Z"
+  },
+  "KXSTEAMTOPSELLER-26DEC29-STE": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-30T15:00:00Z"
+  },
+  "KXSTEAMTOPSELLER-26DEC29-CYB": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-30T15:00:00Z"
+  },
+  "KXSTEAMTOPSELLER-26DEC29-HEL": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-30T15:00:00Z"
+  },
+  "KXSTEAMTOPSELLER-26DEC29-MAP": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-30T15:00:00Z"
+  },
+  "KXSTEAMTOPSELLER-26DEC29-WARH": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-30T15:00:00Z"
+  },
+  "KXSTEAMTOPSELLER-26DEC29-ACE": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-30T15:00:00Z"
+  },
+  "KXSTEAMTOPSELLER-26DEC29-DIR": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2026-12-30T15:00:00Z"
+  },
+  "KXRT-ART-45": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-50": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-55": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-60": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-65": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-70": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-75": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-80": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-85": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-86": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-87": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-88": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-89": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-90": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-91": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-92": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
+  },
+  "KXRT-ART-95": {
+    "status": "active",
+    "checked_at": "2026-12-26T18:55:44Z",
+    "close_time": "2027-01-11T15:00:00Z"
   }
 }

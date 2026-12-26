@@ -443,5 +443,15 @@
     "fee_type": "quadratic",
     "fee_multiplier": 1.0,
     "category": "Science and Technology"
+  },
+  "KXNETFLIXRANKMOVIE": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Entertainment"
+  },
+  "KXSTEAMTOPSELLER": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Entertainment"
   }
 }
