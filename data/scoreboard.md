@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-27T13:30:55Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-27T18:54:03Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -14,7 +14,7 @@
 
 Average error on settled bets (lower is better): **bot 0.325** vs **market 0.191**.
 
-## Open bets (15)
+## Open bets (16)
 
 | Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
 |---|---|---|---|---|---|---|---|---|
@@ -33,6 +33,7 @@ Average error on settled bets (lower is better): **bot 0.325** vs **market 0.191
 | v1-0053 | 2026-12-26 | Will Path of Exile 2 be #1 on Steam's Weekly Top Sellers - T Path of Exile 2 | NO | 45 | 0.22 | $10.48 | 34% | 2026-12-29 |
 | v1-0054 | 2026-12-26 | Artificial Rotten Tomatoes score? Above 85 | NO | 62 | 0.16 | $10.51 | 24% | 2026-12-28 |
 | v1-0055 | 2026-12-26 | Will there be more than 11000 measles cases in 2026? Above 11000 | YES | 100 | 0.10 | $10.63 | 50% | 2026-12-31 |
+| v1-0056 | 2026-12-27 | How many initial jobless claims will there be the week endin At least 180,000 | NO | 32 | 0.31 | $10.37 | 45% | 2026-12-31 |
 
 ## Most recent settled bets
 
@@ -61,7 +62,7 @@ Average error on settled bets (lower is better): **bot 0.325** vs **market 0.191
 
 ## Every forecast, not just bets
 
-637 forecasts have settled so far (256 still waiting). On the 409 that had a market price to compare, average error (lower is better): **bot 0.130** vs **market 0.093**; the bot was closer on 27% of them. These don't count toward the 150-bet test.
+637 forecasts have settled so far (321 still waiting). On the 409 that had a market price to compare, average error (lower is better): **bot 0.130** vs **market 0.093**; the bot was closer on 27% of them. These don't count toward the 150-bet test.
 
 | Group | Forecasts | Events | Bot error | Market error | Bot closer |
 |---|---|---|---|---|---|
@@ -107,4 +108,4 @@ How the bot's chances turned out on every settled forecast. Nothing reads this y
 | Labelled medium | 333 | 86% | 86% |
 | Labelled low | 105 | 73% | 73% |
 
-*909 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
+*974 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
