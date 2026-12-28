@@ -4354,109 +4354,235 @@
     "rules": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 is above 7.25%, then the market resolves to Yes."
   },
   "KXTSAW-26DEC27-A2.50": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will more than 2500000 people be **screened by the TSA** on average this week?",
+    "yes_means": "Above 2.5 million",
+    "rules": "If weekly average TSA airport screenings are above 2.5 million for the week ending December 27, 2026, according to the TSA, then the market resolves to Yes."
   },
   "KXTSAW-26DEC27-A2.55": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will more than 2550000 people be **screened by the TSA** on average this week?",
+    "yes_means": "Above 2.55 million",
+    "rules": "If weekly average TSA airport screenings are above 2.55 million for the week ending December 27, 2026, according to the TSA, then the market resolves to Yes."
   },
   "KXTSAW-26DEC27-A2.60": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will more than 2600000 people be **screened by the TSA** on average this week?",
+    "yes_means": "Above 2.6 million",
+    "rules": "If weekly average TSA airport screenings are above 2.6 million for the week ending December 27, 2026, according to the TSA, then the market resolves to Yes."
   },
   "KXTSAW-26DEC27-A2.65": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will more than 2650000 people be **screened by the TSA** on average this week?",
+    "yes_means": "Above 2.65 million",
+    "rules": "If weekly average TSA airport screenings are above 2.65 million for the week ending December 27, 2026, according to the TSA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.1600": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.1600?",
+    "yes_means": "Above 3.1600",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.1600 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.2200": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.2200?",
+    "yes_means": "Above 3.2200",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.2200 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.2400": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.2400?",
+    "yes_means": "Above 3.2400",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.2400 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.2600": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.2600?",
+    "yes_means": "Above 3.2600",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.2600 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.2800": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.2800?",
+    "yes_means": "Above 3.2800",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.2800 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.3000": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.3000?",
+    "yes_means": "Above 3.3000",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3000 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.3200": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.3200?",
+    "yes_means": "Above 3.3200",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3200 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.3400": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.3400?",
+    "yes_means": "Above 3.3400",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3400 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.3600": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.3600?",
+    "yes_means": "Above 3.3600",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3600 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.3800": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.3800?",
+    "yes_means": "Above 3.3800",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3800 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.4000": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.4000?",
+    "yes_means": "Above 3.4000",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.4000 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.4200": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.4200?",
+    "yes_means": "Above 3.4200",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.4200 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.4400": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.4400?",
+    "yes_means": "Above 3.4400",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.4400 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.4600": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.4600?",
+    "yes_means": "Above 3.4600",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.4600 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.4800": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.4800?",
+    "yes_means": "Above 3.4800",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.4800 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.5000": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.5000?",
+    "yes_means": "Above 3.5000",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.5000 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASW-26DEC28-3.5200": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.5200?",
+    "yes_means": "Above 3.5200",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.5200 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXUSHOME-26DEC23-T370000": {
     "status": "finalized",
@@ -4493,62 +4619,62 @@
   },
   "KXBWAYATTENDANCEW-26DEC27-A330000": {
     "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T04:59:00Z"
   },
   "KXBWAYATTENDANCEW-26DEC27-A340000": {
     "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T04:59:00Z"
   },
   "KXBWAYATTENDANCEW-26DEC27-A350000": {
     "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T04:59:00Z"
   },
   "KXBBSINGLE-27JAN02JIN-3T4": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02JIN-5T6": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02JIN-11T15": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02JIN-16T20": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ROC-1T2": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ROC-3T4": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ROC-5T6": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ROC-11T15": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ROC-16T20": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXJOBLESSCLAIMS-26DEC31-180000": {
@@ -4769,19 +4895,37 @@
     "close_time": "2026-12-31T04:59:00Z"
   },
   "KXAAAGASWNJ-26DEC28-3.3400": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.3400?",
+    "yes_means": "Above 3.3400",
+    "rules": "If average regular gas prices for New Jersey are strictly greater than $3.3400 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASWNJ-26DEC28-3.3600": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.3600?",
+    "yes_means": "Above 3.3600",
+    "rules": "If average regular gas prices for New Jersey are strictly greater than $3.3600 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASWNJ-26DEC28-3.3800": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.3800?",
+    "yes_means": "Above 3.3800",
+    "rules": "If average regular gas prices for New Jersey are strictly greater than $3.3800 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXTRUMPGOLFD-26DEC25-NONE": {
     "status": "active",
@@ -4789,9 +4933,15 @@
     "close_time": "2026-12-29T14:59:00Z"
   },
   "KXTRUMPGOLFD-26DEC25-SAT": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
-    "close_time": "2026-12-28T14:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-26T14:59:30Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will Trump golf on Dec 26, 2026?",
+    "yes_means": "Dec 26",
+    "rules": "If Donald Trump golfs on Dec 26, 2026, then the market resolves to Yes."
   },
   "KXTRUMPGOLFD-26DEC25-SUN": {
     "status": "active",
@@ -4799,424 +4949,874 @@
     "close_time": "2026-12-29T14:59:00Z"
   },
   "KXBBSINGLE-27JAN02LAS-1T2": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02LAS-3T4": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02LAS-11T15": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02LAS-16T20": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ITS-1T2": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ITS-3T4": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ITS-5T6": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ITS-7T10": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ITS-11T15": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXRT-WER-45": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 45",
+    "rules": "If Werwulf has a Tomatometer score of above 45 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-WER-50": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 50",
+    "rules": "If Werwulf has a Tomatometer score of above 50 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-WER-55": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 55",
+    "rules": "If Werwulf has a Tomatometer score of above 55 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-WER-60": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 60",
+    "rules": "If Werwulf has a Tomatometer score of above 60 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-WER-65": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 65",
+    "rules": "If Werwulf has a Tomatometer score of above 65 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-WER-67": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 67",
+    "rules": "If Werwulf has a Tomatometer score of above 67 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-WER-69": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 69",
+    "rules": "If Werwulf has a Tomatometer score of above 69 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-WER-70": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 70",
+    "rules": "If Werwulf has a Tomatometer score of above 70 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-WER-72": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 72",
+    "rules": "If Werwulf has a Tomatometer score of above 72 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-WER-75": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 75",
+    "rules": "If Werwulf has a Tomatometer score of above 75 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-WER-77": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 77",
+    "rules": "If Werwulf has a Tomatometer score of above 77 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-WER-80": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 80",
+    "rules": "If Werwulf has a Tomatometer score of above 80 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-WER-82": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 82",
+    "rules": "If Werwulf has a Tomatometer score of above 82 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-WER-85": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 85",
+    "rules": "If Werwulf has a Tomatometer score of above 85 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-WER-87": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 87",
+    "rules": "If Werwulf has a Tomatometer score of above 87 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-WER-90": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Werwulf Rotten Tomatoes score?",
+    "yes_means": "Above 90",
+    "rules": "If Werwulf has a Tomatometer score of above 90 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-30": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 30",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 30 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-35": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 35",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 35 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-40": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 40",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 40 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-42": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 42",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 42 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-45": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 45",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 45 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-47": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 47",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 47 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-50": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 50",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 50 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-52": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 52",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 52 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-55": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 55",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 55 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-60": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 60",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 60 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-65": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 65",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 65 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-70": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 70",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 70 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-75": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 75",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 75 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-80": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 80",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 80 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-85": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 85",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 85 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-JUM-90": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Jumanji: Open World Rotten Tomatoes score?",
+    "yes_means": "Above 90",
+    "rules": "If Jumanji: Open World has a Tomatometer score of above 90 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-3": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 3",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 3 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-20": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 20",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 20 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-22": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 22",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 22 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-25": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 25",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 25 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-27": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 27",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 27 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-30": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 30",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 30 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-32": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 32",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 32 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-35": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 35",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 35 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-37": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 37",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 37 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-40": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 40",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 40 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-45": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 45",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 45 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-50": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 50",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 50 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-55": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 55",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 55 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-60": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 60",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 60 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-65": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 65",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 65 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-70": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 70",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 70 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-75": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 75",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 75 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-80": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 80",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 80 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-85": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 85",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 85 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-ANG-90": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "The Angry Birds Movie 3 Rotten Tomatoes score?",
+    "yes_means": "Above 90",
+    "rules": "If The Angry Birds Movie 3 has a Tomatometer score of above 90 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-MRI-45": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Mr. Irrelevant Rotten Tomatoes score?",
+    "yes_means": "Above 45",
+    "rules": "If Mr. Irrelevant has a Tomatometer score of above 45 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-MRI-50": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Mr. Irrelevant Rotten Tomatoes score?",
+    "yes_means": "Above 50",
+    "rules": "If Mr. Irrelevant has a Tomatometer score of above 50 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-MRI-55": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Mr. Irrelevant Rotten Tomatoes score?",
+    "yes_means": "Above 55",
+    "rules": "If Mr. Irrelevant has a Tomatometer score of above 55 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-MRI-60": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Mr. Irrelevant Rotten Tomatoes score?",
+    "yes_means": "Above 60",
+    "rules": "If Mr. Irrelevant has a Tomatometer score of above 60 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-MRI-65": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Mr. Irrelevant Rotten Tomatoes score?",
+    "yes_means": "Above 65",
+    "rules": "If Mr. Irrelevant has a Tomatometer score of above 65 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-MRI-70": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Mr. Irrelevant Rotten Tomatoes score?",
+    "yes_means": "Above 70",
+    "rules": "If Mr. Irrelevant has a Tomatometer score of above 70 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-MRI-75": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Mr. Irrelevant Rotten Tomatoes score?",
+    "yes_means": "Above 75",
+    "rules": "If Mr. Irrelevant has a Tomatometer score of above 75 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-MRI-80": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Mr. Irrelevant Rotten Tomatoes score?",
+    "yes_means": "Above 80",
+    "rules": "If Mr. Irrelevant has a Tomatometer score of above 80 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-MRI-82": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Mr. Irrelevant Rotten Tomatoes score?",
+    "yes_means": "Above 82",
+    "rules": "If Mr. Irrelevant has a Tomatometer score of above 82 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-MRI-85": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Mr. Irrelevant Rotten Tomatoes score?",
+    "yes_means": "Above 85",
+    "rules": "If Mr. Irrelevant has a Tomatometer score of above 85 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-MRI-87": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Mr. Irrelevant Rotten Tomatoes score?",
+    "yes_means": "Above 87",
+    "rules": "If Mr. Irrelevant has a Tomatometer score of above 87 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-MRI-90": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Mr. Irrelevant Rotten Tomatoes score?",
+    "yes_means": "Above 90",
+    "rules": "If Mr. Irrelevant has a Tomatometer score of above 90 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRT-MRI-95": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Mr. Irrelevant Rotten Tomatoes score?",
+    "yes_means": "Above 95",
+    "rules": "If Mr. Irrelevant has a Tomatometer score of above 95 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXRTTV-HAR-45": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+    "yes_means": "Above 45",
+    "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 45 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes."
   },
   "KXRTTV-HAR-50": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+    "yes_means": "Above 50",
+    "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 50 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes."
   },
   "KXRTTV-HAR-55": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+    "yes_means": "Above 55",
+    "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 55 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes."
   },
   "KXRTTV-HAR-60": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+    "yes_means": "Above 60",
+    "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 60 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes."
   },
   "KXRTTV-HAR-65": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+    "yes_means": "Above 65",
+    "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 65 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes."
   },
   "KXRTTV-HAR-70": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+    "yes_means": "Above 70",
+    "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 70 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes."
   },
   "KXRTTV-HAR-75": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+    "yes_means": "Above 75",
+    "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 75 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes."
   },
   "KXRTTV-HAR-80": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+    "yes_means": "Above 80",
+    "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 80 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes."
   },
   "KXRTTV-HAR-85": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+    "yes_means": "Above 85",
+    "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 85 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes."
   },
   "KXRTTV-HAR-90": {
-    "status": "active",
-    "checked_at": "2026-12-25T18:55:56Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+    "yes_means": "Above 90",
+    "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 90 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC26-3.3350": {
     "status": "finalized",
@@ -5580,98 +6180,296 @@
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-1T2": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-3T4": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-5T6": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-7T10": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-11T15": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-16T20": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-21T30": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-31T40": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-41T50": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-51T74": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-75T100": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ROC-21T30": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ROC-31T40": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ROC-41T50": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ROC-51T74": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ROC-75T100": {
-    "status": "active",
-    "checked_at": "2026-12-27T18:54:03Z",
+    "status": "closed",
+    "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXAAAGASD-26DEC28-3.3300": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.3300?",
+    "yes_means": "Above 3.3300",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3300 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC28-3.3350": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.3350?",
+    "yes_means": "Above 3.3350",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3350 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC28-3.3400": {
-    "status": "closed",
-    "checked_at": "2026-12-28T11:45:00Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-28T18:56:08Z",
+    "title": "Will average **gas prices** be above $3.3400?",
+    "yes_means": "Above 3.3400",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3400 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
+  },
+  "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-FUR": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-GIV": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-DRS": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-BAD": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-RAY": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXTOPVIEWSTV-26DEC28-6": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXTOPVIEWSTV-26DEC28-9": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXTOPVIEWSTV-26DEC28-12": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXTOPVIEWSTV-26DEC28-15": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXTOPVIEWSTV-26DEC28-18": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXTOPVIEWSTV-26DEC28-21": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXTOPVIEWSTV-26DEC28-25": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXTOPVIEWSTV-26DEC28-30": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXTOPVIEWSTV-26DEC28-35": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXTOPVIEWSTV-26DEC28-40": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXTOPVIEWSTV-26DEC28-50": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-29T04:59:00Z"
+  },
+  "KXNETFLIXMXSHOW-26DEC27-ALI": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2027-01-03T15:00:00Z"
+  },
+  "KXNETFLIXMXSHOW-26DEC27-GAB": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2027-01-03T15:00:00Z"
+  },
+  "KXNETFLIXMXSHOW-26DEC27-GRI": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2027-01-03T15:00:00Z"
+  },
+  "KXNETFLIXMXSHOW-26DEC27-RAW": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2027-01-03T15:00:00Z"
+  },
+  "KXNETFLIXMXSHOW-26DEC27-THEM": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2027-01-03T15:00:00Z"
+  },
+  "KXNETFLIXMXMOVIE-26DEC27-DRS": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2027-01-03T15:00:00Z"
+  },
+  "KXNETFLIXMXMOVIE-26DEC27-BAD": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2027-01-03T15:00:00Z"
+  },
+  "KXNETFLIXMXMOVIE-26DEC27-DAD": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2027-01-03T15:00:00Z"
+  },
+  "KXNETFLIXMXMOVIE-26DEC27-RIO2": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2027-01-03T15:00:00Z"
+  },
+  "KXAAAGASMTX-26DEC31-2.7000": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-31T04:59:00Z"
+  },
+  "KXAAAGASMTX-26DEC31-2.7500": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-31T04:59:00Z"
+  },
+  "KXAAAGASMTX-26DEC31-2.8000": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-31T04:59:00Z"
+  },
+  "KXAAAGASMTX-26DEC31-2.8500": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-31T04:59:00Z"
+  },
+  "KXAAAGASMTX-26DEC31-2.9000": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-31T04:59:00Z"
+  },
+  "KXAAAGASMTX-26DEC31-2.9500": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-31T04:59:00Z"
+  },
+  "KXAAAGASMTX-26DEC31-3.0000": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-31T04:59:00Z"
+  },
+  "KXAAAGASMTX-26DEC31-3.0500": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-31T04:59:00Z"
+  },
+  "KXAAAGASMTX-26DEC31-3.1000": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-31T04:59:00Z"
+  },
+  "KXAAAGASMTX-26DEC31-3.3000": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-31T04:59:00Z"
+  },
+  "KXAAAGASMTX-26DEC31-3.3500": {
+    "status": "active",
+    "checked_at": "2026-12-28T18:56:08Z",
+    "close_time": "2026-12-31T04:59:00Z"
   }
 }

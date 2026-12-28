@@ -431,3 +431,19 @@ bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?li
 [2026-12-28T11:47:44Z] facts: test sheet built, 72 events covered, sections {'Economic data (FRED)': 40, 'Energy (EIA)': 6, 'Gas prices (AAA)': 5, 'Weather': 26}, 63s
 [2026-12-28T11:48:26Z] pack: test pack built, 20 quick and 10 deep events, 32 KB, 42s
 [2026-12-28T11:48:26Z] cycle done (no errors)
+[2026-12-28T18:56:08Z] settle: v1-0040 LOST -10.11
+[2026-12-28T18:56:08Z] settle: v1-0041 LOST -10.54
+[2026-12-28T18:56:08Z] settle: v1-0046 WON +2.15
+[2026-12-28T18:56:08Z] settle: v1-0047 LOST -10.44
+[2026-12-28T18:56:09Z] settle: v1-0048 LOST -10.51
+[2026-12-28T18:56:09Z] settle: v1-0049 LOST -10.31
+[2026-12-28T18:56:09Z] settle: v1-0050 LOST -10.54
+[2026-12-28T18:56:09Z] settle: v1-0051 WON +21.73
+[2026-12-28T18:56:13Z] trade: BET v1-0057 YES KXNETFLIXTOPVIEWSTV-26DEC28-15 x87 @ 0.11 + fee 0.62 (edge +0.328)
+[2026-12-28T18:57:26Z] candidates: 698 of 3018 eligible events look dead (version 2 would drop them)
+[2026-12-28T18:57:49Z] candidates: scanned 142254 markets (complete), 3018 eligible events, 1445 sports skipped among the first 6000, 300 written
+[2026-12-28T18:58:11Z] forecast scores: checked 176 of 176 markets due
+[2026-12-28T18:58:14Z] keys check: FRED ok, EIA ok
+[2026-12-28T18:59:25Z] facts: test sheet built, 87 events covered, sections {'Economic data (FRED)': 37, 'Energy (EIA)': 22, 'Gas prices (AAA)': 22, 'Airport traffic (TSA)': 1, 'Weather': 27}, 72s
+[2026-12-28T19:00:09Z] pack: test pack built, 20 quick and 10 deep events, 31 KB, 43s
+[2026-12-28T19:00:09Z] cycle done (no errors)

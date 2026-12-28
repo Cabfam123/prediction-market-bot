@@ -458,5 +458,25 @@
     "fee_type": "quadratic",
     "fee_multiplier": 1.0,
     "category": "Entertainment"
+  },
+  "KXNETFLIXTOPVIEWSTV": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Entertainment"
+  },
+  "KXNETFLIXMXSHOW": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Entertainment"
+  },
+  "KXNETFLIXMXMOVIE": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Entertainment"
+  },
+  "KXAAAGASMTX": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
   }
 }

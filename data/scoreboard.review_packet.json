@@ -1,8 +1,236 @@
 {
-  "built_at": "2026-12-28T11:45:00Z",
+  "built_at": "2026-12-28T18:56:08Z",
   "note": "Settled events for the weekly review. No market prices on purpose: judge the method, not the result. Errors are the bot's own (0 = perfect, 1 = completely wrong).",
-  "events_waiting": 62,
+  "events_waiting": 71,
   "events": [
+    {
+      "event_ticker": "KXTSAW-26DEC27",
+      "title": "TSA avg check-ins from Dec 21 to 27, 2026?",
+      "category": "Economics",
+      "was_bet_on": {
+        "market_ticker": "KXTSAW-26DEC27-A2.50",
+        "side": "NO",
+        "result": "lost"
+      },
+      "markets_forecast": 4,
+      "average_error": 0.308,
+      "markets": [
+        {
+          "market_ticker": "KXTSAW-26DEC27-A2.55",
+          "question": "Will more than 2550000 people be **screened by the TSA** on average this week?",
+          "yes_means": "Above 2.55 million",
+          "rules": "If weekly average TSA airport screenings are above 2.55 million for the week ending December 27, 2026, according to the TSA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 8.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "Mon Dec 21 actual 2,635,582. 2026 running below 2025: week to Dec 13 -6.4%, week to Dec 20 -3.7%, Dec 21 -4.8% vs Christmas-aligned 2025 day. Aligning the other 6 days to 2025 by days-from-Christmas (2.795, 2.823, 2.236, 2.066, 2.716, 2.805M, Sunday C+2 bumped) and applying -4% to -5% gives a weekly average ~2.47-2.50M. Above 2.55M needs the gap to close to ~-2%; 2.60M+ needs growth vs 2025.",
+          "sources": [
+            "https://passengerindex.com/tsa/2026/",
+            "https://passengerindex.com/tsa/2025/",
+            "https://thecompanychronicle.com/story/tsa-week-to-december-20-2026-down-3-7-percent-monday-down-8-9-percent"
+          ],
+          "researched_at": "2026-12-22T18:54:54Z"
+        },
+        {
+          "market_ticker": "KXTSAW-26DEC27-A2.50",
+          "question": "Will more than 2500000 people be **screened by the TSA** on average this week?",
+          "yes_means": "Above 2.5 million",
+          "rules": "If weekly average TSA airport screenings are above 2.5 million for the week ending December 27, 2026, according to the TSA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 38.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "Mon Dec 21 actual 2,635,582. 2026 running below 2025: week to Dec 13 -6.4%, week to Dec 20 -3.7%, Dec 21 -4.8% vs Christmas-aligned 2025 day. Aligning the other 6 days to 2025 by days-from-Christmas (2.795, 2.823, 2.236, 2.066, 2.716, 2.805M, Sunday C+2 bumped) and applying -4% to -5% gives a weekly average ~2.47-2.50M. Above 2.55M needs the gap to close to ~-2%; 2.60M+ needs growth vs 2025.",
+          "sources": [
+            "https://passengerindex.com/tsa/2026/",
+            "https://passengerindex.com/tsa/2025/",
+            "https://thecompanychronicle.com/story/tsa-week-to-december-20-2026-down-3-7-percent-monday-down-8-9-percent"
+          ],
+          "researched_at": "2026-12-22T18:54:54Z"
+        },
+        {
+          "market_ticker": "KXTSAW-26DEC27-A2.60",
+          "question": "Will more than 2600000 people be **screened by the TSA** on average this week?",
+          "yes_means": "Above 2.6 million",
+          "rules": "If weekly average TSA airport screenings are above 2.6 million for the week ending December 27, 2026, according to the TSA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 3.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "Mon Dec 21 actual 2,635,582. 2026 running below 2025: week to Dec 13 -6.4%, week to Dec 20 -3.7%, Dec 21 -4.8% vs Christmas-aligned 2025 day. Aligning the other 6 days to 2025 by days-from-Christmas (2.795, 2.823, 2.236, 2.066, 2.716, 2.805M, Sunday C+2 bumped) and applying -4% to -5% gives a weekly average ~2.47-2.50M. Above 2.55M needs the gap to close to ~-2%; 2.60M+ needs growth vs 2025.",
+          "sources": [
+            "https://passengerindex.com/tsa/2026/",
+            "https://passengerindex.com/tsa/2025/",
+            "https://thecompanychronicle.com/story/tsa-week-to-december-20-2026-down-3-7-percent-monday-down-8-9-percent"
+          ],
+          "researched_at": "2026-12-22T18:54:54Z"
+        },
+        {
+          "market_ticker": "KXTSAW-26DEC27-A2.65",
+          "question": "Will more than 2650000 people be **screened by the TSA** on average this week?",
+          "yes_means": "Above 2.65 million",
+          "rules": "If weekly average TSA airport screenings are above 2.65 million for the week ending December 27, 2026, according to the TSA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 2.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "Mon Dec 21 actual 2,635,582. 2026 running below 2025: week to Dec 13 -6.4%, week to Dec 20 -3.7%, Dec 21 -4.8% vs Christmas-aligned 2025 day. Aligning the other 6 days to 2025 by days-from-Christmas (2.795, 2.823, 2.236, 2.066, 2.716, 2.805M, Sunday C+2 bumped) and applying -4% to -5% gives a weekly average ~2.47-2.50M. Above 2.55M needs the gap to close to ~-2%; 2.60M+ needs growth vs 2025.",
+          "sources": [
+            "https://passengerindex.com/tsa/2026/",
+            "https://passengerindex.com/tsa/2025/",
+            "https://thecompanychronicle.com/story/tsa-week-to-december-20-2026-down-3-7-percent-monday-down-8-9-percent"
+          ],
+          "researched_at": "2026-12-22T18:54:54Z"
+        }
+      ]
+    },
+    {
+      "event_ticker": "KXAAAGASW-26DEC28",
+      "title": "US gas prices this week",
+      "category": "Economics",
+      "was_bet_on": {
+        "market_ticker": "KXAAAGASW-26DEC28-3.4000",
+        "side": "YES",
+        "result": "lost"
+      },
+      "markets_forecast": 17,
+      "average_error": 0.1162,
+      "markets": [
+        {
+          "market_ticker": "KXAAAGASW-26DEC28-3.3400",
+          "question": "Will average **gas prices** be above $3.3400?",
+          "yes_means": "Above 3.3400",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3400 on Dec 28, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 85.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://commoditynews.morgandowney.com/news/2026-12-21",
+            "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+            "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+          ],
+          "researched_at": "2026-12-22T18:54:54Z"
+        },
+        {
+          "market_ticker": "KXAAAGASW-26DEC28-3.3600",
+          "question": "Will average **gas prices** be above $3.3600?",
+          "yes_means": "Above 3.3600",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3600 on Dec 28, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 74.0,
+          "confidence": "low",
+          "outcome": "NO",
+          "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://commoditynews.morgandowney.com/news/2026-12-21",
+            "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+            "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+          ],
+          "researched_at": "2026-12-22T18:54:54Z"
+        },
+        {
+          "market_ticker": "KXAAAGASW-26DEC28-3.3800",
+          "question": "Will average **gas prices** be above $3.3800?",
+          "yes_means": "Above 3.3800",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3800 on Dec 28, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 60.0,
+          "confidence": "low",
+          "outcome": "NO",
+          "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://commoditynews.morgandowney.com/news/2026-12-21",
+            "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+            "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+          ],
+          "researched_at": "2026-12-22T18:54:54Z"
+        },
+        {
+          "market_ticker": "KXAAAGASW-26DEC28-3.4000",
+          "question": "Will average **gas prices** be above $3.4000?",
+          "yes_means": "Above 3.4000",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.4000 on Dec 28, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 45.0,
+          "confidence": "low",
+          "outcome": "NO",
+          "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://commoditynews.morgandowney.com/news/2026-12-21",
+            "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+            "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+          ],
+          "researched_at": "2026-12-22T18:54:54Z"
+        },
+        {
+          "market_ticker": "KXAAAGASW-26DEC28-3.4200",
+          "question": "Will average **gas prices** be above $3.4200?",
+          "yes_means": "Above 3.4200",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.4200 on Dec 28, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 30.0,
+          "confidence": "low",
+          "outcome": "NO",
+          "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://commoditynews.morgandowney.com/news/2026-12-21",
+            "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+            "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+          ],
+          "researched_at": "2026-12-22T18:54:54Z"
+        },
+        {
+          "market_ticker": "KXAAAGASW-26DEC28-3.4400",
+          "question": "Will average **gas prices** be above $3.4400?",
+          "yes_means": "Above 3.4400",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.4400 on Dec 28, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 17.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://commoditynews.morgandowney.com/news/2026-12-21",
+            "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+            "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+          ],
+          "researched_at": "2026-12-22T18:54:54Z"
+        },
+        {
+          "market_ticker": "KXAAAGASW-26DEC28-3.4600",
+          "question": "Will average **gas prices** be above $3.4600?",
+          "yes_means": "Above 3.4600",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.4600 on Dec 28, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 9.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://commoditynews.morgandowney.com/news/2026-12-21",
+            "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+            "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+          ],
+          "researched_at": "2026-12-22T18:54:54Z"
+        },
+        {
+          "market_ticker": "KXAAAGASW-26DEC28-3.3200",
+          "question": "Will average **gas prices** be above $3.3200?",
+          "yes_means": "Above 3.3200",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3200 on Dec 28, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 92.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "AAA national avg $3.3506 on Dec 22, up from $3.3403 Dec 21 after a multi-week slide (week ago $3.397). Wholesale turned: WTI/Brent jumped ~4% on Dec 16-17 on Gulf tanker attacks and held (WTI ~$81.6, RBOB Jan ~$2.45 on Dec 21-22), so retail-RBOB spread (~$0.90) is thin and retail should drift up with a lag. Median Dec 28 ~$3.39, SD ~5c; geopolitics can swing futures either way.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://commoditynews.morgandowney.com/news/2026-12-21",
+            "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+            "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+          ],
+          "researched_at": "2026-12-22T18:54:54Z"
+        }
+      ]
+    },
     {
       "event_ticker": "KXFOMCDISSENTCOUNT-26DEC",
       "title": "How many dissenting votes at the December Fed meeting?",
@@ -961,6 +1189,150 @@
       ]
     },
     {
+      "event_ticker": "KXRTTV-HAR",
+      "title": "Harry Potter and the Philosopher's Stone \u00b7 Rotten Tomatoes score",
+      "category": "Entertainment",
+      "was_bet_on": {
+        "market_ticker": "KXRTTV-HAR-80",
+        "side": "NO",
+        "result": "won"
+      },
+      "markets_forecast": 10,
+      "average_error": 0.0519,
+      "markets": [
+        {
+          "market_ticker": "KXRTTV-HAR-80",
+          "question": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+          "yes_means": "Above 80",
+          "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 80 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 62.0,
+          "confidence": "low",
+          "outcome": "NO",
+          "reasoning": "HBO season 1 premiered Dec 25; market reads the score Dec 28 10am ET. RT season page: 85% from 20 reviews (~14:00 UTC Dec 25), then 83% from 23 (19 fresh) by ~15:30-17:20 UTC; one outlet headlines 86%. Critics mostly positive (young leads), some call it a pointless remake; Metacritic ~71. Expect 35-60 reviews by Dec 28. Simulated mean ~82, sd ~6: above 80 ~62%, above 85 ~30%, above 90 ~4%.",
+          "sources": [
+            "https://collider.com/harry-potter-hbo-series-rotten-tomatoes-score/",
+            "https://www.yahoo.com/entertainment/tv/reviews/articles/harry-potter-tv-series-season-153230423.html",
+            "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-cast-pacing-1881893",
+            "https://www.nacionale.com/en/articles/is-hbo-harry-potter-series-good-reviews-critics-rotten-tomatoes"
+          ],
+          "researched_at": "2026-12-25T18:55:00Z"
+        },
+        {
+          "market_ticker": "KXRTTV-HAR-85",
+          "question": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+          "yes_means": "Above 85",
+          "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 85 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 30.0,
+          "confidence": "low",
+          "outcome": "NO",
+          "reasoning": "HBO season 1 premiered Dec 25; market reads the score Dec 28 10am ET. RT season page: 85% from 20 reviews (~14:00 UTC Dec 25), then 83% from 23 (19 fresh) by ~15:30-17:20 UTC; one outlet headlines 86%. Critics mostly positive (young leads), some call it a pointless remake; Metacritic ~71. Expect 35-60 reviews by Dec 28. Simulated mean ~82, sd ~6: above 80 ~62%, above 85 ~30%, above 90 ~4%.",
+          "sources": [
+            "https://collider.com/harry-potter-hbo-series-rotten-tomatoes-score/",
+            "https://www.yahoo.com/entertainment/tv/reviews/articles/harry-potter-tv-series-season-153230423.html",
+            "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-cast-pacing-1881893",
+            "https://www.nacionale.com/en/articles/is-hbo-harry-potter-series-good-reviews-critics-rotten-tomatoes"
+          ],
+          "researched_at": "2026-12-25T18:55:00Z"
+        },
+        {
+          "market_ticker": "KXRTTV-HAR-75",
+          "question": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+          "yes_means": "Above 75",
+          "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 75 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 82.0,
+          "confidence": "low",
+          "outcome": "YES",
+          "reasoning": "HBO season 1 premiered Dec 25; market reads the score Dec 28 10am ET. RT season page: 85% from 20 reviews (~14:00 UTC Dec 25), then 83% from 23 (19 fresh) by ~15:30-17:20 UTC; one outlet headlines 86%. Critics mostly positive (young leads), some call it a pointless remake; Metacritic ~71. Expect 35-60 reviews by Dec 28. Simulated mean ~82, sd ~6: above 80 ~62%, above 85 ~30%, above 90 ~4%.",
+          "sources": [
+            "https://collider.com/harry-potter-hbo-series-rotten-tomatoes-score/",
+            "https://www.yahoo.com/entertainment/tv/reviews/articles/harry-potter-tv-series-season-153230423.html",
+            "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-cast-pacing-1881893",
+            "https://www.nacionale.com/en/articles/is-hbo-harry-potter-series-good-reviews-critics-rotten-tomatoes"
+          ],
+          "researched_at": "2026-12-25T18:55:00Z"
+        },
+        {
+          "market_ticker": "KXRTTV-HAR-70",
+          "question": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+          "yes_means": "Above 70",
+          "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 70 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 92.0,
+          "confidence": "low",
+          "outcome": "YES",
+          "reasoning": "HBO season 1 premiered Dec 25; market reads the score Dec 28 10am ET. RT season page: 85% from 20 reviews (~14:00 UTC Dec 25), then 83% from 23 (19 fresh) by ~15:30-17:20 UTC; one outlet headlines 86%. Critics mostly positive (young leads), some call it a pointless remake; Metacritic ~71. Expect 35-60 reviews by Dec 28. Simulated mean ~82, sd ~6: above 80 ~62%, above 85 ~30%, above 90 ~4%.",
+          "sources": [
+            "https://collider.com/harry-potter-hbo-series-rotten-tomatoes-score/",
+            "https://www.yahoo.com/entertainment/tv/reviews/articles/harry-potter-tv-series-season-153230423.html",
+            "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-cast-pacing-1881893",
+            "https://www.nacionale.com/en/articles/is-hbo-harry-potter-series-good-reviews-critics-rotten-tomatoes"
+          ],
+          "researched_at": "2026-12-25T18:55:00Z"
+        },
+        {
+          "market_ticker": "KXRTTV-HAR-65",
+          "question": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+          "yes_means": "Above 65",
+          "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 65 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 96.0,
+          "confidence": "low",
+          "outcome": "YES",
+          "reasoning": "HBO season 1 premiered Dec 25; market reads the score Dec 28 10am ET. RT season page: 85% from 20 reviews (~14:00 UTC Dec 25), then 83% from 23 (19 fresh) by ~15:30-17:20 UTC; one outlet headlines 86%. Critics mostly positive (young leads), some call it a pointless remake; Metacritic ~71. Expect 35-60 reviews by Dec 28. Simulated mean ~82, sd ~6: above 80 ~62%, above 85 ~30%, above 90 ~4%.",
+          "sources": [
+            "https://collider.com/harry-potter-hbo-series-rotten-tomatoes-score/",
+            "https://www.yahoo.com/entertainment/tv/reviews/articles/harry-potter-tv-series-season-153230423.html",
+            "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-cast-pacing-1881893",
+            "https://www.nacionale.com/en/articles/is-hbo-harry-potter-series-good-reviews-critics-rotten-tomatoes"
+          ],
+          "researched_at": "2026-12-25T18:55:00Z"
+        },
+        {
+          "market_ticker": "KXRTTV-HAR-90",
+          "question": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+          "yes_means": "Above 90",
+          "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 90 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 4.0,
+          "confidence": "low",
+          "outcome": "NO",
+          "reasoning": "HBO season 1 premiered Dec 25; market reads the score Dec 28 10am ET. RT season page: 85% from 20 reviews (~14:00 UTC Dec 25), then 83% from 23 (19 fresh) by ~15:30-17:20 UTC; one outlet headlines 86%. Critics mostly positive (young leads), some call it a pointless remake; Metacritic ~71. Expect 35-60 reviews by Dec 28. Simulated mean ~82, sd ~6: above 80 ~62%, above 85 ~30%, above 90 ~4%.",
+          "sources": [
+            "https://collider.com/harry-potter-hbo-series-rotten-tomatoes-score/",
+            "https://www.yahoo.com/entertainment/tv/reviews/articles/harry-potter-tv-series-season-153230423.html",
+            "https://www.ibtimes.com.au/hbo-harry-potter-series-reviews-cast-pacing-1881893",
+            "https://www.nacionale.com/en/articles/is-hbo-harry-potter-series-good-reviews-critics-rotten-tomatoes"
+          ],
+          "researched_at": "2026-12-25T18:55:00Z"
+        },
+        {
+          "market_ticker": "KXRTTV-HAR-60",
+          "question": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+          "yes_means": "Above 60",
+          "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 60 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 97.0,
+          "confidence": "low",
+          "outcome": "YES",
+          "reasoning": "Tail strike. HBO Harry Potter S1 at 83% (19/23) on Dec 25 after an 85% debut; simulated Dec 28 score ~82 (sd ~6). See the 75/80/85 entries for full reasoning.",
+          "sources": [
+            "https://collider.com/harry-potter-hbo-series-rotten-tomatoes-score/"
+          ],
+          "researched_at": "2026-12-25T18:55:00Z"
+        },
+        {
+          "market_ticker": "KXRTTV-HAR-45",
+          "question": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+          "yes_means": "Above 45",
+          "rules": "If Harry Potter and the Philosopher's Stone has a Tomatometer score of above 45 on Dec 28, 2026 at 10:00AM ET, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 98.0,
+          "confidence": "low",
+          "outcome": "YES",
+          "reasoning": "Tail strike. HBO Harry Potter S1 at 83% (19/23) on Dec 25 after an 85% debut; simulated Dec 28 score ~82 (sd ~6). See the 75/80/85 entries for full reasoning.",
+          "sources": [
+            "https://collider.com/harry-potter-hbo-series-rotten-tomatoes-score/"
+          ],
+          "researched_at": "2026-12-25T18:55:00Z"
+        }
+      ]
+    },
+    {
       "event_ticker": "KXNETFLIXRANKSHOW-26DEC14",
       "title": "Top US Netflix Show this week?",
       "category": "Entertainment",
@@ -1278,6 +1650,68 @@
             "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
           ],
           "researched_at": "2026-12-11T18:59:24Z"
+        }
+      ]
+    },
+    {
+      "event_ticker": "KXAAAGASWNJ-26DEC28",
+      "title": "New Jersey gas prices this week",
+      "category": "Economics",
+      "was_bet_on": {
+        "market_ticker": "KXAAAGASWNJ-26DEC28-3.3600",
+        "side": "YES",
+        "result": "won"
+      },
+      "markets_forecast": 3,
+      "average_error": 0.0456,
+      "markets": [
+        {
+          "market_ticker": "KXAAAGASWNJ-26DEC28-3.3800",
+          "question": "Will average **gas prices** be above $3.3800?",
+          "yes_means": "Above 3.3800",
+          "rules": "If average regular gas prices for New Jersey are strictly greater than $3.3800 on Dec 28, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 64.0,
+          "confidence": "low",
+          "outcome": "YES",
+          "reasoning": "AAA New Jersey avg $3.3957 on Dec 24 (yesterday 3.3998, week ago 3.4420, month ago 3.7881). Declines are slowing (-0.4c on the last day vs ~-0.7c/day before). NY Harbor RBOB rose ~14c since Dec 14 (to $2.4771 on Dec 23), squeezing NJ retail margins, so a bottom is likely within days. If the -0.4c/day pace persisted 4 more days NJ would be ~$3.379; a stall leaves ~$3.39. Center ~$3.387, sd ~1.5c.",
+          "sources": [
+            "https://gasprices.aaa.com/?state=NJ",
+            "https://edgeconsultancykw.com/commodities-wrap-23-december-2026",
+            "https://buttondown.com/bertbeck/archive/energy-edge-after-market-recap-monday-december-14/"
+          ],
+          "researched_at": "2026-12-24T18:53:40Z"
+        },
+        {
+          "market_ticker": "KXAAAGASWNJ-26DEC28-3.3600",
+          "question": "Will average **gas prices** be above $3.3600?",
+          "yes_means": "Above 3.3600",
+          "rules": "If average regular gas prices for New Jersey are strictly greater than $3.3600 on Dec 28, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 92.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "AAA New Jersey avg $3.3957 on Dec 24 (yesterday 3.3998, week ago 3.4420, month ago 3.7881). Declines are slowing (-0.4c on the last day vs ~-0.7c/day before). NY Harbor RBOB rose ~14c since Dec 14 (to $2.4771 on Dec 23), squeezing NJ retail margins, so a bottom is likely within days. If the -0.4c/day pace persisted 4 more days NJ would be ~$3.379; a stall leaves ~$3.39. Center ~$3.387, sd ~1.5c.",
+          "sources": [
+            "https://gasprices.aaa.com/?state=NJ",
+            "https://edgeconsultancykw.com/commodities-wrap-23-december-2026",
+            "https://buttondown.com/bertbeck/archive/energy-edge-after-market-recap-monday-december-14/"
+          ],
+          "researched_at": "2026-12-24T18:53:40Z"
+        },
+        {
+          "market_ticker": "KXAAAGASWNJ-26DEC28-3.3400",
+          "question": "Will average **gas prices** be above $3.3400?",
+          "yes_means": "Above 3.3400",
+          "rules": "If average regular gas prices for New Jersey are strictly greater than $3.3400 on Dec 28, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 97.0,
+          "confidence": "high",
+          "outcome": "YES",
+          "reasoning": "AAA New Jersey avg $3.3957 on Dec 24 (yesterday 3.3998, week ago 3.4420, month ago 3.7881). Declines are slowing (-0.4c on the last day vs ~-0.7c/day before). NY Harbor RBOB rose ~14c since Dec 14 (to $2.4771 on Dec 23), squeezing NJ retail margins, so a bottom is likely within days. If the -0.4c/day pace persisted 4 more days NJ would be ~$3.379; a stall leaves ~$3.39. Center ~$3.387, sd ~1.5c.",
+          "sources": [
+            "https://gasprices.aaa.com/?state=NJ",
+            "https://edgeconsultancykw.com/commodities-wrap-23-december-2026",
+            "https://buttondown.com/bertbeck/archive/energy-edge-after-market-recap-monday-december-14/"
+          ],
+          "researched_at": "2026-12-24T18:53:40Z"
         }
       ]
     },
@@ -1647,430 +2081,6 @@
             "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
           ],
           "researched_at": "2026-12-19T18:53:14Z"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXCPICORE-26NOV",
-      "title": "Core CPI in November",
-      "category": "Economics",
-      "was_bet_on": {
-        "market_ticker": "KXCPICORE-26NOV-T0.2",
-        "side": "NO",
-        "result": "won"
-      },
-      "markets_forecast": 5,
-      "average_error": 0.0335,
-      "markets": [
-        {
-          "market_ticker": "KXCPICORE-26NOV-T0.2",
-          "question": "Will CPI Core rise more than 0.2% in November?",
-          "yes_means": "Above 0.2%",
-          "rules": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.2%, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 30.0,
-          "confidence": "medium",
-          "outcome": "NO",
-          "reasoning": "Consensus core MoM 0.2% (range 0.1-0.3). Unrounded: Goldman 0.16, Citi 0.16 (risk to 0.1), DB 0.22, Credit Agricole 0.24, BofA 0.26, Cleveland Fed nowcast 0.21. Modeled unrounded core ~N(0.205, 0.085); YES needs the one-decimal print above the threshold, so 'above 0.1' needs >=0.15 unrounded and 'above 0.2' needs >=0.25. Airfares up, used cars and health insurance down per GS; Oct was 0.3.",
-          "sources": [
-            "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
-            "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
-            "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
-          ],
-          "researched_at": "2026-12-09T18:51:00Z"
-        },
-        {
-          "market_ticker": "KXCPICORE-26NOV-T0.1",
-          "question": "Will CPI Core rise more than 0.1% in November?",
-          "yes_means": "Above 0.1%",
-          "rules": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.1%, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 73.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "Consensus core MoM 0.2% (range 0.1-0.3). Unrounded: Goldman 0.16, Citi 0.16 (risk to 0.1), DB 0.22, Credit Agricole 0.24, BofA 0.26, Cleveland Fed nowcast 0.21. Modeled unrounded core ~N(0.205, 0.085); YES needs the one-decimal print above the threshold, so 'above 0.1' needs >=0.15 unrounded and 'above 0.2' needs >=0.25. Airfares up, used cars and health insurance down per GS; Oct was 0.3.",
-          "sources": [
-            "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
-            "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
-            "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
-          ],
-          "researched_at": "2026-12-09T18:51:00Z"
-        },
-        {
-          "market_ticker": "KXCPICORE-26NOV-T0.3",
-          "question": "Will CPI Core rise more than 0.3% in November?",
-          "yes_means": "Above 0.3%",
-          "rules": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.3%, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 5.0,
-          "confidence": "medium",
-          "outcome": "NO",
-          "reasoning": "Consensus core MoM 0.2% (range 0.1-0.3). Unrounded: Goldman 0.16, Citi 0.16 (risk to 0.1), DB 0.22, Credit Agricole 0.24, BofA 0.26, Cleveland Fed nowcast 0.21. Modeled unrounded core ~N(0.205, 0.085); YES needs the one-decimal print above the threshold, so 'above 0.1' needs >=0.15 unrounded and 'above 0.2' needs >=0.25. Airfares up, used cars and health insurance down per GS; Oct was 0.3.",
-          "sources": [
-            "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
-            "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
-            "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
-          ],
-          "researched_at": "2026-12-09T18:51:00Z"
-        },
-        {
-          "market_ticker": "KXCPICORE-26NOV-T0.0",
-          "question": "Will CPI Core rise more than 0.0% in November?",
-          "yes_means": "Above 0.0%",
-          "rules": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.0%, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 96.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "Consensus core MoM 0.2% (range 0.1-0.3). Unrounded: Goldman 0.16, Citi 0.16 (risk to 0.1), DB 0.22, Credit Agricole 0.24, BofA 0.26, Cleveland Fed nowcast 0.21. Modeled unrounded core ~N(0.205, 0.085); YES needs the one-decimal print above the threshold, so 'above 0.1' needs >=0.15 unrounded and 'above 0.2' needs >=0.25. Airfares up, used cars and health insurance down per GS; Oct was 0.3.",
-          "sources": [
-            "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
-            "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
-            "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
-          ],
-          "researched_at": "2026-12-09T18:51:00Z"
-        },
-        {
-          "market_ticker": "KXCPICORE-26NOV-T0.4",
-          "question": "Will CPI Core rise more than 0.4% in November?",
-          "yes_means": "Above 0.4%",
-          "rules": "If the seasonally adjusted Consumer Price Index for All Urban Consumers: All Items less Food and Energy for November 2026, as published by the Bureau of Labor Statistics, increases by above 0.4%, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 2.0,
-          "confidence": "medium",
-          "outcome": "NO",
-          "reasoning": "Consensus core MoM 0.2% (range 0.1-0.3). Unrounded: Goldman 0.16, Citi 0.16 (risk to 0.1), DB 0.22, Credit Agricole 0.24, BofA 0.26, Cleveland Fed nowcast 0.21. Modeled unrounded core ~N(0.205, 0.085); YES needs the one-decimal print above the threshold, so 'above 0.1' needs >=0.15 unrounded and 'above 0.2' needs >=0.25. Airfares up, used cars and health insurance down per GS; Oct was 0.3.",
-          "sources": [
-            "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
-            "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base",
-            "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
-          ],
-          "researched_at": "2026-12-09T18:51:00Z"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXPCEHEAD-26DEC23",
-      "title": "Headline PCE inflation in November",
-      "category": "Economics",
-      "was_bet_on": {
-        "market_ticker": "KXPCEHEAD-26DEC23-T0.0",
-        "side": "NO",
-        "result": "lost"
-      },
-      "markets_forecast": 8,
-      "average_error": 0.032,
-      "markets": [
-        {
-          "market_ticker": "KXPCEHEAD-26DEC23-T0.0",
-          "question": "Will headline PCE inflation for November 2026 be above 0.0%?",
-          "yes_means": "Above 0.0%",
-          "rules": "If headline PCE inflation for November 2026 is above 0.0%, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 50.0,
-          "confidence": "low",
-          "outcome": "YES",
-          "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.0%.",
-          "sources": [
-            "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
-            "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
-            "https://www.newsquawk.com/headlines/pce-forecasts"
-          ],
-          "researched_at": "2026-12-20T18:50:54Z"
-        },
-        {
-          "market_ticker": "KXPCEHEAD-26DEC23-T0.1",
-          "question": "Will headline PCE inflation for November 2026 be above 0.1%?",
-          "yes_means": "Above 0.1%",
-          "rules": "If headline PCE inflation for November 2026 is above 0.1%, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 6.0,
-          "confidence": "high",
-          "outcome": "NO",
-          "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.1%.",
-          "sources": [
-            "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
-            "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
-            "https://www.newsquawk.com/headlines/pce-forecasts"
-          ],
-          "researched_at": "2026-12-20T18:50:54Z"
-        },
-        {
-          "market_ticker": "KXPCEHEAD-26DEC23-T0.2",
-          "question": "Will headline PCE inflation for November 2026 be above 0.2%?",
-          "yes_means": "Above 0.2%",
-          "rules": "If headline PCE inflation for November 2026 is above 0.2%, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 2.0,
-          "confidence": "high",
-          "outcome": "NO",
-          "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.2%.",
-          "sources": [
-            "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
-            "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
-            "https://www.newsquawk.com/headlines/pce-forecasts"
-          ],
-          "researched_at": "2026-12-20T18:50:54Z"
-        },
-        {
-          "market_ticker": "KXPCEHEAD-26DEC23-T0.3",
-          "question": "Will headline PCE inflation for November 2026 be above 0.3%?",
-          "yes_means": "Above 0.3%",
-          "rules": "If headline PCE inflation for November 2026 is above 0.3%, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 2.0,
-          "confidence": "high",
-          "outcome": "NO",
-          "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.3%.",
-          "sources": [
-            "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
-            "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
-            "https://www.newsquawk.com/headlines/pce-forecasts"
-          ],
-          "researched_at": "2026-12-20T18:50:54Z"
-        },
-        {
-          "market_ticker": "KXPCEHEAD-26DEC23-T0.4",
-          "question": "Will headline PCE inflation for November 2026 be above 0.4%?",
-          "yes_means": "Above 0.4%",
-          "rules": "If headline PCE inflation for November 2026 is above 0.4%, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 2.0,
-          "confidence": "high",
-          "outcome": "NO",
-          "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.4%.",
-          "sources": [
-            "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
-            "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
-            "https://www.newsquawk.com/headlines/pce-forecasts"
-          ],
-          "researched_at": "2026-12-20T18:50:54Z"
-        },
-        {
-          "market_ticker": "KXPCEHEAD-26DEC23-T0.5",
-          "question": "Will headline PCE inflation for November 2026 be above 0.5%?",
-          "yes_means": "Above 0.5%",
-          "rules": "If headline PCE inflation for November 2026 is above 0.5%, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 2.0,
-          "confidence": "high",
-          "outcome": "NO",
-          "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.5%.",
-          "sources": [
-            "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
-            "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
-            "https://www.newsquawk.com/headlines/pce-forecasts"
-          ],
-          "researched_at": "2026-12-20T18:50:54Z"
-        },
-        {
-          "market_ticker": "KXPCEHEAD-26DEC23-T0.6",
-          "question": "Will headline PCE inflation for November 2026 be above 0.6%?",
-          "yes_means": "Above 0.6%",
-          "rules": "If headline PCE inflation for November 2026 is above 0.6%, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 2.0,
-          "confidence": "high",
-          "outcome": "NO",
-          "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.6%.",
-          "sources": [
-            "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
-            "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
-            "https://www.newsquawk.com/headlines/pce-forecasts"
-          ],
-          "researched_at": "2026-12-20T18:50:54Z"
-        },
-        {
-          "market_ticker": "KXPCEHEAD-26DEC23-T0.7",
-          "question": "Will headline PCE inflation for November 2026 be above 0.7%?",
-          "yes_means": "Above 0.7%",
-          "rules": "If headline PCE inflation for November 2026 is above 0.7%, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 2.0,
-          "confidence": "high",
-          "outcome": "NO",
-          "reasoning": "Nov CPI -0.08% m/m with gasoline -8.6% SA, energy -4.6%, food at home +0.6%. Headline PCE estimates: Cleveland Fed nowcast 0.06, Wells Fargo 0.04 unrounded, Oxford 0.1 rounded. Bottom-up (core ~0.24 x0.88, food +0.05, energy ~-0.2) gives ~0.05-0.07. Print of 0.1 needs >=0.05 unrounded: a coin flip. Above 0.7%.",
-          "sources": [
-            "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
-            "https://fxstreet.com/analysis/economics-week-ahead-202612181821",
-            "https://www.newsquawk.com/headlines/pce-forecasts"
-          ],
-          "researched_at": "2026-12-20T18:50:54Z"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXTGAW-26DEC21",
-      "title": "US Treasury cash balance on December 18, 2026",
-      "category": "Economics",
-      "was_bet_on": {
-        "market_ticker": "KXTGAW-26DEC21-T900",
-        "side": "YES",
-        "result": "won"
-      },
-      "markets_forecast": 5,
-      "average_error": 0.0165,
-      "markets": [
-        {
-          "market_ticker": "KXTGAW-26DEC21-T900",
-          "question": "Will the Treasury General Account closing balance for December 18, 2026 be above $900 billion?",
-          "yes_means": "Above $900 billion",
-          "rules": "If the Treasury General Account closing balance for December 18, 2026 is above $900 billion, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 72.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "DTS: TGA closed $902.93B on Thu Dec 17 (Dec 15: $935.7B). Fri Dec 18 has no regular bill/coupon settlement (next 17-wk bill settles Dec 22), so the change is just taxes minus spending; the previous Friday (Dec 11) was +$5.9B, and corporate tax receipts trail the Dec 15 date. Expect net about +$5B +/- $10B. Above $900B needs net > -$2.9B; lower strikes need a big outflow.",
-          "sources": [
-            "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261217.pdf",
-            "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261211.pdf",
-            "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261216_1.pdf"
-          ],
-          "researched_at": "2026-12-19T18:53:14Z"
-        },
-        {
-          "market_ticker": "KXTGAW-26DEC21-T875",
-          "question": "Will the Treasury General Account closing balance for December 18, 2026 be above $875 billion?",
-          "yes_means": "Above $875 billion",
-          "rules": "If the Treasury General Account closing balance for December 18, 2026 is above $875 billion, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 95.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "DTS: TGA closed $902.93B on Thu Dec 17 (Dec 15: $935.7B). Fri Dec 18 has no regular bill/coupon settlement (next 17-wk bill settles Dec 22), so the change is just taxes minus spending; the previous Friday (Dec 11) was +$5.9B, and corporate tax receipts trail the Dec 15 date. Expect net about +$5B +/- $10B. Above $900B needs net > -$2.9B; lower strikes need a big outflow.",
-          "sources": [
-            "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261217.pdf",
-            "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261211.pdf",
-            "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261216_1.pdf"
-          ],
-          "researched_at": "2026-12-19T18:53:14Z"
-        },
-        {
-          "market_ticker": "KXTGAW-26DEC21-T850",
-          "question": "Will the Treasury General Account closing balance for December 18, 2026 be above $850 billion?",
-          "yes_means": "Above $850 billion",
-          "rules": "If the Treasury General Account closing balance for December 18, 2026 is above $850 billion, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 97.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "DTS: TGA closed $902.93B on Thu Dec 17 (Dec 15: $935.7B). Fri Dec 18 has no regular bill/coupon settlement (next 17-wk bill settles Dec 22), so the change is just taxes minus spending; the previous Friday (Dec 11) was +$5.9B, and corporate tax receipts trail the Dec 15 date. Expect net about +$5B +/- $10B. Above $900B needs net > -$2.9B; lower strikes need a big outflow.",
-          "sources": [
-            "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261217.pdf",
-            "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261211.pdf",
-            "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261216_1.pdf"
-          ],
-          "researched_at": "2026-12-19T18:53:14Z"
-        },
-        {
-          "market_ticker": "KXTGAW-26DEC21-T725",
-          "question": "Will the Treasury General Account closing balance for December 18, 2026 be above $725 billion?",
-          "yes_means": "Above $725 billion",
-          "rules": "If the Treasury General Account closing balance for December 18, 2026 is above $725 billion, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 98.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "DTS: TGA closed $902.93B on Thu Dec 17 (Dec 15: $935.7B). Fri Dec 18 has no regular bill/coupon settlement (next 17-wk bill settles Dec 22), so the change is just taxes minus spending; the previous Friday (Dec 11) was +$5.9B, and corporate tax receipts trail the Dec 15 date. Expect net about +$5B +/- $10B. Above $900B needs net > -$2.9B; lower strikes need a big outflow.",
-          "sources": [
-            "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261217.pdf",
-            "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261211.pdf",
-            "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261216_1.pdf"
-          ],
-          "researched_at": "2026-12-19T18:53:14Z"
-        },
-        {
-          "market_ticker": "KXTGAW-26DEC21-T750",
-          "question": "Will the Treasury General Account closing balance for December 18, 2026 be above $750 billion?",
-          "yes_means": "Above $750 billion",
-          "rules": "If the Treasury General Account closing balance for December 18, 2026 is above $750 billion, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 98.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "DTS: TGA closed $902.93B on Thu Dec 17 (Dec 15: $935.7B). Fri Dec 18 has no regular bill/coupon settlement (next 17-wk bill settles Dec 22), so the change is just taxes minus spending; the previous Friday (Dec 11) was +$5.9B, and corporate tax receipts trail the Dec 15 date. Expect net about +$5B +/- $10B. Above $900B needs net > -$2.9B; lower strikes need a big outflow.",
-          "sources": [
-            "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261217.pdf",
-            "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261211.pdf",
-            "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261216_1.pdf"
-          ],
-          "researched_at": "2026-12-19T18:53:14Z"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXCBDSWISS-26DEC10",
-      "title": "Swiss National Bank rate decision in December",
-      "category": "Economics",
-      "was_bet_on": {
-        "market_ticker": "KXCBDSWISS-26DEC10-H25",
-        "side": "NO",
-        "result": "won"
-      },
-      "markets_forecast": 5,
-      "average_error": 0.0026,
-      "markets": [
-        {
-          "market_ticker": "KXCBDSWISS-26DEC10-HOLD",
-          "question": "Will the Swiss National Bank maintain the current rate at the December monetary policy assessment?",
-          "yes_means": "Maintain current rate",
-          "rules": "If the Swiss National Bank takes the action of maintain current rate at its December monetary policy assessment, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 91.0,
-          "confidence": "high",
-          "outcome": "YES",
-          "reasoning": "Policy rate 0%. Nov CPI 1.4% y/y (core 0.6%), m/m -0.3%, inside 0-2% target; FSO data seen as changing nothing. Nomura: hold at 0% until end-2027; Rabobank (Dec 7): steady at zero, SNB comfortable with weaker franc. No economist I found expects a move. Hold at 0% strongly favored.",
-          "sources": [
-            "https://www.fxstreet.com/news/swiss-national-bank-no-rate-hikes-expected-before-2028-nomura-202612040719",
-            "https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-safe-haven-lags-peers-as-snb-stays-cautious-rabobank-202612071217",
-            "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/"
-          ],
-          "researched_at": "2026-12-07T18:52:49Z"
-        },
-        {
-          "market_ticker": "KXCBDSWISS-26DEC10-H25",
-          "question": "Will the Swiss National Bank hike 1-25bps at the December monetary policy assessment?",
-          "yes_means": "Hike 1-25bps",
-          "rules": "If the Swiss National Bank takes the action of hike 1-25bps at its December monetary policy assessment, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 7.0,
-          "confidence": "medium",
-          "outcome": "NO",
-          "reasoning": "Policy rate 0%. Nov CPI 1.4% y/y (core 0.6%), m/m -0.3%, inside 0-2% target; FSO data seen as changing nothing. Nomura: hold at 0% until end-2027; Rabobank (Dec 7): steady at zero, SNB comfortable with weaker franc. No economist I found expects a move. Hike tail: energy-driven inflation earlier in 2026.",
-          "sources": [
-            "https://www.fxstreet.com/news/swiss-national-bank-no-rate-hikes-expected-before-2028-nomura-202612040719",
-            "https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-safe-haven-lags-peers-as-snb-stays-cautious-rabobank-202612071217",
-            "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/"
-          ],
-          "researched_at": "2026-12-07T18:52:49Z"
-        },
-        {
-          "market_ticker": "KXCBDSWISS-26DEC10-C25",
-          "question": "Will the Swiss National Bank cut 1-25bps at the December monetary policy assessment?",
-          "yes_means": "Cut 1-25bps",
-          "rules": "If the Swiss National Bank takes the action of cut 1-25bps at its December monetary policy assessment, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 1.0,
-          "confidence": "high",
-          "outcome": "NO",
-          "reasoning": "Policy rate 0%. Nov CPI 1.4% y/y (core 0.6%), m/m -0.3%, inside 0-2% target; FSO data seen as changing nothing. Nomura: hold at 0% until end-2027; Rabobank (Dec 7): steady at zero, SNB comfortable with weaker franc. No economist I found expects a move. SNB reluctant to go negative; inflation 1.4%.",
-          "sources": [
-            "https://www.fxstreet.com/news/swiss-national-bank-no-rate-hikes-expected-before-2028-nomura-202612040719",
-            "https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-safe-haven-lags-peers-as-snb-stays-cautious-rabobank-202612071217",
-            "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/"
-          ],
-          "researched_at": "2026-12-07T18:52:49Z"
-        },
-        {
-          "market_ticker": "KXCBDSWISS-26DEC10-H25P",
-          "question": "Will the Swiss National Bank hike more than 25bps at the December monetary policy assessment?",
-          "yes_means": "Hike more than 25bps",
-          "rules": "If the Swiss National Bank takes the action of hike more than 25bps at its December monetary policy assessment, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 0.5,
-          "confidence": "high",
-          "outcome": "NO",
-          "reasoning": "Policy rate 0%. Nov CPI 1.4% y/y (core 0.6%), m/m -0.3%, inside 0-2% target; FSO data seen as changing nothing. Nomura: hold at 0% until end-2027; Rabobank (Dec 7): steady at zero, SNB comfortable with weaker franc. No economist I found expects a move. No case for >25bp.",
-          "sources": [
-            "https://www.fxstreet.com/news/swiss-national-bank-no-rate-hikes-expected-before-2028-nomura-202612040719",
-            "https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-safe-haven-lags-peers-as-snb-stays-cautious-rabobank-202612071217",
-            "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/"
-          ],
-          "researched_at": "2026-12-07T18:52:49Z"
-        },
-        {
-          "market_ticker": "KXCBDSWISS-26DEC10-C25P",
-          "question": "Will the Swiss National Bank cut more than 25bps at the December monetary policy assessment?",
-          "yes_means": "Cut more than 25bps",
-          "rules": "If the Swiss National Bank takes the action of cut more than 25bps at its December monetary policy assessment, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 0.5,
-          "confidence": "high",
-          "outcome": "NO",
-          "reasoning": "Policy rate 0%. Nov CPI 1.4% y/y (core 0.6%), m/m -0.3%, inside 0-2% target; FSO data seen as changing nothing. Nomura: hold at 0% until end-2027; Rabobank (Dec 7): steady at zero, SNB comfortable with weaker franc. No economist I found expects a move. Not in play.",
-          "sources": [
-            "https://www.fxstreet.com/news/swiss-national-bank-no-rate-hikes-expected-before-2028-nomura-202612040719",
-            "https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-safe-haven-lags-peers-as-snb-stays-cautious-rabobank-202612071217",
-            "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/"
-          ],
-          "researched_at": "2026-12-07T18:52:49Z"
         }
       ]
     }
