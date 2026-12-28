@@ -1,11 +1,7 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-28",
  "note": "The list of bots shown on the dashboard's home page. Edited by hand; it changes no decision.",
  "waiting_on_you": [
-  {
-   "text": "Run a second usage test, of version 2's research (it saves nothing): note Settings › Usage just before and after it and tell Claude the numbers. Until January 3, a holiday promotion makes usage go twice as far.",
-   "bot": "bot1-v2"
-  },
   {
    "text": "Approve the switch to version 2 once it is built and tested. Switching restarts the 150-bet count at 0.",
    "bot": "bot1-v2"
@@ -72,7 +68,11 @@
      "state": "Done"
     },
     {
-     "text": "Usage test of version 2's research (saves nothing)",
+     "text": "Usage test: 20 events for about 5 session points (version 1: 8 events for 7)",
+     "state": "Done"
+    },
+    {
+     "text": "Fixes from the usage test: oil and currency numbers, every market's line, blocking odds sites in searches",
      "state": "To do"
     },
     {
