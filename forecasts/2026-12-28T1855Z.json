@@ -1,0 +1,770 @@
+{
+  "made_at": "2026-12-28T18:55:40Z",
+  "instructions_version": "v1",
+  "candidates_generated_at": "2026-12-28T11:45:00Z",
+  "dry_run": false,
+  "forecasts": [
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-RAI",
+      "prob_yes": 0.64,
+      "confidence": "medium",
+      "reasoning": "Week Dec 21-27 = FlixPatrol US lists Dec 22-28 (lists reflect prior-day viewing). Raising the Cannons #1 Dec 22-25, #2 Dec 26-27; Emily in Paris S6 (out Dec 24, 6.0h) #2 Dec 25, #1 Dec 26-28. Emily even lost its first full day to Cannons, so it must beat Cannons by ~2x on its 3 #1 days to overcome Cannons' 3 solo days. Emily skews international (S5 #1 in 24 countries, US share modest); Cannons is US-centric (6.2h, 3.3M global views in 3 days). Gabriel Iglesias special is #3-4.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/raising-the-cannons/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-EMI",
+      "prob_yes": 0.32,
+      "confidence": "medium",
+      "reasoning": "Week Dec 21-27 = FlixPatrol US lists Dec 22-28 (lists reflect prior-day viewing). Raising the Cannons #1 Dec 22-25, #2 Dec 26-27; Emily in Paris S6 (out Dec 24, 6.0h) #2 Dec 25, #1 Dec 26-28. Emily even lost its first full day to Cannons, so it must beat Cannons by ~2x on its 3 #1 days to overcome Cannons' 3 solo days. Emily skews international (S5 #1 in 24 countries, US share modest); Cannons is US-centric (6.2h, 3.3M global views in 3 days). Gabriel Iglesias special is #3-4.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/raising-the-cannons/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-GAB",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "Week Dec 21-27 = FlixPatrol US lists Dec 22-28 (lists reflect prior-day viewing). Raising the Cannons #1 Dec 22-25, #2 Dec 26-27; Emily in Paris S6 (out Dec 24, 6.0h) #2 Dec 25, #1 Dec 26-28. Emily even lost its first full day to Cannons, so it must beat Cannons by ~2x on its 3 #1 days to overcome Cannons' 3 solo days. Emily skews international (S5 #1 in 24 countries, US share modest); Cannons is US-centric (6.2h, 3.3M global views in 3 days). Gabriel Iglesias special is #3-4.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/raising-the-cannons/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-THE",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "Week Dec 21-27 = FlixPatrol US lists Dec 22-28 (lists reflect prior-day viewing). Raising the Cannons #1 Dec 22-25, #2 Dec 26-27; Emily in Paris S6 (out Dec 24, 6.0h) #2 Dec 25, #1 Dec 26-28. Emily even lost its first full day to Cannons, so it must beat Cannons by ~2x on its 3 #1 days to overcome Cannons' 3 solo days. Emily skews international (S5 #1 in 24 countries, US share modest); Cannons is US-centric (6.2h, 3.3M global views in 3 days). Gabriel Iglesias special is #3-4.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/raising-the-cannons/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-MSR",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "Week Dec 21-27 = FlixPatrol US lists Dec 22-28 (lists reflect prior-day viewing). Raising the Cannons #1 Dec 22-25, #2 Dec 26-27; Emily in Paris S6 (out Dec 24, 6.0h) #2 Dec 25, #1 Dec 26-28. Emily even lost its first full day to Cannons, so it must beat Cannons by ~2x on its 3 #1 days to overcome Cannons' 3 solo days. Emily skews international (S5 #1 in 24 countries, US share modest); Cannons is US-centric (6.2h, 3.3M global views in 3 days). Gabriel Iglesias special is #3-4.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/raising-the-cannons/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-PRI",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "Week Dec 21-27 = FlixPatrol US lists Dec 22-28 (lists reflect prior-day viewing). Raising the Cannons #1 Dec 22-25, #2 Dec 26-27; Emily in Paris S6 (out Dec 24, 6.0h) #2 Dec 25, #1 Dec 26-28. Emily even lost its first full day to Cannons, so it must beat Cannons by ~2x on its 3 #1 days to overcome Cannons' 3 solo days. Emily skews international (S5 #1 in 24 countries, US share modest); Cannons is US-centric (6.2h, 3.3M global views in 3 days). Gabriel Iglesias special is #3-4.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/raising-the-cannons/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-THEH",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "Week Dec 21-27 = FlixPatrol US lists Dec 22-28 (lists reflect prior-day viewing). Raising the Cannons #1 Dec 22-25, #2 Dec 26-27; Emily in Paris S6 (out Dec 24, 6.0h) #2 Dec 25, #1 Dec 26-28. Emily even lost its first full day to Cannons, so it must beat Cannons by ~2x on its 3 #1 days to overcome Cannons' 3 solo days. Emily skews international (S5 #1 in 24 countries, US share modest); Cannons is US-centric (6.2h, 3.3M global views in 3 days). Gabriel Iglesias special is #3-4.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/raising-the-cannons/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOW-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOW-26DEC28-WWE",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "Week Dec 21-27 = FlixPatrol US lists Dec 22-28 (lists reflect prior-day viewing). Raising the Cannons #1 Dec 22-25, #2 Dec 26-27; Emily in Paris S6 (out Dec 24, 6.0h) #2 Dec 25, #1 Dec 26-28. Emily even lost its first full day to Cannons, so it must beat Cannons by ~2x on its 3 #1 days to overcome Cannons' 3 solo days. Emily skews international (S5 #1 in 24 countries, US share modest); Cannons is US-centric (6.2h, 3.3M global views in 3 days). Gabriel Iglesias special is #3-4.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/raising-the-cannons/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIE-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIE-26DEC28-DRS",
+      "prob_yes": 0.77,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US movies: The Grinch #1 on Dec 22-26 lists (viewing Dec 21-25, the Christmas peak); Cliff Booth (out Dec 23) #2 Dec 24-26 and #1 Dec 27-28 lists. Grinch has 5 of 7 #1 days plus a short 86-min runtime that inflates views (views = hours/runtime) vs Cliff Booth's 143 min. Grinch did 17.2M and 17.5M global views the two prior weeks. Give Me Some Sugah #2-3 all week. Noted: a Dec 24 article I read quoted Polymarket odds for this market; my estimate was formed before reading it.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/the-grinch/",
+        "https://en.wikipedia.org/wiki/The_Adventures_of_Cliff_Booth"
+      ],
+      "saw_market_odds": true
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIE-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIE-26DEC28-FUR",
+      "prob_yes": 0.18,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US movies: The Grinch #1 on Dec 22-26 lists (viewing Dec 21-25, the Christmas peak); Cliff Booth (out Dec 23) #2 Dec 24-26 and #1 Dec 27-28 lists. Grinch has 5 of 7 #1 days plus a short 86-min runtime that inflates views (views = hours/runtime) vs Cliff Booth's 143 min. Grinch did 17.2M and 17.5M global views the two prior weeks. Give Me Some Sugah #2-3 all week. Noted: a Dec 24 article I read quoted Polymarket odds for this market; my estimate was formed before reading it.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/the-grinch/",
+        "https://en.wikipedia.org/wiki/The_Adventures_of_Cliff_Booth"
+      ],
+      "saw_market_odds": true
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIE-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIE-26DEC28-GIV",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US movies: The Grinch #1 on Dec 22-26 lists (viewing Dec 21-25, the Christmas peak); Cliff Booth (out Dec 23) #2 Dec 24-26 and #1 Dec 27-28 lists. Grinch has 5 of 7 #1 days plus a short 86-min runtime that inflates views (views = hours/runtime) vs Cliff Booth's 143 min. Grinch did 17.2M and 17.5M global views the two prior weeks. Give Me Some Sugah #2-3 all week. Noted: a Dec 24 article I read quoted Polymarket odds for this market; my estimate was formed before reading it.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/the-grinch/",
+        "https://en.wikipedia.org/wiki/The_Adventures_of_Cliff_Booth"
+      ],
+      "saw_market_odds": true
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIE-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIE-26DEC28-ADE",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US movies: The Grinch #1 on Dec 22-26 lists (viewing Dec 21-25, the Christmas peak); Cliff Booth (out Dec 23) #2 Dec 24-26 and #1 Dec 27-28 lists. Grinch has 5 of 7 #1 days plus a short 86-min runtime that inflates views (views = hours/runtime) vs Cliff Booth's 143 min. Grinch did 17.2M and 17.5M global views the two prior weeks. Give Me Some Sugah #2-3 all week. Noted: a Dec 24 article I read quoted Polymarket odds for this market; my estimate was formed before reading it.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/the-grinch/",
+        "https://en.wikipedia.org/wiki/The_Adventures_of_Cliff_Booth"
+      ],
+      "saw_market_odds": true
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIE-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIE-26DEC28-BAD",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US movies: The Grinch #1 on Dec 22-26 lists (viewing Dec 21-25, the Christmas peak); Cliff Booth (out Dec 23) #2 Dec 24-26 and #1 Dec 27-28 lists. Grinch has 5 of 7 #1 days plus a short 86-min runtime that inflates views (views = hours/runtime) vs Cliff Booth's 143 min. Grinch did 17.2M and 17.5M global views the two prior weeks. Give Me Some Sugah #2-3 all week. Noted: a Dec 24 article I read quoted Polymarket odds for this market; my estimate was formed before reading it.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/the-grinch/",
+        "https://en.wikipedia.org/wiki/The_Adventures_of_Cliff_Booth"
+      ],
+      "saw_market_odds": true
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIE-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIE-26DEC28-GIF",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US movies: The Grinch #1 on Dec 22-26 lists (viewing Dec 21-25, the Christmas peak); Cliff Booth (out Dec 23) #2 Dec 24-26 and #1 Dec 27-28 lists. Grinch has 5 of 7 #1 days plus a short 86-min runtime that inflates views (views = hours/runtime) vs Cliff Booth's 143 min. Grinch did 17.2M and 17.5M global views the two prior weeks. Give Me Some Sugah #2-3 all week. Noted: a Dec 24 article I read quoted Polymarket odds for this market; my estimate was formed before reading it.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/the-grinch/",
+        "https://en.wikipedia.org/wiki/The_Adventures_of_Cliff_Booth"
+      ],
+      "saw_market_odds": true
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIE-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIE-26DEC28-RAY",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US movies: The Grinch #1 on Dec 22-26 lists (viewing Dec 21-25, the Christmas peak); Cliff Booth (out Dec 23) #2 Dec 24-26 and #1 Dec 27-28 lists. Grinch has 5 of 7 #1 days plus a short 86-min runtime that inflates views (views = hours/runtime) vs Cliff Booth's 143 min. Grinch did 17.2M and 17.5M global views the two prior weeks. Give Me Some Sugah #2-3 all week. Noted: a Dec 24 article I read quoted Polymarket odds for this market; my estimate was formed before reading it.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/the-grinch/",
+        "https://en.wikipedia.org/wiki/The_Adventures_of_Cliff_Booth"
+      ],
+      "saw_market_odds": true
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIE-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIE-26DEC28-THES",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "FlixPatrol US movies: The Grinch #1 on Dec 22-26 lists (viewing Dec 21-25, the Christmas peak); Cliff Booth (out Dec 23) #2 Dec 24-26 and #1 Dec 27-28 lists. Grinch has 5 of 7 #1 days plus a short 86-min runtime that inflates views (views = hours/runtime) vs Cliff Booth's 143 min. Grinch did 17.2M and 17.5M global views the two prior weeks. Give Me Some Sugah #2-3 all week. Noted: a Dec 24 article I read quoted Polymarket odds for this market; my estimate was formed before reading it.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/united-states/",
+        "https://flixpatrol.com/title/the-grinch/",
+        "https://en.wikipedia.org/wiki/The_Adventures_of_Cliff_Booth"
+      ],
+      "saw_market_odds": true
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOWGLOBAL-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOWGLOBAL-26DEC28-EMI",
+      "prob_yes": 0.93,
+      "confidence": "high",
+      "reasoning": "Emily in Paris S6 (final season, 10 eps, out Dec 24) is FlixPatrol worldwide #1 by a wide margin: 848-907 pts Dec 25-28 vs 344 JonBenet and ~192 Cannons; #1 in ~76 countries incl. US, UK, France, Germany. S5 did 13.5M views in its first 4 days while #1 in only 24 countries. JonBenet did 12.0M in week 2 and should decay in week 3. Raising the Cannons did 3.3M last week.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/",
+        "https://flixpatrol.com/title/emily-in-paris/",
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://netflix.com/tudum/articles/top-10-december-14-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOWGLOBAL-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOWGLOBAL-26DEC28-THE",
+      "prob_yes": 0.05,
+      "confidence": "high",
+      "reasoning": "Emily in Paris S6 (final season, 10 eps, out Dec 24) is FlixPatrol worldwide #1 by a wide margin: 848-907 pts Dec 25-28 vs 344 JonBenet and ~192 Cannons; #1 in ~76 countries incl. US, UK, France, Germany. S5 did 13.5M views in its first 4 days while #1 in only 24 countries. JonBenet did 12.0M in week 2 and should decay in week 3. Raising the Cannons did 3.3M last week.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/",
+        "https://flixpatrol.com/title/emily-in-paris/",
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://netflix.com/tudum/articles/top-10-december-14-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOWGLOBAL-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOWGLOBAL-26DEC28-RAI",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "Emily in Paris S6 (final season, 10 eps, out Dec 24) is FlixPatrol worldwide #1 by a wide margin: 848-907 pts Dec 25-28 vs 344 JonBenet and ~192 Cannons; #1 in ~76 countries incl. US, UK, France, Germany. S5 did 13.5M views in its first 4 days while #1 in only 24 countries. JonBenet did 12.0M in week 2 and should decay in week 3. Raising the Cannons did 3.3M last week.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/",
+        "https://flixpatrol.com/title/emily-in-paris/",
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://netflix.com/tudum/articles/top-10-december-14-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOWGLOBAL-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOWGLOBAL-26DEC28-DAN",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "Emily in Paris S6 (final season, 10 eps, out Dec 24) is FlixPatrol worldwide #1 by a wide margin: 848-907 pts Dec 25-28 vs 344 JonBenet and ~192 Cannons; #1 in ~76 countries incl. US, UK, France, Germany. S5 did 13.5M views in its first 4 days while #1 in only 24 countries. JonBenet did 12.0M in week 2 and should decay in week 3. Raising the Cannons did 3.3M last week.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/",
+        "https://flixpatrol.com/title/emily-in-paris/",
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://netflix.com/tudum/articles/top-10-december-14-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKSHOWGLOBAL-26DEC28",
+      "market_ticker": "KXNETFLIXRANKSHOWGLOBAL-26DEC28-GAB",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "Emily in Paris S6 (final season, 10 eps, out Dec 24) is FlixPatrol worldwide #1 by a wide margin: 848-907 pts Dec 25-28 vs 344 JonBenet and ~192 Cannons; #1 in ~76 countries incl. US, UK, France, Germany. S5 did 13.5M views in its first 4 days while #1 in only 24 countries. JonBenet did 12.0M in week 2 and should decay in week 3. Raising the Cannons did 3.3M last week.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/",
+        "https://flixpatrol.com/title/emily-in-paris/",
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://netflix.com/tudum/articles/top-10-december-14-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIEGLOBAL-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-FUR",
+      "prob_yes": 0.45,
+      "confidence": "low",
+      "reasoning": "Three-way race. FlixPatrol world pts (viewing Dec 21-27): Cliff Booth 777/734/669/672/660 over 5 days (#1 every day, but 143-min runtime cuts views); Give Me Some Sugah 778/785/719/557/568/604/597 over all 7 days (did 21.2M in its 5-day week 1; Tyler Perry films hold well); Grinch 348-515 but US-heavy with 86-min runtime (17.5M last week, Christmas boost). Bad Day (24.3M last week) has faded to ~285 pts. Slight edge to Cliff Booth for US #1-2 rank all 5 days.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/",
+        "https://flixpatrol.com/title/the-further-mis-adventures-of-cliff-booth/",
+        "https://flixpatrol.com/title/give-me-some-sugah/",
+        "https://netflix.com/tudum/articles/top-10-december-14-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIEGLOBAL-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-GIV",
+      "prob_yes": 0.32,
+      "confidence": "low",
+      "reasoning": "Three-way race. FlixPatrol world pts (viewing Dec 21-27): Cliff Booth 777/734/669/672/660 over 5 days (#1 every day, but 143-min runtime cuts views); Give Me Some Sugah 778/785/719/557/568/604/597 over all 7 days (did 21.2M in its 5-day week 1; Tyler Perry films hold well); Grinch 348-515 but US-heavy with 86-min runtime (17.5M last week, Christmas boost). Bad Day (24.3M last week) has faded to ~285 pts. Slight edge to Cliff Booth for US #1-2 rank all 5 days.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/",
+        "https://flixpatrol.com/title/the-further-mis-adventures-of-cliff-booth/",
+        "https://flixpatrol.com/title/give-me-some-sugah/",
+        "https://netflix.com/tudum/articles/top-10-december-14-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIEGLOBAL-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-DRS",
+      "prob_yes": 0.19,
+      "confidence": "low",
+      "reasoning": "Three-way race. FlixPatrol world pts (viewing Dec 21-27): Cliff Booth 777/734/669/672/660 over 5 days (#1 every day, but 143-min runtime cuts views); Give Me Some Sugah 778/785/719/557/568/604/597 over all 7 days (did 21.2M in its 5-day week 1; Tyler Perry films hold well); Grinch 348-515 but US-heavy with 86-min runtime (17.5M last week, Christmas boost). Bad Day (24.3M last week) has faded to ~285 pts. Slight edge to Cliff Booth for US #1-2 rank all 5 days.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/",
+        "https://flixpatrol.com/title/the-further-mis-adventures-of-cliff-booth/",
+        "https://flixpatrol.com/title/give-me-some-sugah/",
+        "https://netflix.com/tudum/articles/top-10-december-14-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIEGLOBAL-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-BAD",
+      "prob_yes": 0.03,
+      "confidence": "low",
+      "reasoning": "Three-way race. FlixPatrol world pts (viewing Dec 21-27): Cliff Booth 777/734/669/672/660 over 5 days (#1 every day, but 143-min runtime cuts views); Give Me Some Sugah 778/785/719/557/568/604/597 over all 7 days (did 21.2M in its 5-day week 1; Tyler Perry films hold well); Grinch 348-515 but US-heavy with 86-min runtime (17.5M last week, Christmas boost). Bad Day (24.3M last week) has faded to ~285 pts. Slight edge to Cliff Booth for US #1-2 rank all 5 days.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/",
+        "https://flixpatrol.com/title/the-further-mis-adventures-of-cliff-booth/",
+        "https://flixpatrol.com/title/give-me-some-sugah/",
+        "https://netflix.com/tudum/articles/top-10-december-14-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXRANKMOVIEGLOBAL-26DEC28",
+      "market_ticker": "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-RAY",
+      "prob_yes": 0.01,
+      "confidence": "low",
+      "reasoning": "Three-way race. FlixPatrol world pts (viewing Dec 21-27): Cliff Booth 777/734/669/672/660 over 5 days (#1 every day, but 143-min runtime cuts views); Give Me Some Sugah 778/785/719/557/568/604/597 over all 7 days (did 21.2M in its 5-day week 1; Tyler Perry films hold well); Grinch 348-515 but US-heavy with 86-min runtime (17.5M last week, Christmas boost). Bad Day (24.3M last week) has faded to ~285 pts. Slight edge to Cliff Booth for US #1-2 rank all 5 days.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/",
+        "https://flixpatrol.com/title/the-further-mis-adventures-of-cliff-booth/",
+        "https://flixpatrol.com/title/give-me-some-sugah/",
+        "https://netflix.com/tudum/articles/top-10-december-14-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28",
+      "market_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28-6",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "The #1 English show should be Emily in Paris S6 with 4 days (Dec 24-27). Runtime ~6.0h (10 eps, 29-47 min). S5 did 13.5M views in its first 4 days (Dec 2025, #1 in 24 countries) and 13.3M in its second week. S6 is #1 in ~76 countries (weaker competition, final season, holiday break) but launched on Christmas Eve. Median ~14.5M, sd ~4M. If JonBenet were #1 instead, it would be ~8-10M.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://www.netflix.com/tudum/articles/top-10-december-22-2025",
+        "https://www.thereviewgeek.com/emilyinparis-s6episodeguide/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28",
+      "market_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28-9",
+      "prob_yes": 0.93,
+      "confidence": "medium",
+      "reasoning": "The #1 English show should be Emily in Paris S6 with 4 days (Dec 24-27). Runtime ~6.0h (10 eps, 29-47 min). S5 did 13.5M views in its first 4 days (Dec 2025, #1 in 24 countries) and 13.3M in its second week. S6 is #1 in ~76 countries (weaker competition, final season, holiday break) but launched on Christmas Eve. Median ~14.5M, sd ~4M. If JonBenet were #1 instead, it would be ~8-10M.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://www.netflix.com/tudum/articles/top-10-december-22-2025",
+        "https://www.thereviewgeek.com/emilyinparis-s6episodeguide/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28",
+      "market_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28-12",
+      "prob_yes": 0.72,
+      "confidence": "medium",
+      "reasoning": "The #1 English show should be Emily in Paris S6 with 4 days (Dec 24-27). Runtime ~6.0h (10 eps, 29-47 min). S5 did 13.5M views in its first 4 days (Dec 2025, #1 in 24 countries) and 13.3M in its second week. S6 is #1 in ~76 countries (weaker competition, final season, holiday break) but launched on Christmas Eve. Median ~14.5M, sd ~4M. If JonBenet were #1 instead, it would be ~8-10M.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://www.netflix.com/tudum/articles/top-10-december-22-2025",
+        "https://www.thereviewgeek.com/emilyinparis-s6episodeguide/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28",
+      "market_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28-15",
+      "prob_yes": 0.45,
+      "confidence": "medium",
+      "reasoning": "The #1 English show should be Emily in Paris S6 with 4 days (Dec 24-27). Runtime ~6.0h (10 eps, 29-47 min). S5 did 13.5M views in its first 4 days (Dec 2025, #1 in 24 countries) and 13.3M in its second week. S6 is #1 in ~76 countries (weaker competition, final season, holiday break) but launched on Christmas Eve. Median ~14.5M, sd ~4M. If JonBenet were #1 instead, it would be ~8-10M.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://www.netflix.com/tudum/articles/top-10-december-22-2025",
+        "https://www.thereviewgeek.com/emilyinparis-s6episodeguide/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28",
+      "market_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28-18",
+      "prob_yes": 0.21,
+      "confidence": "medium",
+      "reasoning": "The #1 English show should be Emily in Paris S6 with 4 days (Dec 24-27). Runtime ~6.0h (10 eps, 29-47 min). S5 did 13.5M views in its first 4 days (Dec 2025, #1 in 24 countries) and 13.3M in its second week. S6 is #1 in ~76 countries (weaker competition, final season, holiday break) but launched on Christmas Eve. Median ~14.5M, sd ~4M. If JonBenet were #1 instead, it would be ~8-10M.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://www.netflix.com/tudum/articles/top-10-december-22-2025",
+        "https://www.thereviewgeek.com/emilyinparis-s6episodeguide/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28",
+      "market_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28-21",
+      "prob_yes": 0.08,
+      "confidence": "medium",
+      "reasoning": "The #1 English show should be Emily in Paris S6 with 4 days (Dec 24-27). Runtime ~6.0h (10 eps, 29-47 min). S5 did 13.5M views in its first 4 days (Dec 2025, #1 in 24 countries) and 13.3M in its second week. S6 is #1 in ~76 countries (weaker competition, final season, holiday break) but launched on Christmas Eve. Median ~14.5M, sd ~4M. If JonBenet were #1 instead, it would be ~8-10M.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://www.netflix.com/tudum/articles/top-10-december-22-2025",
+        "https://www.thereviewgeek.com/emilyinparis-s6episodeguide/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28",
+      "market_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28-25",
+      "prob_yes": 0.03,
+      "confidence": "medium",
+      "reasoning": "The #1 English show should be Emily in Paris S6 with 4 days (Dec 24-27). Runtime ~6.0h (10 eps, 29-47 min). S5 did 13.5M views in its first 4 days (Dec 2025, #1 in 24 countries) and 13.3M in its second week. S6 is #1 in ~76 countries (weaker competition, final season, holiday break) but launched on Christmas Eve. Median ~14.5M, sd ~4M. If JonBenet were #1 instead, it would be ~8-10M.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://www.netflix.com/tudum/articles/top-10-december-22-2025",
+        "https://www.thereviewgeek.com/emilyinparis-s6episodeguide/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28",
+      "market_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28-30",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "The #1 English show should be Emily in Paris S6 with 4 days (Dec 24-27). Runtime ~6.0h (10 eps, 29-47 min). S5 did 13.5M views in its first 4 days (Dec 2025, #1 in 24 countries) and 13.3M in its second week. S6 is #1 in ~76 countries (weaker competition, final season, holiday break) but launched on Christmas Eve. Median ~14.5M, sd ~4M. If JonBenet were #1 instead, it would be ~8-10M.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://www.netflix.com/tudum/articles/top-10-december-22-2025",
+        "https://www.thereviewgeek.com/emilyinparis-s6episodeguide/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28",
+      "market_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28-35",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "The #1 English show should be Emily in Paris S6 with 4 days (Dec 24-27). Runtime ~6.0h (10 eps, 29-47 min). S5 did 13.5M views in its first 4 days (Dec 2025, #1 in 24 countries) and 13.3M in its second week. S6 is #1 in ~76 countries (weaker competition, final season, holiday break) but launched on Christmas Eve. Median ~14.5M, sd ~4M. If JonBenet were #1 instead, it would be ~8-10M.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://www.netflix.com/tudum/articles/top-10-december-22-2025",
+        "https://www.thereviewgeek.com/emilyinparis-s6episodeguide/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28",
+      "market_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28-40",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "The #1 English show should be Emily in Paris S6 with 4 days (Dec 24-27). Runtime ~6.0h (10 eps, 29-47 min). S5 did 13.5M views in its first 4 days (Dec 2025, #1 in 24 countries) and 13.3M in its second week. S6 is #1 in ~76 countries (weaker competition, final season, holiday break) but launched on Christmas Eve. Median ~14.5M, sd ~4M. If JonBenet were #1 instead, it would be ~8-10M.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://www.netflix.com/tudum/articles/top-10-december-22-2025",
+        "https://www.thereviewgeek.com/emilyinparis-s6episodeguide/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28",
+      "market_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28-50",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "The #1 English show should be Emily in Paris S6 with 4 days (Dec 24-27). Runtime ~6.0h (10 eps, 29-47 min). S5 did 13.5M views in its first 4 days (Dec 2025, #1 in 24 countries) and 13.3M in its second week. S6 is #1 in ~76 countries (weaker competition, final season, holiday break) but launched on Christmas Eve. Median ~14.5M, sd ~4M. If JonBenet were #1 instead, it would be ~8-10M.",
+      "key_sources": [
+        "https://www.netflix.com/tudum/articles/top-10-december-15-2025",
+        "https://www.netflix.com/tudum/articles/top-10-december-22-2025",
+        "https://www.thereviewgeek.com/emilyinparis-s6episodeguide/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXMXSHOW-26DEC27",
+      "market_ticker": "KXNETFLIXMXSHOW-26DEC27-ALI",
+      "prob_yes": 0.02,
+      "confidence": "high",
+      "reasoning": "FlixPatrol Mexico: Million Dollar Secret: Mexico (out Dec 18) was #1 on every daily list Dec 22-28, i.e. all 7 viewing days of the week; Emily in Paris was #2 Dec 25-28. Neither is a listed option. Listed titles sit lower: Alicia's Law #4, JonBenet #5, Grifters #7, Raw/Gabby's Dollhouse not in the top 10. Every listed option should resolve NO.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/mexico/",
+        "https://flixpatrol.com/title/million-dollar-secret-mexico/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXMXSHOW-26DEC27",
+      "market_ticker": "KXNETFLIXMXSHOW-26DEC27-GAB",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "FlixPatrol Mexico: Million Dollar Secret: Mexico (out Dec 18) was #1 on every daily list Dec 22-28, i.e. all 7 viewing days of the week; Emily in Paris was #2 Dec 25-28. Neither is a listed option. Listed titles sit lower: Alicia's Law #4, JonBenet #5, Grifters #7, Raw/Gabby's Dollhouse not in the top 10. Every listed option should resolve NO.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/mexico/",
+        "https://flixpatrol.com/title/million-dollar-secret-mexico/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXMXSHOW-26DEC27",
+      "market_ticker": "KXNETFLIXMXSHOW-26DEC27-GRI",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "FlixPatrol Mexico: Million Dollar Secret: Mexico (out Dec 18) was #1 on every daily list Dec 22-28, i.e. all 7 viewing days of the week; Emily in Paris was #2 Dec 25-28. Neither is a listed option. Listed titles sit lower: Alicia's Law #4, JonBenet #5, Grifters #7, Raw/Gabby's Dollhouse not in the top 10. Every listed option should resolve NO.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/mexico/",
+        "https://flixpatrol.com/title/million-dollar-secret-mexico/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXMXSHOW-26DEC27",
+      "market_ticker": "KXNETFLIXMXSHOW-26DEC27-RAW",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "FlixPatrol Mexico: Million Dollar Secret: Mexico (out Dec 18) was #1 on every daily list Dec 22-28, i.e. all 7 viewing days of the week; Emily in Paris was #2 Dec 25-28. Neither is a listed option. Listed titles sit lower: Alicia's Law #4, JonBenet #5, Grifters #7, Raw/Gabby's Dollhouse not in the top 10. Every listed option should resolve NO.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/mexico/",
+        "https://flixpatrol.com/title/million-dollar-secret-mexico/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXMXSHOW-26DEC27",
+      "market_ticker": "KXNETFLIXMXSHOW-26DEC27-THEM",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "FlixPatrol Mexico: Million Dollar Secret: Mexico (out Dec 18) was #1 on every daily list Dec 22-28, i.e. all 7 viewing days of the week; Emily in Paris was #2 Dec 25-28. Neither is a listed option. Listed titles sit lower: Alicia's Law #4, JonBenet #5, Grifters #7, Raw/Gabby's Dollhouse not in the top 10. Every listed option should resolve NO.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/mexico/",
+        "https://flixpatrol.com/title/million-dollar-secret-mexico/",
+        "https://flixpatrol.com/title/emily-in-paris/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXMXMOVIE-26DEC27",
+      "market_ticker": "KXNETFLIXMXMOVIE-26DEC27-DRS",
+      "prob_yes": 0.35,
+      "confidence": "low",
+      "reasoning": "FlixPatrol Mexico movie lists Dec 22-28 (viewing Dec 21-27): Grinch 2,2,3,1,1,4,4; Give Me Some Sugah (not an option) 1,1,2,4,4,2,2; Superman (not an option, entered Dec 26) #1 on Dec 27-28; Cliff Booth #3 now. Grinch owns the Christmas Eve/Day peak and has a short runtime, but Sugah beat it on 5 of 7 days and Superman/Cliff Booth also have #1 days. Bad Day is #6; Daddy's Home 2 and Rio 2 are out of the top 10.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/mexico/",
+        "https://flixpatrol.com/title/the-grinch/",
+        "https://flixpatrol.com/title/give-me-some-sugah/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXMXMOVIE-26DEC27",
+      "market_ticker": "KXNETFLIXMXMOVIE-26DEC27-BAD",
+      "prob_yes": 0.02,
+      "confidence": "low",
+      "reasoning": "FlixPatrol Mexico movie lists Dec 22-28 (viewing Dec 21-27): Grinch 2,2,3,1,1,4,4; Give Me Some Sugah (not an option) 1,1,2,4,4,2,2; Superman (not an option, entered Dec 26) #1 on Dec 27-28; Cliff Booth #3 now. Grinch owns the Christmas Eve/Day peak and has a short runtime, but Sugah beat it on 5 of 7 days and Superman/Cliff Booth also have #1 days. Bad Day is #6; Daddy's Home 2 and Rio 2 are out of the top 10.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/mexico/",
+        "https://flixpatrol.com/title/the-grinch/",
+        "https://flixpatrol.com/title/give-me-some-sugah/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXMXMOVIE-26DEC27",
+      "market_ticker": "KXNETFLIXMXMOVIE-26DEC27-DAD",
+      "prob_yes": 0.01,
+      "confidence": "low",
+      "reasoning": "FlixPatrol Mexico movie lists Dec 22-28 (viewing Dec 21-27): Grinch 2,2,3,1,1,4,4; Give Me Some Sugah (not an option) 1,1,2,4,4,2,2; Superman (not an option, entered Dec 26) #1 on Dec 27-28; Cliff Booth #3 now. Grinch owns the Christmas Eve/Day peak and has a short runtime, but Sugah beat it on 5 of 7 days and Superman/Cliff Booth also have #1 days. Bad Day is #6; Daddy's Home 2 and Rio 2 are out of the top 10.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/mexico/",
+        "https://flixpatrol.com/title/the-grinch/",
+        "https://flixpatrol.com/title/give-me-some-sugah/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNETFLIXMXMOVIE-26DEC27",
+      "market_ticker": "KXNETFLIXMXMOVIE-26DEC27-RIO2",
+      "prob_yes": 0.01,
+      "confidence": "low",
+      "reasoning": "FlixPatrol Mexico movie lists Dec 22-28 (viewing Dec 21-27): Grinch 2,2,3,1,1,4,4; Give Me Some Sugah (not an option) 1,1,2,4,4,2,2; Superman (not an option, entered Dec 26) #1 on Dec 27-28; Cliff Booth #3 now. Grinch owns the Christmas Eve/Day peak and has a short runtime, but Sugah beat it on 5 of 7 days and Superman/Cliff Booth also have #1 days. Bad Day is #6; Daddy's Home 2 and Rio 2 are out of the top 10.",
+      "key_sources": [
+        "https://flixpatrol.com/top10/netflix/mexico/",
+        "https://flixpatrol.com/title/the-grinch/",
+        "https://flixpatrol.com/title/give-me-some-sugah/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-2.7000",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "AAA Texas regular: $2.9143 on Dec 28 (Dec 27 2.9162, week ago 2.9196, month ago 3.0601). The decline has slowed to ~0.1-0.2c/day. RBOB ~$2.43 is flat on the month (+0.5% Dec 28), WTI ~$81, so retail is near equilibrium. Dec 31 centre ~$2.907, sd ~1c. >2.90 needs a drop of less than 1.43c in 3 days; >2.95 needs a +3.6c jump.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://ukrmedia.news/en/economics/world-oil-prices-december-28-2026-brent-wti/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-2.7500",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "AAA Texas regular: $2.9143 on Dec 28 (Dec 27 2.9162, week ago 2.9196, month ago 3.0601). The decline has slowed to ~0.1-0.2c/day. RBOB ~$2.43 is flat on the month (+0.5% Dec 28), WTI ~$81, so retail is near equilibrium. Dec 31 centre ~$2.907, sd ~1c. >2.90 needs a drop of less than 1.43c in 3 days; >2.95 needs a +3.6c jump.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://ukrmedia.news/en/economics/world-oil-prices-december-28-2026-brent-wti/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-2.8000",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "AAA Texas regular: $2.9143 on Dec 28 (Dec 27 2.9162, week ago 2.9196, month ago 3.0601). The decline has slowed to ~0.1-0.2c/day. RBOB ~$2.43 is flat on the month (+0.5% Dec 28), WTI ~$81, so retail is near equilibrium. Dec 31 centre ~$2.907, sd ~1c. >2.90 needs a drop of less than 1.43c in 3 days; >2.95 needs a +3.6c jump.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://ukrmedia.news/en/economics/world-oil-prices-december-28-2026-brent-wti/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-2.8500",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "AAA Texas regular: $2.9143 on Dec 28 (Dec 27 2.9162, week ago 2.9196, month ago 3.0601). The decline has slowed to ~0.1-0.2c/day. RBOB ~$2.43 is flat on the month (+0.5% Dec 28), WTI ~$81, so retail is near equilibrium. Dec 31 centre ~$2.907, sd ~1c. >2.90 needs a drop of less than 1.43c in 3 days; >2.95 needs a +3.6c jump.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://ukrmedia.news/en/economics/world-oil-prices-december-28-2026-brent-wti/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-2.9000",
+      "prob_yes": 0.78,
+      "confidence": "medium",
+      "reasoning": "AAA Texas regular: $2.9143 on Dec 28 (Dec 27 2.9162, week ago 2.9196, month ago 3.0601). The decline has slowed to ~0.1-0.2c/day. RBOB ~$2.43 is flat on the month (+0.5% Dec 28), WTI ~$81, so retail is near equilibrium. Dec 31 centre ~$2.907, sd ~1c. >2.90 needs a drop of less than 1.43c in 3 days; >2.95 needs a +3.6c jump.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://ukrmedia.news/en/economics/world-oil-prices-december-28-2026-brent-wti/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-2.9500",
+      "prob_yes": 0.03,
+      "confidence": "medium",
+      "reasoning": "AAA Texas regular: $2.9143 on Dec 28 (Dec 27 2.9162, week ago 2.9196, month ago 3.0601). The decline has slowed to ~0.1-0.2c/day. RBOB ~$2.43 is flat on the month (+0.5% Dec 28), WTI ~$81, so retail is near equilibrium. Dec 31 centre ~$2.907, sd ~1c. >2.90 needs a drop of less than 1.43c in 3 days; >2.95 needs a +3.6c jump.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://ukrmedia.news/en/economics/world-oil-prices-december-28-2026-brent-wti/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-3.0000",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "AAA Texas regular: $2.9143 on Dec 28 (Dec 27 2.9162, week ago 2.9196, month ago 3.0601). The decline has slowed to ~0.1-0.2c/day. RBOB ~$2.43 is flat on the month (+0.5% Dec 28), WTI ~$81, so retail is near equilibrium. Dec 31 centre ~$2.907, sd ~1c. >2.90 needs a drop of less than 1.43c in 3 days; >2.95 needs a +3.6c jump.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://ukrmedia.news/en/economics/world-oil-prices-december-28-2026-brent-wti/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-3.0500",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "AAA Texas regular: $2.9143 on Dec 28 (Dec 27 2.9162, week ago 2.9196, month ago 3.0601). The decline has slowed to ~0.1-0.2c/day. RBOB ~$2.43 is flat on the month (+0.5% Dec 28), WTI ~$81, so retail is near equilibrium. Dec 31 centre ~$2.907, sd ~1c. >2.90 needs a drop of less than 1.43c in 3 days; >2.95 needs a +3.6c jump.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://ukrmedia.news/en/economics/world-oil-prices-december-28-2026-brent-wti/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-3.1000",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "AAA Texas regular: $2.9143 on Dec 28 (Dec 27 2.9162, week ago 2.9196, month ago 3.0601). The decline has slowed to ~0.1-0.2c/day. RBOB ~$2.43 is flat on the month (+0.5% Dec 28), WTI ~$81, so retail is near equilibrium. Dec 31 centre ~$2.907, sd ~1c. >2.90 needs a drop of less than 1.43c in 3 days; >2.95 needs a +3.6c jump.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://ukrmedia.news/en/economics/world-oil-prices-december-28-2026-brent-wti/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-3.3000",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "AAA Texas regular: $2.9143 on Dec 28 (Dec 27 2.9162, week ago 2.9196, month ago 3.0601). The decline has slowed to ~0.1-0.2c/day. RBOB ~$2.43 is flat on the month (+0.5% Dec 28), WTI ~$81, so retail is near equilibrium. Dec 31 centre ~$2.907, sd ~1c. >2.90 needs a drop of less than 1.43c in 3 days; >2.95 needs a +3.6c jump.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://ukrmedia.news/en/economics/world-oil-prices-december-28-2026-brent-wti/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-3.3500",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "AAA Texas regular: $2.9143 on Dec 28 (Dec 27 2.9162, week ago 2.9196, month ago 3.0601). The decline has slowed to ~0.1-0.2c/day. RBOB ~$2.43 is flat on the month (+0.5% Dec 28), WTI ~$81, so retail is near equilibrium. Dec 31 centre ~$2.907, sd ~1c. >2.90 needs a drop of less than 1.43c in 3 days; >2.95 needs a +3.6c jump.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://ukrmedia.news/en/economics/world-oil-prices-december-28-2026-brent-wti/"
+      ],
+      "saw_market_odds": false
+    }
+  ]
+}
