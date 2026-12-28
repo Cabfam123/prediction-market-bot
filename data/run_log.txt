@@ -453,3 +453,5 @@ bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?li
 [2026-12-28T22:39:27Z] facts: test sheet built, 93 events covered, sections {'Economic data (FRED)': 35, 'Energy (EIA)': 29, 'Gas prices (AAA)': 29, 'Airport traffic (TSA)': 1, 'Weather': 28}, 47s
 [2026-12-28T22:40:14Z] pack: test pack built, 20 quick and 10 deep events, 31 KB, 46s
 [2026-12-28T22:40:14Z] cycle done (no errors)
+[2026-12-28T23:30:02Z] forecast scores: checked 37 of 37 markets due
+[2026-12-28T23:30:03Z] cycle done (no errors)
