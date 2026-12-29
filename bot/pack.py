@@ -31,7 +31,7 @@ from .config import (DEEP_LIST, DEEP_PICK, PACK_MIN_HOURS, QUICK_LIST, QUICK_PER
                      RELOOK_DAYS)
 from .store import CANDIDATES, DATA, FORECASTS, ROOT, iso, log, parse_time, read_json
 
-FORMAT = 2  # bump to rebuild the pack (and the fact sheet with it) on the next run
+FORMAT = 3  # bump to rebuild the pack (and the fact sheet with it) on the next run
 LIVE_MD = os.path.join(DATA, "research_pack.md")
 LIVE_JSON = os.path.join(DATA, "research_pack.json")
 TEST_OUT = os.path.join(ROOT, ".dashboard", "pack_test.md")
@@ -107,16 +107,24 @@ def subsections(md):
     return out
 
 
-def strikes(event_ticker):
-    """market ticker -> its line. Only the strike fields are kept: no prices (rule 8)."""
-    out = {}
-    try:
-        data = kalshi.get("/markets", {"event_ticker": event_ticker, "limit": 200}, retries=2)
-    except kalshi.KalshiError:
-        return out
-    for m in data.get("markets") or []:
-        out[m.get("ticker")] = {k: m.get(k) for k in ("strike_type", "floor_strike", "cap_strike")}
-    return out
+class Strikes:
+    """Fetches each event's lines: market ticker -> strike fields. Only those fields are kept:
+    no prices (rule 8). Stops asking after 3 failures in a row, so an outage can't use up the run."""
+
+    def __init__(self):
+        self.failed_in_a_row = 0
+
+    def get(self, event_ticker):
+        if self.failed_in_a_row >= 3:
+            return {}
+        try:
+            data = kalshi.get("/markets", {"event_ticker": event_ticker, "limit": 200}, retries=2)
+        except kalshi.KalshiError:
+            self.failed_in_a_row += 1
+            return {}
+        self.failed_in_a_row = 0
+        return {m.get("ticker"): {k: m.get(k) for k in ("strike_type", "floor_strike", "cap_strike")}
+                for m in data.get("markets") or []}
 
 
 def _f(x):
@@ -127,26 +135,65 @@ def _f(x):
 
 
 def _g(x):
-    return f"{x:g}"
+    return f"{x:,.12g}"  # every digit of the line: 2,600,000 and 3.335, never 2.6e+06
+
+
+def _line(k):
+    """(type, low end, high end) of a market's line, or None if it isn't a plain number."""
+    t, lo, hi = (k or {}).get("strike_type"), _f((k or {}).get("floor_strike")), _f((k or {}).get("cap_strike"))
+    if t in ("greater", "greater_or_equal") and lo is not None:
+        return t, lo, None
+    if t in ("less", "less_or_equal") and hi is not None:
+        return t, None, hi
+    if t == "between" and lo is not None and hi is not None:
+        return t, lo, hi
+    return None
+
+
+def line_text(k):
+    """A market's exact line in words, straight from Kalshi's strike fields."""
+    ln = _line(k)
+    if not ln:
+        return None
+    t, lo, hi = ln
+    return {"greater": lambda: f"above {_g(lo)}", "greater_or_equal": lambda: f"{_g(lo)} or above",
+            "less": lambda: f"below {_g(hi)}", "less_or_equal": lambda: f"{_g(hi)} or below",
+            "between": lambda: f"{_g(lo)} to {_g(hi)}"}[t]()
 
 
 def distance(value, k, label="latest"):
     """How far the latest number (or forecast) is from a market's line, in words."""
-    if value is None or not k:
+    ln = _line(k)
+    if value is None or not ln:
         return None
-    t, lo, hi = k.get("strike_type"), _f(k.get("floor_strike")), _f(k.get("cap_strike"))
-    if t in ("greater", "greater_or_equal") and lo is not None:
-        d = value - lo
-        return f"{label} is {F._num(abs(d))} {'above' if d >= 0 else 'below'} the line ({_g(lo)})"
-    if t in ("less", "less_or_equal") and hi is not None:
-        d = value - hi
-        return f"{label} is {F._num(abs(d))} {'above' if d >= 0 else 'below'} the line ({_g(hi)})"
-    if t == "between" and lo is not None and hi is not None:
+    _, lo, hi = ln
+    edge = lo if hi is None else hi
+    if value and edge and not 0.01 < abs(value / edge) < 100:
+        return None  # different units, such as thousands of barrels against a line in millions
+    if lo is not None and hi is not None:
         if lo <= value <= hi:
-            return f"{label} is inside this range ({_g(lo)} to {_g(hi)})"
+            return f"{label} is inside it"
         d = value - hi if value > hi else value - lo
-        return f"{label} is {F._num(abs(d))} {'above' if d > 0 else 'below'} this range ({_g(lo)} to {_g(hi)})"
-    return None
+    else:
+        d = value - edge
+    gap = round(abs(d), 4)
+    if not gap:
+        return f"{label} is right on it"
+    return f"{label} is {F._num(gap)} {'above' if d > 0 else 'below'} it"
+
+
+CHANGE = re.compile(r"\b(?:chang(?:e|es|ed)|increas(?:e|es|ed)|decreas(?:e|es|ed))\b", re.I)
+
+
+def about_change(e, ks):
+    """True when the markets are about how much a number changes, not its level, so the distance
+    from the latest level to the line would mean nothing."""
+    texts = [e.get("event_title")]
+    for m in e.get("markets", []):
+        texts += [m.get("title"), m.get("yes_means")]
+    if any(CHANGE.search(t or "") for t in texts):
+        return True
+    return any((_f(k.get(s)) or 0) < 0 for k in (ks or {}).values() for s in ("floor_strike", "cap_strike"))
 
 
 # ---------------------------------------------------------------- headlines
@@ -303,7 +350,10 @@ def _markets_lines(e, ks=None, value=None, label="latest"):
     ms = e.get("markets", [])
     for m in ms[:MAX_MARKETS_SHOWN]:
         bits = [f"  - `{m.get('market_ticker')}` · YES: {_clip(m.get('yes_means') or m.get('title'), 90)}"]
-        d = distance(value, (ks or {}).get(m.get("market_ticker")), label)
+        k = (ks or {}).get(m.get("market_ticker"))
+        line, d = line_text(k), distance(value, k, label)
+        if line:
+            bits.append(f"line: {line}")
         if d:
             bits.append(d)
         out.append(" · ".join(bits))
@@ -334,6 +384,7 @@ def build(now, md, meta):
     looks = last_looks()
     quick, deep, relooks, too_soon, n_quick_pool, n_rest = select(events, covered, looks, now)
     subs = subsections(md)
+    lines_of = Strikes()
     own = {ln for info in covered.values() for ln in info.get("lines") or []}  # lines that belong to one event
 
     out = [f"# Research pack - {iso(now)}", "",
@@ -361,13 +412,17 @@ def build(now, md, meta):
             out += ["  " + ln.lstrip() for ln in info.get("lines") or []]
             value = info.get("value")
             if value is not None:
-                out.append(f"  Latest {info.get('what') or 'number'}: **{F._num(value)}**"
+                out.append(f"  Latest {info.get('what') or 'number'}: **{info.get('show') or F._num(value)}**"
                            + (f" ({info['as_of']})" if info.get("as_of") else "") + ".")
             old = stale_days(info, now)
+            ks = lines_of.get(e["event_ticker"])
+            if about_change(e, ks):
+                value = None  # the line is a change; the latest level can't be compared with it
+                out.append("  Note: these markets are about the change, not the level, so no distance is shown.")
             if old:
-                out.append(f"  Note: this number is {old} days old and the market settles on a live price, "
-                           "so one web search for today's value is allowed.")
-            ks = strikes(e["event_ticker"]) if value is not None else None
+                value = None  # an old number's distance to a live-price line misleads
+                out.append(f"  Note: this number is {old} days old, so no distance is shown. The market settles on a "
+                           "live price: one web search for today's value is allowed.")
             label = "the forecast" if (info.get("what") or "").startswith("NWS") else "latest"
             out += _markets_lines(e, ks, value, label)
             out.append("")
@@ -377,7 +432,7 @@ def build(now, md, meta):
     shown = 0
     for e in deep:
         hs, note = headlines(e.get("event_title"), clock, category=e.get("category"))
-        out += _head(e, now, looks) + _markets_lines(e)
+        out += _head(e, now, looks) + _markets_lines(e, lines_of.get(e["event_ticker"]))
         out += [f"  Recent headlines ({note}):"] + [f"  - {h['date'].strftime('%b %d')} · {h['domain']} · {h['title']}" for h in hs]
         out.append("")
         shown += 1
@@ -388,7 +443,7 @@ def build(now, md, meta):
         hs, note = headlines(e.get("event_title"), clock, since=looks.get(e["event_ticker"]), category=e.get("category"))
         if not hs:
             continue
-        out += _head(e, now, looks) + _markets_lines(e)
+        out += _head(e, now, looks) + _markets_lines(e, lines_of.get(e["event_ticker"]))
         out += [f"  News since the last look ({note}):"] + [f"  - {h['date'].strftime('%b %d')} · {h['domain']} · {h['title']}" for h in hs]
         out.append("")
         shown, added = shown + 1, added + 1
