@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "The list of bots shown on the dashboard's home page. Edited by hand; it changes no decision.",
  "waiting_on_you": [
   {
-   "text": "Approve the switch to version 2 once it is built and tested. Switching restarts the 150-bet count at 0.",
+   "text": "Approve the switch to version 2 after its full practice run. Switching stops version 1 and restarts the 150-bet count at 0.",
    "bot": "bot1-v2"
   },
   {
@@ -45,19 +45,19 @@
     },
     {
      "text": "Daily fact sheet of official numbers (FRED, EIA, Treasury, TSA, AAA if its site allows it), no Kalshi prices: built, running as a private test copy",
-     "state": "Testing"
+     "state": "Done"
     },
     {
      "text": "Weather forecasts for temperature markets: the National Weather Service forecast, the range of 31 forecasts, and today's readings so far",
-     "state": "Testing"
+     "state": "Done"
     },
     {
      "text": "Typical moves from history, plus the robot's own daily AAA history",
-     "state": "Testing"
+     "state": "Done"
     },
     {
      "text": "Research pack: the robot's short list of about 30 events instead of the 300-line list, with each market's line, how far the latest number is from it, and recent headlines (odds stories removed)",
-     "state": "Testing"
+     "state": "Done"
     },
     {
      "text": "Two lanes: up to 15 quick events from the numbers alone and up to 6 deep events with web search (was 8 a day). Re-looks only when there is news.",
@@ -72,16 +72,20 @@
      "state": "Done"
     },
     {
-     "text": "Fixes from the usage test: oil and currency numbers, every market's line, blocking odds sites in searches",
+     "text": "Fixes from the usage test: fresh currency rates, no distances from old numbers, every market's exact line, odds sites blocked in searches",
+     "state": "Done"
+    },
+    {
+     "text": "Switch bookkeeping: version 2 numbers its own bets, version 1's closing record, rule 14 and the new daily task written and ready",
+     "state": "Done"
+    },
+    {
+     "text": "Full practice run, then choose how many events a day",
      "state": "To do"
     },
     {
-     "text": "Switch bookkeeping: version 2 numbering, version 1's final record on the dashboard, rule 14 in the success rules",
-     "state": "To do"
-    },
-    {
-     "text": "Test everything, then switch with your yes (the count restarts at 0)",
-     "state": "To do"
+     "text": "Switch with your yes (version 1 stops, the count restarts at 0)",
+     "state": "Waiting on you"
     }
    ]
   },

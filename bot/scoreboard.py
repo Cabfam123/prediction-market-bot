@@ -4,7 +4,7 @@ import random
 from . import forecast_scores
 
 from .config import LUCK_PERCENTILE, LUCK_REPLAYS, LUCK_SEED, TEST_SIZE, VERSION
-from .store import (BETS, DASHBOARD_JSON, DECISIONS, FORECASTS, SCOREBOARD_JSON, SCOREBOARD_MD,
+from .store import (BETS, DASHBOARD_JSON, DECISIONS, SCOREBOARD_JSON, SCOREBOARD_MD,
                     SETTLEMENTS, iso, read_json, read_jsonl, write_json, BOTS_REGISTRY)
 
 
@@ -31,8 +31,31 @@ def _money(x):
     return f"{'+' if x >= 0 else '-'}${abs(x):,.2f}"
 
 
+def earlier_versions(all_bets, sett):
+    """One closing record for each version before the running one. Worked out from the ledgers, which are
+    never edited, so it only changes while that version's last open bets settle, and then stays as it is."""
+    out = []
+    for version in sorted({b.get("bot_version") for b in all_bets} - {VERSION, None}):
+        bets = [b for b in all_bets if b.get("bot_version") == version]
+        rows = sorted(((b, sett[b["id"]]) for b in bets if b["id"] in sett and sett[b["id"]].get("counts")),
+                      key=lambda r: (r[1]["settled_at"], r[0]["id"]))[:TEST_SIZE]
+        net = round(sum(s["pnl"] for _, s in rows), 2)
+        lc = luck_check(rows) if rows else None
+        wins = sum(1 for _, s in rows if s.get("won"))
+        out.append({
+            "bot": f"bot1-{version}", "bot_version": version, "bets_placed": len(bets), "settled": len(rows),
+            "test_size": TEST_SIZE, "wins": wins, "losses": len(rows) - wins, "net_profit": net,
+            "money_bet": round(sum(b["cost"] + b["fee"] for b, _ in rows), 2),
+            "open_bets": sum(1 for b in bets if b["id"] not in sett),
+            "luck_rank_pct": round(100 * sum(1 for t in lc["totals"] if t < net) / len(lc["totals"]), 1) if lc else None,
+            "first_bet": min(b["placed_at"] for b in bets)[:10], "last_bet": max(b["placed_at"] for b in bets)[:10],
+        })
+    return out
+
+
 def build(now):
-    bets = [b for b in read_jsonl(BETS) if b.get("bot_version") == VERSION]
+    all_bets = read_jsonl(BETS)
+    bets = [b for b in all_bets if b.get("bot_version") == VERSION]
     sett = {s["bet_id"]: s for s in read_jsonl(SETTLEMENTS)}
     settled_rows = [(b, sett[b["id"]]) for b in bets if b["id"] in sett]
     counted = [r for r in settled_rows if r[1].get("counts")]
@@ -77,7 +100,7 @@ def build(now):
         level2 = (f"{word} - luck bar {_money(lc['bar'])}; the bot is ahead of {pct_rank}% "
                   f"of no-skill replays" + ("" if done else " (provisional until bet 150)"))
 
-    decisions = read_jsonl(DECISIONS)
+    decisions = [d for d in read_jsonl(DECISIONS) if d.get("bot_version") == VERSION]
     try:
         fs_summary, fs_table = forecast_scores.build(now, VERSION)
     except Exception as e:  # scoring must never stop the scoreboard
@@ -156,7 +179,7 @@ def build(now):
           f"(see data/decisions.jsonl). Most do not become bets.*", ""]
     with open(SCOREBOARD_MD, "w", encoding="utf-8") as f:
         f.write("\n".join(L))
-    write_dashboard(now, summary, bets, sett, in_test, decisions, fs_table)
+    write_dashboard(now, summary, bets, sett, in_test, decisions, fs_table, earlier_versions(all_bets, sett))
     return summary
 
 
@@ -190,7 +213,7 @@ def bet_gaps(bets, sett, in_test):
     return out
 
 
-def write_dashboard(now, summary, bets, sett, in_test, decisions, fs_table=()):
+def write_dashboard(now, summary, bets, sett, in_test, decisions, fs_table=(), records=()):
     """Everything the dashboard page shows, in one small file. It is published as
     the "dashboard" tag and deliberately not saved in the repository, so the
     research step can't come across market prices or scores in it."""
@@ -226,15 +249,7 @@ def write_dashboard(now, summary, bets, sett, in_test, decisions, fs_table=()):
         bump(b["placed_at"][:10], "bets_placed")
     for b, s in in_test:
         bump(s["settled_at"][:10], "bets_settled")
-    research_runs = 0
-    try:
-        import glob, json, os
-        for path in glob.glob(os.path.join(FORECASTS, "*.json")):
-            with open(path, encoding="utf-8") as f:
-                if not json.load(f).get("dry_run"):
-                    research_runs += 1
-    except Exception:
-        pass
+    research_runs = len({d.get("forecast_file") for d in real})
     open_rows = [r for r in rows if r["status"] == "open"]
     dash = {
         "dashboard_format": 2,
@@ -267,6 +282,7 @@ def write_dashboard(now, summary, bets, sett, in_test, decisions, fs_table=()):
         "bets": rows,
         "activity": [days[k] for k in sorted(days)][-60:],
         "bots": read_json(BOTS_REGISTRY, {}),
+        "records": list(records),
         "bet_gaps": bet_gaps(bets, sett, in_test),
         "forecast_scores": [r for r in fs_table if r.get("priced")],
     }

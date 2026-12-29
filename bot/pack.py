@@ -29,9 +29,9 @@ from . import facts as F
 from . import kalshi
 from .config import (DEEP_LIST, DEEP_PICK, PACK_MIN_HOURS, QUICK_LIST, QUICK_PER_TOPIC, QUICK_PICK,
                      RELOOK_DAYS)
-from .store import CANDIDATES, DATA, FORECASTS, ROOT, iso, log, parse_time, read_json
+from .store import BETS, CANDIDATES, DATA, FORECASTS, ROOT, iso, log, parse_time, read_json, read_jsonl
 
-FORMAT = 4  # bump to rebuild the pack (and the fact sheet with it) on the next run
+FORMAT = 5  # bump to rebuild the pack (and the fact sheet with it) on the next run
 LIVE_MD = os.path.join(DATA, "research_pack.md")
 LIVE_JSON = os.path.join(DATA, "research_pack.json")
 TEST_OUT = os.path.join(ROOT, ".dashboard", "pack_test.md")
@@ -159,6 +159,22 @@ def line_text(k):
     return {"greater": lambda: f"above {_g(lo)}", "greater_or_equal": lambda: f"{_g(lo)} or above",
             "less": lambda: f"below {_g(hi)}", "less_or_equal": lambda: f"{_g(hi)} or below",
             "between": lambda: f"{_g(lo)} to {_g(hi)}"}[t]()
+
+
+def says_line(yes, k):
+    """True when the YES wording already states the exact line ("Above 1.4325"), so printing it again
+    would only cost usage. "100 or above" against a line of "above 100" is not the same, and stays."""
+    ln = _line(k)
+    if not ln:
+        return False
+    t, lo, hi = ln
+    y = (yes or "").lower()
+    nums = [float(n.replace(",", "")) for n in re.findall(r"-?\d[\d,]*(?:\.\d+)?|-?\.\d+", y)]
+    if t == "between":
+        return nums == [lo, hi]
+    words = {"greater": r"^(?:above|more than|over)\b", "greater_or_equal": r"^at least\b|\bor (?:above|more|higher)\b",
+             "less": r"^(?:below|less than|under)\b", "less_or_equal": r"^at most\b|\bor (?:below|less|lower)\b"}
+    return nums == [lo if hi is None else hi] and bool(re.search(words[t], y))
 
 
 RULE_LINE = re.compile(r"\bis ((?:greater|less|above|below|between|at least|at most)\b.{1,90}?)"
@@ -316,12 +332,14 @@ def stale_days(info, now):
     return age if age > 2 else 0
 
 
-def select(events, covered, looks, now):
+def select(events, covered, looks, now, bet_on=()):
     """Splits the candidate list into the quick lane and the deep lane. No prices are used."""
     soon = now + timedelta(hours=PACK_MIN_HOURS)
     recent = now - timedelta(days=RELOOK_DAYS)
     ok, too_soon = [], 0
     for e in events:
+        if e["event_ticker"] in bet_on:
+            continue  # one bet per event (rule 4): researching it again could not lead to a bet
         st = _settles(e)
         if not st:
             continue
@@ -364,7 +382,7 @@ def _markets_lines(e, ks=None, value=None, label="latest"):
         bits = [f"  - `{m.get('market_ticker')}` · YES: {_clip(m.get('yes_means') or m.get('title'), 90)}"]
         k = (ks or {}).get(m.get("market_ticker"))
         line, d = line_text(k) or (rule_line(m) if change else None), distance(value, k, label)
-        if line:
+        if line and not says_line(m.get("yes_means"), k):
             bits.append(f"line: {line}")
         if d:
             bits.append(d)
@@ -394,14 +412,16 @@ def build(now, md, meta):
     events = doc.get("events", [])
     covered = meta.get("events") or {}  # events the sheet has numbers for; the rest go to the deep lane
     looks = last_looks()
-    quick, deep, relooks, too_soon, n_quick_pool, n_rest = select(events, covered, looks, now)
+    bet_on = {b.get("event_ticker") for b in read_jsonl(BETS)} & {e["event_ticker"] for e in events}
+    quick, deep, relooks, too_soon, n_quick_pool, n_rest = select(events, covered, looks, now, bet_on)
     subs = subsections(md)
     lines_of = Strikes()
     own = {ln for info in covered.values() for ln in info.get("lines") or []}  # lines that belong to one event
 
     out = [f"# Research pack - {iso(now)}", "",
            "Version 2's short list, made by the robot from today's candidate list and fact sheet. "
-           "No prediction-market prices anywhere on this page (rule 8).", "",
+           "No prediction-market prices anywhere on this page (rule 8). A market's exact line is printed "
+           "when its YES wording doesn't already state it.", "",
            f"- **Quick lane:** forecast up to **{QUICK_PICK}** of the {len(quick)} events below from the numbers "
            "on this page. No web search (see the instructions for the one exception).",
            f"- **Deep lane:** forecast up to **{DEEP_PICK}** of the events below. These need news: start from "
@@ -416,14 +436,18 @@ def build(now, md, meta):
         by_topic.setdefault(covered[e["event_ticker"]]["topic"], []).append(e)
     for topic, evs in by_topic.items():
         out.append(f"### {topic}")
-        out += [ln for ln in subs.get(topic, []) if ln not in own]
+        days = {covered[e["event_ticker"]].get("window") for e in evs} - {None}
+        for ln in subs.get(topic, []):
+            over = re.match(r"\s*- Over (\d+) day", ln)
+            if ln not in own and not (over and days and int(over.group(1)) not in days):
+                out.append(ln)
         out.append("")
         for e in evs:
             info = covered[e["event_ticker"]]
             out += _head(e, now, looks)
             out += ["  " + ln.lstrip() for ln in info.get("lines") or []]
             value = info.get("value")
-            if value is not None:
+            if value is not None and not info.get("lines") and not subs.get(topic):  # else it is just above
                 out.append(f"  Latest {info.get('what') or 'number'}: **{info.get('show') or F._num(value)}**"
                            + (f" ({info['as_of']})" if info.get("as_of") else "") + ".")
             old = stale_days(info, now)
@@ -442,12 +466,16 @@ def build(now, md, meta):
     out += ["## Deep lane", ""]
     clock = _Clock()
     shown = 0
+    note_at, without = len(out), 0
     for e in deep:
         hs, note = headlines(e.get("event_title"), clock, category=e.get("category"))
         out += _head(e, now, looks) + _markets_lines(e, lines_of.get(e["event_ticker"]))
-        out += [f"  Recent headlines ({note}):"] + [f"  - {h['date'].strftime('%b %d')} · {h['domain']} · {h['title']}" for h in hs]
+        without += not hs
+        out += ([f"  Recent headlines ({note}):"] if hs else []) + [f"  - {h['date'].strftime('%b %d')} · {h['domain']} · {h['title']}" for h in hs]
         out.append("")
         shown += 1
+    if without:
+        out[note_at:note_at] = [f"No recent headlines were found for {without} of these {len(deep)} events: search as usual.", ""]
     added = 0
     for e in relooks:  # re-looks only when there is news since the last look
         if shown >= DEEP_LIST or clock.left() < 25:
@@ -463,6 +491,7 @@ def build(now, md, meta):
 
     out += ["## Left out today", "",
             f"- {too_soon} events settle within {PACK_MIN_HOURS} hours.",
+            f"- {len(bet_on)} events were used already (one bet per event).",
             f"- {max(0, n_quick_pool - len(quick))} more events the fact sheet covers (the quick lane keeps the "
             f"soonest {QUICK_LIST}, at most {QUICK_PER_TOPIC} per topic). The full fact sheet is in data/facts.md.",
             f"- {max(0, n_rest - len(deep))} more events that need news (fresh ones first; {len(relooks) - added} "

@@ -1,9 +1,8 @@
 # Research instructions - Bot 1 (v2)
 
-**Not in use yet.** These become the research instructions when Anthony
-approves the switch to version 2; until then `RESEARCH-INSTRUCTIONS.md` (v1)
-is the one research follows. Once in use they are frozen with version 2
-(SUCCESS-RULES.md rule 10).
+**In use only when `bot/config.py` says `VERSION = "v2"`.** Before that,
+research follows `RESEARCH-INSTRUCTIONS.md` (v1). Once in use these are frozen
+with version 2 (SUCCESS-RULES.md rule 10).
 
 You are the research step of a **paper-trading** experiment on Kalshi
 prediction markets. You estimate probabilities. You never place bets: the
@@ -42,8 +41,8 @@ and search the web only where these steps say.
    "frenzycap.com", "coinrithm.com", "oddschecker.com", "covers.com",
    "actionnetwork.com", "vegasinsider.com", "oddsshark.com",
    "manifold.markets", "metaculus.com", "draftkings.com", "fanduel.com"]`
-4. **Quick lane.** Forecast up to the quick-lane number at the top of the pack
-   (15). Use the pack's numbers and **do not search the web**, with one
+4. **Quick lane.** Forecast up to the quick-lane number at the top of the pack.
+   Use the pack's numbers and **do not search the web**, with one
    exception: when the pack says a number is several days old and the market
    settles on a live price (exchange rates, yields, oil), you may do **one**
    search for today's value for that event. The pack shows no distance to the
@@ -54,12 +53,12 @@ and search the web only where these steps say.
    and settlement time decide the answer. For weather, the National Weather
    Service forecast is the main number and the ensemble's spread shows how
    uncertain it is.
-5. **Deep lane.** Forecast up to the deep-lane number at the top of the pack
-   (6), choosing events where careful research can plausibly beat the crowd:
+5. **Deep lane.** Forecast up to the deep-lane number at the top of the pack,
+   choosing events where careful research can plausibly beat the crowd:
    scheduled data releases, government or agency decisions with public
    schedules, company announcements, science and technology milestones,
    entertainment results with public data. Skip events that are mostly
-   unresearchable noise. Read the pack's headlines first, then search: aim for
+   unresearchable noise. Read any headlines in the pack first, then search: aim for
    2 searches per event and at most 4. Work from search results; open a full
    page only when the answer depends on its details. If an event looks already
    decided, do one search to confirm it, then move on to another event.
@@ -102,7 +101,7 @@ If nothing is worth forecasting, still write the file with an empty
       "prob_yes": 0.62,
       "confidence": "medium",
       "lane": "quick",
-      "reasoning": "Up to 300 characters: the key evidence and why this number.",
+      "reasoning": "The key evidence and why this number: up to 300 characters (150 in the quick lane).",
       "key_sources": ["research pack"],
       "used_fact_sheet": true,
       "saw_market_odds": false
