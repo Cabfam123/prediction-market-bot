@@ -1,0 +1,685 @@
+{
+  "made_at": "2026-12-29T18:55:11Z",
+  "instructions_version": "v1",
+  "candidates_generated_at": "2026-12-29T13:39:04Z",
+  "dry_run": false,
+  "forecasts": [
+    {
+      "event_ticker": "KXAAAGASD-26DEC30",
+      "market_ticker": "KXAAAGASD-26DEC30-3.3200",
+      "prob_yes": 0.74,
+      "confidence": "medium",
+      "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC30",
+      "market_ticker": "KXAAAGASD-26DEC30-3.3250",
+      "prob_yes": 0.43,
+      "confidence": "medium",
+      "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC30",
+      "market_ticker": "KXAAAGASD-26DEC30-3.3300",
+      "prob_yes": 0.16,
+      "confidence": "medium",
+      "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC30",
+      "market_ticker": "KXAAAGASD-26DEC30-3.3350",
+      "prob_yes": 0.05,
+      "confidence": "medium",
+      "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC30",
+      "market_ticker": "KXAAAGASD-26DEC30-3.3400",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC30",
+      "market_ticker": "KXAAAGASD-26DEC30-3.3500",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC30",
+      "market_ticker": "KXAAAGASD-26DEC30-3.3550",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC30",
+      "market_ticker": "KXAAAGASD-26DEC30-3.3600",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-2.7000",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "AAA Texas regular jumped to $2.9342 on Dec 29 from 2.9143 (Dec 28) and 2.9162 (Dec 27); week ago 2.9443, month ago 3.0524. The +2c one-day rise looks like a metro price-cycle restoration while wholesale is falling (RBOB ~$2.41, WTI ~$79), so Dec 31 should hold near or drift slightly below it. Centre ~$2.930, sd ~1.3c. >2.90 needs only a <3.4c drop in 2 days; >2.95 needs another +1.6c rise (possible if the cycle spreads further).",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-2.7500",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "AAA Texas regular jumped to $2.9342 on Dec 29 from 2.9143 (Dec 28) and 2.9162 (Dec 27); week ago 2.9443, month ago 3.0524. The +2c one-day rise looks like a metro price-cycle restoration while wholesale is falling (RBOB ~$2.41, WTI ~$79), so Dec 31 should hold near or drift slightly below it. Centre ~$2.930, sd ~1.3c. >2.90 needs only a <3.4c drop in 2 days; >2.95 needs another +1.6c rise (possible if the cycle spreads further).",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-2.8000",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "AAA Texas regular jumped to $2.9342 on Dec 29 from 2.9143 (Dec 28) and 2.9162 (Dec 27); week ago 2.9443, month ago 3.0524. The +2c one-day rise looks like a metro price-cycle restoration while wholesale is falling (RBOB ~$2.41, WTI ~$79), so Dec 31 should hold near or drift slightly below it. Centre ~$2.930, sd ~1.3c. >2.90 needs only a <3.4c drop in 2 days; >2.95 needs another +1.6c rise (possible if the cycle spreads further).",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-2.8500",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "AAA Texas regular jumped to $2.9342 on Dec 29 from 2.9143 (Dec 28) and 2.9162 (Dec 27); week ago 2.9443, month ago 3.0524. The +2c one-day rise looks like a metro price-cycle restoration while wholesale is falling (RBOB ~$2.41, WTI ~$79), so Dec 31 should hold near or drift slightly below it. Centre ~$2.930, sd ~1.3c. >2.90 needs only a <3.4c drop in 2 days; >2.95 needs another +1.6c rise (possible if the cycle spreads further).",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-2.9000",
+      "prob_yes": 0.96,
+      "confidence": "medium",
+      "reasoning": "AAA Texas regular jumped to $2.9342 on Dec 29 from 2.9143 (Dec 28) and 2.9162 (Dec 27); week ago 2.9443, month ago 3.0524. The +2c one-day rise looks like a metro price-cycle restoration while wholesale is falling (RBOB ~$2.41, WTI ~$79), so Dec 31 should hold near or drift slightly below it. Centre ~$2.930, sd ~1.3c. >2.90 needs only a <3.4c drop in 2 days; >2.95 needs another +1.6c rise (possible if the cycle spreads further).",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-2.9500",
+      "prob_yes": 0.08,
+      "confidence": "medium",
+      "reasoning": "AAA Texas regular jumped to $2.9342 on Dec 29 from 2.9143 (Dec 28) and 2.9162 (Dec 27); week ago 2.9443, month ago 3.0524. The +2c one-day rise looks like a metro price-cycle restoration while wholesale is falling (RBOB ~$2.41, WTI ~$79), so Dec 31 should hold near or drift slightly below it. Centre ~$2.930, sd ~1.3c. >2.90 needs only a <3.4c drop in 2 days; >2.95 needs another +1.6c rise (possible if the cycle spreads further).",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-3.0000",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "AAA Texas regular jumped to $2.9342 on Dec 29 from 2.9143 (Dec 28) and 2.9162 (Dec 27); week ago 2.9443, month ago 3.0524. The +2c one-day rise looks like a metro price-cycle restoration while wholesale is falling (RBOB ~$2.41, WTI ~$79), so Dec 31 should hold near or drift slightly below it. Centre ~$2.930, sd ~1.3c. >2.90 needs only a <3.4c drop in 2 days; >2.95 needs another +1.6c rise (possible if the cycle spreads further).",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-3.0500",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "AAA Texas regular jumped to $2.9342 on Dec 29 from 2.9143 (Dec 28) and 2.9162 (Dec 27); week ago 2.9443, month ago 3.0524. The +2c one-day rise looks like a metro price-cycle restoration while wholesale is falling (RBOB ~$2.41, WTI ~$79), so Dec 31 should hold near or drift slightly below it. Centre ~$2.930, sd ~1.3c. >2.90 needs only a <3.4c drop in 2 days; >2.95 needs another +1.6c rise (possible if the cycle spreads further).",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-3.1000",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "AAA Texas regular jumped to $2.9342 on Dec 29 from 2.9143 (Dec 28) and 2.9162 (Dec 27); week ago 2.9443, month ago 3.0524. The +2c one-day rise looks like a metro price-cycle restoration while wholesale is falling (RBOB ~$2.41, WTI ~$79), so Dec 31 should hold near or drift slightly below it. Centre ~$2.930, sd ~1.3c. >2.90 needs only a <3.4c drop in 2 days; >2.95 needs another +1.6c rise (possible if the cycle spreads further).",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-3.3000",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "AAA Texas regular jumped to $2.9342 on Dec 29 from 2.9143 (Dec 28) and 2.9162 (Dec 27); week ago 2.9443, month ago 3.0524. The +2c one-day rise looks like a metro price-cycle restoration while wholesale is falling (RBOB ~$2.41, WTI ~$79), so Dec 31 should hold near or drift slightly below it. Centre ~$2.930, sd ~1.3c. >2.90 needs only a <3.4c drop in 2 days; >2.95 needs another +1.6c rise (possible if the cycle spreads further).",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASMTX-26DEC31",
+      "market_ticker": "KXAAAGASMTX-26DEC31-3.3500",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "AAA Texas regular jumped to $2.9342 on Dec 29 from 2.9143 (Dec 28) and 2.9162 (Dec 27); week ago 2.9443, month ago 3.0524. The +2c one-day rise looks like a metro price-cycle restoration while wholesale is falling (RBOB ~$2.41, WTI ~$79), so Dec 31 should hold near or drift slightly below it. Centre ~$2.930, sd ~1.3c. >2.90 needs only a <3.4c drop in 2 days; >2.95 needs another +1.6c rise (possible if the cycle spreads further).",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=TX",
+        "https://tradingeconomics.com/commodity/gasoline",
+        "https://tradingeconomics.com/commodity/crude-oil"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-27JAN03",
+      "market_ticker": "KXTSAW-27JAN03-A2.40",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "Mon Dec 28 actual 2,651,487 (-5.7% vs Mon Dec 29, 2025). Same dates last year: Dec 29-31 2.812/2.828/2.291M, Jan 1-3 2.334/2.578/2.605M, Sun Jan 4 2.818M. Recent YoY -1.5% to -6%. Estimates: Tue 2.66, Wed 2.70, Thu NYE 2.20, Fri NYD 2.33, Sat 2.50, Sun Jan 3 (last return day, TSA names it a peak) ~2.90M. Weekly avg centre ~2.565M, sd ~0.04M. TSA forecast 7.72M for Dec 29-31 is a mild upside risk.",
+      "key_sources": [
+        "https://www.arrivalist.com/data/us-air-travel",
+        "https://passengerindex.com/tsa/2026/",
+        "https://passengerindex.com/tsa/2025/",
+        "https://www.travelerstoday.com/articles/61678/20261224/tsa-forecasts-bigger-rush-after-christmas-check-your-return-checkpoint.htm"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-27JAN03",
+      "market_ticker": "KXTSAW-27JAN03-A2.45",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "Mon Dec 28 actual 2,651,487 (-5.7% vs Mon Dec 29, 2025). Same dates last year: Dec 29-31 2.812/2.828/2.291M, Jan 1-3 2.334/2.578/2.605M, Sun Jan 4 2.818M. Recent YoY -1.5% to -6%. Estimates: Tue 2.66, Wed 2.70, Thu NYE 2.20, Fri NYD 2.33, Sat 2.50, Sun Jan 3 (last return day, TSA names it a peak) ~2.90M. Weekly avg centre ~2.565M, sd ~0.04M. TSA forecast 7.72M for Dec 29-31 is a mild upside risk.",
+      "key_sources": [
+        "https://www.arrivalist.com/data/us-air-travel",
+        "https://passengerindex.com/tsa/2026/",
+        "https://passengerindex.com/tsa/2025/",
+        "https://www.travelerstoday.com/articles/61678/20261224/tsa-forecasts-bigger-rush-after-christmas-check-your-return-checkpoint.htm"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-27JAN03",
+      "market_ticker": "KXTSAW-27JAN03-A2.50",
+      "prob_yes": 0.94,
+      "confidence": "medium",
+      "reasoning": "Mon Dec 28 actual 2,651,487 (-5.7% vs Mon Dec 29, 2025). Same dates last year: Dec 29-31 2.812/2.828/2.291M, Jan 1-3 2.334/2.578/2.605M, Sun Jan 4 2.818M. Recent YoY -1.5% to -6%. Estimates: Tue 2.66, Wed 2.70, Thu NYE 2.20, Fri NYD 2.33, Sat 2.50, Sun Jan 3 (last return day, TSA names it a peak) ~2.90M. Weekly avg centre ~2.565M, sd ~0.04M. TSA forecast 7.72M for Dec 29-31 is a mild upside risk.",
+      "key_sources": [
+        "https://www.arrivalist.com/data/us-air-travel",
+        "https://passengerindex.com/tsa/2026/",
+        "https://passengerindex.com/tsa/2025/",
+        "https://www.travelerstoday.com/articles/61678/20261224/tsa-forecasts-bigger-rush-after-christmas-check-your-return-checkpoint.htm"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-27JAN03",
+      "market_ticker": "KXTSAW-27JAN03-A2.55",
+      "prob_yes": 0.64,
+      "confidence": "medium",
+      "reasoning": "Mon Dec 28 actual 2,651,487 (-5.7% vs Mon Dec 29, 2025). Same dates last year: Dec 29-31 2.812/2.828/2.291M, Jan 1-3 2.334/2.578/2.605M, Sun Jan 4 2.818M. Recent YoY -1.5% to -6%. Estimates: Tue 2.66, Wed 2.70, Thu NYE 2.20, Fri NYD 2.33, Sat 2.50, Sun Jan 3 (last return day, TSA names it a peak) ~2.90M. Weekly avg centre ~2.565M, sd ~0.04M. TSA forecast 7.72M for Dec 29-31 is a mild upside risk.",
+      "key_sources": [
+        "https://www.arrivalist.com/data/us-air-travel",
+        "https://passengerindex.com/tsa/2026/",
+        "https://passengerindex.com/tsa/2025/",
+        "https://www.travelerstoday.com/articles/61678/20261224/tsa-forecasts-bigger-rush-after-christmas-check-your-return-checkpoint.htm"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-27JAN03",
+      "market_ticker": "KXTSAW-27JAN03-A2.60",
+      "prob_yes": 0.2,
+      "confidence": "medium",
+      "reasoning": "Mon Dec 28 actual 2,651,487 (-5.7% vs Mon Dec 29, 2025). Same dates last year: Dec 29-31 2.812/2.828/2.291M, Jan 1-3 2.334/2.578/2.605M, Sun Jan 4 2.818M. Recent YoY -1.5% to -6%. Estimates: Tue 2.66, Wed 2.70, Thu NYE 2.20, Fri NYD 2.33, Sat 2.50, Sun Jan 3 (last return day, TSA names it a peak) ~2.90M. Weekly avg centre ~2.565M, sd ~0.04M. TSA forecast 7.72M for Dec 29-31 is a mild upside risk.",
+      "key_sources": [
+        "https://www.arrivalist.com/data/us-air-travel",
+        "https://passengerindex.com/tsa/2026/",
+        "https://passengerindex.com/tsa/2025/",
+        "https://www.travelerstoday.com/articles/61678/20261224/tsa-forecasts-bigger-rush-after-christmas-check-your-return-checkpoint.htm"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-27JAN03",
+      "market_ticker": "KXTSAW-27JAN03-A2.65",
+      "prob_yes": 0.03,
+      "confidence": "medium",
+      "reasoning": "Mon Dec 28 actual 2,651,487 (-5.7% vs Mon Dec 29, 2025). Same dates last year: Dec 29-31 2.812/2.828/2.291M, Jan 1-3 2.334/2.578/2.605M, Sun Jan 4 2.818M. Recent YoY -1.5% to -6%. Estimates: Tue 2.66, Wed 2.70, Thu NYE 2.20, Fri NYD 2.33, Sat 2.50, Sun Jan 3 (last return day, TSA names it a peak) ~2.90M. Weekly avg centre ~2.565M, sd ~0.04M. TSA forecast 7.72M for Dec 29-31 is a mild upside risk.",
+      "key_sources": [
+        "https://www.arrivalist.com/data/us-air-travel",
+        "https://passengerindex.com/tsa/2026/",
+        "https://passengerindex.com/tsa/2025/",
+        "https://www.travelerstoday.com/articles/61678/20261224/tsa-forecasts-bigger-rush-after-christmas-check-your-return-checkpoint.htm"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXTSAW-27JAN03",
+      "market_ticker": "KXTSAW-27JAN03-A2.70",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "Mon Dec 28 actual 2,651,487 (-5.7% vs Mon Dec 29, 2025). Same dates last year: Dec 29-31 2.812/2.828/2.291M, Jan 1-3 2.334/2.578/2.605M, Sun Jan 4 2.818M. Recent YoY -1.5% to -6%. Estimates: Tue 2.66, Wed 2.70, Thu NYE 2.20, Fri NYD 2.33, Sat 2.50, Sun Jan 3 (last return day, TSA names it a peak) ~2.90M. Weekly avg centre ~2.565M, sd ~0.04M. TSA forecast 7.72M for Dec 29-31 is a mild upside risk.",
+      "key_sources": [
+        "https://www.arrivalist.com/data/us-air-travel",
+        "https://passengerindex.com/tsa/2026/",
+        "https://passengerindex.com/tsa/2025/",
+        "https://www.travelerstoday.com/articles/61678/20261224/tsa-forecasts-bigger-rush-after-christmas-check-your-return-checkpoint.htm"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.2",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "WALCL: Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7, Dec 23 6,758.1B (FRED). Bill purchases add ~$5-8B/wk; the late-month MBS paydown (~$15B around Dec 28) falls inside the Dec 23-30 week. Repo use was ~$2M mid-Dec; the year-end repo spike usually lands on Dec 31, not the Dec 30 Wednesday. Dec 30 centre ~$6.755T. Above 6.7T near-certain; 6.8T needs a +$42B one-week jump.",
+      "key_sources": [
+        "https://fred.stlouisfed.org/series/WALCL",
+        "https://www.federalreserve.gov/releases/h41/current/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.3",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "WALCL: Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7, Dec 23 6,758.1B (FRED). Bill purchases add ~$5-8B/wk; the late-month MBS paydown (~$15B around Dec 28) falls inside the Dec 23-30 week. Repo use was ~$2M mid-Dec; the year-end repo spike usually lands on Dec 31, not the Dec 30 Wednesday. Dec 30 centre ~$6.755T. Above 6.7T near-certain; 6.8T needs a +$42B one-week jump.",
+      "key_sources": [
+        "https://fred.stlouisfed.org/series/WALCL",
+        "https://www.federalreserve.gov/releases/h41/current/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.4",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "WALCL: Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7, Dec 23 6,758.1B (FRED). Bill purchases add ~$5-8B/wk; the late-month MBS paydown (~$15B around Dec 28) falls inside the Dec 23-30 week. Repo use was ~$2M mid-Dec; the year-end repo spike usually lands on Dec 31, not the Dec 30 Wednesday. Dec 30 centre ~$6.755T. Above 6.7T near-certain; 6.8T needs a +$42B one-week jump.",
+      "key_sources": [
+        "https://fred.stlouisfed.org/series/WALCL",
+        "https://www.federalreserve.gov/releases/h41/current/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.5",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "WALCL: Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7, Dec 23 6,758.1B (FRED). Bill purchases add ~$5-8B/wk; the late-month MBS paydown (~$15B around Dec 28) falls inside the Dec 23-30 week. Repo use was ~$2M mid-Dec; the year-end repo spike usually lands on Dec 31, not the Dec 30 Wednesday. Dec 30 centre ~$6.755T. Above 6.7T near-certain; 6.8T needs a +$42B one-week jump.",
+      "key_sources": [
+        "https://fred.stlouisfed.org/series/WALCL",
+        "https://www.federalreserve.gov/releases/h41/current/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.6",
+      "prob_yes": 0.98,
+      "confidence": "high",
+      "reasoning": "WALCL: Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7, Dec 23 6,758.1B (FRED). Bill purchases add ~$5-8B/wk; the late-month MBS paydown (~$15B around Dec 28) falls inside the Dec 23-30 week. Repo use was ~$2M mid-Dec; the year-end repo spike usually lands on Dec 31, not the Dec 30 Wednesday. Dec 30 centre ~$6.755T. Above 6.7T near-certain; 6.8T needs a +$42B one-week jump.",
+      "key_sources": [
+        "https://fred.stlouisfed.org/series/WALCL",
+        "https://www.federalreserve.gov/releases/h41/current/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.7",
+      "prob_yes": 0.97,
+      "confidence": "high",
+      "reasoning": "WALCL: Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7, Dec 23 6,758.1B (FRED). Bill purchases add ~$5-8B/wk; the late-month MBS paydown (~$15B around Dec 28) falls inside the Dec 23-30 week. Repo use was ~$2M mid-Dec; the year-end repo spike usually lands on Dec 31, not the Dec 30 Wednesday. Dec 30 centre ~$6.755T. Above 6.7T near-certain; 6.8T needs a +$42B one-week jump.",
+      "key_sources": [
+        "https://fred.stlouisfed.org/series/WALCL",
+        "https://www.federalreserve.gov/releases/h41/current/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.8",
+      "prob_yes": 0.05,
+      "confidence": "high",
+      "reasoning": "WALCL: Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7, Dec 23 6,758.1B (FRED). Bill purchases add ~$5-8B/wk; the late-month MBS paydown (~$15B around Dec 28) falls inside the Dec 23-30 week. Repo use was ~$2M mid-Dec; the year-end repo spike usually lands on Dec 31, not the Dec 30 Wednesday. Dec 30 centre ~$6.755T. Above 6.7T near-certain; 6.8T needs a +$42B one-week jump.",
+      "key_sources": [
+        "https://fred.stlouisfed.org/series/WALCL",
+        "https://www.federalreserve.gov/releases/h41/current/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-6.9",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "WALCL: Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7, Dec 23 6,758.1B (FRED). Bill purchases add ~$5-8B/wk; the late-month MBS paydown (~$15B around Dec 28) falls inside the Dec 23-30 week. Repo use was ~$2M mid-Dec; the year-end repo spike usually lands on Dec 31, not the Dec 30 Wednesday. Dec 30 centre ~$6.755T. Above 6.7T near-certain; 6.8T needs a +$42B one-week jump.",
+      "key_sources": [
+        "https://fred.stlouisfed.org/series/WALCL",
+        "https://www.federalreserve.gov/releases/h41/current/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-7.0",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "WALCL: Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7, Dec 23 6,758.1B (FRED). Bill purchases add ~$5-8B/wk; the late-month MBS paydown (~$15B around Dec 28) falls inside the Dec 23-30 week. Repo use was ~$2M mid-Dec; the year-end repo spike usually lands on Dec 31, not the Dec 30 Wednesday. Dec 30 centre ~$6.755T. Above 6.7T near-certain; 6.8T needs a +$42B one-week jump.",
+      "key_sources": [
+        "https://fred.stlouisfed.org/series/WALCL",
+        "https://www.federalreserve.gov/releases/h41/current/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-7.1",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "WALCL: Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7, Dec 23 6,758.1B (FRED). Bill purchases add ~$5-8B/wk; the late-month MBS paydown (~$15B around Dec 28) falls inside the Dec 23-30 week. Repo use was ~$2M mid-Dec; the year-end repo spike usually lands on Dec 31, not the Dec 30 Wednesday. Dec 30 centre ~$6.755T. Above 6.7T near-certain; 6.8T needs a +$42B one-week jump.",
+      "key_sources": [
+        "https://fred.stlouisfed.org/series/WALCL",
+        "https://www.federalreserve.gov/releases/h41/current/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-EO26-7.3",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "WALCL: Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7, Dec 23 6,758.1B (FRED). Bill purchases add ~$5-8B/wk; the late-month MBS paydown (~$15B around Dec 28) falls inside the Dec 23-30 week. Repo use was ~$2M mid-Dec; the year-end repo spike usually lands on Dec 31, not the Dec 30 Wednesday. Dec 30 centre ~$6.755T. Above 6.7T near-certain; 6.8T needs a +$42B one-week jump.",
+      "key_sources": [
+        "https://fred.stlouisfed.org/series/WALCL",
+        "https://www.federalreserve.gov/releases/h41/current/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBALANCESHEET-EO26",
+      "market_ticker": "KXBALANCESHEET-26-7.2",
+      "prob_yes": 0.01,
+      "confidence": "high",
+      "reasoning": "WALCL: Nov 25 $6,732.0B, Dec 2 6,737.8, Dec 9 6,743.1, Dec 16 6,749.7, Dec 23 6,758.1B (FRED). Bill purchases add ~$5-8B/wk; the late-month MBS paydown (~$15B around Dec 28) falls inside the Dec 23-30 week. Repo use was ~$2M mid-Dec; the year-end repo spike usually lands on Dec 31, not the Dec 30 Wednesday. Dec 30 centre ~$6.755T. Above 6.7T near-certain; 6.8T needs a +$42B one-week jump.",
+      "key_sources": [
+        "https://fred.stlouisfed.org/series/WALCL",
+        "https://www.federalreserve.gov/releases/h41/current/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDISRAEL-27JAN04",
+      "market_ticker": "KXCBDISRAEL-27JAN04-HOLD",
+      "prob_yes": 0.85,
+      "confidence": "medium",
+      "reasoning": "Rate 3.25% after cuts in Jan/May/Jul/Sep 2026; held Nov 23 citing a >7% shekel slide after the Oct 27 election, global tightening (Fed/ECB hikes priced) and no budget. Nov CPI 1.4% y/y, below the 2% midpoint, forecast ~2% early 2027. Since then: Eisenkot government sworn in Dec 10, shekel back to ~3.31/$ (Dec 24) from ~3.40 mid-Dec, so Hapoalim's cut conditions are partly met. But Governor Yaron announced on Dec 27 he will leave in March, the 2027 budget is pending, staff path sees 3% only by Q3 2027, and a news report says rates markets price >90% hold. Hike very unlikely.",
+      "key_sources": [
+        "https://boi.org.il/en/communication-and-publications/press-releases/the-monetary-committee-decides-on-november-23-2026-to-keep-the-interest-rate-unchanged-at-325-percent/",
+        "https://www.slate.co.il/en/news/2026-12-15-cpi-november-2026-prices-fell-0-2-percent",
+        "https://newzino.com/story/bank-of-israel-leaves-rates-unchanged-amid-political-uncertainty-baf606",
+        "https://finance.biggo.com/news/b28e71ec-ab6f-48c9-b42c-7d396bc2c7fe",
+        "https://www.newsru.co.il/finance/27dec2026/valuta.html"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDISRAEL-27JAN04",
+      "market_ticker": "KXCBDISRAEL-27JAN04-C25",
+      "prob_yes": 0.12,
+      "confidence": "medium",
+      "reasoning": "Rate 3.25% after cuts in Jan/May/Jul/Sep 2026; held Nov 23 citing a >7% shekel slide after the Oct 27 election, global tightening (Fed/ECB hikes priced) and no budget. Nov CPI 1.4% y/y, below the 2% midpoint, forecast ~2% early 2027. Since then: Eisenkot government sworn in Dec 10, shekel back to ~3.31/$ (Dec 24) from ~3.40 mid-Dec, so Hapoalim's cut conditions are partly met. But Governor Yaron announced on Dec 27 he will leave in March, the 2027 budget is pending, staff path sees 3% only by Q3 2027, and a news report says rates markets price >90% hold. Hike very unlikely.",
+      "key_sources": [
+        "https://boi.org.il/en/communication-and-publications/press-releases/the-monetary-committee-decides-on-november-23-2026-to-keep-the-interest-rate-unchanged-at-325-percent/",
+        "https://www.slate.co.il/en/news/2026-12-15-cpi-november-2026-prices-fell-0-2-percent",
+        "https://newzino.com/story/bank-of-israel-leaves-rates-unchanged-amid-political-uncertainty-baf606",
+        "https://finance.biggo.com/news/b28e71ec-ab6f-48c9-b42c-7d396bc2c7fe",
+        "https://www.newsru.co.il/finance/27dec2026/valuta.html"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDISRAEL-27JAN04",
+      "market_ticker": "KXCBDISRAEL-27JAN04-C25P",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "Rate 3.25% after cuts in Jan/May/Jul/Sep 2026; held Nov 23 citing a >7% shekel slide after the Oct 27 election, global tightening (Fed/ECB hikes priced) and no budget. Nov CPI 1.4% y/y, below the 2% midpoint, forecast ~2% early 2027. Since then: Eisenkot government sworn in Dec 10, shekel back to ~3.31/$ (Dec 24) from ~3.40 mid-Dec, so Hapoalim's cut conditions are partly met. But Governor Yaron announced on Dec 27 he will leave in March, the 2027 budget is pending, staff path sees 3% only by Q3 2027, and a news report says rates markets price >90% hold. Hike very unlikely.",
+      "key_sources": [
+        "https://boi.org.il/en/communication-and-publications/press-releases/the-monetary-committee-decides-on-november-23-2026-to-keep-the-interest-rate-unchanged-at-325-percent/",
+        "https://www.slate.co.il/en/news/2026-12-15-cpi-november-2026-prices-fell-0-2-percent",
+        "https://newzino.com/story/bank-of-israel-leaves-rates-unchanged-amid-political-uncertainty-baf606",
+        "https://finance.biggo.com/news/b28e71ec-ab6f-48c9-b42c-7d396bc2c7fe",
+        "https://www.newsru.co.il/finance/27dec2026/valuta.html"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDISRAEL-27JAN04",
+      "market_ticker": "KXCBDISRAEL-27JAN04-H25",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "Rate 3.25% after cuts in Jan/May/Jul/Sep 2026; held Nov 23 citing a >7% shekel slide after the Oct 27 election, global tightening (Fed/ECB hikes priced) and no budget. Nov CPI 1.4% y/y, below the 2% midpoint, forecast ~2% early 2027. Since then: Eisenkot government sworn in Dec 10, shekel back to ~3.31/$ (Dec 24) from ~3.40 mid-Dec, so Hapoalim's cut conditions are partly met. But Governor Yaron announced on Dec 27 he will leave in March, the 2027 budget is pending, staff path sees 3% only by Q3 2027, and a news report says rates markets price >90% hold. Hike very unlikely.",
+      "key_sources": [
+        "https://boi.org.il/en/communication-and-publications/press-releases/the-monetary-committee-decides-on-november-23-2026-to-keep-the-interest-rate-unchanged-at-325-percent/",
+        "https://www.slate.co.il/en/news/2026-12-15-cpi-november-2026-prices-fell-0-2-percent",
+        "https://newzino.com/story/bank-of-israel-leaves-rates-unchanged-amid-political-uncertainty-baf606",
+        "https://finance.biggo.com/news/b28e71ec-ab6f-48c9-b42c-7d396bc2c7fe",
+        "https://www.newsru.co.il/finance/27dec2026/valuta.html"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNGTURNOUT-27JAN16",
+      "market_ticker": "KXNGTURNOUT-27JAN16-22000000",
+      "prob_yes": 0.76,
+      "confidence": "low",
+      "reasoning": "Presidential vote moved to Jan 16, 2027. Final register 100.68M (after removing ~4M invalid names) vs 93.47M in 2023. Total votes cast (valid+rejected): 2015 29.4M, 2019 28.6M, 2023 24.97M (26.7% of register). Three-way race (Tinubu APC, Obi NDC with Kwankwaso, Atiku ADC) is competitive, which helps turnout, but the trend is steadily down, BVAS limits padding, and hardship/insecurity depress it. Centre ~24.5M, sd ~3M; small haircut for postponement or late declaration (close Jan 23).",
+      "key_sources": [
+        "https://guardian.ng/politics/inec-moves-2027-presidential-election-to-january-16/",
+        "https://legit.ng/politics/1746820-2027-elections-inec-presents-final-register-1006-million-voters-warns-audit",
+        "https://www.riotimesonline.com/nigeria-poll-tinubu-leads-774-elections-2027/",
+        "https://allafrica.com/stories/202612220107.html",
+        "https://www.thecable.ng/103m-voters-three-contenders-who-wins-nigerias-presidency-in-2027/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNGTURNOUT-27JAN16",
+      "market_ticker": "KXNGTURNOUT-27JAN16-24000000",
+      "prob_yes": 0.54,
+      "confidence": "low",
+      "reasoning": "Presidential vote moved to Jan 16, 2027. Final register 100.68M (after removing ~4M invalid names) vs 93.47M in 2023. Total votes cast (valid+rejected): 2015 29.4M, 2019 28.6M, 2023 24.97M (26.7% of register). Three-way race (Tinubu APC, Obi NDC with Kwankwaso, Atiku ADC) is competitive, which helps turnout, but the trend is steadily down, BVAS limits padding, and hardship/insecurity depress it. Centre ~24.5M, sd ~3M; small haircut for postponement or late declaration (close Jan 23).",
+      "key_sources": [
+        "https://guardian.ng/politics/inec-moves-2027-presidential-election-to-january-16/",
+        "https://legit.ng/politics/1746820-2027-elections-inec-presents-final-register-1006-million-voters-warns-audit",
+        "https://www.riotimesonline.com/nigeria-poll-tinubu-leads-774-elections-2027/",
+        "https://allafrica.com/stories/202612220107.html",
+        "https://www.thecable.ng/103m-voters-three-contenders-who-wins-nigerias-presidency-in-2027/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXNGTURNOUT-27JAN16",
+      "market_ticker": "KXNGTURNOUT-27JAN16-26000000",
+      "prob_yes": 0.3,
+      "confidence": "low",
+      "reasoning": "Presidential vote moved to Jan 16, 2027. Final register 100.68M (after removing ~4M invalid names) vs 93.47M in 2023. Total votes cast (valid+rejected): 2015 29.4M, 2019 28.6M, 2023 24.97M (26.7% of register). Three-way race (Tinubu APC, Obi NDC with Kwankwaso, Atiku ADC) is competitive, which helps turnout, but the trend is steadily down, BVAS limits padding, and hardship/insecurity depress it. Centre ~24.5M, sd ~3M; small haircut for postponement or late declaration (close Jan 23).",
+      "key_sources": [
+        "https://guardian.ng/politics/inec-moves-2027-presidential-election-to-january-16/",
+        "https://legit.ng/politics/1746820-2027-elections-inec-presents-final-register-1006-million-voters-warns-audit",
+        "https://www.riotimesonline.com/nigeria-poll-tinubu-leads-774-elections-2027/",
+        "https://allafrica.com/stories/202612220107.html",
+        "https://www.thecable.ng/103m-voters-three-contenders-who-wins-nigerias-presidency-in-2027/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXGOVFORMNZ-27MAR",
+      "market_ticker": "KXGOVFORMNZ-27MAR-27JAN01",
+      "prob_yes": 0.03,
+      "confidence": "high",
+      "reasoning": "Nov 7 election left National+ACT+NZ First at 65 of 130 seats, one short; they need Opportunity (7). No deal by Christmas; Luxon (caretaker) said talks resume after Christmas with major issues left and no deadline. Talks restarted at staff level with no leaders' meeting; Wong and Peters have not spoken, and Opportunity's board must sign off. Rules need a deal, the PM sworn in and the government exercising executive functions by Dec 31 ET (Jan 1 evening NZ). Parliament need only open by Jan 14. Very unlikely in 2-3 holiday days.",
+      "key_sources": [
+        "https://political.org/2026/12/23/new-zealands-christopher-luxon-says-coalition-talks-will-resume-after-christmas-with-no-deal-yet/",
+        "https://newswire.co.nz/2026/12/luxon-qiulae-wong-overreach-winston-peters-new-zealand-coalition-talks/",
+        "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/27/new-zealand-pm-luxon-loses-majority-centrists-now-kingmakers"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCHICKENBREASTM-26DEC",
+      "market_ticker": "KXCHICKENBREASTM-26DEC-T105",
+      "prob_yes": 0.98,
+      "confidence": "low",
+      "reasoning": "USDA AMS weekly B/S breast (report 3646): Oct 16 116.9, Oct 23 113.0, Nov 6 110.3, Nov 13 113.7, ~Nov 27 ~115.9 (implied by +15.4% 4-wk change), Dec 18 124.1, Dec 25 133.7c/lb on light holiday volume (984k lb vs ~1.7M normal). Monthly report uses 4-4-5 trading months (Sept ran 8/31-10/2), so December likely spans Nov 30-Jan 1. Volume-weighted guess: early-Dec weeks ~118-121, then 124, 134 and ~134-140 light. Centre ~124.5c, sd ~2.5c. Early-December weekly values are interpolated, hence low confidence.",
+      "key_sources": [
+        "https://animstok.com/intelligence/procurement/chicken",
+        "https://meatread.com/chicken-prices",
+        "https://nutrinews.com/en/u-s-poultry-market-chicken-prices-and-2027-outlook/",
+        "https://www.ams.usda.gov/mnreports/ams_3649.pdf"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCHICKENBREASTM-26DEC",
+      "market_ticker": "KXCHICKENBREASTM-26DEC-T110",
+      "prob_yes": 0.98,
+      "confidence": "low",
+      "reasoning": "USDA AMS weekly B/S breast (report 3646): Oct 16 116.9, Oct 23 113.0, Nov 6 110.3, Nov 13 113.7, ~Nov 27 ~115.9 (implied by +15.4% 4-wk change), Dec 18 124.1, Dec 25 133.7c/lb on light holiday volume (984k lb vs ~1.7M normal). Monthly report uses 4-4-5 trading months (Sept ran 8/31-10/2), so December likely spans Nov 30-Jan 1. Volume-weighted guess: early-Dec weeks ~118-121, then 124, 134 and ~134-140 light. Centre ~124.5c, sd ~2.5c. Early-December weekly values are interpolated, hence low confidence.",
+      "key_sources": [
+        "https://animstok.com/intelligence/procurement/chicken",
+        "https://meatread.com/chicken-prices",
+        "https://nutrinews.com/en/u-s-poultry-market-chicken-prices-and-2027-outlook/",
+        "https://www.ams.usda.gov/mnreports/ams_3649.pdf"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCHICKENBREASTM-26DEC",
+      "market_ticker": "KXCHICKENBREASTM-26DEC-T115",
+      "prob_yes": 0.96,
+      "confidence": "low",
+      "reasoning": "USDA AMS weekly B/S breast (report 3646): Oct 16 116.9, Oct 23 113.0, Nov 6 110.3, Nov 13 113.7, ~Nov 27 ~115.9 (implied by +15.4% 4-wk change), Dec 18 124.1, Dec 25 133.7c/lb on light holiday volume (984k lb vs ~1.7M normal). Monthly report uses 4-4-5 trading months (Sept ran 8/31-10/2), so December likely spans Nov 30-Jan 1. Volume-weighted guess: early-Dec weeks ~118-121, then 124, 134 and ~134-140 light. Centre ~124.5c, sd ~2.5c. Early-December weekly values are interpolated, hence low confidence.",
+      "key_sources": [
+        "https://animstok.com/intelligence/procurement/chicken",
+        "https://meatread.com/chicken-prices",
+        "https://nutrinews.com/en/u-s-poultry-market-chicken-prices-and-2027-outlook/",
+        "https://www.ams.usda.gov/mnreports/ams_3649.pdf"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCHICKENBREASTM-26DEC",
+      "market_ticker": "KXCHICKENBREASTM-26DEC-T120",
+      "prob_yes": 0.88,
+      "confidence": "low",
+      "reasoning": "USDA AMS weekly B/S breast (report 3646): Oct 16 116.9, Oct 23 113.0, Nov 6 110.3, Nov 13 113.7, ~Nov 27 ~115.9 (implied by +15.4% 4-wk change), Dec 18 124.1, Dec 25 133.7c/lb on light holiday volume (984k lb vs ~1.7M normal). Monthly report uses 4-4-5 trading months (Sept ran 8/31-10/2), so December likely spans Nov 30-Jan 1. Volume-weighted guess: early-Dec weeks ~118-121, then 124, 134 and ~134-140 light. Centre ~124.5c, sd ~2.5c. Early-December weekly values are interpolated, hence low confidence.",
+      "key_sources": [
+        "https://animstok.com/intelligence/procurement/chicken",
+        "https://meatread.com/chicken-prices",
+        "https://nutrinews.com/en/u-s-poultry-market-chicken-prices-and-2027-outlook/",
+        "https://www.ams.usda.gov/mnreports/ams_3649.pdf"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCHICKENBREASTM-26DEC",
+      "market_ticker": "KXCHICKENBREASTM-26DEC-T125",
+      "prob_yes": 0.42,
+      "confidence": "low",
+      "reasoning": "USDA AMS weekly B/S breast (report 3646): Oct 16 116.9, Oct 23 113.0, Nov 6 110.3, Nov 13 113.7, ~Nov 27 ~115.9 (implied by +15.4% 4-wk change), Dec 18 124.1, Dec 25 133.7c/lb on light holiday volume (984k lb vs ~1.7M normal). Monthly report uses 4-4-5 trading months (Sept ran 8/31-10/2), so December likely spans Nov 30-Jan 1. Volume-weighted guess: early-Dec weeks ~118-121, then 124, 134 and ~134-140 light. Centre ~124.5c, sd ~2.5c. Early-December weekly values are interpolated, hence low confidence.",
+      "key_sources": [
+        "https://animstok.com/intelligence/procurement/chicken",
+        "https://meatread.com/chicken-prices",
+        "https://nutrinews.com/en/u-s-poultry-market-chicken-prices-and-2027-outlook/",
+        "https://www.ams.usda.gov/mnreports/ams_3649.pdf"
+      ],
+      "saw_market_odds": false
+    }
+  ]
+}
