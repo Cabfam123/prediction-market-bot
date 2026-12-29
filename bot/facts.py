@@ -47,12 +47,14 @@ class Missing(Exception):
 _REG = {}
 
 
-def _note(evs, topic, value=None, as_of=None, what=None, lines=None, freq=None, show=None):
-    """`show` is the value as text, for numbers that need more digits than _num gives."""
+def _note(evs, topic, value=None, as_of=None, what=None, lines=None, freq=None, show=None,
+          windows=None):
+    """`show` is the value as text, for numbers that need more digits than _num gives.
+    `windows` is event ticker -> the number of days its typical-moves line should cover."""
     for e in evs:
         t = e["event_ticker"] if isinstance(e, dict) else e
         _REG[t] = {"topic": topic, "value": value, "as_of": as_of, "what": what, "lines": lines or [], "freq": freq,
-                   "show": show}
+                   "show": show, "window": (windows or {}).get(t)}
 
 
 def _short(name):
@@ -151,7 +153,7 @@ def _fmt(v, unit):
 
 def moves_lines(series, days_list, unit, label):
     out = []
-    for days in sorted(set(days_list))[:3]:
+    for days in sorted(set(days_list))[:6]:
         m = moves(series, days)
         if not m:
             continue
@@ -223,6 +225,14 @@ def _settle_date(ev):
         return None
 
 
+def _windows(last_date, evs, now, freq):
+    """(event ticker -> days its number has left to move, a note for the label). Counted from the number's
+    date, or from today when a daily number is days old: research then looks up today's value itself."""
+    old = freq == "daily" and (now.date() - last_date).days > 2
+    w = {e["event_ticker"]: _days_until(now.date() if old else last_date, e) for e in evs}
+    return {t: d for t, d in w.items() if d}, freq + (", counted from today" if old else "")
+
+
 def _days_until(last_date, ev):
     st = _settle_date(ev)
     if not st or not last_date:
@@ -284,7 +294,7 @@ def _rate(v):
     return f"{v:.4f}" if v < 50 else f"{v:.2f}"
 
 
-def fx_sections(events, start):
+def fx_sections(events, start, now):
     """The currency topics: the ECB's rate as the latest number, FRED for the history."""
     lines, covered = [], set()
     topics = [(t, [e for e in events if _series_of(e["event_ticker"]).startswith(t[0])])
@@ -319,15 +329,16 @@ def fx_sections(events, start):
         else:
             lines += [f"- Not available this run (FRED: {fred_problem}; ECB: {ecb_problem}). Look it up as usual.", ""]
             continue
+        win, label = _windows(last_d, evs, now, freq)
         if s:
             lines.append(f"- Earlier values (FRED series {sid}): "
                          + ", ".join(f"{d.strftime('%b %d')}: {_rate(v)}" for d, v in s[-6:]) + ".")
-            lines += moves_lines(s, [x for x in (_days_until(last_d, e) for e in evs) if x], unit, freq)
+            lines += moves_lines(s, win.values(), unit, label)
         else:
             lines.append(f"- History and typical moves not available this run (FRED: {fred_problem}).")
         lines += ["- Events on today's list: " + ", ".join(e["event_ticker"] for e in evs[:8]), ""]
         covered.update(e["event_ticker"] for e in evs)
-        _note(evs, name, last_v, last_d.isoformat(), _short(name), freq=freq, show=_rate(last_v))
+        _note(evs, name, last_v, last_d.isoformat(), _short(name), freq=freq, show=_rate(last_v), windows=win)
     return lines, covered
 
 
@@ -352,13 +363,13 @@ def fred_section(events, now):
                      + (f" A week earlier: {_num(prev[-1])}." if prev else ""))
         if len(s) >= 6:
             lines.append("- Recent values: " + ", ".join(f"{d.strftime('%b %d')}: {_num(v)}" for d, v in s[-6:]) + ".")
-        days = [x for x in (_days_until(last_d, e) for e in evs) if x]
-        lines += moves_lines(s, days, unit, freq)
+        win, label = _windows(last_d, evs, now, freq)
+        lines += moves_lines(s, win.values(), unit, label)
         lines.append("- Events on today's list: " + ", ".join(e["event_ticker"] for e in evs[:8]))
         lines.append("")
         covered.update(e["event_ticker"] for e in evs)
-        _note(evs, name, last_v, last_d.isoformat(), _short(name), freq=freq)
-    fx_lines, fx_cov = fx_sections(events, start)
+        _note(evs, name, last_v, last_d.isoformat(), _short(name), freq=freq, windows=win)
+    fx_lines, fx_cov = fx_sections(events, start, now)
     lines += fx_lines
     covered |= fx_cov
     # The Fed's target range
@@ -476,11 +487,11 @@ def eia_section(events, now, states_needed):
             continue
         lines += [f"### {name}", f"- Latest: **{_num(s[-1][1])}** for {s[-1][0].isoformat()}; previous weeks "
                   + ", ".join(_num(v) for _, v in s[-5:-1]) + "."]
-        days = [x for x in (_days_until(s[-1][0], e) for e in evs) if x]
-        lines += moves_lines(s, days, unit, "weekly")
+        win, label = _windows(s[-1][0], evs, now, "weekly")
+        lines += moves_lines(s, win.values(), unit, label)
         lines += ["- Events on today's list: " + ", ".join(e["event_ticker"] for e in evs[:8]), ""]
         covered.update(e["event_ticker"] for e in evs)
-        _note(evs, name, s[-1][1], s[-1][0].isoformat(), _short(name), freq="weekly")
+        _note(evs, name, s[-1][1], s[-1][0].isoformat(), _short(name), freq="weekly", windows=win)
     return lines, covered
 
 

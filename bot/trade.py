@@ -6,7 +6,7 @@ from datetime import timedelta
 
 from . import kalshi, pricing
 from .config import (EXCLUDED_CATEGORIES, FORECAST_MAX_AGE_HOURS, GAP_LIMIT, MAX_DAYS_TO_SETTLE,
-                     MIN_CONTRACT_PRICE, PROB_CEIL, PROB_FLOOR, SAFETY_MARGIN, VERSION)
+                     MIN_CONTRACT_PRICE, PROB_CEIL, PROB_FLOOR, SAFETY_MARGIN, V2, VERSION)
 from .candidates import settle_time
 from .info import Info
 from .store import (BETS, DECISIONS, FORECASTS, STATE, append_jsonl, iso, log, parse_time,
@@ -65,7 +65,7 @@ def run(now):
     processed = set(state.get("processed_forecast_files", []))
     bets = read_jsonl(BETS)
     bet_events = {b["event_ticker"] for b in bets}
-    next_id = len(bets) + 1
+    next_id = sum(1 for b in bets if b.get("bot_version") == VERSION) + 1  # each version numbers its own bets
     info = Info()
 
     for path in sorted(glob.glob(os.path.join(FORECASTS, "*.json"))):
@@ -199,6 +199,9 @@ def run(now):
                 "reasoning": str(item.get("reasoning", ""))[:800],
                 "sources": (item.get("key_sources") or [])[:5],
             }
+            if V2:
+                bet["lane"] = item.get("lane")
+                bet["used_fact_sheet"] = item.get("used_fact_sheet")
             if dry:
                 append_jsonl(DECISIONS, {**base, "event_ticker": event_ticker,
                                          "outcome": "DRY RUN - would have bet", "would_bet": bet})

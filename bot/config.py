@@ -42,8 +42,8 @@ FACTS_TEST_EVERY_HOURS = 3   # how often the test copy is rebuilt
 # The research pack (version 2): the robot's short list, in two lanes, rebuilt with the fact sheet.
 QUICK_PICK = 15              # research forecasts up to 15 quick-lane events (numbers only, no web search)
 DEEP_PICK = 6                # and up to 6 deep-lane events (news, with web search)
-QUICK_LIST = 20              # events offered in each lane, a few more than the picks so weak ones can be skipped
-DEEP_LIST = 10
+QUICK_LIST = QUICK_PICK + 5  # events offered in each lane: a few more than the picks so weak ones can be skipped
+DEEP_LIST = DEEP_PICK + 4    # (to research more or fewer events, change only the two picks above; rule 10 applies)
 QUICK_PER_TOPIC = 6          # at most 6 quick events from one fact-sheet topic, to keep the list varied
 PACK_MIN_HOURS = 12          # leave out events that settle within 12 hours
 RELOOK_DAYS = 7              # an event forecast in the last 7 days is a re-look: deep lane only with news since
