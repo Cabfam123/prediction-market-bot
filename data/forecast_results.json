@@ -4619,63 +4619,117 @@
   },
   "KXBWAYATTENDANCEW-26DEC27-A330000": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-28T04:59:00Z"
   },
   "KXBWAYATTENDANCEW-26DEC27-A340000": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-28T04:59:00Z"
   },
   "KXBWAYATTENDANCEW-26DEC27-A350000": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-28T04:59:00Z"
   },
   "KXBBSINGLE-27JAN02JIN-3T4": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Jingle Bell Rock\" rank No. 3\u20134 on Billboard Hot 100?",
+    "yes_means": "Rank 3 to 4",
+    "rules": "If \"Jingle Bell Rock\" by Bobby Helms ranks between No. 3 and No. 4, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02JIN-5T6": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Jingle Bell Rock\" rank No. 5\u20136 on Billboard Hot 100?",
+    "yes_means": "Rank 5 to 6",
+    "rules": "If \"Jingle Bell Rock\" by Bobby Helms ranks between No. 5 and No. 6, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02JIN-11T15": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Jingle Bell Rock\" rank No. 11\u201315 on Billboard Hot 100?",
+    "yes_means": "Rank 11 to 15",
+    "rules": "If \"Jingle Bell Rock\" by Bobby Helms ranks between No. 11 and No. 15, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02JIN-16T20": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Jingle Bell Rock\" rank No. 16\u201320 on Billboard Hot 100?",
+    "yes_means": "Rank 16 to 20",
+    "rules": "If \"Jingle Bell Rock\" by Bobby Helms ranks between No. 16 and No. 20, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02ROC-1T2": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Rockin' Around The Christmas Tree\" rank No. 1\u20132 on Billboard Hot 100?",
+    "yes_means": "Rank 1 to 2",
+    "rules": "If \"Rockin' Around The Christmas Tree\" by Brenda Lee ranks between No. 1 and No. 2, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02ROC-3T4": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Rockin' Around The Christmas Tree\" rank No. 3\u20134 on Billboard Hot 100?",
+    "yes_means": "Rank 3 to 4",
+    "rules": "If \"Rockin' Around The Christmas Tree\" by Brenda Lee ranks between No. 3 and No. 4, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02ROC-5T6": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Rockin' Around The Christmas Tree\" rank No. 5\u20136 on Billboard Hot 100?",
+    "yes_means": "Rank 5 to 6",
+    "rules": "If \"Rockin' Around The Christmas Tree\" by Brenda Lee ranks between No. 5 and No. 6, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02ROC-11T15": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Rockin' Around The Christmas Tree\" rank No. 11\u201315 on Billboard Hot 100?",
+    "yes_means": "Rank 11 to 15",
+    "rules": "If \"Rockin' Around The Christmas Tree\" by Brenda Lee ranks between No. 11 and No. 15, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02ROC-16T20": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Rockin' Around The Christmas Tree\" rank No. 16\u201320 on Billboard Hot 100?",
+    "yes_means": "Rank 16 to 20",
+    "rules": "If \"Rockin' Around The Christmas Tree\" by Brenda Lee ranks between No. 16 and No. 20, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXJOBLESSCLAIMS-26DEC31-180000": {
     "status": "active",
@@ -4928,9 +4982,15 @@
     "rules": "If average regular gas prices for New Jersey are strictly greater than $3.3800 on Dec 28, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXTRUMPGOLFD-26DEC25-NONE": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
-    "close_time": "2026-12-29T14:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-26T08:14:18Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will Trump not golf from Dec 25, 2026 to Dec 27, 2026?",
+    "yes_means": "Not this weekend (Dec 25-27)",
+    "rules": "If Donald Trump does not golf from Dec 25, 2026 to Dec 27, 2026, then the market resolves to Yes."
   },
   "KXTRUMPGOLFD-26DEC25-SAT": {
     "status": "finalized",
@@ -4944,54 +5004,114 @@
     "rules": "If Donald Trump golfs on Dec 26, 2026, then the market resolves to Yes."
   },
   "KXTRUMPGOLFD-26DEC25-SUN": {
-    "status": "active",
-    "checked_at": "2026-12-24T18:54:11Z",
-    "close_time": "2026-12-29T14:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T00:50:06Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will Trump golf on Dec 27, 2026?",
+    "yes_means": "Dec 27",
+    "rules": "If Donald Trump golfs on Dec 27, 2026, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02LAS-1T2": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Last Christmas\" rank No. 1\u20132 on Billboard Hot 100?",
+    "yes_means": "Rank 1 to 2",
+    "rules": "If \"Last Christmas\" by Wham! ranks between No. 1 and No. 2, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02LAS-3T4": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Last Christmas\" rank No. 3\u20134 on Billboard Hot 100?",
+    "yes_means": "Rank 3 to 4",
+    "rules": "If \"Last Christmas\" by Wham! ranks between No. 3 and No. 4, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02LAS-11T15": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Last Christmas\" rank No. 11\u201315 on Billboard Hot 100?",
+    "yes_means": "Rank 11 to 15",
+    "rules": "If \"Last Christmas\" by Wham! ranks between No. 11 and No. 15, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02LAS-16T20": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Last Christmas\" rank No. 16\u201320 on Billboard Hot 100?",
+    "yes_means": "Rank 16 to 20",
+    "rules": "If \"Last Christmas\" by Wham! ranks between No. 16 and No. 20, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02ITS-1T2": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"It's The Most Wonderful Time Of The Year\" rank No. 1\u20132 on Billboard Hot 100?",
+    "yes_means": "Rank 1 to 2",
+    "rules": "If \"It's The Most Wonderful Time Of The Year\" by Andy Williams ranks between No. 1 and No. 2, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02ITS-3T4": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"It's The Most Wonderful Time Of The Year\" rank No. 3\u20134 on Billboard Hot 100?",
+    "yes_means": "Rank 3 to 4",
+    "rules": "If \"It's The Most Wonderful Time Of The Year\" by Andy Williams ranks between No. 3 and No. 4, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02ITS-5T6": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"It's The Most Wonderful Time Of The Year\" rank No. 5\u20136 on Billboard Hot 100?",
+    "yes_means": "Rank 5 to 6",
+    "rules": "If \"It's The Most Wonderful Time Of The Year\" by Andy Williams ranks between No. 5 and No. 6, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02ITS-7T10": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"It's The Most Wonderful Time Of The Year\" rank No. 7\u201310 on Billboard Hot 100?",
+    "yes_means": "Rank 7 to 10",
+    "rules": "If \"It's The Most Wonderful Time Of The Year\" by Andy Williams ranks between No. 7 and No. 10, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02ITS-11T15": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"It's The Most Wonderful Time Of The Year\" rank No. 11\u201315 on Billboard Hot 100?",
+    "yes_means": "Rank 11 to 15",
+    "rules": "If \"It's The Most Wonderful Time Of The Year\" by Andy Williams ranks between No. 11 and No. 15, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXRT-WER-45": {
     "status": "finalized",
@@ -5941,72 +6061,72 @@
   },
   "KXNETFLIXRANKSHOW-26DEC28-RAI": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKSHOW-26DEC28-EMI": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKSHOW-26DEC28-GAB": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKSHOW-26DEC28-THE": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKSHOW-26DEC28-MSR": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKSHOW-26DEC28-PRI": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKSHOW-26DEC28-THEH": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKSHOW-26DEC28-WWE": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKMOVIE-26DEC28-DRS": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKMOVIE-26DEC28-FUR": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKMOVIE-26DEC28-GIV": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKMOVIE-26DEC28-BAD": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKMOVIE-26DEC28-ADE": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKMOVIE-26DEC28-THES": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXSTEAMTOPSELLER-26DEC29-PAT": {
@@ -6146,118 +6266,148 @@
   },
   "KXNETFLIXRANKMOVIE-26DEC28-GIF": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKMOVIE-26DEC28-RAY": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKSHOWGLOBAL-26DEC28-EMI": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKSHOWGLOBAL-26DEC28-THE": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKSHOWGLOBAL-26DEC28-RAI": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKSHOWGLOBAL-26DEC28-DAN": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKSHOWGLOBAL-26DEC28-GAB": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-1T2": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-3T4": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-5T6": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-7T10": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-11T15": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-16T20": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-21T30": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-31T40": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-41T50": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-51T74": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-75T100": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ROC-21T30": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Rockin' Around The Christmas Tree\" rank No. 21\u201330 on Billboard Hot 100?",
+    "yes_means": "Rank 21 to 30",
+    "rules": "If \"Rockin' Around The Christmas Tree\" by Brenda Lee ranks between No. 21 and No. 30, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02ROC-31T40": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Rockin' Around The Christmas Tree\" rank No. 31\u201340 on Billboard Hot 100?",
+    "yes_means": "Rank 31 to 40",
+    "rules": "If \"Rockin' Around The Christmas Tree\" by Brenda Lee ranks between No. 31 and No. 40, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02ROC-41T50": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Rockin' Around The Christmas Tree\" rank No. 41\u201350 on Billboard Hot 100?",
+    "yes_means": "Rank 41 to 50",
+    "rules": "If \"Rockin' Around The Christmas Tree\" by Brenda Lee ranks between No. 41 and No. 50, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02ROC-51T74": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Rockin' Around The Christmas Tree\" rank No. 51\u201374 on Billboard Hot 100?",
+    "yes_means": "Rank 51 to 74",
+    "rules": "If \"Rockin' Around The Christmas Tree\" by Brenda Lee ranks between No. 51 and No. 74, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02ROC-75T100": {
-    "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-29T18:55:39Z",
+    "title": "Will \"Rockin' Around The Christmas Tree\" rank No. 75\u2013100 on Billboard Hot 100?",
+    "yes_means": "Rank 75 to 100",
+    "rules": "If \"Rockin' Around The Christmas Tree\" by Brenda Lee ranks between No. 75 and No. 100, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC28-3.3300": {
     "status": "finalized",
@@ -6294,82 +6444,82 @@
   },
   "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-FUR": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-GIV": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-DRS": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-BAD": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXRANKMOVIEGLOBAL-26DEC28-RAY": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXTOPVIEWSTV-26DEC28-6": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXTOPVIEWSTV-26DEC28-9": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXTOPVIEWSTV-26DEC28-12": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXTOPVIEWSTV-26DEC28-15": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXTOPVIEWSTV-26DEC28-18": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXTOPVIEWSTV-26DEC28-21": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXTOPVIEWSTV-26DEC28-25": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXTOPVIEWSTV-26DEC28-30": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXTOPVIEWSTV-26DEC28-35": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXTOPVIEWSTV-26DEC28-40": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXTOPVIEWSTV-26DEC28-50": {
     "status": "closed",
-    "checked_at": "2026-12-29T13:39:04Z",
+    "checked_at": "2026-12-29T18:55:39Z",
     "close_time": "2026-12-29T04:59:00Z"
   },
   "KXNETFLIXMXSHOW-26DEC27-ALI": {
@@ -6471,5 +6621,145 @@
     "status": "active",
     "checked_at": "2026-12-28T18:56:08Z",
     "close_time": "2026-12-31T04:59:00Z"
+  },
+  "KXAAAGASD-26DEC30-3.3200": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-30T04:59:00Z"
+  },
+  "KXAAAGASD-26DEC30-3.3250": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-30T04:59:00Z"
+  },
+  "KXAAAGASD-26DEC30-3.3300": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-30T04:59:00Z"
+  },
+  "KXAAAGASD-26DEC30-3.3350": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-30T04:59:00Z"
+  },
+  "KXAAAGASD-26DEC30-3.3400": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-30T04:59:00Z"
+  },
+  "KXAAAGASD-26DEC30-3.3500": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-30T04:59:00Z"
+  },
+  "KXAAAGASD-26DEC30-3.3550": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-30T04:59:00Z"
+  },
+  "KXAAAGASD-26DEC30-3.3600": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2026-12-30T04:59:00Z"
+  },
+  "KXTSAW-27JAN03-A2.40": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXTSAW-27JAN03-A2.45": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXTSAW-27JAN03-A2.50": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXTSAW-27JAN03-A2.55": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXTSAW-27JAN03-A2.60": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXTSAW-27JAN03-A2.65": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXTSAW-27JAN03-A2.70": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXCBDISRAEL-27JAN04-HOLD": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T13:59:00Z"
+  },
+  "KXCBDISRAEL-27JAN04-C25": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T13:59:00Z"
+  },
+  "KXCBDISRAEL-27JAN04-C25P": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T13:59:00Z"
+  },
+  "KXCBDISRAEL-27JAN04-H25": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T13:59:00Z"
+  },
+  "KXNGTURNOUT-27JAN16-22000000": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-23T14:59:00Z"
+  },
+  "KXNGTURNOUT-27JAN16-24000000": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-23T14:59:00Z"
+  },
+  "KXNGTURNOUT-27JAN16-26000000": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-23T14:59:00Z"
+  },
+  "KXGOVFORMNZ-27MAR-27JAN01": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-01T04:59:00Z"
+  },
+  "KXCHICKENBREASTM-26DEC-T105": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXCHICKENBREASTM-26DEC-T110": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXCHICKENBREASTM-26DEC-T115": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXCHICKENBREASTM-26DEC-T120": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXCHICKENBREASTM-26DEC-T125": {
+    "status": "active",
+    "checked_at": "2026-12-29T18:55:39Z",
+    "close_time": "2027-01-04T04:59:00Z"
   }
 }

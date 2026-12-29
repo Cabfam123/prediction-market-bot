@@ -469,3 +469,14 @@ bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?li
 [2026-12-29T13:42:14Z] facts: test sheet built, 69 events covered, sections {'Economic data (FRED)': 31, 'Energy (EIA)': 9, 'Gas prices (AAA)': 8, 'Airport traffic (TSA)': 1, 'Weather': 28}, 45s
 [2026-12-29T13:43:01Z] pack: test pack built, 20 quick and 10 deep events, 34 KB, 47s
 [2026-12-29T13:43:01Z] cycle done (no errors)
+[2026-12-29T18:55:39Z] settle: v1-0031 LOST -10.28
+[2026-12-29T18:55:39Z] settle: v1-0053 LOST -10.48
+[2026-12-29T18:55:40Z] trade: BET v1-0058 NO KXAAAGASD-26DEC30-3.3350 x25 @ 0.39 + fee 0.42 (edge +0.543)
+[2026-12-29T18:55:44Z] trade: BET v1-0059 NO KXNGTURNOUT-27JAN16-24000000 x25 @ 0.39 + fee 0.42 (edge +0.054)
+[2026-12-29T18:55:44Z] trade: BET v1-0060 YES KXCHICKENBREASTM-26DEC-T125 x55 @ 0.18 + fee 0.57 (edge +0.230)
+[2026-12-29T18:57:07Z] candidates: 587 of 3133 eligible events look dead (version 2 would drop them)
+[2026-12-29T18:57:34Z] candidates: scanned 161603 markets (complete), 3133 eligible events, 1885 sports skipped among the first 6000, 300 written
+[2026-12-29T18:57:47Z] forecast scores: checked 104 of 104 markets due
+[2026-12-29T18:59:14Z] facts: test sheet built, 90 events covered, sections {'Economic data (FRED)': 35, 'Energy (EIA)': 26, 'Gas prices (AAA)': 25, 'Airport traffic (TSA)': 1, 'Weather': 28}, 84s
+[2026-12-29T19:01:35Z] pack: test pack built, 20 quick and 10 deep events, 32 KB, 142s
+[2026-12-29T19:01:35Z] cycle done (no errors)
