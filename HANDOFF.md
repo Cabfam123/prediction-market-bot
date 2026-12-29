@@ -1,4 +1,4 @@
-# Handoff - Prediction Market Bot (as of 2026-12-28)
+# Handoff - Prediction Market Bot (as of 2026-12-29)
 
 Read this first in any new chat about this project. It replaces the long
 first chat. Everything below lives in Anthony's account or in this
@@ -88,26 +88,21 @@ cheaper model ("we need sharp") and no to a second daily run.
 
 ## Next steps, in order
 
-A. **Fixes the version 2 usage test found** (version 2 only, safe now):
-   1. `pack.py`: show no distance when a number is days old (oil compared a
-      6-day-old spot price with futures lines); fetch strikes for every listed
-      event and print each market's exact line; no distance for "change"
-      markets (title says change/increase/decrease, or a negative strike);
-      AAA one-day change from the rounded prices (it printed -0.5c where the
-      prices give -0.4c).
-   2. `facts.py`: add the European Central Bank's daily reference rates
-      (eurofxref-daily.xml; check its robots.txt and terms) for EUR/USD,
-      USD/CAD, USD/JPY, AUD/USD, NZD/USD and USD/MXN, so currency events are
-      fresh (FRED's are about 10 days old).
-   3. `RESEARCH-INSTRUCTIONS-v2.md`: pass `blocked_domains` on every web
-      search (kalshi.com, polymarket.com, predictit.org, probsee.com,
-      frenzycap.com, coinrithm.com, oddschecker.com, covers.com,
-      actionnetwork.com, vegasinsider.com, oddsshark.com, manifold.markets,
-      metaculus.com, draftkings.com, fanduel.com); odds sites leaked into a
-      search in the test. If an event looks already decided, one search to
-      confirm, then move on. Version 1 has the same leak, but changing its
-      instructions would restart its count, so leave it.
-   4. Bump `pack.FORMAT` so the next run rebuilds the test pack, then read it.
+A. **Fixes the version 2 usage test found: done 2026-12-29** and checked in the
+   rebuilt test pack (version 2 only; version 1 never reads these). `pack.py`
+   format 4: every number market's exact line is printed (gas "change" markets
+   have blank strike fields at Kalshi, so theirs comes from their own rules); no distance when a number is days old, when the markets are
+   about a change, or when the units differ (thousands against millions).
+   `facts.py`: the latest exchange rates come from the European Central Bank
+   (robots.txt checked each run, 5 seconds between requests, source named as
+   its reuse policy asks), with FRED for typical moves and as the fallback.
+   `RESEARCH-INSTRUCTIONS-v2.md`: `blocked_domains` on every search, one
+   search to confirm when an event looks decided. One change from the plan:
+   the AAA one-day change is NOT taken from rounded prices. The gas markets'
+   rules say full published precision, no rounding, so the sheet now shows
+   AAA's 4 decimals and the exact change instead. Seen live for USD/CAD and
+   AUD/USD; the other four currency pairs weren't on the list that day.
+   **Next is B.**
 B. **Switch bookkeeping:** version 2 bet numbering (`next_id` per version); a
    frozen version 1 final record on the dashboard (the v1 card reads the live
    summary today); rule 14 and a change-log entry in `SUCCESS-RULES.md`;
