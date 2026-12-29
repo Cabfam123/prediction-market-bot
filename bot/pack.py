@@ -31,7 +31,7 @@ from .config import (DEEP_LIST, DEEP_PICK, PACK_MIN_HOURS, QUICK_LIST, QUICK_PER
                      RELOOK_DAYS)
 from .store import CANDIDATES, DATA, FORECASTS, ROOT, iso, log, parse_time, read_json
 
-FORMAT = 3  # bump to rebuild the pack (and the fact sheet with it) on the next run
+FORMAT = 4  # bump to rebuild the pack (and the fact sheet with it) on the next run
 LIVE_MD = os.path.join(DATA, "research_pack.md")
 LIVE_JSON = os.path.join(DATA, "research_pack.json")
 TEST_OUT = os.path.join(ROOT, ".dashboard", "pack_test.md")
@@ -159,6 +159,17 @@ def line_text(k):
     return {"greater": lambda: f"above {_g(lo)}", "greater_or_equal": lambda: f"{_g(lo)} or above",
             "less": lambda: f"below {_g(hi)}", "less_or_equal": lambda: f"{_g(hi)} or below",
             "between": lambda: f"{_g(lo)} to {_g(hi)}"}[t]()
+
+
+RULE_LINE = re.compile(r"\bis ((?:greater|less|above|below|between|at least|at most)\b.{1,90}?)"
+                       r"(?: according to\b|,? then the market\b)")
+
+
+def rule_line(m):
+    """A market's line from its own rules, for the "change" markets whose strike fields Kalshi
+    leaves blank ("Small decrease": greater than -1.5 and less than or equal to -0.5 cents)."""
+    g = RULE_LINE.search(re.sub(r"\s+", " ", m.get("rules_primary") or ""))
+    return g.group(1) if g and re.search(r"\d", g.group(1)) else None
 
 
 def distance(value, k, label="latest"):
@@ -348,10 +359,11 @@ def select(events, covered, looks, now):
 def _markets_lines(e, ks=None, value=None, label="latest"):
     out = []
     ms = e.get("markets", [])
+    change = about_change(e, ks)
     for m in ms[:MAX_MARKETS_SHOWN]:
         bits = [f"  - `{m.get('market_ticker')}` · YES: {_clip(m.get('yes_means') or m.get('title'), 90)}"]
         k = (ks or {}).get(m.get("market_ticker"))
-        line, d = line_text(k), distance(value, k, label)
+        line, d = line_text(k) or (rule_line(m) if change else None), distance(value, k, label)
         if line:
             bits.append(f"line: {line}")
         if d:
