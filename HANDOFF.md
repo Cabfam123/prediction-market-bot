@@ -26,7 +26,7 @@ repository, so nothing depends on that chat.
 |---|---|
 | Code and data (public) | this repository: `bot/`, `run.py`, `data/`, `forecasts/`, instruction files |
 | The robot | GitHub Actions, `.github/workflows/bot.yml`: hourly cron `17 * * * *` (unreliable), plus a run on every push to `run.py`, `bot/**`, `tests/**` or the workflow. 20-minute timeout. |
-| Dashboard | Data-type artifact "Prediction Market Bot", slug `ec4b7a5d-7c27-4207-b29c-53d1d9957051`, https://claude.ai/artifact/WBN8HiNXmiXMWD39t2JLgx (private to Anthony). Home view lists the bots from `bot/bots.json`; clicking Bot 1 v1 opens its stats. It reads the git tag `dashboard`, which the robot rewrites every run. Its page is `files/index.html` in the artifact (call `list_files`, then read it). |
+| Dashboard | Data-type artifact "Prediction Market Bot", slug `ec4b7a5d-7c27-4207-b29c-53d1d9957051`, https://claude.ai/artifact/WBN8HiNXmiXMWD39t2JLgx (private to Anthony). Home view lists the bots from `bot/bots.json`; clicking Bot 1 v1 opens its stats. It reads the git tag `dashboard`, which the robot rewrites every run. Its page is the document `files/index.html` in the artifact's database (`db_get`, then `db_write_files` with `ifVersion`), not a published file. |
 | Daily research | scheduled task `trig_01G7LYvdRELNuDhgbvHLcTAE`, 10:43 Pacific every day, follows `RESEARCH-INSTRUCTIONS.md` (v1) and commits `forecasts/<time>.json` + `tests/last_research.txt` |
 | Weekly review | scheduled task `trig_01AuhyRDkUBRDbFygQCutH1P`, Sundays 13:34 Pacific, follows `REVIEW-INSTRUCTIONS.md`. Save-only: writes `data/scoreboard.postmortems.jsonl` and `data/scoreboard.lessons.md`, which nothing uses yet. First run Dec 27 worked. |
 | Old index doc | Claude Doc "Prediction bot index" (`84d298f4-bbe3-4bd3-8f2a-25978603fffa`): replaced by the dashboard. He never said whether to delete it. Don't use it. |
@@ -103,16 +103,28 @@ A. **Fixes the version 2 usage test found: done 2026-12-29** and checked in the
    AAA's 4 decimals and the exact change instead. Seen live for USD/CAD and
    AUD/USD; the other four currency pairs weren't on the list that day.
    **Next is B.**
-B. **Switch bookkeeping:** version 2 bet numbering (`next_id` per version); a
-   frozen version 1 final record on the dashboard (the v1 card reads the live
-   summary today); rule 14 and a change-log entry in `SUCCESS-RULES.md`;
-   copy `RESEARCH-INSTRUCTIONS-v2.md` over `RESEARCH-INSTRUCTIONS.md`;
-   rewrite the daily research task's prompt (it hard-codes v1 steps:
-   `candidates_index.md`, "up to 8 events"); set `VERSION = "v2"`; maybe copy
-   `lane` and `used_fact_sheet` into bets.
-C. **Full version 2 test**, then Anthony's explicit yes to switch. Switching
-   restarts the count at 0.
-D. Keep `bot/bots.json` current: the dashboard home reads it.
+B. **Switch bookkeeping: done 2026-12-29, still switched off** (`VERSION = "v1"`).
+   Each version numbers its own bets; the dashboard publishes `records` (a
+   closing record for every version that has stopped); bets keep `lane` and
+   `used_fact_sheet` in version 2; typical moves count from today when a daily
+   number is old; the pack is trimmed (format 5). Tested: version 1's bets,
+   decisions and scoreboard come out identical to the old code, and a full
+   version 2 run works in a throwaway copy. Everything the switch needs is in
+   `switch/` (start with its README). Don't edit `SUCCESS-RULES.md` before the
+   switch: any edit there restarts the count.
+C. **Next: full version 2 practice run** on the `pack-test` pack, no bets, usage
+   measured **separately for the quick and deep lanes**. Anthony starts with up
+   to 21 events a day (15 + 6) but may want more, so settle the number from
+   those measurements **before** the switch: changing it later restarts the
+   count (rule 10). Set `QUICK_PICK` and `DEEP_PICK` only. A quick event is about
+   1 KB of pack and no search; a deep one is 2 to 4 searches. On Dec 29 the fact
+   sheet covered about 90 events, but over half were state gas and city
+   temperatures, which move together; with the cap of 6 per topic about 40 were
+   usable, and fewer on later days because each event is used once.
+D. **Anthony's explicit yes, then follow `switch/README.md`.** He wants version 1
+   gone after that and doesn't want two versions using tokens (they share one
+   daily task, so they can't).
+E. Keep `bot/bots.json` current: the dashboard home reads it.
 
 ## Parked: needs Anthony's approval
 
