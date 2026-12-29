@@ -36,11 +36,20 @@ and search the web only where these steps say.
    do not open `data/decisions.jsonl`, `data/bets.jsonl`,
    `data/settlements.jsonl`, `data/forecast_results.json` or any
    `data/scoreboard.*` file: they hold prices, results or scores.
+   **On every web search, in both lanes, pass this `blocked_domains` list**, so
+   odds sites never reach the results:
+   `["kalshi.com", "polymarket.com", "predictit.org", "probsee.com",
+   "frenzycap.com", "coinrithm.com", "oddschecker.com", "covers.com",
+   "actionnetwork.com", "vegasinsider.com", "oddsshark.com",
+   "manifold.markets", "metaculus.com", "draftkings.com", "fanduel.com"]`
 4. **Quick lane.** Forecast up to the quick-lane number at the top of the pack
    (15). Use the pack's numbers and **do not search the web**, with one
    exception: when the pack says a number is several days old and the market
    settles on a live price (exchange rates, yields, oil), you may do **one**
-   search for today's value for that event. Check each number's date and
+   search for today's value for that event. The pack shows no distance to the
+   line for those, so compare today's value with the line yourself. It also
+   shows none when the markets are about a change (for example "small
+   increase"): compare the recent changes with the line. Check each number's date and
    source against the market's rules: the exact source, threshold, time zone
    and settlement time decide the answer. For weather, the National Weather
    Service forecast is the main number and the ensemble's spread shows how
@@ -52,7 +61,8 @@ and search the web only where these steps say.
    entertainment results with public data. Skip events that are mostly
    unresearchable noise. Read the pack's headlines first, then search: aim for
    2 searches per event and at most 4. Work from search results; open a full
-   page only when the answer depends on its details.
+   page only when the answer depends on its details. If an event looks already
+   decided, do one search to confirm it, then move on to another event.
 6. In both lanes, **skip events whose outcome is already known or effectively
    decided**: a day already over, a number already published, a temperature
    already past the market's line according to today's readings. Skipping is

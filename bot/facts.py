@@ -1,8 +1,8 @@
 """The daily fact sheet (version 2): official numbers gathered by the robot.
 
 For the topics on the current research list, the robot fetches official data
-from free public sources (FRED, EIA, the Treasury, TSA, AAA, the National
-Weather Service and Open-Meteo), works out how much each number usually moves
+from free public sources (FRED, EIA, the European Central Bank, the Treasury,
+TSA, AAA, the National Weather Service and Open-Meteo), works out how much each number usually moves
 over the time left ("typical moves"), and writes one short page for research.
 
 It NEVER includes Kalshi prices or anything worked out from them (rule 8).
@@ -47,10 +47,12 @@ class Missing(Exception):
 _REG = {}
 
 
-def _note(evs, topic, value=None, as_of=None, what=None, lines=None, freq=None):
+def _note(evs, topic, value=None, as_of=None, what=None, lines=None, freq=None, show=None):
+    """`show` is the value as text, for numbers that need more digits than _num gives."""
     for e in evs:
         t = e["event_ticker"] if isinstance(e, dict) else e
-        _REG[t] = {"topic": topic, "value": value, "as_of": as_of, "what": what, "lines": lines or [], "freq": freq}
+        _REG[t] = {"topic": topic, "value": value, "as_of": as_of, "what": what, "lines": lines or [], "freq": freq,
+                   "show": show}
 
 
 def _short(name):
@@ -247,10 +249,94 @@ def fred(series_id, start):
     return out
 
 
+# Today's exchange rates. FRED's copy of the Fed's H.10 rates runs about a week late, so the
+# latest number comes from the European Central Bank's daily reference rates (free to reuse if
+# the source is named). The ECB quotes everything per euro, so pairs without the euro are worked
+# out from two of its rates. FRED still supplies the history for typical moves.
+ECB = "https://www.ecb.europa.eu"
+ECB_PATH = "/stats/eurofxref/eurofxref-daily.xml"
+ECB_PAIRS = {  # FRED series -> the same rate worked out from the ECB's euro rates
+    "DEXUSEU": lambda r: r["USD"],
+    "DEXCAUS": lambda r: r["CAD"] / r["USD"],
+    "DEXJPUS": lambda r: r["JPY"] / r["USD"],
+    "DEXMXUS": lambda r: r["MXN"] / r["USD"],
+    "DEXUSAL": lambda r: r["USD"] / r["AUD"],
+    "DEXUSNZ": lambda r: r["USD"] / r["NZD"],
+}
+
+
+def ecb_rates():
+    """(date, {currency: units per euro}) from the ECB's daily file."""
+    if not _robots_ok(ECB, ECB_PATH):
+        raise Missing("the ECB's site asks robots not to read it")
+    time.sleep(5)  # its robots.txt asks for 5 seconds between requests
+    xml = _get(ECB + ECB_PATH, as_json=False)
+    day = re.search(r"""time=['"](\d{4}-\d{2}-\d{2})['"]""", xml)
+    rates = {c: float(v) for c, v in
+             re.findall(r"""currency=['"]([A-Z]{3})['"]\s+rate=['"]([0-9.]+)['"]""", xml)}
+    if not day or not rates.get("USD"):
+        raise Missing("no rates in the file")
+    return datetime.strptime(day.group(1), "%Y-%m-%d").date(), rates
+
+
+def _rate(v):
+    """Exchange rates need more digits than _num gives: 1.4350, 162.57."""
+    return f"{v:.4f}" if v < 50 else f"{v:.2f}"
+
+
+def fx_sections(events, start):
+    """The currency topics: the ECB's rate as the latest number, FRED for the history."""
+    lines, covered = [], set()
+    topics = [(t, [e for e in events if _series_of(e["event_ticker"]).startswith(t[0])])
+              for t in FRED_TOPICS if t[1] in ECB_PAIRS]
+    topics = [(t, evs) for t, evs in topics if evs]
+    if not topics:
+        return lines, covered
+    try:
+        ecb_day, rates = ecb_rates()
+        ecb_problem = None
+    except Missing as m:
+        ecb_day, rates, ecb_problem = None, {}, str(m)
+    for (_, sid, name, unit, freq), evs in topics:
+        try:
+            s = fred(sid, start)
+        except Missing as m:
+            s, fred_problem = [], str(m)
+        try:
+            now_v = ECB_PAIRS[sid](rates)
+        except (KeyError, ZeroDivisionError):
+            now_v = None
+        lines.append(f"### {name}")
+        if now_v is not None and (not s or ecb_day >= s[-1][0]):
+            last_d, last_v = ecb_day, now_v
+            how = "" if sid == "DEXUSEU" else ", worked out by the robot from its euro rates"
+            lines.append(f"- Latest: **{_rate(last_v)}** for {last_d.isoformat()} (source: ECB euro reference rates{how}; "
+                         "set about 14:15 Frankfurt time).")
+        elif s:
+            last_d, last_v = s[-1]
+            lines.append(f"- Latest: **{_rate(last_v)}** for {last_d.isoformat()} (FRED series {sid}, {freq})."
+                         + (f" The ECB's newer rate was not available this run ({ecb_problem})." if ecb_problem else ""))
+        else:
+            lines += [f"- Not available this run (FRED: {fred_problem}; ECB: {ecb_problem}). Look it up as usual.", ""]
+            continue
+        if s:
+            lines.append(f"- Earlier values (FRED series {sid}): "
+                         + ", ".join(f"{d.strftime('%b %d')}: {_rate(v)}" for d, v in s[-6:]) + ".")
+            lines += moves_lines(s, [x for x in (_days_until(last_d, e) for e in evs) if x], unit, freq)
+        else:
+            lines.append(f"- History and typical moves not available this run (FRED: {fred_problem}).")
+        lines += ["- Events on today's list: " + ", ".join(e["event_ticker"] for e in evs[:8]), ""]
+        covered.update(e["event_ticker"] for e in evs)
+        _note(evs, name, last_v, last_d.isoformat(), _short(name), freq=freq, show=_rate(last_v))
+    return lines, covered
+
+
 def fred_section(events, now):
     lines, covered = [], set()
     start = (now - timedelta(days=365 * 3)).strftime("%Y-%m-%d")
     for prefixes, sid, name, unit, freq in FRED_TOPICS:
+        if sid in ECB_PAIRS:
+            continue  # fx_sections below
         evs = [e for e in events if _series_of(e["event_ticker"]).startswith(prefixes)]
         if not evs:
             continue
@@ -272,6 +358,9 @@ def fred_section(events, now):
         lines.append("")
         covered.update(e["event_ticker"] for e in evs)
         _note(evs, name, last_v, last_d.isoformat(), _short(name), freq=freq)
+    fx_lines, fx_cov = fx_sections(events, start)
+    lines += fx_lines
+    covered |= fx_cov
     # The Fed's target range
     evs = [e for e in events if _series_of(e["event_ticker"]).startswith(FED_PREFIXES)]
     if evs:
@@ -443,10 +532,12 @@ def aaa_section(events, now, states_needed):
             continue
         name = "US average" if st == "US" else STATE_NAMES.get(st, st)
         day = (t["current"] - t["yesterday"]) * 100 if "yesterday" in t else None
-        lines.append(f"- {name}: **${t['current']:.3f}** today; yesterday ${t.get('yesterday', float('nan')):.3f}"
-                     + (f" (**{day:+.1f}¢** in a day)" if day is not None else "")
-                     + (f"; a week ago ${t['week_ago']:.3f}" if "week_ago" in t else "")
-                     + (f"; a month ago ${t['month_ago']:.3f}" if "month_ago" in t else "") + ".")
+        # AAA publishes 4 decimals and the gas markets settle on them unrounded, so show them all:
+        # rounded prices next to an unrounded change looked wrong and hid which side of a cutoff it was.
+        lines.append(f"- {name}: **${t['current']:.4f}** today"
+                     + (f"; yesterday ${t['yesterday']:.4f} (**{day:+.2f}¢** in a day)" if day is not None else "")
+                     + (f"; a week ago ${t['week_ago']:.4f}" if "week_ago" in t else "")
+                     + (f"; a month ago ${t['month_ago']:.4f}" if "month_ago" in t else "") + ".")
         by_state[st] = {"value": t["current"], "lines": [lines[-1]], "name": name}
         rows.append({"date": today, "area": st, **t})
     # Keep the robot's own daily history, to work out typical day-to-day moves later.
@@ -476,7 +567,8 @@ def aaa_section(events, now, states_needed):
     for e in evs:
         b = by_state.get(_gas_state(e)) or by_state.get("US")
         if b:
-            _note([e], heading, b["value"], today, f"AAA {b['name']} regular gas", b["lines"], freq="daily")
+            _note([e], heading, b["value"], today, f"AAA {b['name']} regular gas", b["lines"], freq="daily",
+                  show=f"${b['value']:.4f}")
     return lines, {e["event_ticker"] for e in evs}
 
 
