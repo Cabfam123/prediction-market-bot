@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-30T09:27:54Z",
+  "built_at": "2026-12-30T17:43:35Z",
   "note": "Settled events for the weekly review. No market prices on purpose: judge the method, not the result. Errors are the bot's own (0 = perfect, 1 = completely wrong).",
-  "events_waiting": 82,
+  "events_waiting": 86,
   "events": [
     {
       "event_ticker": "KXTSAW-26DEC27",
@@ -78,6 +78,148 @@
             "https://thecompanychronicle.com/story/tsa-week-to-december-20-2026-down-3-7-percent-monday-down-8-9-percent"
           ],
           "researched_at": "2026-12-22T18:54:54Z"
+        }
+      ]
+    },
+    {
+      "event_ticker": "KXAAAGASD-26DEC30",
+      "title": "US gas prices tomorrow",
+      "category": "Economics",
+      "was_bet_on": {
+        "market_ticker": "KXAAAGASD-26DEC30-3.3350",
+        "side": "NO",
+        "result": "lost"
+      },
+      "markets_forecast": 8,
+      "average_error": 0.2502,
+      "markets": [
+        {
+          "market_ticker": "KXAAAGASD-26DEC30-3.3350",
+          "question": "Will average **gas prices** be above $3.3350?",
+          "yes_means": "Above 3.3350",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3350 on Dec 30, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 5.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://tradingeconomics.com/commodity/gasoline",
+            "https://tradingeconomics.com/commodity/crude-oil"
+          ],
+          "researched_at": "2026-12-29T18:55:11Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-26DEC30-3.3300",
+          "question": "Will average **gas prices** be above $3.3300?",
+          "yes_means": "Above 3.3300",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3300 on Dec 30, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 16.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://tradingeconomics.com/commodity/gasoline",
+            "https://tradingeconomics.com/commodity/crude-oil"
+          ],
+          "researched_at": "2026-12-29T18:55:11Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-26DEC30-3.3250",
+          "question": "Will average **gas prices** be above $3.3250?",
+          "yes_means": "Above 3.3250",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3250 on Dec 30, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 43.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://tradingeconomics.com/commodity/gasoline",
+            "https://tradingeconomics.com/commodity/crude-oil"
+          ],
+          "researched_at": "2026-12-29T18:55:11Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-26DEC30-3.3200",
+          "question": "Will average **gas prices** be above $3.3200?",
+          "yes_means": "Above 3.3200",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3200 on Dec 30, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 74.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://tradingeconomics.com/commodity/gasoline",
+            "https://tradingeconomics.com/commodity/crude-oil"
+          ],
+          "researched_at": "2026-12-29T18:55:11Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-26DEC30-3.3400",
+          "question": "Will average **gas prices** be above $3.3400?",
+          "yes_means": "Above 3.3400",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3400 on Dec 30, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 2.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://tradingeconomics.com/commodity/gasoline",
+            "https://tradingeconomics.com/commodity/crude-oil"
+          ],
+          "researched_at": "2026-12-29T18:55:11Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-26DEC30-3.3500",
+          "question": "Will average **gas prices** be above $3.3500?",
+          "yes_means": "Above 3.3500",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3500 on Dec 30, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 1.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://tradingeconomics.com/commodity/gasoline",
+            "https://tradingeconomics.com/commodity/crude-oil"
+          ],
+          "researched_at": "2026-12-29T18:55:11Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-26DEC30-3.3550",
+          "question": "Will average **gas prices** be above $3.3550?",
+          "yes_means": "Above 3.3550",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3550 on Dec 30, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 1.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://tradingeconomics.com/commodity/gasoline",
+            "https://tradingeconomics.com/commodity/crude-oil"
+          ],
+          "researched_at": "2026-12-29T18:55:11Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-26DEC30-3.3600",
+          "question": "Will average **gas prices** be above $3.3600?",
+          "yes_means": "Above 3.3600",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3600 on Dec 30, 2026 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 1.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA national regular $3.3290 on Dec 29 (Dec 28 3.3348, Dec 27 3.3413, Dec 26 3.3508; week ago 3.3506). Last three daily moves -0.95, -0.65, -0.58c. Wholesale soft: RBOB ~$2.41-2.42 near Feb lows, WTI fell for a 4th session to ~$79 on Dec 29. Retail-RBOB spread ~$0.92 is thin, so the slide may slow but not reverse. Dec 30 centre ~$3.3240 (-0.5c), sd ~0.6c, small upside tail from Midwest/Texas price cycling (Texas +2c on Dec 29). Strictly greater than strike.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://tradingeconomics.com/commodity/gasoline",
+            "https://tradingeconomics.com/commodity/crude-oil"
+          ],
+          "researched_at": "2026-12-29T18:55:11Z"
         }
       ]
     },
@@ -418,6 +560,74 @@
             "https://thebulkheadseat.com/?p=39896"
           ],
           "researched_at": "2026-12-11T18:59:24Z"
+        }
+      ]
+    },
+    {
+      "event_ticker": "KXBWAYATTENDANCEW-26DEC27",
+      "title": "Broadway total attendance \u00b7 week ending Dec 27, 2026",
+      "category": "Entertainment",
+      "was_bet_on": {
+        "market_ticker": "KXBWAYATTENDANCEW-26DEC27-A340000",
+        "side": "NO",
+        "result": "lost"
+      },
+      "markets_forecast": 3,
+      "average_error": 0.0806,
+      "markets": [
+        {
+          "market_ticker": "KXBWAYATTENDANCEW-26DEC27-A340000",
+          "question": "Broadway attendance above 340,000?",
+          "yes_means": "Above 340,000",
+          "rules": "If the number of people who enter Broadway performances in New York City during the Monday-through-Sunday week ending December 27, 2026 is above 340,000, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 57.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "W/e 12/20/26: attendance +4.8% w/w from 320,122 = ~335.5K (38 shows, +5.7% y/y). No closings listed before Jan 3, so ~38 shows again. Christmas-week change vs prior week, same shows: recent Wed/Thu years ~+2-5% (2025 per-show +4.8%, 2024 +4.2%); older Friday-Christmas years (2015, 2009) rose ~8% vs 12-19% for Wed/Thu years, i.e. about half. Estimate ~+2% -> ~342K, sd ~9K.",
+          "sources": [
+            "https://www.broadwaynews.com/grosses-analysis-broadway-tops-50-million-in-the-lead-up-to-the-holiday-season/",
+            "https://www.broadwayworld.com/grossesbyweek.php?week=51",
+            "https://www.broadwayworld.com/grossesbyweek.php?week=53",
+            "https://www.broadwayworld.com/article/Broadway-Grosses-Week-Ending-122825-20251230",
+            "https://www.show-score.com/best-shows-closing-soon-broadway"
+          ],
+          "researched_at": "2026-12-23T18:56:52Z"
+        },
+        {
+          "market_ticker": "KXBWAYATTENDANCEW-26DEC27-A350000",
+          "question": "Broadway attendance above 350,000?",
+          "yes_means": "Above 350,000",
+          "rules": "If the number of people who enter Broadway performances in New York City during the Monday-through-Sunday week ending December 27, 2026 is above 350,000, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 20.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "W/e 12/20/26: attendance +4.8% w/w from 320,122 = ~335.5K (38 shows, +5.7% y/y). No closings listed before Jan 3, so ~38 shows again. Christmas-week change vs prior week, same shows: recent Wed/Thu years ~+2-5% (2025 per-show +4.8%, 2024 +4.2%); older Friday-Christmas years (2015, 2009) rose ~8% vs 12-19% for Wed/Thu years, i.e. about half. Estimate ~+2% -> ~342K, sd ~9K.",
+          "sources": [
+            "https://www.broadwaynews.com/grosses-analysis-broadway-tops-50-million-in-the-lead-up-to-the-holiday-season/",
+            "https://www.broadwayworld.com/grossesbyweek.php?week=51",
+            "https://www.broadwayworld.com/grossesbyweek.php?week=53",
+            "https://www.broadwayworld.com/article/Broadway-Grosses-Week-Ending-122825-20251230",
+            "https://www.show-score.com/best-shows-closing-soon-broadway"
+          ],
+          "researched_at": "2026-12-23T18:56:52Z"
+        },
+        {
+          "market_ticker": "KXBWAYATTENDANCEW-26DEC27-A330000",
+          "question": "Broadway attendance above 330,000?",
+          "yes_means": "Above 330,000",
+          "rules": "If the number of people who enter Broadway performances in New York City during the Monday-through-Sunday week ending December 27, 2026 is above 330,000, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 87.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "W/e 12/20/26: attendance +4.8% w/w from 320,122 = ~335.5K (38 shows, +5.7% y/y). No closings listed before Jan 3, so ~38 shows again. Christmas-week change vs prior week, same shows: recent Wed/Thu years ~+2-5% (2025 per-show +4.8%, 2024 +4.2%); older Friday-Christmas years (2015, 2009) rose ~8% vs 12-19% for Wed/Thu years, i.e. about half. Estimate ~+2% -> ~342K, sd ~9K.",
+          "sources": [
+            "https://www.broadwaynews.com/grosses-analysis-broadway-tops-50-million-in-the-lead-up-to-the-holiday-season/",
+            "https://www.broadwayworld.com/grossesbyweek.php?week=51",
+            "https://www.broadwayworld.com/grossesbyweek.php?week=53",
+            "https://www.broadwayworld.com/article/Broadway-Grosses-Week-Ending-122825-20251230",
+            "https://www.show-score.com/best-shows-closing-soon-broadway"
+          ],
+          "researched_at": "2026-12-23T18:56:52Z"
         }
       ]
     },
@@ -1891,165 +2101,6 @@
             "https://stockanalysis.com/news/us-gas-prices-record-november-2026/"
           ],
           "researched_at": "2026-12-07T18:52:49Z"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXCPIYOY-26NOV",
-      "title": "CPI YoY in November",
-      "category": "Economics",
-      "was_bet_on": {
-        "market_ticker": "KXCPIYOY-26NOV-T3.7",
-        "side": "YES",
-        "result": "lost"
-      },
-      "markets_forecast": 8,
-      "average_error": 0.0417,
-      "markets": [
-        {
-          "market_ticker": "KXCPIYOY-26NOV-T3.7",
-          "question": "Will the rate of CPI inflation be above 3.7% for the year ending in November 2026?",
-          "yes_means": "Above 3.7%",
-          "rules": "If the Consumer Price Index (CPI) increases by more than 3.7% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes.",
-          "bot_chance_yes_pct": 47.0,
-          "confidence": "medium",
-          "outcome": "NO",
-          "reasoning": "Headline SA m/m ~-0.08 -> ~3.74% y/y (Oct-26 NSA 337.511 vs Nov-25 324.122). Full reasoning on -T3.3. Above 3.7%: 0.47.",
-          "sources": [
-            "https://www.bls.gov/news.release/cpi.htm"
-          ],
-          "researched_at": "2026-12-08T18:51:15Z"
-        },
-        {
-          "market_ticker": "KXCPIYOY-26NOV-T3.6",
-          "question": "Will the rate of CPI inflation be above 3.6% for the year ending in November 2026?",
-          "yes_means": "Above 3.6%",
-          "rules": "If the Consumer Price Index (CPI) increases by more than 3.6% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes.",
-          "bot_chance_yes_pct": 77.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "Headline SA m/m ~-0.08 -> ~3.74% y/y (Oct-26 NSA 337.511 vs Nov-25 324.122). Full reasoning on -T3.3. Above 3.6%: 0.77.",
-          "sources": [
-            "https://www.bls.gov/news.release/cpi.htm"
-          ],
-          "researched_at": "2026-12-08T18:51:15Z"
-        },
-        {
-          "market_ticker": "KXCPIYOY-26NOV-T3.8",
-          "question": "Will the rate of CPI inflation be above 3.8% for the year ending in November 2026?",
-          "yes_means": "Above 3.8%",
-          "rules": "If the Consumer Price Index (CPI) increases by more than 3.8% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes.",
-          "bot_chance_yes_pct": 22.0,
-          "confidence": "medium",
-          "outcome": "NO",
-          "reasoning": "Headline SA m/m ~-0.08 -> ~3.74% y/y (Oct-26 NSA 337.511 vs Nov-25 324.122). Full reasoning on -T3.3. Above 3.8%: 0.22.",
-          "sources": [
-            "https://www.bls.gov/news.release/cpi.htm"
-          ],
-          "researched_at": "2026-12-08T18:51:15Z"
-        },
-        {
-          "market_ticker": "KXCPIYOY-26NOV-T3.9",
-          "question": "Will the rate of CPI inflation be above 3.9% for the year ending in November 2026?",
-          "yes_means": "Above 3.9%",
-          "rules": "If the Consumer Price Index (CPI) increases by more than 3.9% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes.",
-          "bot_chance_yes_pct": 7.0,
-          "confidence": "medium",
-          "outcome": "NO",
-          "reasoning": "Headline SA m/m ~-0.08 -> ~3.74% y/y (Oct-26 NSA 337.511 vs Nov-25 324.122). Full reasoning on -T3.3. Above 3.9%: 0.07.",
-          "sources": [
-            "https://www.bls.gov/news.release/cpi.htm"
-          ],
-          "researched_at": "2026-12-08T18:51:15Z"
-        },
-        {
-          "market_ticker": "KXCPIYOY-26NOV-T3.5",
-          "question": "Will the rate of CPI inflation be above 3.5% for the year ending in November 2026?",
-          "yes_means": "Above 3.5%",
-          "rules": "If the Consumer Price Index (CPI) increases by more than 3.5% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes.",
-          "bot_chance_yes_pct": 93.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "Headline SA m/m ~-0.08 -> ~3.74% y/y (Oct-26 NSA 337.511 vs Nov-25 324.122). Full reasoning on -T3.3. Above 3.5%: 0.93.",
-          "sources": [
-            "https://www.bls.gov/news.release/cpi.htm"
-          ],
-          "researched_at": "2026-12-08T18:51:15Z"
-        },
-        {
-          "market_ticker": "KXCPIYOY-26NOV-T3.4",
-          "question": "Will the rate of CPI inflation be above 3.4% for the year ending in November 2026?",
-          "yes_means": "Above 3.4%",
-          "rules": "If the Consumer Price Index (CPI) increases by more than 3.4% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes.",
-          "bot_chance_yes_pct": 97.0,
-          "confidence": "high",
-          "outcome": "YES",
-          "reasoning": "Headline SA m/m ~-0.08 -> ~3.74% y/y (Oct-26 NSA 337.511 vs Nov-25 324.122). Full reasoning on -T3.3. Above 3.4%: 0.97.",
-          "sources": [
-            "https://www.bls.gov/news.release/cpi.htm"
-          ],
-          "researched_at": "2026-12-08T18:51:15Z"
-        },
-        {
-          "market_ticker": "KXCPIYOY-26NOV-T3.3",
-          "question": "Will the rate of CPI inflation be above 3.3% for the year ending in November 2026?",
-          "yes_means": "Above 3.3%",
-          "rules": "If the Consumer Price Index (CPI) increases by more than 3.3% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes.",
-          "bot_chance_yes_pct": 98.0,
-          "confidence": "high",
-          "outcome": "YES",
-          "reasoning": "Oct-26 NSA index 337.511 vs Nov-25 324.122 (ratio 1.0413). Nov NSA change is typically ~0.28pp below SA. Headline SA m/m forecasts: Bloomberg/WSJ -0.1, Wells -0.2, US Bank 0.0, Cleveland -0.06 (gasoline ~-11%). Center ~-0.08 SA -> ~3.74% y/y; sd ~0.13pp m/m. 3.8% needs SA >= about -0.09; 3.9% needs >= +0.01; 4.0% needs >= +0.11. Above 3.3%: 0.98.",
-          "sources": [
-            "https://www.bls.gov/news.release/cpi.htm",
-            "https://www.bls.gov/news.release/archives/cpi_12182025.htm",
-            "https://fattail.ai/november-cpi-forecast-2026/",
-            "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026"
-          ],
-          "researched_at": "2026-12-08T18:51:15Z"
-        },
-        {
-          "market_ticker": "KXCPIYOY-26NOV-T4.0",
-          "question": "Will the rate of CPI inflation be above 4.0% for the year ending in November 2026?",
-          "yes_means": "Above 4.0%",
-          "rules": "If the Consumer Price Index (CPI) increases by more than 4.0% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes.",
-          "bot_chance_yes_pct": 2.0,
-          "confidence": "medium",
-          "outcome": "NO",
-          "reasoning": "Headline SA m/m ~-0.08 -> ~3.74% y/y (Oct-26 NSA 337.511 vs Nov-25 324.122). Full reasoning on -T3.3. Above 4.0%: 0.02.",
-          "sources": [
-            "https://www.bls.gov/news.release/cpi.htm"
-          ],
-          "researched_at": "2026-12-08T18:51:15Z"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXLORUNDROSTAT-26",
-      "title": "FDA decision: Lorundrostat by Mineralys Therapeutics (on or before December 22, 2026)",
-      "category": "Financials",
-      "was_bet_on": {
-        "market_ticker": "KXLORUNDROSTAT-26-Y",
-        "side": "NO",
-        "result": "lost"
-      },
-      "markets_forecast": 1,
-      "average_error": 0.04,
-      "markets": [
-        {
-          "market_ticker": "KXLORUNDROSTAT-26-Y",
-          "question": "What will the FDA's decision be on Lorundrostat by Mineralys Therapeutics on or before December 22, 2026?",
-          "yes_means": "a full approval or an accelerated approval",
-          "rules": "If the FDA's decision on Lorundrostat by Mineralys Therapeutics on or before December 22, 2026 is a full approval or an accelerated approval, the market resolves to Yes.",
-          "bot_chance_yes_pct": 80.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "PDUFA target Dec 22, 2026 (standard review, NDA accepted Mar 2026). Two positive Phase 3s (Launch-HTN in JAMA, Advance-HTN); same class as AstraZeneca's baxdrostat, already approved and launched (class validation). No advisory committee reported; Q3 update says FDA review continuing and launch prep 'well underway'. No news of CRL or extension as of Dec 20; CR funds government to Mar 2027 so no shutdown delay. Risks: small-sponsor CMC/inspection CRLs (elevated in 2025-26), hyperkalemia labeling issues, missed goal date. Base rate ~80-85%.",
-          "sources": [
-            "https://finviz.com/news/415869/mineralys-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update",
-            "https://finviz.com/news/416362/mineralys-misses-as-launch-spending-surges-lorundrostat-readiness-improves-while-the-stock-slides-to-a-52-week-low",
-            "https://www.drugs.com/history/lorundrostat.html"
-          ],
-          "researched_at": "2026-12-20T18:50:54Z"
         }
       ]
     }

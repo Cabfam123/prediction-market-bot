@@ -515,3 +515,12 @@ bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?li
 [2026-12-30T09:30:02Z] facts: test sheet built, 72 events covered, sections {'Economic data (FRED)': 35, 'Energy (EIA)': 8, 'Gas prices (AAA)': 7, 'Airport traffic (TSA)': 1, 'Weather': 28}, 47s
 [2026-12-30T09:32:28Z] pack: test pack built, 20 quick and 10 deep events, 38 KB, 146s
 [2026-12-30T09:32:28Z] cycle done (no errors)
+[2026-12-30T17:43:35Z] settle: v1-0044 LOST -10.32
+[2026-12-30T17:43:35Z] settle: v1-0058 LOST -10.17
+[2026-12-30T17:44:51Z] candidates: 570 of 2961 eligible events look dead (version 2 would drop them)
+[2026-12-30T17:45:27Z] candidates: scanned 150635 markets (complete), 2961 eligible events, 1746 sports skipped among the first 6000, 300 written
+[2026-12-30T17:45:33Z] forecast scores: checked 44 of 44 markets due
+[2026-12-30T17:45:36Z] keys check: FRED ok, EIA ok
+[2026-12-30T17:46:46Z] facts: test sheet built, 78 events covered, sections {'Economic data (FRED)': 34, 'Energy (EIA)': 14, 'Gas prices (AAA)': 13, 'Airport traffic (TSA)': 2, 'Weather': 28}, 70s
+[2026-12-30T17:48:24Z] pack: test pack built, 20 quick and 10 deep events, 34 KB, 99s
+[2026-12-30T17:48:24Z] cycle done (no errors)

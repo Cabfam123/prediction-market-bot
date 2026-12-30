@@ -4624,19 +4624,37 @@
     "rules": "If the U.S. seasonally adjusted continuing unemployment insurance claims for the week ending Dec 12, 2026 is at least 1680K, then the market resolves to Yes."
   },
   "KXBWAYATTENDANCEW-26DEC27-A330000": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Broadway attendance above 330,000?",
+    "yes_means": "Above 330,000",
+    "rules": "If the number of people who enter Broadway performances in New York City during the Monday-through-Sunday week ending December 27, 2026 is above 330,000, then the market resolves to Yes."
   },
   "KXBWAYATTENDANCEW-26DEC27-A340000": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Broadway attendance above 340,000?",
+    "yes_means": "Above 340,000",
+    "rules": "If the number of people who enter Broadway performances in New York City during the Monday-through-Sunday week ending December 27, 2026 is above 340,000, then the market resolves to Yes."
   },
   "KXBWAYATTENDANCEW-26DEC27-A350000": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-28T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-28T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Broadway attendance above 350,000?",
+    "yes_means": "Above 350,000",
+    "rules": "If the number of people who enter Broadway performances in New York City during the Monday-through-Sunday week ending December 27, 2026 is above 350,000, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02JIN-3T4": {
     "status": "finalized",
@@ -4743,64 +4761,64 @@
     "close_time": "2026-12-31T13:29:00Z"
   },
   "KXBALANCESHEET-EO26-6.2": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "active",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-31T21:29:00Z"
   },
   "KXBALANCESHEET-EO26-6.3": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "active",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-31T21:29:00Z"
   },
   "KXBALANCESHEET-EO26-6.4": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "active",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-31T21:29:00Z"
   },
   "KXBALANCESHEET-EO26-6.5": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "active",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-31T21:29:00Z"
   },
   "KXBALANCESHEET-EO26-6.6": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "active",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-31T21:29:00Z"
   },
   "KXBALANCESHEET-EO26-6.7": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "active",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-31T21:29:00Z"
   },
   "KXBALANCESHEET-EO26-6.8": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "active",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-31T21:29:00Z"
   },
   "KXBALANCESHEET-EO26-6.9": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "active",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-31T21:29:00Z"
   },
   "KXBALANCESHEET-EO26-7.0": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "active",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-31T21:29:00Z"
   },
   "KXBALANCESHEET-EO26-7.1": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "active",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-31T21:29:00Z"
   },
   "KXBALANCESHEET-26-7.2": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "active",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-31T21:29:00Z"
   },
   "KXBALANCESHEET-EO26-7.3": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "active",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-31T21:29:00Z"
   },
   "KXMEASLES-26-11000": {
     "status": "active",
@@ -6220,54 +6238,114 @@
     "rules": "If The Super Mario Galaxy Movie is #1 on the Netflix Top 10 US Movie on the chart published on Dec 29, 2026, then the market resolves to Yes."
   },
   "KXSTEAMTOPSELLER-26DEC29-PAT": {
-    "status": "active",
-    "checked_at": "2026-12-26T18:55:44Z",
-    "close_time": "2026-12-30T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-29T15:54:23Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will Path of Exile 2 be #1 on Steam's Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026?",
+    "yes_means": "Path of Exile 2",
+    "rules": "If Path of Exile 2 is ranked #1 on Steam's USA Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026, then the market resolves to Yes."
   },
   "KXSTEAMTOPSELLER-26DEC29-COU": {
-    "status": "active",
-    "checked_at": "2026-12-26T18:55:44Z",
-    "close_time": "2026-12-30T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-29T15:54:23Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will Counter-Strike 2 be #1 on Steam's Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026?",
+    "yes_means": "Counter-Strike 2",
+    "rules": "If Counter-Strike 2 is ranked #1 on Steam's USA Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026, then the market resolves to Yes."
   },
   "KXSTEAMTOPSELLER-26DEC29-MAR": {
-    "status": "active",
-    "checked_at": "2026-12-26T18:55:44Z",
-    "close_time": "2026-12-30T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-29T15:54:23Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will Marvel Rivals be #1 on Steam's Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026?",
+    "yes_means": "Marvel Rivals",
+    "rules": "If Marvel Rivals is ranked #1 on Steam's USA Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026, then the market resolves to Yes."
   },
   "KXSTEAMTOPSELLER-26DEC29-STE": {
-    "status": "active",
-    "checked_at": "2026-12-26T18:55:44Z",
-    "close_time": "2026-12-30T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-29T15:54:23Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will Steam Deck be #1 on Steam's Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026?",
+    "yes_means": "Steam Deck",
+    "rules": "If Steam Deck is ranked #1 on Steam's USA Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026, then the market resolves to Yes."
   },
   "KXSTEAMTOPSELLER-26DEC29-CYB": {
-    "status": "active",
-    "checked_at": "2026-12-26T18:55:44Z",
-    "close_time": "2026-12-30T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-29T15:54:23Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will Cyberpunk 2077 be #1 on Steam's Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026?",
+    "yes_means": "Cyberpunk 2077",
+    "rules": "If Cyberpunk 2077 is ranked #1 on Steam's USA Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026, then the market resolves to Yes."
   },
   "KXSTEAMTOPSELLER-26DEC29-HEL": {
-    "status": "active",
-    "checked_at": "2026-12-26T18:55:44Z",
-    "close_time": "2026-12-30T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-29T15:54:23Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will HELLDIVERS\u2122 2 be #1 on Steam's Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026?",
+    "yes_means": "HELLDIVERS\u2122 2",
+    "rules": "If HELLDIVERS\u2122 2 is ranked #1 on Steam's USA Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026, then the market resolves to Yes."
   },
   "KXSTEAMTOPSELLER-26DEC29-MAP": {
-    "status": "active",
-    "checked_at": "2026-12-26T18:55:44Z",
-    "close_time": "2026-12-30T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-29T15:54:23Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will MapleStory be #1 on Steam's Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026?",
+    "yes_means": "MapleStory",
+    "rules": "If MapleStory is ranked #1 on Steam's USA Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026, then the market resolves to Yes."
   },
   "KXSTEAMTOPSELLER-26DEC29-WARH": {
-    "status": "active",
-    "checked_at": "2026-12-26T18:55:44Z",
-    "close_time": "2026-12-30T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-29T15:54:23Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will Warhammer 40,000: Dawn of War IV be #1 on Steam's Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026?",
+    "yes_means": "Warhammer 40,000: Dawn of War IV",
+    "rules": "If Warhammer 40,000: Dawn of War IV is ranked #1 on Steam's USA Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026, then the market resolves to Yes."
   },
   "KXSTEAMTOPSELLER-26DEC29-ACE": {
-    "status": "active",
-    "checked_at": "2026-12-26T18:55:44Z",
-    "close_time": "2026-12-30T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-29T15:54:23Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will ACE COMBAT 8: WINGS OF THEVE be #1 on Steam's Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026?",
+    "yes_means": "ACE COMBAT 8: WINGS OF THEVE",
+    "rules": "If ACE COMBAT 8: WINGS OF THEVE is ranked #1 on Steam's USA Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026, then the market resolves to Yes."
   },
   "KXSTEAMTOPSELLER-26DEC29-DIR": {
-    "status": "active",
-    "checked_at": "2026-12-26T18:55:44Z",
-    "close_time": "2026-12-30T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-29T15:54:23Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will Dirt Town be #1 on Steam's Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026?",
+    "yes_means": "Dirt Town",
+    "rules": "If Dirt Town is ranked #1 on Steam's USA Weekly Top Sellers - Top 100 products by revenue list for Dec 22 - Dec 29, 2026, then the market resolves to Yes."
   },
   "KXRT-ART-45": {
     "status": "active",
@@ -6432,59 +6510,125 @@
     "rules": "If Gabriel Iglesias: Lone Star Fluffy is #1 on the Netflix Top 10 Global Show on the chart published on Dec 29, 2026, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02CHO-1T2": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will \"Choosin' Texas\" rank No. 1\u20132 on Billboard Hot 100?",
+    "yes_means": "Rank 1 to 2",
+    "rules": "If \"Choosin' Texas\" by Ella Langley ranks between No. 1 and No. 2, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02CHO-3T4": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will \"Choosin' Texas\" rank No. 3\u20134 on Billboard Hot 100?",
+    "yes_means": "Rank 3 to 4",
+    "rules": "If \"Choosin' Texas\" by Ella Langley ranks between No. 3 and No. 4, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02CHO-5T6": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will \"Choosin' Texas\" rank No. 5\u20136 on Billboard Hot 100?",
+    "yes_means": "Rank 5 to 6",
+    "rules": "If \"Choosin' Texas\" by Ella Langley ranks between No. 5 and No. 6, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02CHO-7T10": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will \"Choosin' Texas\" rank No. 7\u201310 on Billboard Hot 100?",
+    "yes_means": "Rank 7 to 10",
+    "rules": "If \"Choosin' Texas\" by Ella Langley ranks between No. 7 and No. 10, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02CHO-11T15": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will \"Choosin' Texas\" rank No. 11\u201315 on Billboard Hot 100?",
+    "yes_means": "Rank 11 to 15",
+    "rules": "If \"Choosin' Texas\" by Ella Langley ranks between No. 11 and No. 15, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02CHO-16T20": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will \"Choosin' Texas\" rank No. 16\u201320 on Billboard Hot 100?",
+    "yes_means": "Rank 16 to 20",
+    "rules": "If \"Choosin' Texas\" by Ella Langley ranks between No. 16 and No. 20, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02CHO-21T30": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will \"Choosin' Texas\" rank No. 21\u201330 on Billboard Hot 100?",
+    "yes_means": "Rank 21 to 30",
+    "rules": "If \"Choosin' Texas\" by Ella Langley ranks between No. 21 and No. 30, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02CHO-31T40": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will \"Choosin' Texas\" rank No. 31\u201340 on Billboard Hot 100?",
+    "yes_means": "Rank 31 to 40",
+    "rules": "If \"Choosin' Texas\" by Ella Langley ranks between No. 31 and No. 40, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02CHO-41T50": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will \"Choosin' Texas\" rank No. 41\u201350 on Billboard Hot 100?",
+    "yes_means": "Rank 41 to 50",
+    "rules": "If \"Choosin' Texas\" by Ella Langley ranks between No. 41 and No. 50, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02CHO-51T74": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will \"Choosin' Texas\" rank No. 51\u201374 on Billboard Hot 100?",
+    "yes_means": "Rank 51 to 74",
+    "rules": "If \"Choosin' Texas\" by Ella Langley ranks between No. 51 and No. 74, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02CHO-75T100": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-28T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-28T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will \"Choosin' Texas\" rank No. 75\u2013100 on Billboard Hot 100?",
+    "yes_means": "Rank 75 to 100",
+    "rules": "If \"Choosin' Texas\" by Ella Langley ranks between No. 75 and No. 100, inclusive, on the Billboard Hot 100 for the chart dated Jan 2, 2027, then the market resolves to Yes."
   },
   "KXBBSINGLE-27JAN02ROC-21T30": {
     "status": "finalized",
@@ -6851,44 +6995,92 @@
     "close_time": "2026-12-31T04:59:00Z"
   },
   "KXAAAGASD-26DEC30-3.3200": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-30T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will average **gas prices** be above $3.3200?",
+    "yes_means": "Above 3.3200",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3200 on Dec 30, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC30-3.3250": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-30T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will average **gas prices** be above $3.3250?",
+    "yes_means": "Above 3.3250",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3250 on Dec 30, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC30-3.3300": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-30T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will average **gas prices** be above $3.3300?",
+    "yes_means": "Above 3.3300",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3300 on Dec 30, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC30-3.3350": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-30T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will average **gas prices** be above $3.3350?",
+    "yes_means": "Above 3.3350",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3350 on Dec 30, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC30-3.3400": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-30T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will average **gas prices** be above $3.3400?",
+    "yes_means": "Above 3.3400",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3400 on Dec 30, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC30-3.3500": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-30T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will average **gas prices** be above $3.3500?",
+    "yes_means": "Above 3.3500",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3500 on Dec 30, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC30-3.3550": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-30T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will average **gas prices** be above $3.3550?",
+    "yes_means": "Above 3.3550",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3550 on Dec 30, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-26DEC30-3.3600": {
-    "status": "closed",
-    "checked_at": "2026-12-30T09:27:54Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T17:43:35Z",
+    "close_time": "2026-12-30T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-30T17:43:35Z",
+    "title": "Will average **gas prices** be above $3.3600?",
+    "yes_means": "Above 3.3600",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3600 on Dec 30, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXTSAW-27JAN03-A2.40": {
     "status": "active",
