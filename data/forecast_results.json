@@ -3843,9 +3843,15 @@
     "rules": "If the Chicago City Council passes the city's 2027 budget after Issuance and before Dec 25, 2026 (ET), then the market resolves to Yes."
   },
   "KXCHIBUDGET-27-26DEC30": {
-    "status": "active",
-    "checked_at": "2026-12-22T19:42:09Z",
-    "close_time": "2026-12-30T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-30T09:27:54Z",
+    "close_time": "2026-12-30T04:25:21Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-30T09:27:54Z",
+    "title": "Will Chicago's City Council pass its 2027 budget before Dec 30, 2026?",
+    "yes_means": "Before Dec 30, 2026",
+    "rules": "If the Chicago City Council passes the city's 2027 budget after Issuance and before Dec 30, 2026 (ET), then the market resolves to Yes."
   },
   "KXHKCPIYOY-26DEC21-T1.9": {
     "status": "finalized",
@@ -4619,17 +4625,17 @@
   },
   "KXBWAYATTENDANCEW-26DEC27-A330000": {
     "status": "closed",
-    "checked_at": "2026-12-30T01:57:57Z",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-28T04:59:00Z"
   },
   "KXBWAYATTENDANCEW-26DEC27-A340000": {
     "status": "closed",
-    "checked_at": "2026-12-30T01:57:57Z",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-28T04:59:00Z"
   },
   "KXBWAYATTENDANCEW-26DEC27-A350000": {
     "status": "closed",
-    "checked_at": "2026-12-30T01:57:57Z",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-28T04:59:00Z"
   },
   "KXBBSINGLE-27JAN02JIN-3T4": {
@@ -4737,63 +4743,63 @@
     "close_time": "2026-12-31T13:29:00Z"
   },
   "KXBALANCESHEET-EO26-6.2": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXBALANCESHEET-EO26-6.3": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXBALANCESHEET-EO26-6.4": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXBALANCESHEET-EO26-6.5": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXBALANCESHEET-EO26-6.6": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXBALANCESHEET-EO26-6.7": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXBALANCESHEET-EO26-6.8": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXBALANCESHEET-EO26-6.9": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXBALANCESHEET-EO26-7.0": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXBALANCESHEET-EO26-7.1": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXBALANCESHEET-26-7.2": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXBALANCESHEET-EO26-7.3": {
-    "status": "active",
-    "checked_at": "2026-12-23T18:59:14Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXMEASLES-26-11000": {
@@ -6427,57 +6433,57 @@
   },
   "KXBBSINGLE-27JAN02CHO-1T2": {
     "status": "closed",
-    "checked_at": "2026-12-30T01:57:57Z",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-3T4": {
     "status": "closed",
-    "checked_at": "2026-12-30T01:57:57Z",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-5T6": {
     "status": "closed",
-    "checked_at": "2026-12-30T01:57:57Z",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-7T10": {
     "status": "closed",
-    "checked_at": "2026-12-30T01:57:57Z",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-11T15": {
     "status": "closed",
-    "checked_at": "2026-12-30T01:57:57Z",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-16T20": {
     "status": "closed",
-    "checked_at": "2026-12-30T01:57:57Z",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-21T30": {
     "status": "closed",
-    "checked_at": "2026-12-30T01:57:57Z",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-31T40": {
     "status": "closed",
-    "checked_at": "2026-12-30T01:57:57Z",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-41T50": {
     "status": "closed",
-    "checked_at": "2026-12-30T01:57:57Z",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-51T74": {
     "status": "closed",
-    "checked_at": "2026-12-30T01:57:57Z",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02CHO-75T100": {
     "status": "closed",
-    "checked_at": "2026-12-30T01:57:57Z",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-28T15:00:00Z"
   },
   "KXBBSINGLE-27JAN02ROC-21T30": {
@@ -6845,43 +6851,43 @@
     "close_time": "2026-12-31T04:59:00Z"
   },
   "KXAAAGASD-26DEC30-3.3200": {
-    "status": "active",
-    "checked_at": "2026-12-29T18:55:39Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXAAAGASD-26DEC30-3.3250": {
-    "status": "active",
-    "checked_at": "2026-12-29T18:55:39Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXAAAGASD-26DEC30-3.3300": {
-    "status": "active",
-    "checked_at": "2026-12-29T18:55:39Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXAAAGASD-26DEC30-3.3350": {
-    "status": "active",
-    "checked_at": "2026-12-29T18:55:39Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXAAAGASD-26DEC30-3.3400": {
-    "status": "active",
-    "checked_at": "2026-12-29T18:55:39Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXAAAGASD-26DEC30-3.3500": {
-    "status": "active",
-    "checked_at": "2026-12-29T18:55:39Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXAAAGASD-26DEC30-3.3550": {
-    "status": "active",
-    "checked_at": "2026-12-29T18:55:39Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXAAAGASD-26DEC30-3.3600": {
-    "status": "active",
-    "checked_at": "2026-12-29T18:55:39Z",
+    "status": "closed",
+    "checked_at": "2026-12-30T09:27:54Z",
     "close_time": "2026-12-30T04:59:00Z"
   },
   "KXTSAW-27JAN03-A2.40": {

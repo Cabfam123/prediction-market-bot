@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-30T01:57:57Z",
+  "built_at": "2026-12-30T09:27:54Z",
   "note": "Settled events for the weekly review. No market prices on purpose: judge the method, not the result. Errors are the bot's own (0 = perfect, 1 = completely wrong).",
-  "events_waiting": 81,
+  "events_waiting": 82,
   "events": [
     {
       "event_ticker": "KXTSAW-26DEC27",
@@ -1189,6 +1189,69 @@
       ]
     },
     {
+      "event_ticker": "KXCHIBUDGET-27",
+      "title": "When will Chicago's City Council pass its 2027 budget?",
+      "category": "Politics",
+      "was_bet_on": {
+        "market_ticker": "KXCHIBUDGET-27-26DEC30",
+        "side": "NO",
+        "result": "lost"
+      },
+      "markets_forecast": 3,
+      "average_error": 0.0539,
+      "markets": [
+        {
+          "market_ticker": "KXCHIBUDGET-27-26DEC30",
+          "question": "Will Chicago's City Council pass its 2027 budget before Dec 30, 2026?",
+          "yes_means": "Before Dec 30, 2026",
+          "rules": "If the Chicago City Council passes the city's 2027 budget after Issuance and before Dec 30, 2026 (ET), then the market resolves to Yes.",
+          "bot_chance_yes_pct": 60.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "Dec 23: opposition coalition's bid to suspend rules and force a vote on its budget failed (28 votes, 34 needed); no full-council vote on the appropriation ordinance. Next steps: Finance Committee Sunday Dec 27, Budget Committee Dec 28, final council vote planned Tue Dec 29 to avoid a shutdown; no Dec 24 vote reported. Majority (26) exists for some plan, deadline pressure is strong, but the mayor and coalition are far apart and the vote could slip to Dec 30-31 or fail.",
+          "sources": [
+            "https://news.wttw.com/2026/12/23/push-opposition-chicago-city-council-members-force-budget-vote-fails",
+            "https://chicago.suntimes.com/city-hall/2026/12/23/city-council-budget-opposition-vote-mayor-johnson",
+            "https://news.wttw.com/2026/12/16/how-mayor-brandon-johnson-and-his-foes-lost-control-debate-over-chicago-s-2027-budget"
+          ],
+          "researched_at": "2026-12-23T18:56:52Z"
+        },
+        {
+          "market_ticker": "KXCHIBUDGET-27-26DEC21",
+          "question": "Will Chicago's City Council pass its 2027 budget before Dec 21, 2026?",
+          "yes_means": "Before Dec 21, 2026",
+          "rules": "If the Chicago City Council passes the city's 2027 budget after Issuance and before Dec 21, 2026 (ET), then the market resolves to Yes.",
+          "bot_chance_yes_pct": 3.0,
+          "confidence": "high",
+          "outcome": "NO",
+          "reasoning": "As of Dec 16-18 no deal; key committee meetings postponed; Johnson dropped head tax but lease-tax dispute remains. Council meetings set for Dec 22-24 and Dec 28-29; nothing scheduled before Dec 21. Property tax levy must pass by Dec 29 and the budget by Dec 31 (no stopgap allowed). Last year an alternative budget passed Dec 20. Coverage says the fight is 'certain to stretch into the week of Christmas and likely beyond'.",
+          "sources": [
+            "https://www.cbsnews.com/chicago/news/city-council-mayor-brandon-johnson-budget-deadline-looming-no-deal/",
+            "https://news.wttw.com/2026/12/16/how-mayor-brandon-johnson-and-his-foes-lost-control-debate-over-chicago-s-2027-budget",
+            "https://www.fox32chicago.com/news/chicago-budget-battle-intensifies-year-end-deadline-approaches",
+            "https://marypatcampbell.substack.com/p/chicago-budget-watch-catching-up"
+          ],
+          "researched_at": "2026-12-19T18:53:14Z"
+        },
+        {
+          "market_ticker": "KXCHIBUDGET-27-26DEC25",
+          "question": "Will Chicago's City Council pass its 2027 budget before Dec 25, 2026?",
+          "yes_means": "Before Dec 25, 2026",
+          "rules": "If the Chicago City Council passes the city's 2027 budget after Issuance and before Dec 25, 2026 (ET), then the market resolves to Yes.",
+          "bot_chance_yes_pct": 3.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "Dec 23: opposition coalition's bid to suspend rules and force a vote on its budget failed (28 votes, 34 needed); no full-council vote on the appropriation ordinance. Next steps: Finance Committee Sunday Dec 27, Budget Committee Dec 28, final council vote planned Tue Dec 29 to avoid a shutdown; no Dec 24 vote reported. Majority (26) exists for some plan, deadline pressure is strong, but the mayor and coalition are far apart and the vote could slip to Dec 30-31 or fail.",
+          "sources": [
+            "https://news.wttw.com/2026/12/23/push-opposition-chicago-city-council-members-force-budget-vote-fails",
+            "https://chicago.suntimes.com/city-hall/2026/12/23/city-council-budget-opposition-vote-mayor-johnson",
+            "https://news.wttw.com/2026/12/16/how-mayor-brandon-johnson-and-his-foes-lost-control-debate-over-chicago-s-2027-budget"
+          ],
+          "researched_at": "2026-12-23T18:56:52Z"
+        }
+      ]
+    },
+    {
       "event_ticker": "KXRTTV-HAR",
       "title": "Harry Potter and the Philosopher's Stone \u00b7 Rotten Tomatoes score",
       "category": "Entertainment",
@@ -1987,100 +2050,6 @@
             "https://www.drugs.com/history/lorundrostat.html"
           ],
           "researched_at": "2026-12-20T18:50:54Z"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXTSAW-26DEC20",
-      "title": "TSA avg check-ins from Dec 14 to 20, 2026?",
-      "category": "Economics",
-      "was_bet_on": {
-        "market_ticker": "KXTSAW-26DEC20-A2.45",
-        "side": "YES",
-        "result": "lost"
-      },
-      "markets_forecast": 5,
-      "average_error": 0.0386,
-      "markets": [
-        {
-          "market_ticker": "KXTSAW-26DEC20-A2.45",
-          "question": "Will more than 2450000 people be **screened by the TSA** on average this week?",
-          "yes_means": "Above 2.45 million",
-          "rules": "If weekly average TSA airport screenings are above 2.45 million for the week ending December 20, 2026, according to the TSA, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 43.0,
-          "confidence": "medium",
-          "outcome": "NO",
-          "reasoning": "Known Mon-Thu Dec 14-17: 2,280,950+2,019,973+2,200,528+2,580,921 = 9,082,372. Estimates: Fri Dec 18 ~2.73M, Sat ~2.65M, Sun ~2.67M (2024/2025 Fri/Sat/Sun after school break = 1.07/1.04/1.05x prior Thu, trimmed for 2026's -4 to -6% YoY trend). Weekly avg ~2.43M, sd ~0.025M. >2.45M needs remaining 3 days >8.07M, roughly a coin flip or a bit less.",
-          "sources": [
-            "https://passengerindex.com/tsa/",
-            "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
-            "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
-          ],
-          "researched_at": "2026-12-19T18:53:14Z"
-        },
-        {
-          "market_ticker": "KXTSAW-26DEC20-A2.40",
-          "question": "Will more than 2400000 people be **screened by the TSA** on average this week?",
-          "yes_means": "Above 2.4 million",
-          "rules": "If weekly average TSA airport screenings are above 2.4 million for the week ending December 20, 2026, according to the TSA, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 92.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "Known Mon-Thu Dec 14-17: 2,280,950+2,019,973+2,200,528+2,580,921 = 9,082,372. Estimates: Fri Dec 18 ~2.73M, Sat ~2.65M, Sun ~2.67M (2024/2025 Fri/Sat/Sun after school break = 1.07/1.04/1.05x prior Thu, trimmed for 2026's -4 to -6% YoY trend). Weekly avg ~2.43M, sd ~0.025M. >2.45M needs remaining 3 days >8.07M, roughly a coin flip or a bit less.",
-          "sources": [
-            "https://passengerindex.com/tsa/",
-            "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
-            "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
-          ],
-          "researched_at": "2026-12-19T18:53:14Z"
-        },
-        {
-          "market_ticker": "KXTSAW-26DEC20-A2.35",
-          "question": "Will more than 2350000 people be **screened by the TSA** on average this week?",
-          "yes_means": "Above 2.35 million",
-          "rules": "If weekly average TSA airport screenings are above 2.35 million for the week ending December 20, 2026, according to the TSA, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 97.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "Known Mon-Thu Dec 14-17: 2,280,950+2,019,973+2,200,528+2,580,921 = 9,082,372. Estimates: Fri Dec 18 ~2.73M, Sat ~2.65M, Sun ~2.67M (2024/2025 Fri/Sat/Sun after school break = 1.07/1.04/1.05x prior Thu, trimmed for 2026's -4 to -6% YoY trend). Weekly avg ~2.43M, sd ~0.025M. >2.45M needs remaining 3 days >8.07M, roughly a coin flip or a bit less.",
-          "sources": [
-            "https://passengerindex.com/tsa/",
-            "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
-            "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
-          ],
-          "researched_at": "2026-12-19T18:53:14Z"
-        },
-        {
-          "market_ticker": "KXTSAW-26DEC20-A2.25",
-          "question": "Will more than 2250000 people be **screened by the TSA** on average this week?",
-          "yes_means": "Above 2.25 million",
-          "rules": "If weekly average TSA airport screenings are above 2.25 million for the week ending December 20, 2026, according to the TSA, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 98.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "Known Mon-Thu Dec 14-17: 2,280,950+2,019,973+2,200,528+2,580,921 = 9,082,372. Estimates: Fri Dec 18 ~2.73M, Sat ~2.65M, Sun ~2.67M (2024/2025 Fri/Sat/Sun after school break = 1.07/1.04/1.05x prior Thu, trimmed for 2026's -4 to -6% YoY trend). Weekly avg ~2.43M, sd ~0.025M. >2.45M needs remaining 3 days >8.07M, roughly a coin flip or a bit less.",
-          "sources": [
-            "https://passengerindex.com/tsa/",
-            "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
-            "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
-          ],
-          "researched_at": "2026-12-19T18:53:14Z"
-        },
-        {
-          "market_ticker": "KXTSAW-26DEC20-A2.30",
-          "question": "Will more than 2300000 people be **screened by the TSA** on average this week?",
-          "yes_means": "Above 2.3 million",
-          "rules": "If weekly average TSA airport screenings are above 2.3 million for the week ending December 20, 2026, according to the TSA, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 98.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "Known Mon-Thu Dec 14-17: 2,280,950+2,019,973+2,200,528+2,580,921 = 9,082,372. Estimates: Fri Dec 18 ~2.73M, Sat ~2.65M, Sun ~2.67M (2024/2025 Fri/Sat/Sun after school break = 1.07/1.04/1.05x prior Thu, trimmed for 2026's -4 to -6% YoY trend). Weekly avg ~2.43M, sd ~0.025M. >2.45M needs remaining 3 days >8.07M, roughly a coin flip or a bit less.",
-          "sources": [
-            "https://passengerindex.com/tsa/",
-            "https://thecompanychronicle.com/story/tsa-week-to-december-13-2026-down-6-4-percent",
-            "https://flyingover.app/articles/christmas-2026-busiest-days-to-fly"
-          ],
-          "researched_at": "2026-12-19T18:53:14Z"
         }
       ]
     }
