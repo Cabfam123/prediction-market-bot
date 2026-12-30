@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-30T17:43:35Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-30T18:53:00Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -14,7 +14,7 @@
 
 Average error on settled bets (lower is better): **bot 0.311** vs **market 0.169**.
 
-## Open bets (6)
+## Open bets (10)
 
 | Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
 |---|---|---|---|---|---|---|---|---|
@@ -24,6 +24,10 @@ Average error on settled bets (lower is better): **bot 0.311** vs **market 0.169
 | v1-0056 | 2026-12-27 | How many initial jobless claims will there be the week endin At least 180,000 | NO | 32 | 0.31 | $10.37 | 45% | 2026-12-31 |
 | v1-0059 | 2026-12-29 | Will at least 24,000,000 ballots be cast in the first round  At least 24,000,000 | NO | 25 | 0.39 | $10.16 | 46% | 2027-01-23 |
 | v1-0060 | 2026-12-29 | U.S. wholesale boneless chicken breast above 125¢ per pound  Above 125¢ per pound | YES | 55 | 0.18 | $10.47 | 42% | 2027-01-04 |
+| v1-0061 | 2026-12-30 | Will average **gas prices** be above $3.3400? Above 3.3400 | NO | 27 | 0.37 | $10.44 | 71% | 2026-12-31 |
+| v1-0062 | 2026-12-30 | Will average **gas prices** be above $3.3200? Above 3.3200 | NO | 45 | 0.22 | $10.45 | 58% | 2027-01-04 |
+| v1-0063 | 2026-12-30 | Will more than 2600000 people be **screened by the TSA** on  Above 2.6 million | YES | 50 | 0.20 | $10.47 | 35% | 2027-01-04 |
+| v1-0064 | 2026-12-30 | Will gas prices show a minimal change? Minimal change | YES | 33 | 0.30 | $10.34 | 47% | 2026-12-31 |
 
 ## Most recent settled bets
 
@@ -52,7 +56,7 @@ Average error on settled bets (lower is better): **bot 0.311** vs **market 0.169
 
 ## Every forecast, not just bets
 
-906 forecasts have settled so far (168 still waiting). On the 507 that had a market price to compare, average error (lower is better): **bot 0.133** vs **market 0.091**; the bot was closer on 26% of them. These don't count toward the 150-bet test.
+906 forecasts have settled so far (249 still waiting). On the 507 that had a market price to compare, average error (lower is better): **bot 0.133** vs **market 0.091**; the bot was closer on 26% of them. These don't count toward the 150-bet test.
 
 | Group | Forecasts | Events | Bot error | Market error | Bot closer |
 |---|---|---|---|---|---|
@@ -98,4 +102,4 @@ How the bot's chances turned out on every settled forecast. Nothing reads this y
 | Labelled medium | 498 | 87% | 88% |
 | Labelled low | 168 | 76% | 79% |
 
-*1090 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
+*1171 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
