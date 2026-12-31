@@ -6119,34 +6119,70 @@
     "rules": "If average regular gas prices for United States are strictly greater than $3.3600 on Dec 26, 2026 according to AAA, then the market resolves to Yes."
   },
   "KXSTABLETOTAL-26-220": {
-    "status": "closed",
-    "checked_at": "2026-12-31T15:23:19Z",
-    "close_time": "2026-12-31T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2026-12-31T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-31T18:54:14Z",
+    "title": "USDC + USDT market cap at year end 2026?",
+    "yes_means": "Above $220 billion",
+    "rules": "If the sum of the market capitalization, rounded to two decimal places, of USDC and USDT is above $220 billion on Dec 31, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXSTABLETOTAL-26-240": {
-    "status": "closed",
-    "checked_at": "2026-12-31T15:23:19Z",
-    "close_time": "2026-12-31T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2026-12-31T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-31T18:54:14Z",
+    "title": "USDC + USDT market cap at year end 2026?",
+    "yes_means": "Above $240 billion",
+    "rules": "If the sum of the market capitalization, rounded to two decimal places, of USDC and USDT is above $240 billion on Dec 31, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXSTABLETOTAL-26-250": {
-    "status": "closed",
-    "checked_at": "2026-12-31T15:23:19Z",
-    "close_time": "2026-12-31T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2026-12-31T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-31T18:54:14Z",
+    "title": "USDC + USDT market cap at year end 2026?",
+    "yes_means": "Above $250 billion",
+    "rules": "If the sum of the market capitalization, rounded to two decimal places, of USDC and USDT is above $250 billion on Dec 31, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXSTABLETOTAL-26-260": {
-    "status": "closed",
-    "checked_at": "2026-12-31T15:23:19Z",
-    "close_time": "2026-12-31T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2026-12-31T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-31T18:54:14Z",
+    "title": "USDC + USDT market cap at year end 2026?",
+    "yes_means": "Above $260 billion",
+    "rules": "If the sum of the market capitalization, rounded to two decimal places, of USDC and USDT is above $260 billion on Dec 31, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXSTABLETOTAL-26-270": {
-    "status": "closed",
-    "checked_at": "2026-12-31T15:23:19Z",
-    "close_time": "2026-12-31T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2026-12-31T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-31T18:54:14Z",
+    "title": "USDC + USDT market cap at year end 2026?",
+    "yes_means": "Above $270 billion",
+    "rules": "If the sum of the market capitalization, rounded to two decimal places, of USDC and USDT is above $270 billion on Dec 31, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXSTABLETOTAL-26-350": {
-    "status": "closed",
-    "checked_at": "2026-12-31T15:23:19Z",
-    "close_time": "2026-12-31T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2026-12-31T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-31T18:54:14Z",
+    "title": "USDC + USDT market cap at year end 2026?",
+    "yes_means": "Above $350 billion",
+    "rules": "If the sum of the market capitalization, rounded to two decimal places, of USDC and USDT is above $350 billion on Dec 31, 2026 at 10:00 AM ET, then the market resolves to Yes."
   },
   "KXREACTOR-26DEC31": {
     "status": "active",
@@ -7768,5 +7804,170 @@
     "status": "active",
     "checked_at": "2026-12-30T18:53:00Z",
     "close_time": "2027-01-07T15:00:00Z"
+  },
+  "KXAAAGASD-27JAN01-3.3300": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-01T04:59:00Z"
+  },
+  "KXAAAGASD-27JAN01-3.3350": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-01T04:59:00Z"
+  },
+  "KXAAAGASD-27JAN01-3.3400": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-01T04:59:00Z"
+  },
+  "KXAAAGASD-27JAN01-3.3450": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-01T04:59:00Z"
+  },
+  "KXAAAGASD-27JAN01-3.3500": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-01T04:59:00Z"
+  },
+  "KXAAAGASD-27JAN01-3.3550": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-01T04:59:00Z"
+  },
+  "KXDIESELD-27JAN01-T4.840": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-01T04:59:00Z"
+  },
+  "KXDIESELD-27JAN01-T4.845": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-01T04:59:00Z"
+  },
+  "KXDIESELD-27JAN01-T4.850": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-01T04:59:00Z"
+  },
+  "KXDIESELD-27JAN01-T4.860": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-01T04:59:00Z"
+  },
+  "KXDIESELD-27JAN01-T4.865": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-01T04:59:00Z"
+  },
+  "KXAAAGASWNJ-27JAN04-3.3200": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXAAAGASWNJ-27JAN04-3.3400": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXISMPMI-26DEC-52": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-05T14:59:00Z"
+  },
+  "KXISMPMI-26DEC-53": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-05T14:59:00Z"
+  },
+  "KXISMPMI-26DEC-54": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-05T14:59:00Z"
+  },
+  "KXISMPMI-26DEC-55": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-05T14:59:00Z"
+  },
+  "KXISMPMI-26DEC-56": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-05T14:59:00Z"
+  },
+  "KXISMPMI-26DEC-57": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-05T14:59:00Z"
+  },
+  "KXISMPMI-26DEC-59": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-05T14:59:00Z"
+  },
+  "KXADP-26DEC-T-25000": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-06T13:14:00Z"
+  },
+  "KXADP-26DEC-T25000": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-06T13:14:00Z"
+  },
+  "KXADP-26DEC-T50000": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-06T13:14:00Z"
+  },
+  "KXADP-26DEC-T75000": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-06T13:14:00Z"
+  },
+  "KXGOVFORMNZ-27MAR-27JAN08": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-08T04:59:00Z"
+  },
+  "KXGOVFORMNZ-27MAR-27JAN15": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-15T04:59:00Z"
+  },
+  "KXU3-26DEC-T3.7": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-08T13:29:00Z"
+  },
+  "KXU3-26DEC-T3.8": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-08T13:29:00Z"
+  },
+  "KXU3-26DEC-T3.9": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-08T13:29:00Z"
+  },
+  "KXU3-26DEC-T4.0": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-08T13:29:00Z"
+  },
+  "KXU3-26DEC-T4.1": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-08T13:29:00Z"
+  },
+  "KXU3-26DEC-T4.2": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-08T13:29:00Z"
+  },
+  "KXU3-26DEC-T4.3": {
+    "status": "active",
+    "checked_at": "2026-12-31T18:54:14Z",
+    "close_time": "2027-01-08T13:29:00Z"
   }
 }

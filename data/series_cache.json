@@ -508,5 +508,20 @@
     "fee_type": "quadratic",
     "fee_multiplier": 1.0,
     "category": "Economics"
+  },
+  "KXISMPMI": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXADP": {
+    "fee_type": "quadratic",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
+  },
+  "KXU3": {
+    "fee_type": "quadratic_with_maker_fees",
+    "fee_multiplier": 1.0,
+    "category": "Economics"
   }
 }

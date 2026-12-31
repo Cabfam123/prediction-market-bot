@@ -1,6 +1,6 @@
 # Scoreboard - Bot 1 (v1)
 
-*Updated 2026-12-31T15:23:19Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
+*Updated 2026-12-31T18:54:14Z (UTC). Paper money only. Rules: [SUCCESS-RULES.md](../SUCCESS-RULES.md)*
 
 ## The test: first 150 settled bets
 
@@ -14,7 +14,7 @@
 
 Average error on settled bets (lower is better): **bot 0.298** vs **market 0.168**.
 
-## Open bets (6)
+## Open bets (9)
 
 | Bet | Placed | Market | Side | Contracts | Avg price | Cost + fee | Bot's chance | Settles |
 |---|---|---|---|---|---|---|---|---|
@@ -24,6 +24,9 @@ Average error on settled bets (lower is better): **bot 0.298** vs **market 0.168
 | v1-0060 | 2026-12-29 | U.S. wholesale boneless chicken breast above 125¢ per pound  Above 125¢ per pound | YES | 55 | 0.18 | $10.47 | 42% | 2027-01-04 |
 | v1-0062 | 2026-12-30 | Will average **gas prices** be above $3.3200? Above 3.3200 | NO | 45 | 0.22 | $10.45 | 58% | 2027-01-04 |
 | v1-0063 | 2026-12-30 | Will more than 2600000 people be **screened by the TSA** on  Above 2.6 million | YES | 50 | 0.20 | $10.47 | 35% | 2027-01-04 |
+| v1-0065 | 2026-12-31 | Will average **gas prices** be above $3.3350? Above $3.3350 | YES | 14 | 0.71 | $10.15 | 81% | 2027-01-01 |
+| v1-0066 | 2026-12-31 | Will Diesel Price on January 1, 2027 be above $4.860? Above $4.860 | YES | 62 | 0.16 | $10.51 | 57% | 2027-01-08 |
+| v1-0067 | 2026-12-31 | Will average **gas prices** be above $3.3400? Above 3.3400 | YES | 20 | 0.48 | $9.87 | 70% | 2027-01-04 |
 
 ## Most recent settled bets
 
@@ -52,21 +55,21 @@ Average error on settled bets (lower is better): **bot 0.298** vs **market 0.168
 
 ## Every forecast, not just bets
 
-993 forecasts have settled so far (162 still waiting). On the 533 that had a market price to compare, average error (lower is better): **bot 0.131** vs **market 0.090**; the bot was closer on 28% of them. These don't count toward the 150-bet test.
+1005 forecasts have settled so far (193 still waiting). On the 536 that had a market price to compare, average error (lower is better): **bot 0.130** vs **market 0.090**; the bot was closer on 28% of them. These don't count toward the 150-bet test.
 
 | Group | Forecasts | Events | Bot error | Market error | Bot closer |
 |---|---|---|---|---|---|
-| All forecasts | 533 | 102 | 0.131 | 0.090 | 28% |
+| All forecasts | 536 | 103 | 0.130 | 0.090 | 28% |
 | Economics | 397 | 70 | 0.132 | 0.099 | 30% |
 | Entertainment | 117 | 24 | 0.129 | 0.055 | 19% |
 | Politics | 15 | 5 | 0.114 | 0.129 | 47% |
+| Financials | 5 | 2 | 0.018 | 0.008 | 60% |
 | Elections | 1 | 1 | 0.001 | 0.000 | 0% |
 | Science and Technology | 1 | 1 | 0.462 | 0.181 | 0% |
-| Financials | 2 | 1 | 0.036 | 0.010 | 0% |
-| Under 15 points | 394 | 92 | 0.095 | 0.089 | 31% |
+| Under 15 points | 397 | 93 | 0.094 | 0.088 | 31% |
 | 15 to 30 points | 93 | 41 | 0.154 | 0.111 | 24% |
 | Over 30 points | 46 | 21 | 0.390 | 0.056 | 9% |
-| First look at the event | 382 | 102 | 0.143 | 0.089 | 28% |
+| First look at the event | 385 | 103 | 0.142 | 0.088 | 29% |
 | Repeat look (event seen on an earlier day) | 151 | 37 | 0.099 | 0.094 | 26% |
 
 ## The bot's own track record (saved only, not used)
@@ -75,8 +78,8 @@ How the bot's chances turned out on every settled forecast. Nothing reads this y
 
 | Bot said | Forecasts | Avg chance | Happened |
 |---|---|---|---|
-| 0-10% | 444 | 2% | 1% |
-| 10-20% | 73 | 14% | 10% |
+| 0-10% | 453 | 2% | 1% |
+| 10-20% | 74 | 14% | 10% |
 | 20-30% | 48 | 24% | 21% |
 | 30-40% | 47 | 33% | 30% |
 | 40-50% | 40 | 44% | 32% |
@@ -84,18 +87,18 @@ How the bot's chances turned out on every settled forecast. Nothing reads this y
 | 60-70% | 47 | 64% | 57% |
 | 70-80% | 39 | 74% | 77% |
 | 80-90% | 65 | 85% | 86% |
-| 90-100% | 170 | 96% | 99% |
+| 90-100% | 172 | 96% | 99% |
 
 | Group | Forecasts | How sure (avg) | Right |
 |---|---|---|---|
 | Economics | 672 | 88% | 89% |
 | Entertainment | 286 | 89% | 93% |
 | Politics | 18 | 84% | 89% |
+| Financials | 14 | 95% | 100% |
 | Elections | 11 | 96% | 100% |
 | Science and Technology | 4 | 87% | 75% |
-| Financials | 2 | 81% | 100% |
-| Labelled high | 280 | 97% | 100% |
-| Labelled medium | 544 | 87% | 89% |
+| Labelled high | 286 | 97% | 100% |
+| Labelled medium | 550 | 87% | 89% |
 | Labelled low | 169 | 76% | 79% |
 
-*1171 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*
+*1214 research forecasts have been checked against live prices so far (see data/decisions.jsonl). Most do not become bets.*

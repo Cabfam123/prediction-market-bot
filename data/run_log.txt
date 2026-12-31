@@ -553,3 +553,12 @@ bot.kalshi.KalshiError: https://api.elections.kalshi.com/trade-api/v2/markets?li
 [2026-12-31T15:25:47Z] facts: test sheet built, 39 events covered, sections {'Economic data (FRED)': 27, 'Energy (EIA)': 4, 'Gas prices (AAA)': 2, 'Airport traffic (TSA)': 1, 'Weather': 7}, 21s
 [2026-12-31T15:27:46Z] pack: test pack built, 20 quick and 10 deep events, 29 KB, 119s
 [2026-12-31T15:27:46Z] cycle done (no errors)
+[2026-12-31T18:54:16Z] trade: BET v1-0065 YES KXAAAGASD-27JAN01-3.3350 x14 @ 0.71 + fee 0.21 (edge +0.085)
+[2026-12-31T18:54:16Z] trade: BET v1-0066 YES KXDIESELD-27JAN01-T4.860 x62 @ 0.16 + fee 0.59 (edge +0.401)
+[2026-12-31T18:54:17Z] trade: BET v1-0067 YES KXAAAGASWNJ-27JAN04-3.3400 x20 @ 0.48 + fee 0.35 (edge +0.206)
+[2026-12-31T18:55:47Z] candidates: 573 of 2936 eligible events look dead (version 2 would drop them)
+[2026-12-31T18:56:14Z] candidates: scanned 168018 markets (complete), 2936 eligible events, 1880 sports skipped among the first 6000, 300 written
+[2026-12-31T18:56:21Z] forecast scores: checked 39 of 39 markets due
+[2026-12-31T18:56:49Z] facts: test sheet built, 41 events covered, sections {'Economic data (FRED)': 16, 'Energy (EIA)': 14, 'Gas prices (AAA)': 13, 'Airport traffic (TSA)': 1, 'Weather': 10}, 27s
+[2026-12-31T18:57:40Z] pack: test pack built, 20 quick and 10 deep events, 27 KB, 51s
+[2026-12-31T18:57:40Z] cycle done (no errors)
