@@ -1,0 +1,530 @@
+{
+  "made_at": "2026-12-31T18:53:37Z",
+  "instructions_version": "v1",
+  "candidates_generated_at": "2026-12-31T15:23:19Z",
+  "dry_run": false,
+  "forecasts": [
+    {
+      "event_ticker": "KXAAAGASD-27JAN01",
+      "market_ticker": "KXAAAGASD-27JAN01-3.3300",
+      "prob_yes": 0.94,
+      "confidence": "medium",
+      "reasoning": "AAA national regular $3.3380 on Dec 31 (Dec 30 3.3370, Dec 29 3.3290, Dec 28 3.3348; recent daily moves -0.9 to +0.8c). Great Lakes cycle restoration still running (IN +7c to 3.49, OH +3c, IL/MO/IA +2c) while East/West states fall ~0.5-1.3c. New: crude +6% and gasoline futures +5% on Dec 31 (Iran strike reports) squeeze thin margins; MI (3.37) and WI (2.95) look due to restore. Jan 1 reading mostly reflects Dec 31 trade, so only part of the spike shows. Model: change mean +0.3c, sd ~0.7c.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://gasprices.aaa.com/state-gas-price-averages/",
+        "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+        "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-27JAN01",
+      "market_ticker": "KXAAAGASD-27JAN01-3.3350",
+      "prob_yes": 0.81,
+      "confidence": "medium",
+      "reasoning": "AAA national regular $3.3380 on Dec 31 (Dec 30 3.3370, Dec 29 3.3290, Dec 28 3.3348; recent daily moves -0.9 to +0.8c). Great Lakes cycle restoration still running (IN +7c to 3.49, OH +3c, IL/MO/IA +2c) while East/West states fall ~0.5-1.3c. New: crude +6% and gasoline futures +5% on Dec 31 (Iran strike reports) squeeze thin margins; MI (3.37) and WI (2.95) look due to restore. Jan 1 reading mostly reflects Dec 31 trade, so only part of the spike shows. Model: change mean +0.3c, sd ~0.7c.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://gasprices.aaa.com/state-gas-price-averages/",
+        "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+        "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-27JAN01",
+      "market_ticker": "KXAAAGASD-27JAN01-3.3400",
+      "prob_yes": 0.58,
+      "confidence": "medium",
+      "reasoning": "AAA national regular $3.3380 on Dec 31 (Dec 30 3.3370, Dec 29 3.3290, Dec 28 3.3348; recent daily moves -0.9 to +0.8c). Great Lakes cycle restoration still running (IN +7c to 3.49, OH +3c, IL/MO/IA +2c) while East/West states fall ~0.5-1.3c. New: crude +6% and gasoline futures +5% on Dec 31 (Iran strike reports) squeeze thin margins; MI (3.37) and WI (2.95) look due to restore. Jan 1 reading mostly reflects Dec 31 trade, so only part of the spike shows. Model: change mean +0.3c, sd ~0.7c.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://gasprices.aaa.com/state-gas-price-averages/",
+        "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+        "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-27JAN01",
+      "market_ticker": "KXAAAGASD-27JAN01-3.3450",
+      "prob_yes": 0.31,
+      "confidence": "medium",
+      "reasoning": "AAA national regular $3.3380 on Dec 31 (Dec 30 3.3370, Dec 29 3.3290, Dec 28 3.3348; recent daily moves -0.9 to +0.8c). Great Lakes cycle restoration still running (IN +7c to 3.49, OH +3c, IL/MO/IA +2c) while East/West states fall ~0.5-1.3c. New: crude +6% and gasoline futures +5% on Dec 31 (Iran strike reports) squeeze thin margins; MI (3.37) and WI (2.95) look due to restore. Jan 1 reading mostly reflects Dec 31 trade, so only part of the spike shows. Model: change mean +0.3c, sd ~0.7c.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://gasprices.aaa.com/state-gas-price-averages/",
+        "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+        "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-27JAN01",
+      "market_ticker": "KXAAAGASD-27JAN01-3.3500",
+      "prob_yes": 0.12,
+      "confidence": "medium",
+      "reasoning": "AAA national regular $3.3380 on Dec 31 (Dec 30 3.3370, Dec 29 3.3290, Dec 28 3.3348; recent daily moves -0.9 to +0.8c). Great Lakes cycle restoration still running (IN +7c to 3.49, OH +3c, IL/MO/IA +2c) while East/West states fall ~0.5-1.3c. New: crude +6% and gasoline futures +5% on Dec 31 (Iran strike reports) squeeze thin margins; MI (3.37) and WI (2.95) look due to restore. Jan 1 reading mostly reflects Dec 31 trade, so only part of the spike shows. Model: change mean +0.3c, sd ~0.7c.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://gasprices.aaa.com/state-gas-price-averages/",
+        "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+        "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASD-27JAN01",
+      "market_ticker": "KXAAAGASD-27JAN01-3.3550",
+      "prob_yes": 0.04,
+      "confidence": "medium",
+      "reasoning": "AAA national regular $3.3380 on Dec 31 (Dec 30 3.3370, Dec 29 3.3290, Dec 28 3.3348; recent daily moves -0.9 to +0.8c). Great Lakes cycle restoration still running (IN +7c to 3.49, OH +3c, IL/MO/IA +2c) while East/West states fall ~0.5-1.3c. New: crude +6% and gasoline futures +5% on Dec 31 (Iran strike reports) squeeze thin margins; MI (3.37) and WI (2.95) look due to restore. Jan 1 reading mostly reflects Dec 31 trade, so only part of the spike shows. Model: change mean +0.3c, sd ~0.7c.",
+      "key_sources": [
+        "https://gasprices.aaa.com/",
+        "https://gasprices.aaa.com/state-gas-price-averages/",
+        "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+        "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-27JAN01",
+      "market_ticker": "KXDIESELD-27JAN01-T4.840",
+      "prob_yes": 0.94,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel: Dec 24 4.988, 25 4.973, 26 4.950, 27 4.912, 28 4.907, 29 4.913, 30 4.904, Dec 31 4.877 (-2.7c). Average fall ~1.6c/day over 8 days (sd ~1.4c), still unwinding from the $6.53 Sept record with fat retail margins. Diesel futures rose ~4.5% on Dec 31 (Iran strike reports), which may slow the slide a little but little of it reaches the Jan 1 reading. Model: Jan 1 change mean ~-1.4c (4.863), sd ~1.4c; small chance of no holiday update (value stays 4.877).",
+      "key_sources": [
+        "https://cdltransportationgroup.com/diesel-prices/",
+        "https://gasprices.aaa.com/",
+        "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+        "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-27JAN01",
+      "market_ticker": "KXDIESELD-27JAN01-T4.845",
+      "prob_yes": 0.89,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel: Dec 24 4.988, 25 4.973, 26 4.950, 27 4.912, 28 4.907, 29 4.913, 30 4.904, Dec 31 4.877 (-2.7c). Average fall ~1.6c/day over 8 days (sd ~1.4c), still unwinding from the $6.53 Sept record with fat retail margins. Diesel futures rose ~4.5% on Dec 31 (Iran strike reports), which may slow the slide a little but little of it reaches the Jan 1 reading. Model: Jan 1 change mean ~-1.4c (4.863), sd ~1.4c; small chance of no holiday update (value stays 4.877).",
+      "key_sources": [
+        "https://cdltransportationgroup.com/diesel-prices/",
+        "https://gasprices.aaa.com/",
+        "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+        "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-27JAN01",
+      "market_ticker": "KXDIESELD-27JAN01-T4.850",
+      "prob_yes": 0.81,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel: Dec 24 4.988, 25 4.973, 26 4.950, 27 4.912, 28 4.907, 29 4.913, 30 4.904, Dec 31 4.877 (-2.7c). Average fall ~1.6c/day over 8 days (sd ~1.4c), still unwinding from the $6.53 Sept record with fat retail margins. Diesel futures rose ~4.5% on Dec 31 (Iran strike reports), which may slow the slide a little but little of it reaches the Jan 1 reading. Model: Jan 1 change mean ~-1.4c (4.863), sd ~1.4c; small chance of no holiday update (value stays 4.877).",
+      "key_sources": [
+        "https://cdltransportationgroup.com/diesel-prices/",
+        "https://gasprices.aaa.com/",
+        "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+        "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-27JAN01",
+      "market_ticker": "KXDIESELD-27JAN01-T4.860",
+      "prob_yes": 0.57,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel: Dec 24 4.988, 25 4.973, 26 4.950, 27 4.912, 28 4.907, 29 4.913, 30 4.904, Dec 31 4.877 (-2.7c). Average fall ~1.6c/day over 8 days (sd ~1.4c), still unwinding from the $6.53 Sept record with fat retail margins. Diesel futures rose ~4.5% on Dec 31 (Iran strike reports), which may slow the slide a little but little of it reaches the Jan 1 reading. Model: Jan 1 change mean ~-1.4c (4.863), sd ~1.4c; small chance of no holiday update (value stays 4.877).",
+      "key_sources": [
+        "https://cdltransportationgroup.com/diesel-prices/",
+        "https://gasprices.aaa.com/",
+        "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+        "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELD-27JAN01",
+      "market_ticker": "KXDIESELD-27JAN01-T4.865",
+      "prob_yes": 0.44,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel: Dec 24 4.988, 25 4.973, 26 4.950, 27 4.912, 28 4.907, 29 4.913, 30 4.904, Dec 31 4.877 (-2.7c). Average fall ~1.6c/day over 8 days (sd ~1.4c), still unwinding from the $6.53 Sept record with fat retail margins. Diesel futures rose ~4.5% on Dec 31 (Iran strike reports), which may slow the slide a little but little of it reaches the Jan 1 reading. Model: Jan 1 change mean ~-1.4c (4.863), sd ~1.4c; small chance of no holiday update (value stays 4.877).",
+      "key_sources": [
+        "https://cdltransportationgroup.com/diesel-prices/",
+        "https://gasprices.aaa.com/",
+        "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+        "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASWNJ-27JAN04",
+      "market_ticker": "KXAAAGASWNJ-27JAN04-3.3200",
+      "prob_yes": 0.95,
+      "confidence": "medium",
+      "reasoning": "AAA New Jersey regular $3.3627 on Dec 31 (Dec 30 3.3712, Dec 29 3.3793, Dec 28 3.3862): sliding 0.6-0.85c/day. Four more days at that pace gives ~3.33. But gasoline futures jumped ~5% on Dec 31 on Iran strike reports; NJ margins are already thin, so declines should slow within 1-3 days and may reverse by Jan 4 if the spike holds (~65%). If it reverses on Jan 2, NJ keeps falling to ~3.335. Above 3.32 needs only no >4c drop; above 3.34 is likely only if the wholesale rise sticks.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=NJ",
+        "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+        "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXAAAGASWNJ-27JAN04",
+      "market_ticker": "KXAAAGASWNJ-27JAN04-3.3400",
+      "prob_yes": 0.7,
+      "confidence": "medium",
+      "reasoning": "AAA New Jersey regular $3.3627 on Dec 31 (Dec 30 3.3712, Dec 29 3.3793, Dec 28 3.3862): sliding 0.6-0.85c/day. Four more days at that pace gives ~3.33. But gasoline futures jumped ~5% on Dec 31 on Iran strike reports; NJ margins are already thin, so declines should slow within 1-3 days and may reverse by Jan 4 if the spike holds (~65%). If it reverses on Jan 2, NJ keeps falling to ~3.335. Above 3.32 needs only no >4c drop; above 3.34 is likely only if the wholesale rise sticks.",
+      "key_sources": [
+        "https://gasprices.aaa.com/?state=NJ",
+        "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+        "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDISRAEL-27JAN04",
+      "market_ticker": "KXCBDISRAEL-27JAN04-HOLD",
+      "prob_yes": 0.86,
+      "confidence": "medium",
+      "reasoning": "Rate 3.25%; Nov 23 hold was unanimous, citing a >7% shekel slide. Nov CPI 1.4% (below the 2% midpoint) is the case for a cut. Against it: Governor Yaron resigned Dec 27 (stays to Mar 2027) and the shekel fell ~1.7% to ~3.33-3.34/$; Fed (to 4.00-4.25% on Dec 9) and ECB (Dec 17) both hiked; 2027 budget unresolved. Mizrahi's chief economist expects a hold, with at most one 25bp cut during 2027. A hike is very unlikely with inflation this low.",
+      "key_sources": [
+        "https://en.globes.co.il/en/article-shekel-weakens-sharply-after-boi-governor-quits-1001569241",
+        "https://www.intellinews.com/bank-of-israel-holds-rate-at-3-25-to-shield-a-sliding-shekel-487933",
+        "https://www.financialmarkets.com/article/israels-markets-got-their-first-say-on-the-governors-exit-the-shekel-fell-17-and"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDISRAEL-27JAN04",
+      "market_ticker": "KXCBDISRAEL-27JAN04-C25",
+      "prob_yes": 0.11,
+      "confidence": "medium",
+      "reasoning": "Rate 3.25%; Nov 23 hold was unanimous, citing a >7% shekel slide. Nov CPI 1.4% (below the 2% midpoint) is the case for a cut. Against it: Governor Yaron resigned Dec 27 (stays to Mar 2027) and the shekel fell ~1.7% to ~3.33-3.34/$; Fed (to 4.00-4.25% on Dec 9) and ECB (Dec 17) both hiked; 2027 budget unresolved. Mizrahi's chief economist expects a hold, with at most one 25bp cut during 2027. A hike is very unlikely with inflation this low.",
+      "key_sources": [
+        "https://en.globes.co.il/en/article-shekel-weakens-sharply-after-boi-governor-quits-1001569241",
+        "https://www.intellinews.com/bank-of-israel-holds-rate-at-3-25-to-shield-a-sliding-shekel-487933",
+        "https://www.financialmarkets.com/article/israels-markets-got-their-first-say-on-the-governors-exit-the-shekel-fell-17-and"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDISRAEL-27JAN04",
+      "market_ticker": "KXCBDISRAEL-27JAN04-C25P",
+      "prob_yes": 0.01,
+      "confidence": "medium",
+      "reasoning": "Rate 3.25%; Nov 23 hold was unanimous, citing a >7% shekel slide. Nov CPI 1.4% (below the 2% midpoint) is the case for a cut. Against it: Governor Yaron resigned Dec 27 (stays to Mar 2027) and the shekel fell ~1.7% to ~3.33-3.34/$; Fed (to 4.00-4.25% on Dec 9) and ECB (Dec 17) both hiked; 2027 budget unresolved. Mizrahi's chief economist expects a hold, with at most one 25bp cut during 2027. A hike is very unlikely with inflation this low.",
+      "key_sources": [
+        "https://en.globes.co.il/en/article-shekel-weakens-sharply-after-boi-governor-quits-1001569241",
+        "https://www.intellinews.com/bank-of-israel-holds-rate-at-3-25-to-shield-a-sliding-shekel-487933",
+        "https://www.financialmarkets.com/article/israels-markets-got-their-first-say-on-the-governors-exit-the-shekel-fell-17-and"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDISRAEL-27JAN04",
+      "market_ticker": "KXCBDISRAEL-27JAN04-H25",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "Rate 3.25%; Nov 23 hold was unanimous, citing a >7% shekel slide. Nov CPI 1.4% (below the 2% midpoint) is the case for a cut. Against it: Governor Yaron resigned Dec 27 (stays to Mar 2027) and the shekel fell ~1.7% to ~3.33-3.34/$; Fed (to 4.00-4.25% on Dec 9) and ECB (Dec 17) both hiked; 2027 budget unresolved. Mizrahi's chief economist expects a hold, with at most one 25bp cut during 2027. A hike is very unlikely with inflation this low.",
+      "key_sources": [
+        "https://en.globes.co.il/en/article-shekel-weakens-sharply-after-boi-governor-quits-1001569241",
+        "https://www.intellinews.com/bank-of-israel-holds-rate-at-3-25-to-shield-a-sliding-shekel-487933",
+        "https://www.financialmarkets.com/article/israels-markets-got-their-first-say-on-the-governors-exit-the-shekel-fell-17-and"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXISMPMI-26DEC",
+      "market_ticker": "KXISMPMI-26DEC-52",
+      "prob_yes": 0.89,
+      "confidence": "medium",
+      "reasoning": "ISM Nov 55.4 (Oct 55.5; new orders 56.9, employment 54.2). December surveys mostly softer: S&P Global flash mfg 52.2 from 53.8, with output falling for the first time in 1.5 years; Chicago PMI 53.9 from 57.4 (exp. 56); Philly 2.3 from 6.3 (new orders up); Dallas -1.9 from 6.8; Richmond ~4 flat; KC 14 from 18; Empire up to 15.9. Consensus 55.0 was set before the Chicago miss. Supplier-delivery delays (Mideast war, steel) support the index. Centre ~54.2, sd ~1.8.",
+      "key_sources": [
+        "https://stockanalysis.com/news/ism-manufacturing-november-2026/",
+        "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/",
+        "https://www.riotimesonline.com/united-states-chicago-pmi-december-2026/",
+        "https://central-surplus.com/industrial-brief-december-22-2026/",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXISMPMI-26DEC",
+      "market_ticker": "KXISMPMI-26DEC-53",
+      "prob_yes": 0.75,
+      "confidence": "medium",
+      "reasoning": "ISM Nov 55.4 (Oct 55.5; new orders 56.9, employment 54.2). December surveys mostly softer: S&P Global flash mfg 52.2 from 53.8, with output falling for the first time in 1.5 years; Chicago PMI 53.9 from 57.4 (exp. 56); Philly 2.3 from 6.3 (new orders up); Dallas -1.9 from 6.8; Richmond ~4 flat; KC 14 from 18; Empire up to 15.9. Consensus 55.0 was set before the Chicago miss. Supplier-delivery delays (Mideast war, steel) support the index. Centre ~54.2, sd ~1.8.",
+      "key_sources": [
+        "https://stockanalysis.com/news/ism-manufacturing-november-2026/",
+        "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/",
+        "https://www.riotimesonline.com/united-states-chicago-pmi-december-2026/",
+        "https://central-surplus.com/industrial-brief-december-22-2026/",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXISMPMI-26DEC",
+      "market_ticker": "KXISMPMI-26DEC-54",
+      "prob_yes": 0.54,
+      "confidence": "medium",
+      "reasoning": "ISM Nov 55.4 (Oct 55.5; new orders 56.9, employment 54.2). December surveys mostly softer: S&P Global flash mfg 52.2 from 53.8, with output falling for the first time in 1.5 years; Chicago PMI 53.9 from 57.4 (exp. 56); Philly 2.3 from 6.3 (new orders up); Dallas -1.9 from 6.8; Richmond ~4 flat; KC 14 from 18; Empire up to 15.9. Consensus 55.0 was set before the Chicago miss. Supplier-delivery delays (Mideast war, steel) support the index. Centre ~54.2, sd ~1.8.",
+      "key_sources": [
+        "https://stockanalysis.com/news/ism-manufacturing-november-2026/",
+        "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/",
+        "https://www.riotimesonline.com/united-states-chicago-pmi-december-2026/",
+        "https://central-surplus.com/industrial-brief-december-22-2026/",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXISMPMI-26DEC",
+      "market_ticker": "KXISMPMI-26DEC-55",
+      "prob_yes": 0.33,
+      "confidence": "medium",
+      "reasoning": "ISM Nov 55.4 (Oct 55.5; new orders 56.9, employment 54.2). December surveys mostly softer: S&P Global flash mfg 52.2 from 53.8, with output falling for the first time in 1.5 years; Chicago PMI 53.9 from 57.4 (exp. 56); Philly 2.3 from 6.3 (new orders up); Dallas -1.9 from 6.8; Richmond ~4 flat; KC 14 from 18; Empire up to 15.9. Consensus 55.0 was set before the Chicago miss. Supplier-delivery delays (Mideast war, steel) support the index. Centre ~54.2, sd ~1.8.",
+      "key_sources": [
+        "https://stockanalysis.com/news/ism-manufacturing-november-2026/",
+        "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/",
+        "https://www.riotimesonline.com/united-states-chicago-pmi-december-2026/",
+        "https://central-surplus.com/industrial-brief-december-22-2026/",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXISMPMI-26DEC",
+      "market_ticker": "KXISMPMI-26DEC-56",
+      "prob_yes": 0.16,
+      "confidence": "medium",
+      "reasoning": "ISM Nov 55.4 (Oct 55.5; new orders 56.9, employment 54.2). December surveys mostly softer: S&P Global flash mfg 52.2 from 53.8, with output falling for the first time in 1.5 years; Chicago PMI 53.9 from 57.4 (exp. 56); Philly 2.3 from 6.3 (new orders up); Dallas -1.9 from 6.8; Richmond ~4 flat; KC 14 from 18; Empire up to 15.9. Consensus 55.0 was set before the Chicago miss. Supplier-delivery delays (Mideast war, steel) support the index. Centre ~54.2, sd ~1.8.",
+      "key_sources": [
+        "https://stockanalysis.com/news/ism-manufacturing-november-2026/",
+        "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/",
+        "https://www.riotimesonline.com/united-states-chicago-pmi-december-2026/",
+        "https://central-surplus.com/industrial-brief-december-22-2026/",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXISMPMI-26DEC",
+      "market_ticker": "KXISMPMI-26DEC-57",
+      "prob_yes": 0.06,
+      "confidence": "medium",
+      "reasoning": "ISM Nov 55.4 (Oct 55.5; new orders 56.9, employment 54.2). December surveys mostly softer: S&P Global flash mfg 52.2 from 53.8, with output falling for the first time in 1.5 years; Chicago PMI 53.9 from 57.4 (exp. 56); Philly 2.3 from 6.3 (new orders up); Dallas -1.9 from 6.8; Richmond ~4 flat; KC 14 from 18; Empire up to 15.9. Consensus 55.0 was set before the Chicago miss. Supplier-delivery delays (Mideast war, steel) support the index. Centre ~54.2, sd ~1.8.",
+      "key_sources": [
+        "https://stockanalysis.com/news/ism-manufacturing-november-2026/",
+        "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/",
+        "https://www.riotimesonline.com/united-states-chicago-pmi-december-2026/",
+        "https://central-surplus.com/industrial-brief-december-22-2026/",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXISMPMI-26DEC",
+      "market_ticker": "KXISMPMI-26DEC-59",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "ISM Nov 55.4 (Oct 55.5; new orders 56.9, employment 54.2). December surveys mostly softer: S&P Global flash mfg 52.2 from 53.8, with output falling for the first time in 1.5 years; Chicago PMI 53.9 from 57.4 (exp. 56); Philly 2.3 from 6.3 (new orders up); Dallas -1.9 from 6.8; Richmond ~4 flat; KC 14 from 18; Empire up to 15.9. Consensus 55.0 was set before the Chicago miss. Supplier-delivery delays (Mideast war, steel) support the index. Centre ~54.2, sd ~1.8.",
+      "key_sources": [
+        "https://stockanalysis.com/news/ism-manufacturing-november-2026/",
+        "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/",
+        "https://www.riotimesonline.com/united-states-chicago-pmi-december-2026/",
+        "https://central-surplus.com/industrial-brief-december-22-2026/",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXADP-26DEC",
+      "market_ticker": "KXADP-26DEC-T-25000",
+      "prob_yes": 0.92,
+      "confidence": "medium",
+      "reasoning": "ADP NER Pulse 4-week averages: 16.5k/wk (to Nov 14), 12k (Nov 21), 2.75k (Nov 28), 4.75k (Dec 5). Monthly ADP has tracked ~4.3x the 4-week average ending near mid-month (Nov: 16.5k/wk vs +76k; Oct: ~17-19k/wk vs +67k). That points to roughly +20-35k for December unless the week to Dec 12 was strong. Consensus +40k (Nov +76k). Jobless claims are at 1969 lows, so layoffs are not the issue; hiring is slow. Centre ~+30k, sd ~30k.",
+      "key_sources": [
+        "https://mediacenter.adp.com/2026-12-22-ADP-National-Employment-Report-Preliminary-Estimate-for-December-5,-2026",
+        "https://www.valuewalk.com/adp-preliminary-data-shows-us-private-hiring-slowed-to-1250-jobs-a-week/",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXADP-26DEC",
+      "market_ticker": "KXADP-26DEC-T25000",
+      "prob_yes": 0.52,
+      "confidence": "medium",
+      "reasoning": "ADP NER Pulse 4-week averages: 16.5k/wk (to Nov 14), 12k (Nov 21), 2.75k (Nov 28), 4.75k (Dec 5). Monthly ADP has tracked ~4.3x the 4-week average ending near mid-month (Nov: 16.5k/wk vs +76k; Oct: ~17-19k/wk vs +67k). That points to roughly +20-35k for December unless the week to Dec 12 was strong. Consensus +40k (Nov +76k). Jobless claims are at 1969 lows, so layoffs are not the issue; hiring is slow. Centre ~+30k, sd ~30k.",
+      "key_sources": [
+        "https://mediacenter.adp.com/2026-12-22-ADP-National-Employment-Report-Preliminary-Estimate-for-December-5,-2026",
+        "https://www.valuewalk.com/adp-preliminary-data-shows-us-private-hiring-slowed-to-1250-jobs-a-week/",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXADP-26DEC",
+      "market_ticker": "KXADP-26DEC-T50000",
+      "prob_yes": 0.25,
+      "confidence": "medium",
+      "reasoning": "ADP NER Pulse 4-week averages: 16.5k/wk (to Nov 14), 12k (Nov 21), 2.75k (Nov 28), 4.75k (Dec 5). Monthly ADP has tracked ~4.3x the 4-week average ending near mid-month (Nov: 16.5k/wk vs +76k; Oct: ~17-19k/wk vs +67k). That points to roughly +20-35k for December unless the week to Dec 12 was strong. Consensus +40k (Nov +76k). Jobless claims are at 1969 lows, so layoffs are not the issue; hiring is slow. Centre ~+30k, sd ~30k.",
+      "key_sources": [
+        "https://mediacenter.adp.com/2026-12-22-ADP-National-Employment-Report-Preliminary-Estimate-for-December-5,-2026",
+        "https://www.valuewalk.com/adp-preliminary-data-shows-us-private-hiring-slowed-to-1250-jobs-a-week/",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXADP-26DEC",
+      "market_ticker": "KXADP-26DEC-T75000",
+      "prob_yes": 0.08,
+      "confidence": "medium",
+      "reasoning": "ADP NER Pulse 4-week averages: 16.5k/wk (to Nov 14), 12k (Nov 21), 2.75k (Nov 28), 4.75k (Dec 5). Monthly ADP has tracked ~4.3x the 4-week average ending near mid-month (Nov: 16.5k/wk vs +76k; Oct: ~17-19k/wk vs +67k). That points to roughly +20-35k for December unless the week to Dec 12 was strong. Consensus +40k (Nov +76k). Jobless claims are at 1969 lows, so layoffs are not the issue; hiring is slow. Centre ~+30k, sd ~30k.",
+      "key_sources": [
+        "https://mediacenter.adp.com/2026-12-22-ADP-National-Employment-Report-Preliminary-Estimate-for-December-5,-2026",
+        "https://www.valuewalk.com/adp-preliminary-data-shows-us-private-hiring-slowed-to-1250-jobs-a-week/",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXGOVFORMNZ-27MAR",
+      "market_ticker": "KXGOVFORMNZ-27MAR-27JAN01",
+      "prob_yes": 0.02,
+      "confidence": "low",
+      "reasoning": "Nov 7 election: National 40, ACT 13, NZ First 12, Opportunity 7. All four are needed for 66 of 130, so there are three separate deals. No deal by Christmas; National was close with ACT and Opportunity but further behind with NZ First; portfolio talks had not begun. Stuff (Dec 31 NZT): 2026 ends with no government, talks restarted. Jan 1-4 are NZ holidays. Parliament must sit by Jan 14 but no government is required by then. Swearing-in usually follows a signed deal within ~3 days (2023). Before Jan 1: near-impossible. Before Jan 8: unlikely. Before Jan 15: possible.",
+      "key_sources": [
+        "https://www.stuff.co.nz/politics/361075714/2026-ends-no-government-formed",
+        "https://www.pressnz.org/article/coalition-talks-resume-after-christmas-who-holds-the-pen/",
+        "https://www.1news.co.nz/2026/12/24/no-govt-by-xmas-luxon-seymour-say-important-difficult-issues-remain/",
+        "https://newswire.co.nz/2026/12/luxon-qiulae-wong-overreach-winston-peters-new-zealand-coalition-talks/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXGOVFORMNZ-27MAR",
+      "market_ticker": "KXGOVFORMNZ-27MAR-27JAN08",
+      "prob_yes": 0.12,
+      "confidence": "low",
+      "reasoning": "Nov 7 election: National 40, ACT 13, NZ First 12, Opportunity 7. All four are needed for 66 of 130, so there are three separate deals. No deal by Christmas; National was close with ACT and Opportunity but further behind with NZ First; portfolio talks had not begun. Stuff (Dec 31 NZT): 2026 ends with no government, talks restarted. Jan 1-4 are NZ holidays. Parliament must sit by Jan 14 but no government is required by then. Swearing-in usually follows a signed deal within ~3 days (2023). Before Jan 1: near-impossible. Before Jan 8: unlikely. Before Jan 15: possible.",
+      "key_sources": [
+        "https://www.stuff.co.nz/politics/361075714/2026-ends-no-government-formed",
+        "https://www.pressnz.org/article/coalition-talks-resume-after-christmas-who-holds-the-pen/",
+        "https://www.1news.co.nz/2026/12/24/no-govt-by-xmas-luxon-seymour-say-important-difficult-issues-remain/",
+        "https://newswire.co.nz/2026/12/luxon-qiulae-wong-overreach-winston-peters-new-zealand-coalition-talks/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXGOVFORMNZ-27MAR",
+      "market_ticker": "KXGOVFORMNZ-27MAR-27JAN15",
+      "prob_yes": 0.4,
+      "confidence": "low",
+      "reasoning": "Nov 7 election: National 40, ACT 13, NZ First 12, Opportunity 7. All four are needed for 66 of 130, so there are three separate deals. No deal by Christmas; National was close with ACT and Opportunity but further behind with NZ First; portfolio talks had not begun. Stuff (Dec 31 NZT): 2026 ends with no government, talks restarted. Jan 1-4 are NZ holidays. Parliament must sit by Jan 14 but no government is required by then. Swearing-in usually follows a signed deal within ~3 days (2023). Before Jan 1: near-impossible. Before Jan 8: unlikely. Before Jan 15: possible.",
+      "key_sources": [
+        "https://www.stuff.co.nz/politics/361075714/2026-ends-no-government-formed",
+        "https://www.pressnz.org/article/coalition-talks-resume-after-christmas-who-holds-the-pen/",
+        "https://www.1news.co.nz/2026/12/24/no-govt-by-xmas-luxon-seymour-say-important-difficult-issues-remain/",
+        "https://newswire.co.nz/2026/12/luxon-qiulae-wong-overreach-winston-peters-new-zealand-coalition-talks/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXU3-26DEC",
+      "market_ticker": "KXU3-26DEC-T3.7",
+      "prob_yes": 0.97,
+      "confidence": "medium",
+      "reasoning": "Nov U-3 was 4.0% (unrounded ~4.03%: 6.868M unemployed / 170.505M labour force), Oct 4.1%. Participation fell 0.1pt in Nov. Initial claims in the Dec reference week were 180k, the lowest since 1969; continuing claims fell to 1.637M (lowest since Feb 2023), so there is no sign of rising joblessness. Consensus 4.1% assumes some rebound in the labour force. Monthly sampling noise is about +/-0.1-0.15pt. Centre ~4.02% unrounded, sd ~0.12: 4.0% most likely, then 4.1% and 3.9%.",
+      "key_sources": [
+        "https://www.bydfi.com/market-intelligence/article/november-2026-jobs-report-reconciles-payrolls-unemployment-2350",
+        "https://www.zerohedge.com/markets/year-nobody-got-fired-jobless-claims-end-2026-lowest-annual-average-1969",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXU3-26DEC",
+      "market_ticker": "KXU3-26DEC-T3.8",
+      "prob_yes": 0.92,
+      "confidence": "medium",
+      "reasoning": "Nov U-3 was 4.0% (unrounded ~4.03%: 6.868M unemployed / 170.505M labour force), Oct 4.1%. Participation fell 0.1pt in Nov. Initial claims in the Dec reference week were 180k, the lowest since 1969; continuing claims fell to 1.637M (lowest since Feb 2023), so there is no sign of rising joblessness. Consensus 4.1% assumes some rebound in the labour force. Monthly sampling noise is about +/-0.1-0.15pt. Centre ~4.02% unrounded, sd ~0.12: 4.0% most likely, then 4.1% and 3.9%.",
+      "key_sources": [
+        "https://www.bydfi.com/market-intelligence/article/november-2026-jobs-report-reconciles-payrolls-unemployment-2350",
+        "https://www.zerohedge.com/markets/year-nobody-got-fired-jobless-claims-end-2026-lowest-annual-average-1969",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXU3-26DEC",
+      "market_ticker": "KXU3-26DEC-T3.9",
+      "prob_yes": 0.72,
+      "confidence": "medium",
+      "reasoning": "Nov U-3 was 4.0% (unrounded ~4.03%: 6.868M unemployed / 170.505M labour force), Oct 4.1%. Participation fell 0.1pt in Nov. Initial claims in the Dec reference week were 180k, the lowest since 1969; continuing claims fell to 1.637M (lowest since Feb 2023), so there is no sign of rising joblessness. Consensus 4.1% assumes some rebound in the labour force. Monthly sampling noise is about +/-0.1-0.15pt. Centre ~4.02% unrounded, sd ~0.12: 4.0% most likely, then 4.1% and 3.9%.",
+      "key_sources": [
+        "https://www.bydfi.com/market-intelligence/article/november-2026-jobs-report-reconciles-payrolls-unemployment-2350",
+        "https://www.zerohedge.com/markets/year-nobody-got-fired-jobless-claims-end-2026-lowest-annual-average-1969",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXU3-26DEC",
+      "market_ticker": "KXU3-26DEC-T4.0",
+      "prob_yes": 0.4,
+      "confidence": "medium",
+      "reasoning": "Nov U-3 was 4.0% (unrounded ~4.03%: 6.868M unemployed / 170.505M labour force), Oct 4.1%. Participation fell 0.1pt in Nov. Initial claims in the Dec reference week were 180k, the lowest since 1969; continuing claims fell to 1.637M (lowest since Feb 2023), so there is no sign of rising joblessness. Consensus 4.1% assumes some rebound in the labour force. Monthly sampling noise is about +/-0.1-0.15pt. Centre ~4.02% unrounded, sd ~0.12: 4.0% most likely, then 4.1% and 3.9%.",
+      "key_sources": [
+        "https://www.bydfi.com/market-intelligence/article/november-2026-jobs-report-reconciles-payrolls-unemployment-2350",
+        "https://www.zerohedge.com/markets/year-nobody-got-fired-jobless-claims-end-2026-lowest-annual-average-1969",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXU3-26DEC",
+      "market_ticker": "KXU3-26DEC-T4.1",
+      "prob_yes": 0.14,
+      "confidence": "medium",
+      "reasoning": "Nov U-3 was 4.0% (unrounded ~4.03%: 6.868M unemployed / 170.505M labour force), Oct 4.1%. Participation fell 0.1pt in Nov. Initial claims in the Dec reference week were 180k, the lowest since 1969; continuing claims fell to 1.637M (lowest since Feb 2023), so there is no sign of rising joblessness. Consensus 4.1% assumes some rebound in the labour force. Monthly sampling noise is about +/-0.1-0.15pt. Centre ~4.02% unrounded, sd ~0.12: 4.0% most likely, then 4.1% and 3.9%.",
+      "key_sources": [
+        "https://www.bydfi.com/market-intelligence/article/november-2026-jobs-report-reconciles-payrolls-unemployment-2350",
+        "https://www.zerohedge.com/markets/year-nobody-got-fired-jobless-claims-end-2026-lowest-annual-average-1969",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXU3-26DEC",
+      "market_ticker": "KXU3-26DEC-T4.2",
+      "prob_yes": 0.04,
+      "confidence": "medium",
+      "reasoning": "Nov U-3 was 4.0% (unrounded ~4.03%: 6.868M unemployed / 170.505M labour force), Oct 4.1%. Participation fell 0.1pt in Nov. Initial claims in the Dec reference week were 180k, the lowest since 1969; continuing claims fell to 1.637M (lowest since Feb 2023), so there is no sign of rising joblessness. Consensus 4.1% assumes some rebound in the labour force. Monthly sampling noise is about +/-0.1-0.15pt. Centre ~4.02% unrounded, sd ~0.12: 4.0% most likely, then 4.1% and 3.9%.",
+      "key_sources": [
+        "https://www.bydfi.com/market-intelligence/article/november-2026-jobs-report-reconciles-payrolls-unemployment-2350",
+        "https://www.zerohedge.com/markets/year-nobody-got-fired-jobless-claims-end-2026-lowest-annual-average-1969",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXU3-26DEC",
+      "market_ticker": "KXU3-26DEC-T4.3",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "Nov U-3 was 4.0% (unrounded ~4.03%: 6.868M unemployed / 170.505M labour force), Oct 4.1%. Participation fell 0.1pt in Nov. Initial claims in the Dec reference week were 180k, the lowest since 1969; continuing claims fell to 1.637M (lowest since Feb 2023), so there is no sign of rising joblessness. Consensus 4.1% assumes some rebound in the labour force. Monthly sampling noise is about +/-0.1-0.15pt. Centre ~4.02% unrounded, sd ~0.12: 4.0% most likely, then 4.1% and 3.9%.",
+      "key_sources": [
+        "https://www.bydfi.com/market-intelligence/article/november-2026-jobs-report-reconciles-payrolls-unemployment-2350",
+        "https://www.zerohedge.com/markets/year-nobody-got-fired-jobless-claims-end-2026-lowest-annual-average-1969",
+        "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+      ],
+      "saw_market_odds": false
+    }
+  ]
+}
