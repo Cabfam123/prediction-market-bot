@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-31T06:40:23Z",
+  "built_at": "2026-12-31T15:23:19Z",
   "note": "Settled events for the weekly review. No market prices on purpose: judge the method, not the result. Errors are the bot's own (0 = perfect, 1 = completely wrong).",
-  "events_waiting": 86,
+  "events_waiting": 91,
   "events": [
     {
       "event_ticker": "KXTSAW-26DEC27",
@@ -220,6 +220,100 @@
             "https://tradingeconomics.com/commodity/crude-oil"
           ],
           "researched_at": "2026-12-29T18:55:11Z"
+        }
+      ]
+    },
+    {
+      "event_ticker": "KXJOBLESSCLAIMS-26DEC31",
+      "title": "Initial jobless claims for the week ending December 26, 2026",
+      "category": "Economics",
+      "was_bet_on": {
+        "market_ticker": "KXJOBLESSCLAIMS-26DEC31-180000",
+        "side": "NO",
+        "result": "lost"
+      },
+      "markets_forecast": 5,
+      "average_error": 0.1325,
+      "markets": [
+        {
+          "market_ticker": "KXJOBLESSCLAIMS-26DEC31-185000",
+          "question": "How many initial jobless claims will there be the week ending Dec 26, 2026?",
+          "yes_means": "At least 185,000",
+          "rules": "If there are at least 185,000 seasonally adjusted initial jobless claims for the week ending Dec 26, 2026, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 36.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "SA initial claims 181K for weeks ending Dec 12 and Dec 19; 4-wk avg 184.5K (lowest since 1969). Consensus 185K (Bloomberg 188K), but consensus has run ~9K too high lately (190K expected for Dec 19). Week with Christmas usually prints lower SA (2021-2025: -8K to -21K w/w; 2015 Fri-Christmas was +20K). Upside risk from mean reversion off record lows and state filing backlogs. Centre ~181K, sd ~10K, right-skewed.",
+          "sources": [
+            "https://stockanalysis.com/news/jobless-claims-december-23-2026/",
+            "https://antigua.news/2026/12/26/us-jobless-claims-fed-minutes-treasury-auctions-december-2026",
+            "https://www.financecalendar.com/event/us-initial-jobless-claims-december-31-2026/"
+          ],
+          "researched_at": "2026-12-27T18:53:00Z"
+        },
+        {
+          "market_ticker": "KXJOBLESSCLAIMS-26DEC31-180000",
+          "question": "How many initial jobless claims will there be the week ending Dec 26, 2026?",
+          "yes_means": "At least 180,000",
+          "rules": "If there are at least 180,000 seasonally adjusted initial jobless claims for the week ending Dec 26, 2026, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 55.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "SA initial claims 181K for weeks ending Dec 12 and Dec 19; 4-wk avg 184.5K (lowest since 1969). Consensus 185K (Bloomberg 188K), but consensus has run ~9K too high lately (190K expected for Dec 19). Week with Christmas usually prints lower SA (2021-2025: -8K to -21K w/w; 2015 Fri-Christmas was +20K). Upside risk from mean reversion off record lows and state filing backlogs. Centre ~181K, sd ~10K, right-skewed.",
+          "sources": [
+            "https://stockanalysis.com/news/jobless-claims-december-23-2026/",
+            "https://antigua.news/2026/12/26/us-jobless-claims-fed-minutes-treasury-auctions-december-2026",
+            "https://www.financecalendar.com/event/us-initial-jobless-claims-december-31-2026/"
+          ],
+          "researched_at": "2026-12-27T18:53:00Z"
+        },
+        {
+          "market_ticker": "KXJOBLESSCLAIMS-26DEC31-190000",
+          "question": "How many initial jobless claims will there be the week ending Dec 26, 2026?",
+          "yes_means": "At least 190,000",
+          "rules": "If there are at least 190,000 seasonally adjusted initial jobless claims for the week ending Dec 26, 2026, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 20.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "SA initial claims 181K for weeks ending Dec 12 and Dec 19; 4-wk avg 184.5K (lowest since 1969). Consensus 185K (Bloomberg 188K), but consensus has run ~9K too high lately (190K expected for Dec 19). Week with Christmas usually prints lower SA (2021-2025: -8K to -21K w/w; 2015 Fri-Christmas was +20K). Upside risk from mean reversion off record lows and state filing backlogs. Centre ~181K, sd ~10K, right-skewed.",
+          "sources": [
+            "https://stockanalysis.com/news/jobless-claims-december-23-2026/",
+            "https://antigua.news/2026/12/26/us-jobless-claims-fed-minutes-treasury-auctions-december-2026",
+            "https://www.financecalendar.com/event/us-initial-jobless-claims-december-31-2026/"
+          ],
+          "researched_at": "2026-12-27T18:53:00Z"
+        },
+        {
+          "market_ticker": "KXJOBLESSCLAIMS-26DEC31-195000",
+          "question": "How many initial jobless claims will there be the week ending Dec 26, 2026?",
+          "yes_means": "At least 195,000",
+          "rules": "If there are at least 195,000 seasonally adjusted initial jobless claims for the week ending Dec 26, 2026, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 10.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "SA initial claims 181K for weeks ending Dec 12 and Dec 19; 4-wk avg 184.5K (lowest since 1969). Consensus 185K (Bloomberg 188K), but consensus has run ~9K too high lately (190K expected for Dec 19). Week with Christmas usually prints lower SA (2021-2025: -8K to -21K w/w; 2015 Fri-Christmas was +20K). Upside risk from mean reversion off record lows and state filing backlogs. Centre ~181K, sd ~10K, right-skewed.",
+          "sources": [
+            "https://stockanalysis.com/news/jobless-claims-december-23-2026/",
+            "https://antigua.news/2026/12/26/us-jobless-claims-fed-minutes-treasury-auctions-december-2026",
+            "https://www.financecalendar.com/event/us-initial-jobless-claims-december-31-2026/"
+          ],
+          "researched_at": "2026-12-27T18:53:00Z"
+        },
+        {
+          "market_ticker": "KXJOBLESSCLAIMS-26DEC31-210000",
+          "question": "How many initial jobless claims will there be the week ending Dec 26, 2026?",
+          "yes_means": "At least 210,000",
+          "rules": "If there are at least 210,000 seasonally adjusted initial jobless claims for the week ending Dec 26, 2026, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 2.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "SA initial claims 181K for weeks ending Dec 12 and Dec 19; 4-wk avg 184.5K (lowest since 1969). Consensus 185K (Bloomberg 188K), but consensus has run ~9K too high lately (190K expected for Dec 19). Week with Christmas usually prints lower SA (2021-2025: -8K to -21K w/w; 2015 Fri-Christmas was +20K). Upside risk from mean reversion off record lows and state filing backlogs. Centre ~181K, sd ~10K, right-skewed.",
+          "sources": [
+            "https://stockanalysis.com/news/jobless-claims-december-23-2026/",
+            "https://antigua.news/2026/12/26/us-jobless-claims-fed-minutes-treasury-auctions-december-2026",
+            "https://www.financecalendar.com/event/us-initial-jobless-claims-december-31-2026/"
+          ],
+          "researched_at": "2026-12-27T18:53:00Z"
         }
       ]
     },
@@ -1985,122 +2079,6 @@
             "https://buttondown.com/bertbeck/archive/energy-edge-after-market-recap-monday-december-14/"
           ],
           "researched_at": "2026-12-24T18:53:40Z"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXCPI-26NOV",
-      "title": "CPI in November",
-      "category": "Economics",
-      "was_bet_on": {
-        "market_ticker": "KXCPI-26NOV-T-0.1",
-        "side": "YES",
-        "result": "lost"
-      },
-      "markets_forecast": 6,
-      "average_error": 0.0417,
-      "markets": [
-        {
-          "market_ticker": "KXCPI-26NOV-T-0.1",
-          "question": "Will CPI rise more than -0.1% in November 2026?",
-          "yes_means": "Above -0.1%",
-          "rules": "If the Consumer Price Index (CPI) increases by more than -0.1% (single-decimal) in November 2026, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 46.0,
-          "confidence": "low",
-          "outcome": "NO",
-          "reasoning": "Nov gasoline fell hard: AAA monthly avg $3.82 vs $4.31 in Oct (-11% NSA, ~-8/-9% SA), ~-0.3pp on headline. Cleveland Fed nowcast (Dec 4) -0.06% m/m; BBH sees -0.1%; Savage flat-to-slightly-negative; Continuum +0.04 (older, assumed smaller gas drop). My bottom-up: core ~0.24, food ~0.3-0.4 -> headline about -0.06, SD ~0.09. Needs print >= 0.0 (unrounded >= -0.05): near coin flip.",
-          "sources": [
-            "https://economyfacts.us/nowcast/inflation",
-            "https://tmgm.com/en-eu/analysis/market-news/article/us-dollar-fed-path-and-cpi-guide-cyclical-trend-bbh-202612071244",
-            "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm",
-            "https://stockanalysis.com/news/us-gas-prices-record-november-2026/"
-          ],
-          "researched_at": "2026-12-07T18:52:49Z"
-        },
-        {
-          "market_ticker": "KXCPI-26NOV-T-0.2",
-          "question": "Will CPI rise more than -0.2% in November 2026?",
-          "yes_means": "Above -0.2%",
-          "rules": "If the Consumer Price Index (CPI) increases by more than -0.2% (single-decimal) in November 2026, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 84.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "Nov gasoline fell hard: AAA monthly avg $3.82 vs $4.31 in Oct (-11% NSA, ~-8/-9% SA), ~-0.3pp on headline. Cleveland Fed nowcast (Dec 4) -0.06% m/m; BBH sees -0.1%; Savage flat-to-slightly-negative; Continuum +0.04 (older, assumed smaller gas drop). My bottom-up: core ~0.24, food ~0.3-0.4 -> headline about -0.06, SD ~0.09. Needs print >= -0.1 (unrounded >= -0.15).",
-          "sources": [
-            "https://economyfacts.us/nowcast/inflation",
-            "https://tmgm.com/en-eu/analysis/market-news/article/us-dollar-fed-path-and-cpi-guide-cyclical-trend-bbh-202612071244",
-            "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm",
-            "https://stockanalysis.com/news/us-gas-prices-record-november-2026/"
-          ],
-          "researched_at": "2026-12-07T18:52:49Z"
-        },
-        {
-          "market_ticker": "KXCPI-26NOV-T0.0",
-          "question": "Will CPI rise more than 0.0% in November 2026?",
-          "yes_means": "Above 0.0%",
-          "rules": "If the Consumer Price Index (CPI) increases by more than 0.0% (single-decimal) in November 2026, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 11.0,
-          "confidence": "medium",
-          "outcome": "NO",
-          "reasoning": "Nov gasoline fell hard: AAA monthly avg $3.82 vs $4.31 in Oct (-11% NSA, ~-8/-9% SA), ~-0.3pp on headline. Cleveland Fed nowcast (Dec 4) -0.06% m/m; BBH sees -0.1%; Savage flat-to-slightly-negative; Continuum +0.04 (older, assumed smaller gas drop). My bottom-up: core ~0.24, food ~0.3-0.4 -> headline about -0.06, SD ~0.09. Needs print >= 0.1 (unrounded >= 0.05).",
-          "sources": [
-            "https://economyfacts.us/nowcast/inflation",
-            "https://tmgm.com/en-eu/analysis/market-news/article/us-dollar-fed-path-and-cpi-guide-cyclical-trend-bbh-202612071244",
-            "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm",
-            "https://stockanalysis.com/news/us-gas-prices-record-november-2026/"
-          ],
-          "researched_at": "2026-12-07T18:52:49Z"
-        },
-        {
-          "market_ticker": "KXCPI-26NOV-T-0.3",
-          "question": "Will CPI rise more than -0.3% in November 2026?",
-          "yes_means": "Above -0.3%",
-          "rules": "If the Consumer Price Index (CPI) increases by more than -0.3% (single-decimal) in November 2026, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 98.0,
-          "confidence": "high",
-          "outcome": "YES",
-          "reasoning": "Nov gasoline fell hard: AAA monthly avg $3.82 vs $4.31 in Oct (-11% NSA, ~-8/-9% SA), ~-0.3pp on headline. Cleveland Fed nowcast (Dec 4) -0.06% m/m; BBH sees -0.1%; Savage flat-to-slightly-negative; Continuum +0.04 (older, assumed smaller gas drop). My bottom-up: core ~0.24, food ~0.3-0.4 -> headline about -0.06, SD ~0.09. Needs print >= -0.2.",
-          "sources": [
-            "https://economyfacts.us/nowcast/inflation",
-            "https://tmgm.com/en-eu/analysis/market-news/article/us-dollar-fed-path-and-cpi-guide-cyclical-trend-bbh-202612071244",
-            "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm",
-            "https://stockanalysis.com/news/us-gas-prices-record-november-2026/"
-          ],
-          "researched_at": "2026-12-07T18:52:49Z"
-        },
-        {
-          "market_ticker": "KXCPI-26NOV-T0.1",
-          "question": "Will CPI rise more than 0.1% in November 2026?",
-          "yes_means": "Above 0.1%",
-          "rules": "If the Consumer Price Index (CPI) increases by more than 0.1% (single-decimal) in November 2026, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 2.0,
-          "confidence": "high",
-          "outcome": "NO",
-          "reasoning": "Nov gasoline fell hard: AAA monthly avg $3.82 vs $4.31 in Oct (-11% NSA, ~-8/-9% SA), ~-0.3pp on headline. Cleveland Fed nowcast (Dec 4) -0.06% m/m; BBH sees -0.1%; Savage flat-to-slightly-negative; Continuum +0.04 (older, assumed smaller gas drop). My bottom-up: core ~0.24, food ~0.3-0.4 -> headline about -0.06, SD ~0.09. Needs print >= 0.2; very unlikely with gasoline down ~9% SA.",
-          "sources": [
-            "https://economyfacts.us/nowcast/inflation",
-            "https://tmgm.com/en-eu/analysis/market-news/article/us-dollar-fed-path-and-cpi-guide-cyclical-trend-bbh-202612071244",
-            "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm",
-            "https://stockanalysis.com/news/us-gas-prices-record-november-2026/"
-          ],
-          "researched_at": "2026-12-07T18:52:49Z"
-        },
-        {
-          "market_ticker": "KXCPI-26NOV-T0.2",
-          "question": "Will CPI rise more than 0.2% in November 2026?",
-          "yes_means": "Above 0.2%",
-          "rules": "If the Consumer Price Index (CPI) increases by more than 0.2% (single-decimal) in November 2026, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 1.0,
-          "confidence": "high",
-          "outcome": "NO",
-          "reasoning": "Nov gasoline fell hard: AAA monthly avg $3.82 vs $4.31 in Oct (-11% NSA, ~-8/-9% SA), ~-0.3pp on headline. Cleveland Fed nowcast (Dec 4) -0.06% m/m; BBH sees -0.1%; Savage flat-to-slightly-negative; Continuum +0.04 (older, assumed smaller gas drop). My bottom-up: core ~0.24, food ~0.3-0.4 -> headline about -0.06, SD ~0.09. Needs print >= 0.3.",
-          "sources": [
-            "https://economyfacts.us/nowcast/inflation",
-            "https://tmgm.com/en-eu/analysis/market-news/article/us-dollar-fed-path-and-cpi-guide-cyclical-trend-bbh-202612071244",
-            "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm",
-            "https://stockanalysis.com/news/us-gas-prices-record-november-2026/"
-          ],
-          "researched_at": "2026-12-07T18:52:49Z"
         }
       ]
     }
