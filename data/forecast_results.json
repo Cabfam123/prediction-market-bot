@@ -4767,64 +4767,136 @@
     "rules": "If there are at least 180,000 seasonally adjusted initial jobless claims for the week ending Dec 26, 2026, then the market resolves to Yes."
   },
   "KXBALANCESHEET-EO26-6.2": {
-    "status": "active",
-    "checked_at": "2026-12-30T17:43:35Z",
-    "close_time": "2026-12-31T21:29:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T21:54:47Z",
+    "close_time": "2026-12-31T21:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-31T21:54:47Z",
+    "title": "Size of Fed balance sheet on Dec 30, 2026?",
+    "yes_means": "Above $6.2 trillion",
+    "rules": "If the value of Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level (WALCL) for Dec 30, 2026 is above $6.2 trillion, then the market resolves to Yes."
   },
   "KXBALANCESHEET-EO26-6.3": {
-    "status": "active",
-    "checked_at": "2026-12-30T17:43:35Z",
-    "close_time": "2026-12-31T21:29:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T21:54:47Z",
+    "close_time": "2026-12-31T21:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-31T21:54:47Z",
+    "title": "Size of Fed balance sheet on Dec 30, 2026?",
+    "yes_means": "Above $6.3 trillion",
+    "rules": "If the value of Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level (WALCL) for Dec 30, 2026 is above $6.3 trillion, then the market resolves to Yes."
   },
   "KXBALANCESHEET-EO26-6.4": {
-    "status": "active",
-    "checked_at": "2026-12-30T17:43:35Z",
-    "close_time": "2026-12-31T21:29:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T21:54:47Z",
+    "close_time": "2026-12-31T21:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-31T21:54:47Z",
+    "title": "Size of Fed balance sheet on Dec 30, 2026?",
+    "yes_means": "Above $6.4 trillion",
+    "rules": "If the value of Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level (WALCL) for Dec 30, 2026 is above $6.4 trillion, then the market resolves to Yes."
   },
   "KXBALANCESHEET-EO26-6.5": {
-    "status": "active",
-    "checked_at": "2026-12-30T17:43:35Z",
-    "close_time": "2026-12-31T21:29:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T21:54:47Z",
+    "close_time": "2026-12-31T21:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-31T21:54:47Z",
+    "title": "Size of Fed balance sheet on Dec 30, 2026?",
+    "yes_means": "Above $6.5 trillion",
+    "rules": "If the value of Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level (WALCL) for Dec 30, 2026 is above $6.5 trillion, then the market resolves to Yes."
   },
   "KXBALANCESHEET-EO26-6.6": {
-    "status": "active",
-    "checked_at": "2026-12-30T17:43:35Z",
-    "close_time": "2026-12-31T21:29:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T21:54:47Z",
+    "close_time": "2026-12-31T21:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-31T21:54:47Z",
+    "title": "Size of Fed balance sheet on Dec 30, 2026?",
+    "yes_means": "Above $6.6 trillion",
+    "rules": "If the value of Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level (WALCL) for Dec 30, 2026 is above $6.6 trillion, then the market resolves to Yes."
   },
   "KXBALANCESHEET-EO26-6.7": {
-    "status": "active",
-    "checked_at": "2026-12-30T17:43:35Z",
-    "close_time": "2026-12-31T21:29:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T21:54:47Z",
+    "close_time": "2026-12-31T21:29:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2026-12-31T21:54:47Z",
+    "title": "Size of Fed balance sheet on Dec 30, 2026?",
+    "yes_means": "Above $6.7 trillion",
+    "rules": "If the value of Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level (WALCL) for Dec 30, 2026 is above $6.7 trillion, then the market resolves to Yes."
   },
   "KXBALANCESHEET-EO26-6.8": {
-    "status": "active",
-    "checked_at": "2026-12-30T17:43:35Z",
-    "close_time": "2026-12-31T21:29:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T21:54:47Z",
+    "close_time": "2026-12-31T21:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-31T21:54:47Z",
+    "title": "Size of Fed balance sheet on Dec 30, 2026?",
+    "yes_means": "Above $6.8 trillion",
+    "rules": "If the value of Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level (WALCL) for Dec 30, 2026 is above $6.8 trillion, then the market resolves to Yes."
   },
   "KXBALANCESHEET-EO26-6.9": {
-    "status": "active",
-    "checked_at": "2026-12-30T17:43:35Z",
-    "close_time": "2026-12-31T21:29:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T21:54:47Z",
+    "close_time": "2026-12-31T21:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-31T21:54:47Z",
+    "title": "Size of Fed balance sheet on Dec 30, 2026?",
+    "yes_means": "Above $6.9 trillion",
+    "rules": "If the value of Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level (WALCL) for Dec 30, 2026 is above $6.9 trillion, then the market resolves to Yes."
   },
   "KXBALANCESHEET-EO26-7.0": {
-    "status": "active",
-    "checked_at": "2026-12-30T17:43:35Z",
-    "close_time": "2026-12-31T21:29:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T21:54:47Z",
+    "close_time": "2026-12-31T21:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-31T21:54:47Z",
+    "title": "Size of Fed balance sheet on Dec 30, 2026?",
+    "yes_means": "Above $7.0 trillion",
+    "rules": "If the value of Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level (WALCL) for Dec 30, 2026 is above $7.0 trillion, then the market resolves to Yes."
   },
   "KXBALANCESHEET-EO26-7.1": {
-    "status": "active",
-    "checked_at": "2026-12-30T17:43:35Z",
-    "close_time": "2026-12-31T21:29:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T21:54:47Z",
+    "close_time": "2026-12-31T21:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-31T21:54:47Z",
+    "title": "Size of Fed balance sheet on Dec 30, 2026?",
+    "yes_means": "Above $7.1 trillion",
+    "rules": "If the value of Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level (WALCL) for Dec 30, 2026 is above $7.1 trillion, then the market resolves to Yes."
   },
   "KXBALANCESHEET-26-7.2": {
-    "status": "active",
-    "checked_at": "2026-12-30T17:43:35Z",
-    "close_time": "2026-12-31T21:29:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T21:54:47Z",
+    "close_time": "2026-12-31T21:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-31T21:54:47Z",
+    "title": "Size of Fed balance sheet on Dec 30, 2026?",
+    "yes_means": "Above $7.2 trillion",
+    "rules": "If the value of Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level (WALCL) for Dec 30, 2026 is above $7.2 trillion, then the market resolves to Yes."
   },
   "KXBALANCESHEET-EO26-7.3": {
-    "status": "active",
-    "checked_at": "2026-12-30T17:43:35Z",
-    "close_time": "2026-12-31T21:29:00Z"
+    "status": "finalized",
+    "checked_at": "2026-12-31T21:54:47Z",
+    "close_time": "2026-12-31T21:29:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2026-12-31T21:54:47Z",
+    "title": "Size of Fed balance sheet on Dec 30, 2026?",
+    "yes_means": "Above $7.3 trillion",
+    "rules": "If the value of Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level (WALCL) for Dec 30, 2026 is above $7.3 trillion, then the market resolves to Yes."
   },
   "KXMEASLES-26-11000": {
     "status": "active",

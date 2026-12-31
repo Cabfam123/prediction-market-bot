@@ -1,4 +1,4 @@
-# Research candidates - 2026-12-31T18:54:14Z
+# Research candidates - 2026-12-31T21:54:47Z
 
 One line per event: category | event ticker | title | markets | expected settlement (UTC).
 Full rules for each market are in data/candidates.json. No prices here on purpose (rule 8).
@@ -31,33 +31,34 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Crypto | KXZECMINMON-ZEC-26DEC31 | How low will ZEC get in December? - December| 7 | 2027-01-01T04:59
 - Science and Technology | KXOHDATACENTERS-26DEC31 | Number of data centers in Ohio this year? - December 31, 2026 at 11:59 PM ET| 1 | 2027-01-01T04:59
 - Commodities | KXPLATINUMLOWM-31DEC26 | How low will platinum get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
-- Crypto | KXZECMAXMON-ZEC-26DEC31 | How high will ZEC get in December? - December| 14 | 2027-01-01T04:59
+- Crypto | KXZECMAXMON-ZEC-26DEC31 | How high will ZEC get in December? - December| 15 | 2027-01-01T04:59
 - Science and Technology | KXNYDATACENTERS-26DEC31 | Number of data centers in New York this year? - December 31, 2026 at 11:59 PM ET| 3 | 2027-01-01T04:59
-- Commodities | KXPALLADIUMHIGHM-31DEC26 | How high will palladium get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
+- Commodities | KXPALLADIUMLOWM-31DEC26 | How low will palladium get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
 - Crypto | KXXRPMINY-XRP-26DEC31 | How low will XRP get in 2026? - 2026| 2 | 2027-01-01T04:59
 - Science and Technology | KXGADATACENTERS-26DEC31 | Number of data centers in Georgia this year? - December 31, 2026 at 11:59 PM ET| 2 | 2027-01-01T04:59
-- Commodities | KXNATGASLOWM-31DEC26 | How low will natural gas get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 4 | 2027-01-01T04:59
+- Commodities | KXPALLADIUMHIGHM-31DEC26 | How high will palladium get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 2 | 2027-01-01T04:59
 - Crypto | KXXRPMINMON-XRP-26DEC31 | How low will XRP get in December? - December| 5 | 2027-01-01T04:59
 - Science and Technology | KXFLDATACENTERS-26DEC31 | Number of data centers in Florida this year? - December 31, 2026 at 11:59 PM ET| 5 | 2027-01-01T04:59
-- Commodities | KXNATGASHIGHM-31DEC26 | How high will natural gas get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 3 | 2027-01-01T04:59
+- Commodities | KXNATGASLOWM-31DEC26 | How low will natural gas get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 4 | 2027-01-01T04:59
 - Crypto | KXXRPMAXY-XRP-26DEC31 | How high will XRP get in 2026? - 2026| 11 | 2027-01-01T04:59
 - Science and Technology | KXCADATACENTERS-26DEC31 | Number of data centers in California this year? - December 31, 2026 at 11:59 PM ET| 5 | 2027-01-01T04:59
-- Commodities | KXGOLDLOWM-31DEC26 | How low will gold get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 6 | 2027-01-01T04:59
+- Commodities | KXNATGASHIGHM-31DEC26 | How high will natural gas get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 3 | 2027-01-01T04:59
 - Crypto | KXXRPMAXMON-XRP-26DEC31 | How high will XRP get in December? - December| 8 | 2027-01-01T04:59
 - Science and Technology | KXAZDATACENTERS-26DEC31 | Number of data centers in Arizona this year? - December 31, 2026 at 11:59 PM ET| 1 | 2027-01-01T04:59
-- Commodities | KXGOLDHIGHM-31DEC26 | How high will gold get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 2 | 2027-01-01T04:59
+- Commodities | KXGOLDLOWM-31DEC26 | How low will gold get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 6 | 2027-01-01T04:59
 - Crypto | KXTONMINMON-TON-26DEC31 | How low will TON get in December? - December| 1 | 2027-01-01T04:59
-- Commodities | KXEUBEEFQ-31DEC26 | EU beef price by Dec 31, 2026? - Observation window: Oct 1, 2026 through Dec 31, 2026| 5 | 2027-01-01T04:59
+- Commodities | KXGOLDHIGHM-31DEC26 | How high will gold get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 2 | 2027-01-01T04:59
 - Crypto | KXSOLMINY-SOL-26DEC31 | How low will SOL get in 2026? - 2026| 4 | 2027-01-01T04:59
-- Commodities | KXCOPPERLOWM-31DEC26 | How low will copper get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
+- Commodities | KXEUBEEFQ-31DEC26 | EU beef price by Dec 31, 2026? - Observation window: Oct 1, 2026 through Dec 31, 2026| 5 | 2027-01-01T04:59
 - Crypto | KXSOLMINMON-SOL-26DEC31 | How low will SOL get in December? - December| 4 | 2027-01-01T04:59
 - Financials | KXDXYHIT-31DEC26-T11000 | Will DXY rise above 110 before 2027? - After issuance and before 2027| 1 | 2027-01-01T04:59
-- Commodities | KXCOPPERHIGHM-31DEC26 | How high will copper get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 4 | 2027-01-01T04:59
+- Commodities | KXCOPPERLOWM-31DEC26 | How low will copper get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 1 | 2027-01-01T04:59
 - Crypto | KXSOLMAXMON-SOL-26DEC31 | How high will SOL get in December? - December| 8 | 2027-01-01T04:59
-- Commodities | KXBRENTLOWM-31DEC26 | How low will Brent crude get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 5 | 2027-01-01T04:59
+- Commodities | KXCOPPERHIGHM-31DEC26 | How high will copper get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 4 | 2027-01-01T04:59
 - Crypto | KXNEARMINY-NEAR-26DEC31 | How low will NEAR get in 2026? - 2026| 3 | 2027-01-01T04:59
-- Commodities | KXBRENTHIGHM-31DEC26 | How high will Brent crude get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 5 | 2027-01-01T04:59
+- Commodities | KXBRENTLOWM-31DEC26 | How low will Brent crude get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 5 | 2027-01-01T04:59
 - Crypto | KXHYPEMINMON-HYPE-26DEC31 | How low will HYPE get in December? - December| 5 | 2027-01-01T04:59
+- Commodities | KXBRENTHIGHM-31DEC26 | How high will Brent crude get in Dec 2026? - Prices after 5:20 PM ET on Dec 9, 2026 and before 12 AM ET on Jan 1, 2027.| 5 | 2027-01-01T04:59
 - Crypto | KXHYPEMAXMON-HYPE-26DEC31 | How high will HYPE get in December? - December| 6 | 2027-01-01T04:59
 - Crypto | KXETHMINMON-ETH-26DEC31 | How low will ETH get in December? - December| 5 | 2027-01-01T04:59
 - Crypto | KXETHMAXMON-ETH-26DEC31 | How high will ETH get in December? - December| 8 | 2027-01-01T04:59
@@ -73,7 +74,7 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Crypto | KXADAMAXM-31DEC26 | How high will Cardano get by the end of December 2026? - From issuance through December 2026| 2 | 2027-01-01T04:59
 - Companies | KXBOARDNVDA-01JAN27 | Who will leave Nvidia's board before 2027? - Before Jan 1, 2027| 11 | 2027-01-01T05:00
 - Entertainment | KXGTA6UNITS-01JAN27 | GTA VI · Reported units sold before 2027 - Before January 1, 2027| 7 | 2027-01-01T05:00
-- Politics | KXTRUTHSOCIALD-26DEC31 | Trump Truth Social posts on Dec 31, 2026? - On Dec 31, 2026| 4 | 2027-01-01T05:00
+- Politics | KXTRUTHSOCIALD-26DEC31 | Trump Truth Social posts on Dec 31, 2026? - On Dec 31, 2026| 8 | 2027-01-01T05:00
 - Science and Technology | KXPNEUMONICPLAGUE-01JAN27 | Will a pneumonic plague case be reported in the U.S.? - Before January 1, 2028| 1 | 2027-01-01T05:00
 - Financials | KXINXMINY-01JAN2027 | How low will the S&P get this year? - In 2026| 5 | 2027-01-01T05:00
 - Financials | KXINXMAXY-01JAN2027 | How high will the S&P get this year? - In 2026| 6 | 2027-01-01T05:00
@@ -105,140 +106,150 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Entertainment | KXSONGRELEASE-27JAN01 | Who will release a new song this year? - 2026| 19 | 2027-01-01T15:00
 - Climate and Weather | KXSNOWNYE-31DEC26 | Where will it snow on New Year's Eve? - New Year's Eve 2026| 24 | 2027-01-01T15:00
 - Companies | TESLACEOCHANGE-26 | Elon Musk out as Tesla CEO before 2027? - Before 2027| 1 | 2027-01-01T15:00
-- Economics | KXAAAGASCDTN-27JAN01 | Tennessee gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDWY-27JAN01 | Wyoming gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Elections | KXMCENTEERUN-28 | Will John McEntee announce a presidential run? - 2028 President of the United States race| 1 | 2027-01-01T15:00
 - Entertainment | KXVENUEPERFORM-GILLETTE27JAN01 | Will Ed Sheeran Perform at Gillette Stadium in 2026? - Gillette Stadium | 2026| 1 | 2027-01-01T15:00
 - Climate and Weather | KXSNOW-26DEC31 | Where will it snow on Dec 31, 2026? - On Dec 31, 2026| 12 | 2027-01-01T15:00
-- Economics | KXAAAGASCDSC-27JAN01 | South Carolina gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDWV-27JAN01 | West Virginia gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Elections | KXHASANRUN-AR | Will Hasan Piker announce a run for public office? - Before Jan 1, 2028| 1 | 2027-01-01T15:00
 - Entertainment | KXTVSEASONANNOUNCE-JANB | Entourage: New season announced in 2026? - Before 2027| 1 | 2027-01-01T15:00
 - Climate and Weather | KXTSNOWFALLBIGSKYM-26DEC | Total snowfall in Big Sky in December 2026? - December 2026 · 2026-27 season| 10 | 2027-01-01T15:00
-- Economics | KXAAAGASCDOH-27JAN01 | Ohio gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDWI-27JAN01 | Wisconsin gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
 - Elections | KXFETTERMANSWITCH-26MAY | Will John Fetterman leave the Democratic party? - John Fetterman leaving Democratic party| 1 | 2027-01-01T15:00
 - Entertainment | KXSUMMERHOUSECAST-27 | Summer House S11: Cast - Before 2027| 6 | 2027-01-01T15:00
 - Politics | KXPCSALAW-26DEC | When will the Protect College Sports Act become law? - S. 4668| 6 | 2027-01-01T15:00
 - Climate and Weather | KXTTNSNOWM-26DEC | Snow in Trenton in Dec 2026? - In Dec 2026| 6 | 2027-01-01T15:00
-- Economics | KXAAAGASCDNM-27JAN01 | New Mexico gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDWA-27JAN01 | Washington gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Elections | KXDESANTISRUN-28 | Will Ron DeSantis announce a presidential run? - 2028 President of the United States race| 1 | 2027-01-01T15:00
 - Entertainment | KXLEAVEGROUP-27 | Will Minji, Hanni, Haerin, or Hyein leave NewJeans before Jan 1, 2027? - Before 2027| 1 | 2027-01-01T15:00
 - Politics | KXUSCHINAOILDEAL-28 | Will the US and China agree to ship US crude for refining? - Before Jan 1, 2028| 2 | 2027-01-01T15:00
 - Climate and Weather | KXTORNADO-26DEC | Number of tornadoes in Dec 2026? - In Dec 2026| 11 | 2027-01-01T15:00
-- Economics | KXAAAGASCDNC-27JAN01 | North Carolina gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
+- Economics | KXAAAGASCDUT-27JAN01 | Utah gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Elections | KXGREENLANDSNAP-28 | When will Greenland call a snap election? - Before Jan 1, 2028| 1 | 2027-01-01T15:00
 - Entertainment | KXIRONMAN | Marvel: Robert Downey Jr. back as Iron Man this year? - By 2027| 1 | 2027-01-01T15:00
 - Politics | KXVOTECLARITY-26MAY16 | How many Senators will vote for the Clarity Act? - Before Jan 1, 2027| 8 | 2027-01-01T15:00
 - Climate and Weather | KXRAINNYCM-26DEC | Rain in NYC in Dec 2026? - In Dec 2026| 1 | 2027-01-01T15:00
-- Economics | KXAAAGASCDMS-27JAN01 | Mississippi gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
+- Economics | KXAAAGASCDTX-27JAN01 | Texas gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Entertainment | KXHERMESKELLY-27-KEL | Hermès Kelly: Highest auction sale price this year - 2026| 8 | 2027-01-01T15:00
 - Politics | KXVISITGREENLAND-26JUL07 | Will Trump visit Greenland? - the President of the United States visit to Greenland| 1 | 2027-01-01T15:00
 - Climate and Weather | KXRAINDNYC-261231 | Rain in New York City on Dec 31, 2026? - On Dec 31, 2026| 1 | 2027-01-01T15:00
-- Economics | KXAAAGASCDMO-27JAN01 | Missouri gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDTN-27JAN01 | Tennessee gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
 - Entertainment | KXHERMESBIRKIN-27-BIR | Hermès Birkin: Highest auction sale price this year - 2026| 9 | 2027-01-01T15:00
 - Politics | KXVANCECOUNTRIES-26NOV19 | Will JD Vance travel abroad again in 2026? - Before Jan 1, 2027| 1 | 2027-01-01T15:00
 - Climate and Weather | KXRAINDBOS-261231 | Rain in Boston on Dec 31, 2026? - On Dec 31, 2026| 1 | 2027-01-01T15:00
-- Economics | KXAAAGASCDIN-27JAN01 | Indiana gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDSD-27JAN01 | South Dakota gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Entertainment | KXFRAGRANCE-27VER | Versace Eros: Price in 2026 - in 2026| 3 | 2027-01-01T15:00
 - Politics | KXUSCHINAAIINSPECT-28 | Will the U.S. and China agree to AI lab inspections? - Before Jan 1, 2028| 1 | 2027-01-01T15:00
 - Climate and Weather | KXPITSNOWM-26DEC | Snow in Pittsburgh in Dec 2026? - In Dec 2026| 6 | 2027-01-01T15:00
-- Economics | KXAAAGASCDFL-27JAN01 | Florida gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
+- Economics | KXAAAGASCDSC-27JAN01 | South Carolina gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
 - Entertainment | KXFRAGRANCE-27JPG | Jean Paul Gaultier Le Male Elixir: Price in 2026 - in 2026| 4 | 2027-01-01T15:00
 - Politics | KXTRYFIREWARSH-27JAN01 | Will Trump try to fire Kevin Warsh? - Chair of the Federal Reserve| 1 | 2027-01-01T15:00
 - Climate and Weather | KXPHILSNOWM-26DEC | Snow in Philadelphia in Dec 2026? - In Dec 2026| 6 | 2027-01-01T15:00
-- Economics | KXAAAGASCDDE-27JAN01 | Delaware gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
+- Economics | KXAAAGASCDPA-27JAN01 | Pennsylvania gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Entertainment | KXFRAGRANCE-27 | YSL Y: Price in 2026 - in 2026| 6 | 2027-01-01T15:00
 - Politics | KXTRUMPSTATESMON-26DEC | Which states will Trump visit in Dec 2026? - December 2026| 7 | 2027-01-01T15:00
 - Climate and Weather | KXNYEPRECIPNYC-31DEC26-31DEC26 | How much will it rain in NYC on December 31, 2026? - December 31, 2026| 1 | 2027-01-01T15:00
-- Economics | KXAAAGASCDCO-27JAN01 | Colorado gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDOR-27JAN01 | Oregon gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Entertainment | KXCREED-27 | Creed Aventus: Price in 2026 - in 2026| 2 | 2027-01-01T15:00
 - Politics | KXTRUMPOUT27-27 | Donald Trump out as President? (Excluding death) - Before January 20, 2029| 1 | 2027-01-01T15:00
 - Climate and Weather | KXNYCSNOWM-26DEC | Snow in New York City in Dec 2026? - In Dec 2026| 6 | 2027-01-01T15:00
-- Economics | KXAAAGASCDAZ-27JAN01 | Arizona gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDOK-27JAN01 | Oklahoma gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Entertainment | KXCATALOGUE-27-GAR | Will Garth Brooks' catalog sell for at least $1.5B this year? - 2026| 1 | 2027-01-01T15:00
 - Politics | KXTRUMPDELETE-26DEC | How many Truths will Trump delete in Dec 2026? - Dec 2026| 3 | 2027-01-01T15:00
 - Science and Technology | KXGPT-SOL63 | When will OpenAI release Sol 6.3+? - Sol 6.3 or greater| 2 | 2027-01-01T15:00
 - Climate and Weather | KXMSPDAILYSNOW-31DEC26-T8 | Will Minneapolis get 8+ inches of snow in a day? - December 2026| 1 | 2027-01-01T15:00
-- Economics | KXAAAGASCDAL-27JAN01 | Alabama gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDOH-27JAN01 | Ohio gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Entertainment | KXAUCTIONRECORD-27-WAR | Andy Warhol's artwork break auction record this year? - Warhol| 1 | 2027-01-01T15:00
 - Financials | KXUSDMXNMAX-01JAN27 | How high will USD/MXN get before 2027? - From issuance until Jan 1, 2027 at 10:00 AM EST| 8 | 2027-01-01T15:00
 - Politics | KXTRUMPACTD-26DEC31 | Will Trump issue a presidential action on Dec 31, 2026? - On Dec 31, 2026| 1 | 2027-01-01T15:00
 - Science and Technology | KXOPENSOURCESHARE-31DEC26 | Open-weight share of token volume for Dec 31, 2026 (Vercel) - Dec 31, 2026| 7 | 2027-01-01T15:00
 - Climate and Weather | KXHDDCVG-KCVG-01OCT26-31DEC26 | Cincinnati cumulative Heating Degree Days (Oct 1 - Dec 31, 2026) - Oct 1, 2026 to Dec 31, 2026| 9 | 2027-01-01T15:00
-- Economics | KXMORTGAGERATE-26DEC | How high will the 30-year mortgage rate get in 2026? - In 2026| 7 | 2027-01-01T15:00
+- Economics | KXAAAGASCDNM-27JAN01 | New Mexico gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Entertainment | KXAUCTIONRECORD-27-PIC | Will a Pablo Picasso artwork break his auction record this year? - Picasso| 1 | 2027-01-01T15:00
 - Financials | KXSTEVEOUT-01JAN28 | When will Stephen Squeri leave as American Express CEO? - Before Jan 1, 2028| 1 | 2027-01-01T15:00
 - Politics | KXSVOTECLARITY-MAY26 | Which Senators will vote for the Clarity Act? - Before 2027| 1 | 2027-01-01T15:00
 - Science and Technology | KXLLMCHESS-30 | Will an LLM beat a grandmaster in chess? - Before 2030| 1 | 2027-01-01T15:00
 - Climate and Weather | KXDETSNOWM-26DEC | Snow in Detroit in Dec 2026? - In Dec 2026| 5 | 2027-01-01T15:00
-- Economics | KXHIGHINFLATION-26DEC | How high will CPI get this year? - In 2026| 7 | 2027-01-01T15:00
+- Economics | KXAAAGASCDNJ-27JAN01 | New Jersey gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
 - Entertainment | KXAUCTIONRECORD-27-LEO | Leonardo da Vinci's artwork break his auction record this year? - da Vinci| 1 | 2027-01-01T15:00
 - Financials | KXNIFTY-26DEC31 | How high will the Nifty 50 Index get in 2026? - 2026| 3 | 2027-01-01T15:00
 - Politics | KXSUSPENDGASTAX-26MAY | Will the federal gas tax be suspended? - legislation that would temporarily suspend or reduce the federal excise tax on gasoline| 1 | 2027-01-01T15:00
 - Science and Technology | KXARENASCORE-GEMI35P | Gemini 3.5 Pro debut arena score - Gemini 3.5 Pro debut arena score| 15 | 2027-01-01T15:00
 - Climate and Weather | KXDCSNOWM-26DEC | Snow in Washington DC in Dec 2026? - In Dec 2026| 7 | 2027-01-01T15:00
-- Economics | KXRATECUTCOUNT-26DEC31 | Number of rate cuts in 2026? - In 2026| 21 | 2027-01-01T15:00
+- Economics | KXAAAGASCDNH-27JAN01 | New Hampshire gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Entertainment | KXAUCTIONRECORD-27-CLA | Will a Claude Monet artwork break his auction record this year? - Monet| 1 | 2027-01-01T15:00
 - Financials | KXME-26DEC31 | How high will the S&P/BMV IPC Index get in 2026? - 2026| 2 | 2027-01-01T15:00
 - Politics | KXSENATEREC-26JUN | When will a reconciliation bill pass the Senate? - a reconciliation bill| 1 | 2027-01-01T15:00
 - Science and Technology | KXAASCORE-01JUL27-T65 | When will AI score above 65 on Artificial Analysis Intelligence Index?  - Any AI model from any lab| 1 | 2027-01-01T15:00
 - Climate and Weather | KXCLTSNOWM-26DEC | Snow in Charlotte, NC in Dec 2026? - In Dec 2026| 6 | 2027-01-01T15:00
-- Economics | KXLUMBERPPIHIGH-31DEC26 | How high will softwood lumber PPI get before 2027? - After issuance; before January 1, 2027| 6 | 2027-01-01T15:00
+- Economics | KXAAAGASCDNE-27JAN01 | Nebraska gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Entertainment | KXAUCTIONRECORD-27-BAS | Basquiat's artwork break his auction record this year? - Basquiat| 1 | 2027-01-01T15:00
 - Financials | KXKOSPI-26DEC31 | How high will the KOSPI Composite Index get in 2026? - 2026| 2 | 2027-01-01T15:00
 - Politics | KXSCOTUSCERT-27JAN | What cases will the Supreme Court agree to hear in 2026? - Before Jan 2027| 5 | 2027-01-01T15:00
 - Science and Technology | KXOAIPERSONALAGENT-27JAN01 | When will OpenAI release a personal AI agent? - Product feature rollout| 1 | 2027-01-01T15:00
 - Climate and Weather | KXBOSSNOWM-26DEC | Snow in Boston in Dec 2026? - In Dec 2026| 6 | 2027-01-01T15:00
-- Economics | KXHKANEKNIGHT-26 | Harry Kane Knighted in 2026 - In 2026| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDND-27JAN01 | North Dakota gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Entertainment | KXART-OG27 | OG Anunoby Game-Winning Tip-In Basketball: Sale Price - before 2027| 9 | 2027-01-01T15:00
 - Financials | KXJOINJENSENHUANG-27JAN | Where will Jensen Huang work in 2026? - Before Jan 2027| 11 | 2027-01-01T15:00
 - Politics | KXSBUDGETRES-26JUN | When will the Senate pass a budget resolution? - a budget resolution| 1 | 2027-01-01T15:00
 - Science and Technology | KXNEURALINKCOUNT-26 | How many people will Neuralink have implanted in 2026? - Before 2027| 3 | 2027-01-01T15:00
 - Climate and Weather | KXALTASNOW-26DEC | Alta Ski Area snowfall in December 2026 - December 2026| 3 | 2027-01-01T15:00
-- Economics | KXFRANCEDOWNGRADE-27JAN01 | France credit rating downgrade in 2026? - Before 2027| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDNC-27JAN01 | North Carolina gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
 - Entertainment | KXALBUMRELEASEDATE-NEWMRB | Will MrBeast release an album this year? - MrBeast formally known as James Stephen Donaldson| 1 | 2027-01-01T15:00
 - Financials | KXDJIAREMOVE-27JAN01 | Which companies will be removed from the Dow Jones Industrial Average in 2026? - 2026| 9 | 2027-01-01T15:00
 - Politics | KXSAFEBANK-27JAN01 | Will cannabis banking insurance protections become law in 2026? - Before Jan 1, 2027| 1 | 2027-01-01T15:00
 - Science and Technology | KXFDARETATRUTIDE-RET | Will the FDA approve retatrutide? - retatrutide (LY3437943)| 1 | 2027-01-01T15:00
-- Economics | KXFEDCUT-31DEC28 | Next Fed rate cut? - Fed rate cut| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDMT-27JAN01 | Montana gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
 - Entertainment | KX1DREUNION-27 | Will there be a One Direction reunion this year? - Before 2027| 1 | 2027-01-01T15:00
 - Financials | KXDJIA-26DEC31 | How high will the Dow Jones Industrial Average get in 2026? - 2026| 6 | 2027-01-01T15:00
 - Politics | KXPRESSBRIEFINGCOUNT-26DEC | Number of White House Press Briefings in Dec 2026? - Dec 2026| 5 | 2027-01-01T15:00
-- Economics | KXEMERCUTS-26 | Number of emergency rate cuts in 2026? - In 2026| 5 | 2027-01-01T15:00
+- Economics | KXAAAGASCDMS-27JAN01 | Mississippi gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
 - Entertainment | KXYTUBESUBSBEAST-27-MRBE | MrBeast: 1 Billion subscribers - In 2026| 1 | 2027-01-01T15:00
 - Financials | KX30YRDIRHM-27JAN01H | How high will the 30Y US Treasury yield get by Jan 1, 2027? - By Jan 1, 2027| 3 | 2027-01-01T15:00
 - Politics | KXONIONACT-30JAN01 | Will the Onion Futures Act be repealed? - Before Jan 1, 2030| 1 | 2027-01-01T15:00
-- Economics | KXCBRATEHIKE-27 | Which central banks will hike before 2027? - Before 2027| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDMO-27JAN01 | Missouri gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Entertainment | KXYOUTUBESUBS-27-PBD | Will the PBD Podcast reach 10 million subscribers this year? - In 2026| 1 | 2027-01-01T15:00
 - Financials | KX10YRDIRHM-27JAN01H | How high will the 10Y US Treasury yield get by Jan 1, 2027? - By Jan 1, 2027| 4 | 2027-01-01T15:00
 - Politics | KXONEILLCONF-26NOV19 | Will the Senate confirm Jim O'Neill as NSF Director in 2026? - In 2026| 1 | 2027-01-01T15:00
-- Economics | KX232ALUMCA-27 | When will the US cut the 50% aluminum tariff on Canada? - US aluminum tariffs on Canada| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDME-27JAN01 | Maine gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
 - Entertainment | KXSPINOFF-27 | Entourage: Spin-off announced this year? - In 2026| 1 | 2027-01-01T15:00
 - Financials | KXSAROGLITAZAR-27 | FDA decision: Saroglitazar by Zydus Therapeutics (in 2026) - FDA decision on Saroglitazar in 2026| 1 | 2027-01-01T15:00
 - Politics | KXOMARDENAT-26OCT | Will the U.S. move to revoke Ilhan Omar's citizenship in 2026? - Before Jan 2027| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDMD-27JAN01 | Maryland gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Entertainment | KXSONGRELEASEDATE-27NEW | Will NewJeans release a new song this year? - Before Jan 2027| 1 | 2027-01-01T15:00
 - Financials | KXIPO-26 | Which companies will officially announce an IPO this year? - Before 2027| 26 | 2027-01-01T15:00
 - Politics | KXNYTHEAD-26DEC | Major news story in Dec 2026? - Dec 2026| 4 | 2027-01-01T15:00
+- Economics | KXAAAGASCDMA-27JAN01 | Massachusetts gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
 - Entertainment | KXMUSICREUNION-27-DAF | Will Daft Punk have a reunion this year? - Before 2027| 1 | 2027-01-01T15:00
 - Financials | KXCOMPANYACTIONANTH-27 | Will Anthropic sign the Open Weights and American AI Leadership letter? - Before Jan 1, 2027| 1 | 2027-01-01T15:00
 - Politics | KXNVDABOARDTESTIFY-28JAN | Will any Nvidia director other than Jensen Huang testify in front of Congress? - Before Jan 2028| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDLA-27JAN01 | Louisiana gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
 - Entertainment | KXMOVIERELEASEDATE-GRO | Will Grok Imagine’s full-length Odyssey film be released this year? - Grok Imagine’s full-length film adaptation of The Odyssey - none| 1 | 2027-01-01T15:00
 - Financials | KXACQPYPL-27JAN01 | Will Stripe acquire PayPal this year? - Before Jan 1, 2027| 1 | 2027-01-01T15:00
 - Politics | KXMORRISCONF-26NOV23 | Will the Senate confirm Nate Morris as Ambassador to Colombia in 2026? - In 2026| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDKS-27JAN01 | Kansas gas price tomorrow - On Jan 1, 2027| 1 | 2027-01-01T15:00
 - Entertainment | KXMOBILEGAMEAD-27JAN01 | Which celebrities will appear in mobile game advertisements this year? - Before Jan 1, 2027| 3 | 2027-01-01T15:00
 - Financials | KXACQANNOUNCEWDAY-27JAN01 | Will Silver Lake acquire Workday this year? - Before Jan 1, 2027| 1 | 2027-01-01T15:00
 - Politics | KXHUANGWHVISIT-26NOV11 | Will Jensen Huang visit the White House again? - Before Apr 1, 2027| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDIN-27JAN01 | Indiana gas price tomorrow - On Jan 1, 2027| 4 | 2027-01-01T15:00
 - Entertainment | KXJIMMYKIMMELFIRED-27 | Jimmy Kimmel: Fired in 2026? - Before 2027| 1 | 2027-01-01T15:00
 - Financials | KXACQANNOUNCESBUX-27JAN01 | Will Starbucks acquire Chipotle this year? - Starbucks - Chipotle| 1 | 2027-01-01T15:00
 - Politics | KXFTACOUNTRIES-27 | Which countries will Trump make formal trade deals with in 2026? - Before 2027| 9 | 2027-01-01T15:00
+- Economics | KXAAAGASCDIL-27JAN01 | Illinois gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
 - Entertainment | KXGTAONLINE-GTA6ONLINE | GTA VI Online: Release date - GTA VI Online| 1 | 2027-01-01T15:00
 - Financials | KXACQANNOUNCEGS-27JAN01 | Will Goldman Sachs acquire Palmer Square this year? - Goldman Sachs - Palmer Square Capital Management| 1 | 2027-01-01T15:00
 - Politics | KXFILMTAXCREDIT-26SEP | Will a federal film or TV production tax credit become law? - Before Jul 1, 2027| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDFL-27JAN01 | Florida gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
 - Entertainment | KXCALLHERDADDYCANCELED-26 | Call Her Daddy: Cancelled this year? - Before 2027| 1 | 2027-01-01T15:00
 - Financials | KXACQANNOUNCEGEN-27JAN01 | Will Gen Digital acquire GoDaddy this year? - Gen Digital - GoDaddy| 1 | 2027-01-01T15:00
 - Politics | KXEPSTEIN-27JAN01 | Will Trump release more Epstein files in Dec 2026? - Before Jan 2027| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDDE-27JAN01 | Delaware gas price tomorrow - On Jan 1, 2027| 3 | 2027-01-01T15:00
 - Entertainment | KXBROADCASTBACHELORETTE-27JAN01 | The Bachelorette S22: Will ABC air an episode in 2026? - Before Jan 1, 2027| 1 | 2027-01-01T15:00
 - Financials | KXACQANNOUNCEEBAY-27JAN01 | Will GameStop acquire eBay in 2026? - GameStop - eBay| 1 | 2027-01-01T15:00
 - Politics | KXENDORSEAOCSEN-27JAN01 | Who will endorse AOC for Senate in Dec 2026? - Before Jan 1, 2027| 7 | 2027-01-01T15:00
+- Economics | KXAAAGASCDCO-27JAN01 | Colorado gas price tomorrow - On Jan 1, 2027| 2 | 2027-01-01T15:00
 - Politics | KXEACNOM-27 | When will Trump nominate someone to the Election Assistance Commission? - member of the Election Assistance Commission nomination| 1 | 2027-01-01T15:00
+- Economics | KXAAAGASCDCA-27JAN01 | California gas price tomorrow - On Jan 1, 2027| 3 | 2027-01-01T15:00
 - Politics | KXDST-27JAN01 | Will Daylight Saving Time become permanent? - Before Jan 20, 2029| 1 | 2027-01-01T15:00
 - Climate and Weather | KXMSPSNOWM-26DEC | Snow in Minneapolis in Dec 2026? - In Dec 2026| 4 | 2027-01-01T16:00
 - Climate and Weather | KXMKESNOWM-26DEC | Snow in Milwaukee in Dec 2026? - In Dec 2026| 6 | 2027-01-01T16:00
@@ -246,7 +257,7 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Climate and Weather | KXDENSNOWM-26DEC | Snow in Denver in Dec 2026? - In Dec 2026| 6 | 2027-01-01T17:00
 - Climate and Weather | KXSEASNOWM-26DEC | Snow in Seattle in Dec 2026? - In Dec 2026| 4 | 2027-01-01T18:00
 - Entertainment | KXALBUMRELEASE-26 | Who will release a new album in 2026? - 2026| 1 | 2027-01-01T18:58
-- Climate and Weather | KXLOWTSFO-26DEC31 | Lowest temperature in San Francisco on Dec 31, 2026? - On Dec 31, 2026| 3 | 2027-01-01T20:00
+- Climate and Weather | KXLOWTSFO-26DEC31 | Lowest temperature in San Francisco on Dec 31, 2026? - On Dec 31, 2026| 4 | 2027-01-01T20:00
 - Climate and Weather | KXLOWTSEA-26DEC31 | Lowest temperature in Seattle on Dec 31, 2026? - On Dec 31, 2026| 6 | 2027-01-01T20:00
 - Climate and Weather | KXLOWTSAN-26DEC31 | Lowest temperature in San Diego on Dec 31, 2026? - On Dec 31, 2026| 1 | 2027-01-01T20:00
 - Climate and Weather | KXLOWTLV-26DEC31 | Lowest temperature in Las Vegas on Dec 31, 2026? - On Dec 31, 2026| 4 | 2027-01-01T20:00
@@ -255,44 +266,33 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Climate and Weather | KXHIGHTSEA-26DEC31 | Highest temperature in Seattle on Dec 31, 2026? - On Dec 31, 2026| 6 | 2027-01-01T20:00
 - Climate and Weather | KXHIGHTSAN-26DEC31 | Highest temperature in San Diego on Dec 31, 2026? - On Dec 31, 2026| 4 | 2027-01-01T20:00
 - Climate and Weather | KXHIGHTLV-26DEC31 | Highest temperature in Las Vegas on Dec 31, 2026? - On Dec 31, 2026| 6 | 2027-01-01T20:00
-- Climate and Weather | KXHIGHLAX-26DEC31 | Highest temperature in Los Angeles on Dec 31, 2026? - On Dec 31, 2026| 6 | 2027-01-01T20:00
 - Commodities | KXPJMWESTW-25DEC26 | PJM Western Hub average real-time power price (Week 53) - Week 53: Dec 25, 2026 - Jan 1, 2027 · All-hours real-time average ($/MWh)| 3 | 2027-01-01T22:00
 - Commodities | KXPJMDOMW-25DEC26 | PJM Dominion Hub average real-time power price (Week 53) - Week 53: Dec 25, 2026 - Jan 1, 2027 · All-hours real-time average ($/MWh)| 1 | 2027-01-01T22:00
 - Commodities | KXPJMAEPDAYW-25DEC26 | PJM AEP-Dayton Hub average real-time power price (Week 53) - Week 53: Dec 25, 2026 - Jan 1, 2027 · All-hours real-time average ($/MWh)| 2 | 2027-01-01T22:00
 - Commodities | KXMISOINDW-25DEC26 | MISO Indiana Hub average real-time power price (Week 53) - Week 53: Dec 25, 2026 - Jan 1, 2027 · All-hours real-time average ($/MWh)| 1 | 2027-01-01T22:00
 - Commodities | KXERCOTWESTW-25DEC26 | ERCOT West Hub average real-time power price (Week 53) - Week 53: Dec 25, 2026 - Jan 1, 2027 · All-hours real-time average ($/MWh)| 1 | 2027-01-01T22:00
 - Commodities | KXERCOTNORTHW-25DEC26 | ERCOT North Hub average real-time power price (Week 53) - Week 53: Dec 25, 2026 - Jan 1, 2027 · All-hours real-time average ($/MWh)| 1 | 2027-01-01T22:00
-- Economics | KXNGASMIN-26DEC31 | Lowest natural gas spot price in​ 2026 - In 2026| 5 | 2027-01-02T01:00
-- Economics | KXNGASMAX-26DEC31 | Highest natural gas spot price in​ 2026 - In 2026| 7 | 2027-01-02T01:00
+- Commodities | KXERCOTHOUW-25DEC26 | ERCOT Houston Hub average real-time power price (Week 53) - Week 53: Dec 25, 2026 - Jan 1, 2027 · All-hours real-time average ($/MWh)| 1 | 2027-01-01T22:00
 - Entertainment | KX60MINUTES-27JAN01 | 60 minutes: Joe Rogan joins as a Correspondent this year? - 60 Minutes| 1 | 2027-01-02T04:59
 - Elections | KXSNAPELECTIONSWE-27JAN01 | Will Sweden announce a snap election? - Sweden snap election| 1 | 2027-01-02T15:00
 - Science and Technology | KXOPENSOURCESHARE-01JAN27 | Open-weight share of token volume for Jan 1, 2027 (Vercel) - Jan 1, 2027| 7 | 2027-01-02T15:00
-- Economics | KXCANAUTOSTEEL50-27 | 50% tariffs on Canadian autos and steel in effect? - Before Jan 2, 2027| 1 | 2027-01-02T15:00
 - Science and Technology | KXOPENVSPEND-02JAN27 | OpenAI’s share of spend for Jan 2, 2027 (Vercel) - Jan 2, 2027| 1 | 2027-01-03T15:00
 - Science and Technology | KXOPENVREQ-02JAN27 | OpenAI’s share of requests for Jan 2, 2027 (Vercel) - Jan 2, 2027| 2 | 2027-01-03T15:00
 - Science and Technology | KXGOOGVREQ-02JAN27 | Google’s share of requests for Jan 2, 2027 (Vercel) - Jan 2, 2027| 2 | 2027-01-03T15:00
 - Science and Technology | KXDEEPVREQ-02JAN27 | DeepSeek’s share of requests for Jan 2, 2027 (Vercel) - Jan 2, 2027| 2 | 2027-01-03T15:00
 - Science and Technology | KXANTHVSPEND-02JAN27 | Anthropic’s share of spend for Jan 2, 2027 (Vercel) - Jan 2, 2027| 6 | 2027-01-03T15:00
 - Science and Technology | KXANTHVREQ-02JAN27 | Anthropic’s share of requests for Jan 2, 2027 (Vercel) - Jan 2, 2027| 1 | 2027-01-03T15:00
-- Economics | KXCBDISRAEL-27JAN04 | Bank of Israel rate decision in January - Jan 4, 2027 meeting| 4 | 2027-01-04T14:00
 - Science and Technology | KXOPENSOURCESHAREOR-27JAN04 | Open source token share Dec 28, 2026–Jan 3, 2027 (OpenRouter) - Week of Dec 28, 2026 (UTC)| 3 | 2027-01-04T15:00
 - Science and Technology | KXOPENSHARE-27JAN04 | OpenAI market share this week (OpenRouter) - Week of Dec 28, 2026| 9 | 2027-01-04T15:00
-- Science and Technology | KXGOOGSHARE-27JAN04 | Google market share this week (OpenRouter) - Week of Dec 28, 2026| 7 | 2027-01-04T15:00
+- Science and Technology | KXGOOGSHARE-27JAN04 | Google market share this week (OpenRouter) - Week of Dec 28, 2026| 8 | 2027-01-04T15:00
 - Science and Technology | KXDEEPSHARE-27JAN04 | DeepSeek market share this week (OpenRouter) - Week of Dec 28, 2026| 9 | 2027-01-04T15:00
 - Science and Technology | KXANTHSHARE-27JAN04 | Anthropic market share this week (OpenRouter) - Week of Dec 28, 2026| 9 | 2027-01-04T15:00
 - Financials | KXINXEVENT-04JAN271015 | S&P 500 at 10:15am ET · US construction spending - Jan 4, 2027 at 10:15am ET| 1 | 2027-01-04T15:14
-- Commodities | KXWTI-27JAN0418 | Oil Price (WTI) on Jan 4, 2027? - Jan 4, 2027| 15 | 2027-01-04T23:30
-- Economics | KXCREDITC-27JAN05 | SOFR at end of Q4 2026 - EOQ4 2026| 7 | 2027-01-05T12:55
+- Commodities | KXWTI-27JAN0418 | Oil Price (WTI) on Jan 4, 2027? - Jan 4, 2027| 17 | 2027-01-04T23:30
 - Elections | KXUNSEC-27JAN | Who will be the next UN Secretary-General? - In 2027| 18 | 2027-01-05T15:00
-- Economics | KXISMPMI-26DEC | ISM Manufacturing PMI in December - In Dec 2026| 7 | 2027-01-05T15:00
-- Economics | KXTECHLAYOFF-26NOV | Tech layoff rate in November - In Nov 2026| 3 | 2027-01-05T16:05
 - Financials | KXAUDUSDEVENT-05JAN272030 | AUD/USD at 8:30pm ET · Australia CPI - Jan 5, 2027 · Australia CPI · 8:30pm ET| 2 | 2027-01-06T01:30
-- Economics | KXADP-26DEC | ADP employment change in Dec 2026? - In Dec 2026| 4 | 2027-01-06T15:00
 - Commodities | KXWHENWTIHIT-90-14DEC261700 | When will WTI oil hit $90? - At least $90 per barrel| 1 | 2027-01-07T15:00
 - Science and Technology | KXYANGMILLS-32 | When will Yang–Mills and the Mass Gap be resolved? - Before 2032| 1 | 2027-01-07T15:00
-- Science and Technology | KXPNP-32 | When will P vs NP be resolved? - Before 2032| 1 | 2027-01-07T15:00
-- Economics | KXTRUEV-26DEC31 | EV commodity prices on Dec 31, 2026 - Dec 31, 2026| 4 | 2027-01-08T04:59
-- Economics | KXPJMEMERGENCY-26DEC31 | How many PJM capacity emergency days will there be in 2026? - 2026| 4 | 2027-01-08T04:59
 - AI | KXANTHROPICMILLENNIUM-27 | Will Anthropic announce a Millennium Prize solution? - Before Jan 1, 2027| 1 | 2027-01-08T05:00
 - AI | KXBUBECKLEAVE-27JAN01 | Will Sébastien Bubeck leave OpenAI? - Before Jan 1, 2027| 1 | 2027-01-08T15:00
 - Companies | KXROCKHOF-PRO | When will the Rock & Roll Hall of Fame expansion be completed? - Before Mar 1, 2027| 1 | 2027-01-08T15:00
