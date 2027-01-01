@@ -1,7 +1,7 @@
 {
-  "built_at": "2027-01-01T11:18:22Z",
+  "built_at": "2027-01-01T18:55:57Z",
   "note": "Settled events for the weekly review. No market prices on purpose: judge the method, not the result. Errors are the bot's own (0 = perfect, 1 = completely wrong).",
-  "events_waiting": 95,
+  "events_waiting": 98,
   "events": [
     {
       "event_ticker": "KXTSAW-26DEC27",
@@ -220,6 +220,122 @@
             "https://tradingeconomics.com/commodity/crude-oil"
           ],
           "researched_at": "2026-12-29T18:55:11Z"
+        }
+      ]
+    },
+    {
+      "event_ticker": "KXAAAGASD-27JAN01",
+      "title": "US gas prices tomorrow",
+      "category": "Economics",
+      "was_bet_on": {
+        "market_ticker": "KXAAAGASD-27JAN01-3.3350",
+        "side": "YES",
+        "result": "lost"
+      },
+      "markets_forecast": 6,
+      "average_error": 0.1847,
+      "markets": [
+        {
+          "market_ticker": "KXAAAGASD-27JAN01-3.3350",
+          "question": "Will average **gas prices** be above $3.3350?",
+          "yes_means": "Above $3.3350",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3350 on Jan 1, 2027 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 81.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA national regular $3.3380 on Dec 31 (Dec 30 3.3370, Dec 29 3.3290, Dec 28 3.3348; recent daily moves -0.9 to +0.8c). Great Lakes cycle restoration still running (IN +7c to 3.49, OH +3c, IL/MO/IA +2c) while East/West states fall ~0.5-1.3c. New: crude +6% and gasoline futures +5% on Dec 31 (Iran strike reports) squeeze thin margins; MI (3.37) and WI (2.95) look due to restore. Jan 1 reading mostly reflects Dec 31 trade, so only part of the spike shows. Model: change mean +0.3c, sd ~0.7c.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://gasprices.aaa.com/state-gas-price-averages/",
+            "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+            "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+          ],
+          "researched_at": "2026-12-31T18:53:37Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-27JAN01-3.3400",
+          "question": "Will average **gas prices** be above $3.3400?",
+          "yes_means": "Above $3.3400",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3400 on Jan 1, 2027 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 58.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA national regular $3.3380 on Dec 31 (Dec 30 3.3370, Dec 29 3.3290, Dec 28 3.3348; recent daily moves -0.9 to +0.8c). Great Lakes cycle restoration still running (IN +7c to 3.49, OH +3c, IL/MO/IA +2c) while East/West states fall ~0.5-1.3c. New: crude +6% and gasoline futures +5% on Dec 31 (Iran strike reports) squeeze thin margins; MI (3.37) and WI (2.95) look due to restore. Jan 1 reading mostly reflects Dec 31 trade, so only part of the spike shows. Model: change mean +0.3c, sd ~0.7c.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://gasprices.aaa.com/state-gas-price-averages/",
+            "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+            "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+          ],
+          "researched_at": "2026-12-31T18:53:37Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-27JAN01-3.3450",
+          "question": "Will average **gas prices** be above $3.3450?",
+          "yes_means": "Above $3.3450",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3450 on Jan 1, 2027 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 31.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA national regular $3.3380 on Dec 31 (Dec 30 3.3370, Dec 29 3.3290, Dec 28 3.3348; recent daily moves -0.9 to +0.8c). Great Lakes cycle restoration still running (IN +7c to 3.49, OH +3c, IL/MO/IA +2c) while East/West states fall ~0.5-1.3c. New: crude +6% and gasoline futures +5% on Dec 31 (Iran strike reports) squeeze thin margins; MI (3.37) and WI (2.95) look due to restore. Jan 1 reading mostly reflects Dec 31 trade, so only part of the spike shows. Model: change mean +0.3c, sd ~0.7c.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://gasprices.aaa.com/state-gas-price-averages/",
+            "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+            "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+          ],
+          "researched_at": "2026-12-31T18:53:37Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-27JAN01-3.3500",
+          "question": "Will average **gas prices** be above $3.3500?",
+          "yes_means": "Above $3.3500",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3500 on Jan 1, 2027 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 12.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA national regular $3.3380 on Dec 31 (Dec 30 3.3370, Dec 29 3.3290, Dec 28 3.3348; recent daily moves -0.9 to +0.8c). Great Lakes cycle restoration still running (IN +7c to 3.49, OH +3c, IL/MO/IA +2c) while East/West states fall ~0.5-1.3c. New: crude +6% and gasoline futures +5% on Dec 31 (Iran strike reports) squeeze thin margins; MI (3.37) and WI (2.95) look due to restore. Jan 1 reading mostly reflects Dec 31 trade, so only part of the spike shows. Model: change mean +0.3c, sd ~0.7c.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://gasprices.aaa.com/state-gas-price-averages/",
+            "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+            "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+          ],
+          "researched_at": "2026-12-31T18:53:37Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-27JAN01-3.3300",
+          "question": "Will average **gas prices** be above $3.3300?",
+          "yes_means": "Above $3.3300",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3300 on Jan 1, 2027 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 94.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "AAA national regular $3.3380 on Dec 31 (Dec 30 3.3370, Dec 29 3.3290, Dec 28 3.3348; recent daily moves -0.9 to +0.8c). Great Lakes cycle restoration still running (IN +7c to 3.49, OH +3c, IL/MO/IA +2c) while East/West states fall ~0.5-1.3c. New: crude +6% and gasoline futures +5% on Dec 31 (Iran strike reports) squeeze thin margins; MI (3.37) and WI (2.95) look due to restore. Jan 1 reading mostly reflects Dec 31 trade, so only part of the spike shows. Model: change mean +0.3c, sd ~0.7c.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://gasprices.aaa.com/state-gas-price-averages/",
+            "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+            "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+          ],
+          "researched_at": "2026-12-31T18:53:37Z"
+        },
+        {
+          "market_ticker": "KXAAAGASD-27JAN01-3.3550",
+          "question": "Will average **gas prices** be above $3.3550?",
+          "yes_means": "Above $3.3550",
+          "rules": "If average regular gas prices for United States are strictly greater than $3.3550 on Jan 1, 2027 according to AAA, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 4.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA national regular $3.3380 on Dec 31 (Dec 30 3.3370, Dec 29 3.3290, Dec 28 3.3348; recent daily moves -0.9 to +0.8c). Great Lakes cycle restoration still running (IN +7c to 3.49, OH +3c, IL/MO/IA +2c) while East/West states fall ~0.5-1.3c. New: crude +6% and gasoline futures +5% on Dec 31 (Iran strike reports) squeeze thin margins; MI (3.37) and WI (2.95) look due to restore. Jan 1 reading mostly reflects Dec 31 trade, so only part of the spike shows. Model: change mean +0.3c, sd ~0.7c.",
+          "sources": [
+            "https://gasprices.aaa.com/",
+            "https://gasprices.aaa.com/state-gas-price-averages/",
+            "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+            "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+          ],
+          "researched_at": "2026-12-31T18:53:37Z"
         }
       ]
     },
@@ -464,6 +580,105 @@
             "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
           ],
           "researched_at": "2026-12-22T18:54:54Z"
+        }
+      ]
+    },
+    {
+      "event_ticker": "KXDIESELD-27JAN01",
+      "title": "Diesel prices tomorrow",
+      "category": "Economics",
+      "was_bet_on": {
+        "market_ticker": "KXDIESELD-27JAN01-T4.860",
+        "side": "YES",
+        "result": "lost"
+      },
+      "markets_forecast": 5,
+      "average_error": 0.1141,
+      "markets": [
+        {
+          "market_ticker": "KXDIESELD-27JAN01-T4.860",
+          "question": "Will Diesel Price on January 1, 2027 be above $4.860?",
+          "yes_means": "Above $4.860",
+          "rules": "If the Diesel Price on January 1, 2027 is above $4.860, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 57.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA national diesel: Dec 24 4.988, 25 4.973, 26 4.950, 27 4.912, 28 4.907, 29 4.913, 30 4.904, Dec 31 4.877 (-2.7c). Average fall ~1.6c/day over 8 days (sd ~1.4c), still unwinding from the $6.53 Sept record with fat retail margins. Diesel futures rose ~4.5% on Dec 31 (Iran strike reports), which may slow the slide a little but little of it reaches the Jan 1 reading. Model: Jan 1 change mean ~-1.4c (4.863), sd ~1.4c; small chance of no holiday update (value stays 4.877).",
+          "sources": [
+            "https://cdltransportationgroup.com/diesel-prices/",
+            "https://gasprices.aaa.com/",
+            "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+            "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+          ],
+          "researched_at": "2026-12-31T18:53:37Z"
+        },
+        {
+          "market_ticker": "KXDIESELD-27JAN01-T4.865",
+          "question": "Will Diesel Price on January 1, 2027 be above $4.865?",
+          "yes_means": "Above $4.865",
+          "rules": "If the Diesel Price on January 1, 2027 is above $4.865, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 44.0,
+          "confidence": "medium",
+          "outcome": "NO",
+          "reasoning": "AAA national diesel: Dec 24 4.988, 25 4.973, 26 4.950, 27 4.912, 28 4.907, 29 4.913, 30 4.904, Dec 31 4.877 (-2.7c). Average fall ~1.6c/day over 8 days (sd ~1.4c), still unwinding from the $6.53 Sept record with fat retail margins. Diesel futures rose ~4.5% on Dec 31 (Iran strike reports), which may slow the slide a little but little of it reaches the Jan 1 reading. Model: Jan 1 change mean ~-1.4c (4.863), sd ~1.4c; small chance of no holiday update (value stays 4.877).",
+          "sources": [
+            "https://cdltransportationgroup.com/diesel-prices/",
+            "https://gasprices.aaa.com/",
+            "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+            "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+          ],
+          "researched_at": "2026-12-31T18:53:37Z"
+        },
+        {
+          "market_ticker": "KXDIESELD-27JAN01-T4.850",
+          "question": "Will Diesel Price on January 1, 2027 be above $4.850?",
+          "yes_means": "Above $4.850",
+          "rules": "If the Diesel Price on January 1, 2027 is above $4.850, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 81.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "AAA national diesel: Dec 24 4.988, 25 4.973, 26 4.950, 27 4.912, 28 4.907, 29 4.913, 30 4.904, Dec 31 4.877 (-2.7c). Average fall ~1.6c/day over 8 days (sd ~1.4c), still unwinding from the $6.53 Sept record with fat retail margins. Diesel futures rose ~4.5% on Dec 31 (Iran strike reports), which may slow the slide a little but little of it reaches the Jan 1 reading. Model: Jan 1 change mean ~-1.4c (4.863), sd ~1.4c; small chance of no holiday update (value stays 4.877).",
+          "sources": [
+            "https://cdltransportationgroup.com/diesel-prices/",
+            "https://gasprices.aaa.com/",
+            "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+            "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+          ],
+          "researched_at": "2026-12-31T18:53:37Z"
+        },
+        {
+          "market_ticker": "KXDIESELD-27JAN01-T4.845",
+          "question": "Will Diesel Price on January 1, 2027 be above $4.845?",
+          "yes_means": "Above $4.845",
+          "rules": "If the Diesel Price on January 1, 2027 is above $4.845, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 89.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "AAA national diesel: Dec 24 4.988, 25 4.973, 26 4.950, 27 4.912, 28 4.907, 29 4.913, 30 4.904, Dec 31 4.877 (-2.7c). Average fall ~1.6c/day over 8 days (sd ~1.4c), still unwinding from the $6.53 Sept record with fat retail margins. Diesel futures rose ~4.5% on Dec 31 (Iran strike reports), which may slow the slide a little but little of it reaches the Jan 1 reading. Model: Jan 1 change mean ~-1.4c (4.863), sd ~1.4c; small chance of no holiday update (value stays 4.877).",
+          "sources": [
+            "https://cdltransportationgroup.com/diesel-prices/",
+            "https://gasprices.aaa.com/",
+            "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+            "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+          ],
+          "researched_at": "2026-12-31T18:53:37Z"
+        },
+        {
+          "market_ticker": "KXDIESELD-27JAN01-T4.840",
+          "question": "Will Diesel Price on January 1, 2027 be above $4.840?",
+          "yes_means": "Above $4.840",
+          "rules": "If the Diesel Price on January 1, 2027 is above $4.840, then the market resolves to Yes.",
+          "bot_chance_yes_pct": 94.0,
+          "confidence": "medium",
+          "outcome": "YES",
+          "reasoning": "AAA national diesel: Dec 24 4.988, 25 4.973, 26 4.950, 27 4.912, 28 4.907, 29 4.913, 30 4.904, Dec 31 4.877 (-2.7c). Average fall ~1.6c/day over 8 days (sd ~1.4c), still unwinding from the $6.53 Sept record with fat retail margins. Diesel futures rose ~4.5% on Dec 31 (Iran strike reports), which may slow the slide a little but little of it reaches the Jan 1 reading. Model: Jan 1 change mean ~-1.4c (4.863), sd ~1.4c; small chance of no holiday update (value stays 4.877).",
+          "sources": [
+            "https://cdltransportationgroup.com/diesel-prices/",
+            "https://gasprices.aaa.com/",
+            "https://en.cryptonomist.ch/2026/12/31/oil-price-surge-2/",
+            "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+          ],
+          "researched_at": "2026-12-31T18:53:37Z"
         }
       ]
     },
@@ -1867,218 +2082,6 @@
             "https://www.hngn.com/articles/274070/20261207/iran-war-limits-emerge-price-shutdown-deal.htm"
           ],
           "researched_at": "2026-12-09T18:51:00Z"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXRT-ZER",
-      "title": "ZERO A.D.: The Birth of Christ \u00b7 Rotten Tomatoes score",
-      "category": "Entertainment",
-      "was_bet_on": {
-        "market_ticker": "KXRT-ZER-40",
-        "side": "NO",
-        "result": "lost"
-      },
-      "markets_forecast": 9,
-      "average_error": 0.0477,
-      "markets": [
-        {
-          "market_ticker": "KXRT-ZER-45",
-          "question": "ZERO A.D.: The Birth of Christ Rotten Tomatoes score?",
-          "yes_means": "Above 45",
-          "rules": "If ZERO A.D.: The Birth of Christ has a Tomatometer score of above 45 on Dec 14, 2026 at 10:00 AM ET, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 52.0,
-          "confidence": "low",
-          "outcome": "NO",
-          "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
-          "sources": [
-            "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
-            "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
-            "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
-            "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
-          ],
-          "researched_at": "2026-12-11T18:59:24Z"
-        },
-        {
-          "market_ticker": "KXRT-ZER-50",
-          "question": "ZERO A.D.: The Birth of Christ Rotten Tomatoes score?",
-          "yes_means": "Above 50",
-          "rules": "If ZERO A.D.: The Birth of Christ has a Tomatometer score of above 50 on Dec 14, 2026 at 10:00 AM ET, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 27.0,
-          "confidence": "low",
-          "outcome": "NO",
-          "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
-          "sources": [
-            "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
-            "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
-            "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
-            "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
-          ],
-          "researched_at": "2026-12-11T18:59:24Z"
-        },
-        {
-          "market_ticker": "KXRT-ZER-40",
-          "question": "ZERO A.D.: The Birth of Christ Rotten Tomatoes score?",
-          "yes_means": "Above 40",
-          "rules": "If ZERO A.D.: The Birth of Christ has a Tomatometer score of above 40 on Dec 14, 2026 at 10:00 AM ET, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 76.0,
-          "confidence": "low",
-          "outcome": "YES",
-          "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
-          "sources": [
-            "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
-            "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
-            "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
-            "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
-          ],
-          "researched_at": "2026-12-11T18:59:24Z"
-        },
-        {
-          "market_ticker": "KXRT-ZER-35",
-          "question": "ZERO A.D.: The Birth of Christ Rotten Tomatoes score?",
-          "yes_means": "Above 35",
-          "rules": "If ZERO A.D.: The Birth of Christ has a Tomatometer score of above 35 on Dec 14, 2026 at 10:00 AM ET, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 89.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
-          "sources": [
-            "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
-            "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
-            "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
-            "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
-          ],
-          "researched_at": "2026-12-11T18:59:24Z"
-        },
-        {
-          "market_ticker": "KXRT-ZER-55",
-          "question": "ZERO A.D.: The Birth of Christ Rotten Tomatoes score?",
-          "yes_means": "Above 55",
-          "rules": "If ZERO A.D.: The Birth of Christ has a Tomatometer score of above 55 on Dec 14, 2026 at 10:00 AM ET, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 10.0,
-          "confidence": "medium",
-          "outcome": "NO",
-          "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
-          "sources": [
-            "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
-            "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
-            "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
-            "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
-          ],
-          "researched_at": "2026-12-11T18:59:24Z"
-        },
-        {
-          "market_ticker": "KXRT-ZER-30",
-          "question": "ZERO A.D.: The Birth of Christ Rotten Tomatoes score?",
-          "yes_means": "Above 30",
-          "rules": "If ZERO A.D.: The Birth of Christ has a Tomatometer score of above 30 on Dec 14, 2026 at 10:00 AM ET, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 95.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
-          "sources": [
-            "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
-            "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
-            "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
-            "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
-          ],
-          "researched_at": "2026-12-11T18:59:24Z"
-        },
-        {
-          "market_ticker": "KXRT-ZER-25",
-          "question": "ZERO A.D.: The Birth of Christ Rotten Tomatoes score?",
-          "yes_means": "Above 25",
-          "rules": "If ZERO A.D.: The Birth of Christ has a Tomatometer score of above 25 on Dec 14, 2026 at 10:00 AM ET, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 96.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
-          "sources": [
-            "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
-            "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
-            "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
-            "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
-          ],
-          "researched_at": "2026-12-11T18:59:24Z"
-        },
-        {
-          "market_ticker": "KXRT-ZER-60",
-          "question": "ZERO A.D.: The Birth of Christ Rotten Tomatoes score?",
-          "yes_means": "Above 60",
-          "rules": "If ZERO A.D.: The Birth of Christ has a Tomatometer score of above 60 on Dec 14, 2026 at 10:00 AM ET, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 4.0,
-          "confidence": "medium",
-          "outcome": "NO",
-          "reasoning": "Tomatometer 50% from 18 reviews on release day (Dec 11); ~half fresh at 7 reviews. Angel Studios faith film (Monteverde: Sound of Freedom 57%). Early reviews include faith-friendly outlets; mainstream pans (Daily Beast) still arriving, so mild downward drift likely. Settles Mon Dec 14 10am ET with maybe 30-45 reviews. Model: final score ~46%, sd ~7; 'above X' needs score > X.",
-          "sources": [
-            "https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ",
-            "https://edwarddouglas.substack.com/p/the-weekend-warrior-show-print-edition-281",
-            "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
-            "https://en.wikipedia.org/wiki/Zero_A._D.:_The_Birth_of_Christ"
-          ],
-          "researched_at": "2026-12-11T18:59:24Z"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXAAAGASWNJ-26DEC28",
-      "title": "New Jersey gas prices this week",
-      "category": "Economics",
-      "was_bet_on": {
-        "market_ticker": "KXAAAGASWNJ-26DEC28-3.3600",
-        "side": "YES",
-        "result": "won"
-      },
-      "markets_forecast": 3,
-      "average_error": 0.0456,
-      "markets": [
-        {
-          "market_ticker": "KXAAAGASWNJ-26DEC28-3.3800",
-          "question": "Will average **gas prices** be above $3.3800?",
-          "yes_means": "Above 3.3800",
-          "rules": "If average regular gas prices for New Jersey are strictly greater than $3.3800 on Dec 28, 2026 according to AAA, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 64.0,
-          "confidence": "low",
-          "outcome": "YES",
-          "reasoning": "AAA New Jersey avg $3.3957 on Dec 24 (yesterday 3.3998, week ago 3.4420, month ago 3.7881). Declines are slowing (-0.4c on the last day vs ~-0.7c/day before). NY Harbor RBOB rose ~14c since Dec 14 (to $2.4771 on Dec 23), squeezing NJ retail margins, so a bottom is likely within days. If the -0.4c/day pace persisted 4 more days NJ would be ~$3.379; a stall leaves ~$3.39. Center ~$3.387, sd ~1.5c.",
-          "sources": [
-            "https://gasprices.aaa.com/?state=NJ",
-            "https://edgeconsultancykw.com/commodities-wrap-23-december-2026",
-            "https://buttondown.com/bertbeck/archive/energy-edge-after-market-recap-monday-december-14/"
-          ],
-          "researched_at": "2026-12-24T18:53:40Z"
-        },
-        {
-          "market_ticker": "KXAAAGASWNJ-26DEC28-3.3600",
-          "question": "Will average **gas prices** be above $3.3600?",
-          "yes_means": "Above 3.3600",
-          "rules": "If average regular gas prices for New Jersey are strictly greater than $3.3600 on Dec 28, 2026 according to AAA, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 92.0,
-          "confidence": "medium",
-          "outcome": "YES",
-          "reasoning": "AAA New Jersey avg $3.3957 on Dec 24 (yesterday 3.3998, week ago 3.4420, month ago 3.7881). Declines are slowing (-0.4c on the last day vs ~-0.7c/day before). NY Harbor RBOB rose ~14c since Dec 14 (to $2.4771 on Dec 23), squeezing NJ retail margins, so a bottom is likely within days. If the -0.4c/day pace persisted 4 more days NJ would be ~$3.379; a stall leaves ~$3.39. Center ~$3.387, sd ~1.5c.",
-          "sources": [
-            "https://gasprices.aaa.com/?state=NJ",
-            "https://edgeconsultancykw.com/commodities-wrap-23-december-2026",
-            "https://buttondown.com/bertbeck/archive/energy-edge-after-market-recap-monday-december-14/"
-          ],
-          "researched_at": "2026-12-24T18:53:40Z"
-        },
-        {
-          "market_ticker": "KXAAAGASWNJ-26DEC28-3.3400",
-          "question": "Will average **gas prices** be above $3.3400?",
-          "yes_means": "Above 3.3400",
-          "rules": "If average regular gas prices for New Jersey are strictly greater than $3.3400 on Dec 28, 2026 according to AAA, then the market resolves to Yes.",
-          "bot_chance_yes_pct": 97.0,
-          "confidence": "high",
-          "outcome": "YES",
-          "reasoning": "AAA New Jersey avg $3.3957 on Dec 24 (yesterday 3.3998, week ago 3.4420, month ago 3.7881). Declines are slowing (-0.4c on the last day vs ~-0.7c/day before). NY Harbor RBOB rose ~14c since Dec 14 (to $2.4771 on Dec 23), squeezing NJ retail margins, so a bottom is likely within days. If the -0.4c/day pace persisted 4 more days NJ would be ~$3.379; a stall leaves ~$3.39. Center ~$3.387, sd ~1.5c.",
-          "sources": [
-            "https://gasprices.aaa.com/?state=NJ",
-            "https://edgeconsultancykw.com/commodities-wrap-23-december-2026",
-            "https://buttondown.com/bertbeck/archive/energy-edge-after-market-recap-monday-december-14/"
-          ],
-          "researched_at": "2026-12-24T18:53:40Z"
         }
       ]
     }

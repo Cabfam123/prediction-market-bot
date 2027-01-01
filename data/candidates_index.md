@@ -1,122 +1,94 @@
-# Research candidates - 2027-01-01T11:18:22Z
+# Research candidates - 2027-01-01T18:55:57Z
 
 One line per event: category | event ticker | title | markets | expected settlement (UTC).
 Full rules for each market are in data/candidates.json. No prices here on purpose (rule 8).
 
-- Science and Technology | KXAZDATACENTERS-26DEC31 | Number of data centers in Arizona this year? - December 31, 2026 at 11:59 PM ET| 1 | 2027-01-01T04:59
-- Science and Technology | KXMEISSNER-2701JAN | Near room-temperature Meissner effect in 2026? - In 2027| 1 | 2027-01-01T10:00
-- Science and Technology | KXUSADATACENTERS-26DEC31 | Number of US data centers in 2026? - 2026| 9 | 2027-01-01T14:59
-- Science and Technology | KXPADATACENTERS-26DEC31B | Number of data centers in Pennsylvania in 2026? - 2026| 4 | 2027-01-01T14:59
-- Companies | KXCOMPANYLAYOFF-27JAN01 | Which companies will conduct layoffs this year? - Before 2027| 3 | 2027-01-01T15:00
-- Financials | KXUSDMXNMAX-01JAN27 | How high will USD/MXN get before 2027? - From issuance until Jan 1, 2027 at 10:00 AM EST| 8 | 2027-01-01T15:00
-- Science and Technology | KXGPT-SOL63 | When will OpenAI release Sol 6.3+? - Sol 6.3 or greater| 2 | 2027-01-01T15:00
-- Politics | KXTRUMPAPPROVE-27JAN01 | Trump's RCP approval average on Jan 1, 2027? - On Jan 1, 2027| 9 | 2027-01-01T17:59
-- Commodities | KXWTITHRESHOLD-01JAN27 | Where will WTI crude oil end on Jan 1? - 5 PM ET on Jan 1, 2027| 2 | 2027-01-01T22:00
-- Commodities | KXSILVERTHRESHOLD-01JAN27 | Where will silver end on Jan 1? - 5 PM ET on Jan 1, 2027| 3 | 2027-01-01T22:00
-- Commodities | KXGOLDTHRESHOLD-01JAN27 | Where will gold end on Jan 1? - 5 PM ET on Jan 1, 2027| 3 | 2027-01-01T22:00
-- Commodities | KXBRENTTHRESHOLD-01JAN27 | Where will Brent crude oil end on Jan 1? - 5 PM ET on Jan 1, 2027| 1 | 2027-01-01T22:00
-- Commodities | KXPJMWESTW-25DEC26 | PJM Western Hub average real-time power price (Week 53) - Week 53: Dec 25, 2026 - Jan 1, 2027 · All-hours real-time average ($/MWh)| 6 | 2027-01-01T22:00
-- Commodities | KXPJMDOMW-25DEC26 | PJM Dominion Hub average real-time power price (Week 53) - Week 53: Dec 25, 2026 - Jan 1, 2027 · All-hours real-time average ($/MWh)| 1 | 2027-01-01T22:00
-- Commodities | KXPJMAEPDAYW-25DEC26 | PJM AEP-Dayton Hub average real-time power price (Week 53) - Week 53: Dec 25, 2026 - Jan 1, 2027 · All-hours real-time average ($/MWh)| 2 | 2027-01-01T22:00
-- Commodities | KXMISOINDW-25DEC26 | MISO Indiana Hub average real-time power price (Week 53) - Week 53: Dec 25, 2026 - Jan 1, 2027 · All-hours real-time average ($/MWh)| 1 | 2027-01-01T22:00
-- Commodities | KXERCOTWESTW-25DEC26 | ERCOT West Hub average real-time power price (Week 53) - Week 53: Dec 25, 2026 - Jan 1, 2027 · All-hours real-time average ($/MWh)| 3 | 2027-01-01T22:00
-- Commodities | KXERCOTNORTHW-25DEC26 | ERCOT North Hub average real-time power price (Week 53) - Week 53: Dec 25, 2026 - Jan 1, 2027 · All-hours real-time average ($/MWh)| 1 | 2027-01-01T22:00
-- Commodities | KXERCOTHOUW-25DEC26 | ERCOT Houston Hub average real-time power price (Week 53) - Week 53: Dec 25, 2026 - Jan 1, 2027 · All-hours real-time average ($/MWh)| 3 | 2027-01-01T22:00
-- Crypto | KXXRPD-27JAN0117 |  XRP price at Jan 1, 2027 at 5pm EST?
- - On Jan 1, 2027 at 5pm EST| 22 | 2027-01-01T22:05
-- Crypto | KXXRP-27JAN0117 |  XRP price range at Jan 1, 2027 at 5pm EST?  - On Jan 1, 2027 at 5pm EST| 14 | 2027-01-01T22:05
-- Crypto | KXSOLE-27JAN0117 | SOL price range on Jan 1, 2027 at 5pm EST? - On Jan 1, 2027 at 5pm EST| 11 | 2027-01-01T22:05
-- Crypto | KXSOLD-27JAN0117 | SOL price on Jan 1, 2027 at 5pm EST? - On Jan 1, 2027 at 5pm EST| 23 | 2027-01-01T22:05
-- Crypto | KXSHIBAD-27JAN0117 | Shiba Inu price on Jan 1, 2027 at 5pm EST? - On Jan 1, 2027 at 5pm EST| 1 | 2027-01-01T22:05
-- Crypto | KXSHIBA-27JAN0117 | Shiba Inu price range on Jan 1, 2027 at 5pm EST? - On Jan 1, 2027 at 5pm EST| 2 | 2027-01-01T22:05
-- Crypto | KXHYPED-27JAN0117 | HYPE price on Jan 1, 2027 at 5pm EST? - On Jan 1, 2027 at 5pm EST| 17 | 2027-01-01T22:05
-- Crypto | KXHYPE-27JAN0117 | HYPE price range on Jan 1, 2027 at 5pm EST? - On Jan 1, 2027 at 5pm EST| 5 | 2027-01-01T22:05
-- Crypto | KXETHD-27JAN0117 | ETH price on Jan 1, 2027 at 5pm EST? - On Jan 1, 2027 at 5pm EST| 17 | 2027-01-01T22:05
-- Crypto | KXETH-27JAN0117 | ETH price range on Jan 1, 2027 at 5pm EST? - On Jan 1, 2027 at 5pm EST| 11 | 2027-01-01T22:05
-- Crypto | KXDOGED-27JAN0117 | Dogecoin price  on Jan 1, 2027 at 5pm EST? - On Jan 1, 2027 at 5pm EST| 4 | 2027-01-01T22:05
-- Crypto | KXDOGE-27JAN0117 | Dogecoin price range on Jan 1, 2027 at 5pm EST? - On Jan 1, 2027 at 5pm EST| 3 | 2027-01-01T22:05
-- Crypto | KXBTCD-27JAN0117 | BTC price on Jan 1, 2027 at 5pm EST? - On Jan 1, 2027 at 5pm EST| 40 | 2027-01-01T22:05
-- Crypto | KXBTC-27JAN0117 | BTC price range on Jan 1, 2027 at 5pm EST? - On Jan 1, 2027 at 5pm EST| 40 | 2027-01-01T22:05
-- Crypto | KXBNBD-27JAN0117 | BNB price on Jan 1, 2027 at 5pm EST? - On Jan 1, 2027 at 5pm EST| 1 | 2027-01-01T22:05
-- Crypto | KXBNB-27JAN0117 | BNB price range on Jan 1, 2027 at 5pm EST? - On Jan 1, 2027 at 5pm EST| 1 | 2027-01-01T22:05
-- Climate and Weather | KXBIGGESTQUAKE-01JAN27 | What will the biggest earthquake be on Jan 1, 2027? - Worldwide on Jan 1, 2027| 10 | 2027-01-02T05:00
-- Politics | KXTRUTHSOCIALD-27JAN01 | Trump Truth Social posts on Jan 1, 2027? - On Jan 1, 2027| 2 | 2027-01-02T05:00
+- Politics | KXTRUTHSOCIALD-27JAN01 | Trump Truth Social posts on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T05:00
 - Politics | KXTRUMPENDORSEMENTS-27JAN01 | How many people will Trump endorse on Truth Social this week? (12/26-1/1) - Dec 26, 2026 to Jan 1, 2027| 3 | 2027-01-02T05:00
-- Crypto | KXBTCTHRESHOLD-01JAN27 | Where will Bitcoin end today? - 11:59 PM ET on Jan 1, 2027| 2 | 2027-01-02T05:04
-- Economics | KXCANAUTOSTEEL50-27 | 50% tariffs on Canadian autos and steel in effect? - Before Jan 2, 2027| 1 | 2027-01-02T15:00
-- Elections | KXSNAPELECTIONSWE-27JAN01 | Will Sweden announce a snap election? - Sweden snap election| 1 | 2027-01-02T15:00
+- Crypto | KXETHTHRESHOLD-01JAN27 | Where will Ethereum end today? - 11:59 PM ET on Jan 1, 2027| 1 | 2027-01-02T05:04
+- Crypto | KXBTCTHRESHOLD-01JAN27 | Where will Bitcoin end today? - 11:59 PM ET on Jan 1, 2027| 3 | 2027-01-02T05:04
+- Climate and Weather | KXRAINNYD-01JAN27 | Where will it rain on New Year's Day? - New Year's Day 2027| 25 | 2027-01-02T15:00
+- Economics | KXAAAGASCDFL-27JAN02 | Florida gas price tomorrow - On Jan 2, 2027| 1 | 2027-01-02T15:00
 - Entertainment | KXYTVIEWSHIGH-YOU27JAN | NBA YoungBoy: Highest daily view count (December 2026) - NBA YoungBoy: December 2026| 3 | 2027-01-02T15:00
-- Climate and Weather | KXSNOWNYD-01JAN27 | Where will it snow on New Year's Day? - New Year's Day 2027| 13 | 2027-01-02T15:00
-- Entertainment | KXYTVIEWSHIGH-YE27JAN | Kanye West: Highest daily view count (December 2026) - Kanye West: December 2026| 3 | 2027-01-02T15:00
-- Climate and Weather | KXRAINNYD-01JAN27 | Where will it rain on New Year's Day? - New Year's Day 2027| 22 | 2027-01-02T15:00
-- Entertainment | KXYTVIEWSHIGH-WEE27JAN | The Weeknd: Highest daily view count (December 2026) - The Weeknd: December 2026| 1 | 2027-01-02T15:00
-- Climate and Weather | KXSNOW-27JAN01 | Where will it snow on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T15:00
-- Entertainment | KXYTVIEWSHIGH-TAY27JAN | Taylor Swift: Highest daily view count (December 2026) - Taylor Swift: December 2026| 19 | 2027-01-02T15:00
-- Politics | KXPCSALAW-26DEC | When will the Protect College Sports Act become law? - S. 4668| 5 | 2027-01-02T15:00
-- Entertainment | KXYTVIEWSHIGH-TAT27JAN | Tate McRae: Highest daily view count (December 2026) - Tate McRae: December 2026| 5 | 2027-01-02T15:00
-- Politics | KXTRUMPPHOTOD-27JAN03 | Will Trump be photographed today? - 12/28-1/3| 3 | 2027-01-02T15:00
-- Entertainment | KXYTVIEWSHIGH-POS27JAN | Post Malone: Highest daily view count (December 2026) - Post Malone: December 2026| 4 | 2027-01-02T15:00
-- Politics | KXTRUMPACTD-27JAN01 | Will Trump issue a presidential action on Jan 1, 2027? - On Jan 1, 2027| 1 | 2027-01-02T15:00
 - Science and Technology | KXOPENSOURCESHARE-01JAN27 | Open-weight share of token volume for Jan 1, 2027 (Vercel) - Jan 1, 2027| 7 | 2027-01-02T15:00
-- Entertainment | KXYTVIEWSHIGH-OLI27JAN | Olivia Rodrigo: Highest daily view count (December 2026) - Olivia Rodrigo: December 2026| 5 | 2027-01-02T15:00
+- Climate and Weather | KXSNOWNYD-01JAN27 | Where will it snow on New Year's Day? - New Year's Day 2027| 13 | 2027-01-02T15:00
+- Economics | KXCANAUTOSTEEL50-27 | 50% tariffs on Canadian autos and steel in effect? - Before Jan 2, 2027| 1 | 2027-01-02T15:00
+- Entertainment | KXYTVIEWSHIGH-YE27JAN | Kanye West: Highest daily view count (December 2026) - Kanye West: December 2026| 3 | 2027-01-02T15:00
+- Climate and Weather | KXSNOW-27JAN01 | Where will it snow on Jan 1, 2027? - On Jan 1, 2027| 7 | 2027-01-02T15:00
+- Economics | KXAAAGASD-27JAN02 | US gas prices tomorrow - On Jan 2, 2027| 7 | 2027-01-02T15:00
+- Entertainment | KXYTVIEWSHIGH-WEE27JAN | The Weeknd: Highest daily view count (December 2026) - The Weeknd: December 2026| 1 | 2027-01-02T15:00
+- Politics | KXPCSALAW-26DEC | When will the Protect College Sports Act become law? - S. 4668| 5 | 2027-01-02T15:00
+- Entertainment | KXYTVIEWSHIGH-TAY27JAN | Taylor Swift: Highest daily view count (December 2026) - Taylor Swift: December 2026| 19 | 2027-01-02T15:00
+- Politics | KXTRUMPPHOTOD-27JAN03 | Will Trump be photographed today? - 12/28-1/3| 3 | 2027-01-02T15:00
+- Entertainment | KXYTVIEWSHIGH-TAT27JAN | Tate McRae: Highest daily view count (December 2026) - Tate McRae: December 2026| 5 | 2027-01-02T15:00
+- Politics | KXTRUMPACTD-27JAN01 | Will Trump issue a presidential action on Jan 1, 2027? - On Jan 1, 2027| 1 | 2027-01-02T15:00
+- Entertainment | KXYTVIEWSHIGH-POS27JAN | Post Malone: Highest daily view count (December 2026) - Post Malone: December 2026| 4 | 2027-01-02T15:00
 - Politics | KXEOWEEK-26DEC19 | How many Executive Orders will Trump sign this week? (12/13 - 12/19) - Dec 13, 2026 to Dec 19, 2026| 4 | 2027-01-02T15:00
-- Entertainment | KXYTVIEWSHIGH-MOR27JAN | Morgan Wallen: Highest daily view count (December 2026) - Morgan Wallen: December 2026| 5 | 2027-01-02T15:00
+- Entertainment | KXYTVIEWSHIGH-OLI27JAN | Olivia Rodrigo: Highest daily view count (December 2026) - Olivia Rodrigo: December 2026| 6 | 2027-01-02T15:00
 - Politics | KXTRUMPGOLFM-26DEC31 | How many days will Trump golf in Dec 2026? - In Dec 2026| 2 | 2027-01-02T15:00
-- Entertainment | KXYTVIEWSHIGH-KEN27JAN | Kendrick Lamar: Highest daily view count (December 2026) - Kendrick Lamar: December 2026| 1 | 2027-01-02T15:00
+- Entertainment | KXYTVIEWSHIGH-MOR27JAN | Morgan Wallen: Highest daily view count (December 2026) - Morgan Wallen: December 2026| 6 | 2027-01-02T15:00
 - Politics | KXUNNOSG-27JAN02 | Will the UN start 2027 without a Secretary-General? - Confirmation before Jan 2, 2027| 1 | 2027-01-02T15:00
-- Entertainment | KXYTVIEWSHIGH-KAT27JAN | KATSEYE: Highest daily view count (December 2026) - KATSEYE: December 2026| 4 | 2027-01-02T15:00
+- Entertainment | KXYTVIEWSHIGH-KEN27JAN | Kendrick Lamar: Highest daily view count (December 2026) - Kendrick Lamar: December 2026| 1 | 2027-01-02T15:00
 - Politics | KXSNAPUK-27JAN01 | UK snap election announced? - Before Jan 2, 2028| 1 | 2027-01-02T15:00
-- Entertainment | KXYTVIEWSHIGH-JUS27JAN | Justin Bieber: Highest daily view count (December 2026) - Justin Bieber: December 2026| 1 | 2027-01-02T15:00
-- Politics | KXSNAPELECTIONTUR-27JAN01 | Will Turkey announce a snap election before Jan 2, 2027? - Before Jan 2, 2027| 1 | 2027-01-02T15:00
-- Entertainment | KXYTVIEWSHIGH-FUT27JAN | Future: Highest daily view count (December 2026) - Future: December 2026| 6 | 2027-01-02T15:00
+- Entertainment | KXYTVIEWSHIGH-KAT27JAN | KATSEYE: Highest daily view count (December 2026) - KATSEYE: December 2026| 4 | 2027-01-02T15:00
 - Politics | KXSNAPELECTIONFR | When will France announce a snap election? - Before Jan 2, 2027| 1 | 2027-01-02T15:00
+- Entertainment | KXYTVIEWSHIGH-JUS27JAN | Justin Bieber: Highest daily view count (December 2026) - Justin Bieber: December 2026| 1 | 2027-01-02T15:00
+- Entertainment | KXYTVIEWSHIGH-FUT27JAN | Future: Highest daily view count (December 2026) - Future: December 2026| 6 | 2027-01-02T15:00
 - Entertainment | KXYTVIEWSHIGH-FUE27JAN | Fuerza Regida: Highest daily view count (December 2026) - Fuerza Regida: December 2026| 2 | 2027-01-02T15:00
 - Entertainment | KXYTVIEWSHIGH-BAD27JAN | Bad Bunny: Highest daily view count (December 2026) - Bad Bunny: December 2026| 1 | 2027-01-02T15:00
 - Entertainment | KXYTVIEWSHIGH-ARI27JAN | Ariana Grande: Highest daily view count (December 2026) - Ariana Grande: December 2026| 3 | 2027-01-02T15:00
-- Climate and Weather | KXLOWTSFO-27JAN01 | Lowest temperature in San Francisco on Jan 1, 2027? - On Jan 1, 2027| 2 | 2027-01-02T20:00
-- Climate and Weather | KXLOWTSEA-27JAN01 | Lowest temperature in Seattle on Jan 1, 2027? - On Jan 1, 2027| 1 | 2027-01-02T20:00
+- Politics | KXTRUMPAPPROVE-27JAN02 | Trump's RCP approval average on Jan 2, 2027? - On Jan 2, 2027| 2 | 2027-01-02T17:59
+- Climate and Weather | KXLOWTSFO-27JAN01 | Lowest temperature in San Francisco on Jan 1, 2027? - On Jan 1, 2027| 3 | 2027-01-02T20:00
+- Climate and Weather | KXLOWTSEA-27JAN01 | Lowest temperature in Seattle on Jan 1, 2027? - On Jan 1, 2027| 3 | 2027-01-02T20:00
 - Climate and Weather | KXLOWTSAN-27JAN01 | Lowest temperature in San Diego on Jan 1, 2027? - On Jan 1, 2027| 3 | 2027-01-02T20:00
 - Climate and Weather | KXLOWTLV-27JAN01 | Lowest temperature in Las Vegas on Jan 1, 2027? - On Jan 1, 2027| 3 | 2027-01-02T20:00
-- Climate and Weather | KXLOWTLAX-27JAN01 | Lowest temperature in Los Angeles on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
-- Climate and Weather | KXHIGHTSFO-27JAN01 | Highest temperature in San Francisco on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
+- Climate and Weather | KXLOWTLAX-27JAN01 | Lowest temperature in Los Angeles on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
+- Climate and Weather | KXHIGHTSFO-27JAN01 | Highest temperature in San Francisco on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
 - Climate and Weather | KXHIGHTSEA-27JAN01 | Highest temperature in Seattle on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
-- Climate and Weather | KXHIGHTSAN-27JAN01 | Highest temperature in San Diego on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
+- Climate and Weather | KXHIGHTSAN-27JAN01 | Highest temperature in San Diego on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
 - Climate and Weather | KXHIGHTLV-27JAN01 | Highest temperature in Las Vegas on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
 - Climate and Weather | KXHIGHLAX-27JAN01 | Highest temperature in Los Angeles on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
-- Climate and Weather | KXLOWTPHX-27JAN01 | Lowest temperature in Phoenix on Jan 1, 2027? - On Jan 1, 2027| 2 | 2027-01-02T20:00
-- Climate and Weather | KXLOWTDEN-27JAN01 | Lowest temperature in Denver on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
+- Climate and Weather | KXLOWTPHX-27JAN01 | Lowest temperature in Phoenix on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
+- Climate and Weather | KXLOWTDEN-27JAN01 | Lowest temperature in Denver on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
 - Climate and Weather | KXHIGHTPHX-27JAN01 | Highest temperature in Phoenix on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
 - Climate and Weather | KXHIGHDEN-27JAN01 | Highest temperature in Denver on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
-- Climate and Weather | KXLOWTSATX-27JAN01 | Lowest temperature in San Antonio on Jan 1, 2027? - On Jan 1, 2027| 3 | 2027-01-02T20:00
-- Climate and Weather | KXLOWTOKC-27JAN01 | Lowest temperature in Oklahoma City on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
+- Climate and Weather | KXLOWTSATX-27JAN01 | Lowest temperature in San Antonio on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
+- Climate and Weather | KXLOWTOKC-27JAN01 | Lowest temperature in Oklahoma City on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
 - Climate and Weather | KXLOWTNOLA-27JAN01 | Lowest temperature in New Orleans on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
 - Climate and Weather | KXLOWTMIN-27JAN01 | Lowest temperature in Minneapolis on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
-- Climate and Weather | KXLOWTHOU-27JAN01 | Lowest temperature in Houston on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
+- Climate and Weather | KXLOWTHOU-27JAN01 | Lowest temperature in Houston on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
 - Climate and Weather | KXLOWTDAL-27JAN01 | Lowest temperature in Dallas on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
-- Climate and Weather | KXLOWTCHI-27JAN01 | Lowest temperature in Chicago on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
+- Climate and Weather | KXLOWTCHI-27JAN01 | Lowest temperature in Chicago on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
 - Climate and Weather | KXLOWTAUS-27JAN01 | Lowest temperature in Austin on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
-- Climate and Weather | KXHIGHTSATX-27JAN01 | Highest temperature in San Antonio on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
+- Climate and Weather | KXHIGHTSATX-27JAN01 | Highest temperature in San Antonio on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
 - Climate and Weather | KXHIGHTOKC-27JAN01 | Highest temperature in Oklahoma City on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
-- Climate and Weather | KXHIGHTNOLA-27JAN01 | Highest temperature in New Orleans on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
-- Climate and Weather | KXHIGHTMIN-27JAN01 | Highest temperature in Minneapolis on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
-- Climate and Weather | KXHIGHTHOU-27JAN01 | Highest temperature in Houston on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
-- Climate and Weather | KXHIGHTDAL-27JAN01 | Highest temperature in Dallas on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
+- Climate and Weather | KXHIGHTNOLA-27JAN01 | Highest temperature in New Orleans on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
+- Climate and Weather | KXHIGHTMIN-27JAN01 | Highest temperature in Minneapolis on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
+- Climate and Weather | KXHIGHTHOU-27JAN01 | Highest temperature in Houston on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
+- Climate and Weather | KXHIGHTDAL-27JAN01 | Highest temperature in Dallas on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
 - Climate and Weather | KXHIGHCHI-27JAN01 | Highest temperature in Chicago on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
-- Climate and Weather | KXHIGHAUS-27JAN01 | Highest temperature in Austin on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
+- Climate and Weather | KXHIGHAUS-27JAN01 | Highest temperature in Austin on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
+- Climate and Weather | KXLOWTWPB-27JAN01 | Lowest temperature in West Palm Beach on Jan 1, 2027? - On Jan 1, 2027| 1 | 2027-01-02T20:00
 - Climate and Weather | KXLOWTTTN-27JAN01 | Lowest temperature in Trenton on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
 - Climate and Weather | KXLOWTTPA-27JAN01 | Lowest temperature in Tampa on Jan 1, 2027? - On Jan 1, 2027| 1 | 2027-01-02T20:00
-- Climate and Weather | KXLOWTSDF-27JAN01 | Lowest temperature in Louisville on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
-- Climate and Weather | KXLOWTPHIL-27JAN01 | Lowest temperature in Philadelphia on Jan 1, 2027? - On Jan 1, 2027| 3 | 2027-01-02T20:00
-- Climate and Weather | KXLOWTNYC-27JAN01 | Lowest temperature in New York City on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
+- Climate and Weather | KXLOWTSDF-27JAN01 | Lowest temperature in Louisville on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
+- Climate and Weather | KXLOWTPHIL-27JAN01 | Lowest temperature in Philadelphia on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
+- Climate and Weather | KXLOWTORL-27JAN01 | Lowest temperature in Orlando on Jan 1, 2027? - On Jan 1, 2027| 1 | 2027-01-02T20:00
+- Climate and Weather | KXLOWTNYC-27JAN01 | Lowest temperature in New York City on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
 - Climate and Weather | KXLOWTMIA-27JAN01 | Lowest temperature in Miami on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
 - Climate and Weather | KXLOWTEWR-27JAN01 | Lowest temperature in Newark on Jan 1, 2027? - On Jan 1, 2027| 3 | 2027-01-02T20:00
 - Climate and Weather | KXLOWTDC-27JAN01 | Lowest temperature in Washington DC on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
-- Climate and Weather | KXLOWTBOS-27JAN01 | Lowest temperature in Boston on Jan 1, 2027? - On Jan 1, 2027| 2 | 2027-01-02T20:00
+- Climate and Weather | KXLOWTBOS-27JAN01 | Lowest temperature in Boston on Jan 1, 2027? - On Jan 1, 2027| 3 | 2027-01-02T20:00
 - Climate and Weather | KXLOWTATL-27JAN01 | Lowest temperature in Atlanta on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
 - Climate and Weather | KXHIGHTTTN-27JAN01 | Highest temperature in Trenton on Jan 1, 2027? - On Jan 1, 2027| 2 | 2027-01-02T20:00
-- Climate and Weather | KXHIGHTSDF-27JAN01 | Highest temperature in Louisville on Jan 1, 2027? - On Jan 1, 2027| 3 | 2027-01-02T20:00
+- Climate and Weather | KXHIGHTSDF-27JAN01 | Highest temperature in Louisville on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
+- Climate and Weather | KXHIGHTORL-27JAN01 | Highest temperature in Orlando on Jan 1, 2027? - On Jan 1, 2027| 1 | 2027-01-02T20:00
+- Climate and Weather | KXHIGHTEWR-27JAN01 | Highest temperature in Newark on Jan 1, 2027? - On Jan 1, 2027| 2 | 2027-01-02T20:00
 - Climate and Weather | KXHIGHTDC-27JAN01 | Highest temperature in Washington DC on Jan 1, 2027? - On Jan 1, 2027| 4 | 2027-01-02T20:00
 - Climate and Weather | KXHIGHTBOS-27JAN01 | Highest temperature in Boston on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
+- Climate and Weather | KXHIGHTATL-27JAN01 | Highest temperature in Atlanta on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
+- Climate and Weather | KXHIGHPHIL-27JAN01 | Highest temperature in Philadelphia on Jan 1, 2027? - On Jan 1, 2027| 5 | 2027-01-02T20:00
+- Climate and Weather | KXHIGHNY-27JAN01 | Highest temperature in New York City on Jan 1, 2027? - On Jan 1, 2027| 6 | 2027-01-02T20:00
 - Politics | KXTRUTHSOCIAL-27JAN02 | Trump Truth Social posts this week? (12/27-1/2) - Dec 27, 2026 to Jan 2, 2027| 7 | 2027-01-03T05:00
 - Politics | KXTRUMPNOMNUM-26DEC27 | How many nominations will Trump send to the Senate this week? (12/27-1/2) - 12/27-1/2| 5 | 2027-01-03T05:00
 - Politics | KXTRUMPACT-26DEC27 | How many presidential actions will Trump take this week? (12/27-1/2) - 12/27-1/2| 1 | 2027-01-03T05:00
@@ -125,88 +97,102 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Science and Technology | KXOPENVREQ-02JAN27 | OpenAI’s share of requests for Jan 2, 2027 (Vercel) - Jan 2, 2027| 2 | 2027-01-03T15:00
 - Science and Technology | KXMOONVSPEND-02JAN27 | Moonshot AI’s share of spend for Jan 2, 2027 (Vercel) - Jan 2, 2027| 2 | 2027-01-03T15:00
 - Science and Technology | KXGOOGVSPEND-02JAN27 | Google’s share of spend for Jan 2, 2027 (Vercel) - Jan 2, 2027| 4 | 2027-01-03T15:00
-- Science and Technology | KXGOOGVREQ-02JAN27 | Google’s share of requests for Jan 2, 2027 (Vercel) - Jan 2, 2027| 2 | 2027-01-03T15:00
+- Science and Technology | KXGOOGVREQ-02JAN27 | Google’s share of requests for Jan 2, 2027 (Vercel) - Jan 2, 2027| 3 | 2027-01-03T15:00
 - Science and Technology | KXDEEPVREQ-02JAN27 | DeepSeek’s share of requests for Jan 2, 2027 (Vercel) - Jan 2, 2027| 2 | 2027-01-03T15:00
-- Science and Technology | KXANTHVSPEND-02JAN27 | Anthropic’s share of spend for Jan 2, 2027 (Vercel) - Jan 2, 2027| 6 | 2027-01-03T15:00
+- Science and Technology | KXANTHVSPEND-02JAN27 | Anthropic’s share of spend for Jan 2, 2027 (Vercel) - Jan 2, 2027| 7 | 2027-01-03T15:00
 - Science and Technology | KXANTHVREQ-02JAN27 | Anthropic’s share of requests for Jan 2, 2027 (Vercel) - Jan 2, 2027| 1 | 2027-01-03T15:00
 - Entertainment | KXCCCOUNT-03JAN27YCSE | How many awards will You Can See Everything win at the 32nd Critics Choice Awards? - 32nd Critics Choice Awards · You Can See Everything| 2 | 2027-01-03T15:00
+- Politics | KXTRUMPGOLFD-27JAN01 | When will Trump golf this weekend? (1/1-1/3) - 1/1-1/3| 4 | 2027-01-03T15:00
 - Entertainment | KXCCCOUNT-03JAN27WHN | How many awards will Wild Horse Nine win at the 32nd Critics Choice Awards? - 32nd Critics Choice Awards · Wild Horse Nine| 2 | 2027-01-03T15:00
-- Politics | KXTRUMPGOLFD-27JAN01 | When will Trump golf this weekend? (1/1-1/3) - 1/1-1/3| 2 | 2027-01-03T15:00
+- Politics | KXHVOTEHEGSETHIMPEACH-NOV26 | Which Representatives will vote to impeach Pete Hegseth? - Before Jan 3, 2027| 10 | 2027-01-03T15:00
 - Entertainment | KXCCCOUNT-03JAN27PHM | How many awards will Project Hail Mary win at the 32nd Critics Choice Awards? - 32nd Critics Choice Awards · Project Hail Mary| 1 | 2027-01-03T15:00
-- Politics | KXHVOTEHEGSETHIMPEACH-NOV26 | Which Representatives will vote to impeach Pete Hegseth? - Before Jan 3, 2027| 9 | 2027-01-03T15:00
-- Entertainment | KXCCCOUNT-03JAN27ODY | How many awards will The Odyssey win at the 32nd Critics Choice Awards? - 32nd Critics Choice Awards · The Odyssey| 5 | 2027-01-03T15:00
 - Politics | KXHEGSETHIMPEACHVOTES-26NOV06 | How many House members will vote to impeach Pete Hegseth? - Before Jan 3, 2027| 7 | 2027-01-03T15:00
-- Entertainment | KXCCCOUNT-03JAN27LBN | How many awards will La Bola Negra win at the 32nd Critics Choice Awards? - 32nd Critics Choice Awards · La Bola Negra| 2 | 2027-01-03T15:00
+- Entertainment | KXCCCOUNT-03JAN27ODY | How many awards will The Odyssey win at the 32nd Critics Choice Awards? - 32nd Critics Choice Awards · The Odyssey| 5 | 2027-01-03T15:00
 - Politics | KXGOHMERTCONF-26DEC02 | Will the Senate confirm Louie Gohmert as U.S. attorney? - Before Jan 3, 2027| 1 | 2027-01-03T15:00
-- Entertainment | KXCCCOUNT-03JAN27INV | How many awards will The Invite win at the 32nd Critics Choice Awards? - 32nd Critics Choice Awards · The Invite| 2 | 2027-01-03T15:00
+- Entertainment | KXCCCOUNT-03JAN27LBN | How many awards will La Bola Negra win at the 32nd Critics Choice Awards? - 32nd Critics Choice Awards · La Bola Negra| 2 | 2027-01-03T15:00
 - Politics | KXCONFIRMUELAND-26NOV18 | Will Eric Ueland be confirmed as U.S. Comptroller General? - Before July 2027| 1 | 2027-01-03T15:00
-- Entertainment | KXCCCOUNT-03JAN27DUN | How many awards will Dune: Part Three win at the 32nd Critics Choice Awards? - 32nd Critics Choice Awards · Dune: Part Three| 3 | 2027-01-03T15:00
+- Entertainment | KXCCCOUNT-03JAN27INV | How many awards will The Invite win at the 32nd Critics Choice Awards? - 32nd Critics Choice Awards · The Invite| 2 | 2027-01-03T15:00
 - Politics | KXCONFIRMDAVIES-26NOV23 | Will Kirsten Davies be confirmed as National Cyber Director? - Before 2028| 1 | 2027-01-03T15:00
-- Entertainment | KXCCCOUNT-03JAN27DEB | How many awards will The Debut win at the 32nd Critics Choice Awards? - 32nd Critics Choice Awards · The Debut| 3 | 2027-01-03T15:00
+- Entertainment | KXCCCOUNT-03JAN27DUN | How many awards will Dune: Part Three win at the 32nd Critics Choice Awards? - 32nd Critics Choice Awards · Dune: Part Three| 3 | 2027-01-03T15:00
 - Politics | KXSTEVENSPOSTS-27 | Will Haley Stevens lose a committee assignment or her ranking post? - Before Jan 3, 2027| 1 | 2027-01-03T15:00
+- Entertainment | KXCCCOUNT-03JAN27DEB | How many awards will The Debut win at the 32nd Critics Choice Awards? - 32nd Critics Choice Awards · The Debut| 3 | 2027-01-03T15:00
 - Politics | KXSTEVENSCAUCUS-27JAN | Will Haley Stevens leave the House Democratic Caucus? - Before Jan 3, 2027| 1 | 2027-01-03T15:00
 - Politics | KXARMAHOUSEVOTE-26NOV | Will the House vote on the American Reserve Modernization Act? - Before Jan 3, 2027| 1 | 2027-01-03T15:00
 - Entertainment | KXBWAYATTENDANCEW-27JAN03 | Broadway total attendance · week ending Jan 3, 2027 - Week ending January 3, 2027| 3 | 2027-01-04T04:59
 - Economics | KXCBDISRAEL-27JAN04 | Bank of Israel rate decision in January - Jan 4, 2027 meeting| 4 | 2027-01-04T14:00
+- Economics | KXTSAD-27JAN01 | TSA passenger screenings on Jan 1, 2027 - January 01, 2027| 1 | 2027-01-04T14:30
 - Science and Technology | KXOPENSOURCESHAREOR-27JAN04 | Open source token share Dec 28, 2026–Jan 3, 2027 (OpenRouter) - Week of Dec 28, 2026 (UTC)| 3 | 2027-01-04T15:00
 - Science and Technology | KXOPENSHARE-27JAN04 | OpenAI market share this week (OpenRouter) - Week of Dec 28, 2026| 9 | 2027-01-04T15:00
-- Science and Technology | KXGOOGSHARE-27JAN04 | Google market share this week (OpenRouter) - Week of Dec 28, 2026| 8 | 2027-01-04T15:00
+- Science and Technology | KXGOOGSHARE-27JAN04 | Google market share this week (OpenRouter) - Week of Dec 28, 2026| 9 | 2027-01-04T15:00
 - Science and Technology | KXDEEPSHARE-27JAN04 | DeepSeek market share this week (OpenRouter) - Week of Dec 28, 2026| 9 | 2027-01-04T15:00
 - Science and Technology | KXANTHSHARE-27JAN04 | Anthropic market share this week (OpenRouter) - Week of Dec 28, 2026| 9 | 2027-01-04T15:00
-- Entertainment | KXRT-PEN | Pendulum · Rotten Tomatoes score - Pendulum| 21 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-YEEZY26DEC31 | Kanye West Streams in 2026 - Kanye West: January 01 - December 31, 2026| 3 | 2027-01-04T15:00
+- Entertainment | KXRT-PEN | Pendulum · Rotten Tomatoes score - Pendulum| 22 | 2027-01-04T15:00
 - Politics | KXTRUMPPHOTO-27JAN03 | How many days will Trump be photographed this week? (12/28-1/3) - Dec 28, 2026 to Jan 3, 2027| 5 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-WEEKND26DEC31 | The Weeknd Streams in 2026 - The Weeknd: January 01 - December 31, 2026| 1 | 2027-01-04T15:00
 - Politics | KXSNAPRESTRICT-27 | Will SNAP benefit restrictions become law? - Before Jan 4, 2027| 1 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-TT2P26DEC31 | Tito Double P Streams in 2026 - Tito Double P: January 01 - December 31, 2026| 9 | 2027-01-04T15:00
 - Politics | KXSAVEACT-27 | Will the SAVE Act become law? - Before Jan 4, 2027| 1 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-TSCOTT26DEC31 | Travis Scott Streams in 2026 - Travis Scott: January 01 - December 31, 2026| 6 | 2027-01-04T15:00
 - Politics | KXPATIENTSMONOPOLIES-27 | Will a bill curbing pharmaceutical monopolies become law? - Before Jan 4, 2027| 1 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-TCREATE26DEC31 | Tyler, The Creator Streams in 2026 - Tyler, The Creator: January 01 - December 31, 2026| 9 | 2027-01-04T15:00
 - Politics | KXJONESACTREPEAL-27 | Will the Jones Act be repealed? - Before Jan 4, 2027| 1 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-SZA26DEC31 | SZA Streams in 2026 - SZA: January 01 - December 31, 2026| 4 | 2027-01-04T15:00
 - Politics | KXDRAINTHESWAMP-27 | Will the Drain the Swamp Act become law? - Before Jan 4, 2027| 1 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-SWIFT26DEC31 | Taylor Swift Streams in 2026 - Taylor Swift: January 01 - December 31, 2026| 15 | 2027-01-04T15:00
 - Politics | KXCONCEALEDRECIPROCITY-27 | Will national concealed carry reciprocity become law? - Before Jan 4, 2027| 1 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-STYLES26DEC31 | Harry Styles Streams in 2026 - Harry Styles: January 01 - December 31, 2026| 5 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-SCARP26DEC31 | Sabrina Carpenter Streams in 2026 - Sabrina Carpenter: January 01 - December 31, 2026| 6 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-RIRI26DEC31 | Rihanna Streams in 2026 - Rihanna: January 01 - December 31, 2026| 1 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-RFUSOL26DEC31 | RÜFÜS DU SOL Streams in 2026 - RÜFÜS DU SOL: January 01 - December 31, 2026| 6 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-RAMPA26DEC31 | Rampa Streams in 2026 - Rampa: January 01 - December 31, 2026| 10 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-POSTY26DEC31 | Post Malone Streams in 2026 - Post Malone: January 01 - December 31, 2026| 5 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-PLUMA26DEC31 | Peso Pluma Streams in 2026 - Peso Pluma: January 01 - December 31, 2026| 10 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-PEGGYG26DEC31 | Peggy Gou Streams in 2026 - Peggy Gou: January 01 - December 31, 2026| 4 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-PAWSA26DEC31 | PAWSA Streams in 2026 - PAWSA: January 01 - December 31, 2026| 1 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-ODEAN26DEC31 | Olivia Dean Streams in 2026 - Olivia Dean: January 01 - December 31, 2026| 6 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-ODDMOB26DEC31 | Odd Mob Streams in 2026 - Odd Mob: January 01 - December 31, 2026| 20 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-OCEAN26DEC31 | Frank Ocean Streams in 2026 - Frank Ocean: January 01 - December 31, 2026| 5 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-NOIZU26DEC31 | Noizu Streams in 2026 - Noizu: January 01 - December 31, 2026| 4 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-NIMINO26DEC31 | nimino Streams in 2026 - nimino: January 01 - December 31, 2026| 1 | 2027-01-04T15:00
-- Entertainment | KXARTISTSTREAMSY-NBAYB26DEC31 | YoungBoy Never Broke Again Streams in 2026 - YoungBoy Never Broke Again: January 01 - December 31, 2026| 7 | 2027-01-04T15:00
 - Financials | KXINXEVENT-04JAN271015 | S&P 500 at 10:15am ET · US construction spending - Jan 4, 2027 at 10:15am ET| 1 | 2027-01-04T15:14
+- Commodities | KXNATGASD-27JAN0417 | Natural gas price on Jan 4, 2027 at 5:00 PM EST? - Jan 4, 2027 at 5:00 PM EST| 1 | 2027-01-04T22:00
+- Commodities | KXGOLDD-27JAN0417 | Gold price on Jan 4, 2027 at 5:00 PM EST? - Jan 4, 2027 at 5:00 PM EST| 6 | 2027-01-04T22:00
+- Commodities | KXCOPPERD-27JAN0417 | Copper price on Jan 4, 2027 at 5:00 PM EST? - Jan 4, 2027 at 5:00 PM EST| 2 | 2027-01-04T22:00
+- Commodities | KXBRENTD-27JAN0417 | Crude oil (Brent) price on Jan 4, 2027 at 5:00 PM EST? - Jan 4, 2027 at 5:00 PM EST| 3 | 2027-01-04T22:00
 - Commodities | KXWTI-27JAN0418 | Oil Price (WTI) on Jan 4, 2027? - Jan 4, 2027| 20 | 2027-01-04T23:30
 - Economics | KXCREDITC-27JAN05 | SOFR at end of Q4 2026 - EOQ4 2026| 7 | 2027-01-05T12:55
 - Elections | KXUNSEC-27JAN | Who will be the next UN Secretary-General? - In 2027| 18 | 2027-01-05T15:00
-- Economics | KXISMPMI-26DEC | ISM Manufacturing PMI in December - In Dec 2026| 7 | 2027-01-05T15:00
 - Science and Technology | KXGOOGVSPEND-04JAN27 | Google’s share of spend for Jan 4, 2027 (Vercel) - Jan 4, 2027| 1 | 2027-01-05T15:00
+- Science and Technology | KXGOOGVREQ-04JAN27 | Google’s share of requests for Jan 4, 2027 (Vercel) - Jan 4, 2027| 1 | 2027-01-05T15:00
+- Entertainment | KXSTEAMTOPSELLER-27JAN05 | Steam: Weekly Top Seller - Dec 29, 2026 - Jan 5, 2027| 3 | 2027-01-05T15:00
+- Entertainment | KXNETFLIXTOPVIEWSTV-27JAN04 | How many views will the #1 Show on Netflix have this week? - The chart published on Jan 5, 2027| 11 | 2027-01-05T15:00
+- Entertainment | KXNETFLIXTOPVIEWSMOVIE-27JAN04 | How many views will the #1 Movie on Netflix have this week? - The chart published on Jan 5, 2027| 7 | 2027-01-05T15:00
+- Entertainment | KXNETFLIXRANKSHOWRUNNERUP-27JAN04 | #2 US Netflix Show this week? - The chart published on Jan 5, 2027| 5 | 2027-01-05T15:00
+- Entertainment | KXNETFLIXRANKSHOWGLOBAL-27JAN04 | Top Global Netflix Show this week? - The chart published on Jan 5, 2027| 2 | 2027-01-05T15:00
+- Entertainment | KXNETFLIXRANKSHOWGLOBAL2-27JAN04 | #2 Global Netflix Show this week? - The chart published on Jan 5, 2027| 6 | 2027-01-05T15:00
+- Entertainment | KXNETFLIXRANKSHOW-27JAN04 | Top US Netflix Show this week? - The chart published on Jan 5, 2027| 6 | 2027-01-05T15:00
+- Entertainment | KXNETFLIXRANKMOVIERUNNERUP-27JAN04 | #2 US Netflix Movie this week? - The chart published on Jan 5, 2027| 4 | 2027-01-05T15:00
+- Entertainment | KXNETFLIXRANKMOVIEGLOBAL-27JAN04 | Top Global Netflix Movie this week? - The chart published on Jan 5, 2027| 5 | 2027-01-05T15:00
+- Entertainment | KXNETFLIXRANKMOVIEGLOBAL2-27JAN04 | #2 Global Netflix Movie this week? - The chart published on Jan 5, 2027| 5 | 2027-01-05T15:00
+- Entertainment | KXNETFLIXRANKMOVIE-27JAN04 | Top US Netflix Movie this week? - The chart published on Jan 5, 2027| 8 | 2027-01-05T15:00
 - Economics | KXTECHLAYOFF-26NOV | Tech layoff rate in November - In Nov 2026| 3 | 2027-01-05T16:05
+- Entertainment | KXBBSINGLE-27JAN09UND | "Underneath the Tree" · Billboard Hot 100 rank (Jan 9, 2027) - Underneath the Tree | Jan 9, 2027| 8 | 2027-01-05T18:00
+- Entertainment | KXBBSINGLE-27JAN09THE | "The Christmas Song" · Billboard Hot 100 rank (Jan 9, 2027) - The Christmas Song | Jan 9, 2027| 7 | 2027-01-05T18:00
+- Entertainment | KXBBSINGLE-27JAN09SLE | "Sleigh Ride" · Billboard Hot 100 rank (Jan 9, 2027) - Sleigh Ride | Jan 9, 2027| 10 | 2027-01-05T18:00
+- Entertainment | KXBBSINGLE-27JAN09SAN | "Santa Tell Me" · Billboard Hot 100 rank (Jan 9, 2027) - Santa Tell Me | Jan 9, 2027| 11 | 2027-01-05T18:00
+- Entertainment | KXBBSINGLE-27JAN09ROC | "Rockin' Around The Christmas Tree" · Billboard Hot 100 rank (Jan 9, 2027) - Rockin' Around The Christmas Tree | Jan 9, 2027| 7 | 2027-01-05T18:00
+- Entertainment | KXBBSINGLE-27JAN09LAS | "Last Christmas" · Billboard Hot 100 rank (Jan 9, 2027) - Last Christmas | Jan 9, 2027| 7 | 2027-01-05T18:00
+- Entertainment | KXBBSINGLE-27JAN09JIN | "Jingle Bell Rock" · Billboard Hot 100 rank (Jan 9, 2027) - Jingle Bell Rock | Jan 9, 2027| 9 | 2027-01-05T18:00
+- Entertainment | KXBBSINGLE-27JAN09ITS | "It's The Most Wonderful Time Of The Year" · Billboard Hot 100 rank (Jan 9, 2027) - It's The Most Wonderful Time Of The Year | Jan 9, 2027| 11 | 2027-01-05T18:00
+- Entertainment | KXBBSINGLE-27JAN09FEL | "Feliz Navidad" · Billboard Hot 100 rank (Jan 9, 2027) - Feliz Navidad | Jan 9, 2027| 9 | 2027-01-05T18:00
+- Entertainment | KXBBSINGLE-27JAN09ALL | "All I Want for Christmas Is You" · Billboard Hot 100 rank (Jan 9, 2027) - All I Want for Christmas Is You | Jan 9, 2027| 11 | 2027-01-05T18:00
+- Entertainment | KXNETFLIXMXSHOW-27JAN03 | #1 Netflix show in Mexico · Dec 28, 2026 to Jan 3, 2027? - Week of Dec 28, 2026 to Jan 3, 2027| 2 | 2027-01-05T20:00
+- Entertainment | KXNETFLIXMXMOVIE-27JAN03 | #1 Netflix movie in Mexico · Dec 28, 2026 to Jan 3, 2027? - Week of Dec 28, 2026 to Jan 3, 2027| 1 | 2027-01-05T20:00
+- Entertainment | KXNETFLIXHKSHOW-27JAN03 | #1 Netflix show in Hong Kong · Dec 28, 2026 to Jan 3, 2027? - Week of Dec 28, 2026 to Jan 3, 2027| 1 | 2027-01-05T20:00
+- Entertainment | KXNETFLIXHKMOVIE-27JAN03 | #1 Netflix movie in Hong Kong · Dec 28, 2026 to Jan 3, 2027? - Week of Dec 28, 2026 to Jan 3, 2027| 2 | 2027-01-05T20:00
 - Politics | KXSUEZWEEKLY-27JAN03 | Traffic through the Suez Canal? (12/28 - 1/3) - 12/28 - 1/3| 11 | 2027-01-05T21:00
 - Politics | KXPANAMAWEEKLY-27JAN03 | Traffic through the Panama Canal? (12/28 - 1/3) - 12/28 - 1/3| 11 | 2027-01-05T21:00
-- Politics | KXMALACCAWEEKLY-27JAN03 | Traffic through the Malacca Strait? (12/28 - 1/3) - 12/28 - 1/3| 2 | 2027-01-05T21:00
+- Politics | KXMALACCAWEEKLY-27JAN03 | Traffic through the Malacca Strait? (12/28 - 1/3) - 12/28 - 1/3| 3 | 2027-01-05T21:00
 - Politics | KXHORMUZWEEKLY-27JAN03 | Traffic through the Strait of Hormuz? (12/28 - 1/3) - 12/28 - 1/3| 18 | 2027-01-05T21:00
 - Politics | KXHORMUZPEAK-27JAN03 | Peak traffic through the Strait of Hormuz? (12/28 - 1/3) - 12/28 - 1/3| 9 | 2027-01-05T21:00
 - Politics | KXHORMUZMAX-27JAN03 | Peak Strait of Hormuz traffic day? (12/28 - 1/3) - 12/28 - 1/3| 7 | 2027-01-05T21:00
-- Politics | KXBOSPORUSWEEKLY-27JAN03 | Traffic through the Bosporus Strait? (12/28 - 1/3) - 12/28 - 1/3| 1 | 2027-01-05T21:00
+- Politics | KXBOSPORUSWEEKLY-27JAN03 | Traffic through the Bosporus Strait? (12/28 - 1/3) - 12/28 - 1/3| 2 | 2027-01-05T21:00
 - Politics | KXBABELMANDEBWEEKLY-27JAN03 | Traffic through the Bab el-Mandeb Strait? (12/28 - 1/3) - 12/28 - 1/3| 12 | 2027-01-05T21:00
+- Commodities | KXWTI-27JAN0518 | Oil Price (WTI) on Jan 5, 2027? - Jan 5, 2027| 2 | 2027-01-05T23:30
 - Financials | KXAUDUSDEVENT-05JAN272030 | AUD/USD at 8:30pm ET · Australia CPI - Jan 5, 2027 · Australia CPI · 8:30pm ET| 2 | 2027-01-06T01:30
 - Economics | KXADP-26DEC | ADP employment change in Dec 2026? - In Dec 2026| 5 | 2027-01-06T15:00
 - Financials | KXHOLIDAYONLINE-2026 | How much will Americans spend online for the 2026 holidays? - Adobe Analytics · Nov 1–Dec 31, 2026| 5 | 2027-01-07T05:00
 - Financials | KXHOLIDAYBNPL-2026 | How much U.S. holiday online spending will BNPL finance in 2026? - Buy now, pay later · Adobe Analytics · Nov 1–Dec 31, 2026| 3 | 2027-01-07T05:00
+- Economics | KXNGASMIN-26DEC31 | Lowest natural gas spot price in​ 2026 - In 2026| 5 | 2027-01-07T05:00
+- Economics | KXNGASMAX-26DEC31 | Highest natural gas spot price in​ 2026 - In 2026| 7 | 2027-01-07T05:00
+- Crypto | KXHYPEEVENT-07JAN270930 | HYPE at 9:30am ET · US international trade balance - Jan 7, 2027 · 9:30am EST · 60 minutes after the scheduled 8:30 AM ET US international trade balance| 1 | 2027-01-07T14:30
+- Crypto | KXBTCEVENT-07JAN270930 | Bitcoin at 9:30am ET · US trade balance - Jan 7, 2027 · 9:30am EST · 60 minutes after the scheduled 8:30 AM ET US trade balance| 5 | 2027-01-07T14:30
 - Financials | KXUSDMXNEVENT-07JAN270930 | USD/MXN at 9:30am ET · US trade report - Jan 7, 2027 at 9:30am ET| 6 | 2027-01-07T14:30
 - Financials | KXUSDCADEVENT-07JAN270930 | USD/CAD at 9:30am ET · US trade balance - Jan 7, 2027 · US trade balance · 9:30am ET| 1 | 2027-01-07T14:30
-- Crypto | KXHYPEEVENT-07JAN270930 | HYPE at 9:30am ET · US international trade balance - Jan 7, 2027 · 9:30am EST · 60 minutes after the scheduled 8:30 AM ET US international trade balance| 1 | 2027-01-07T14:30
-- Crypto | KXBTCEVENT-07JAN270930 | Bitcoin at 9:30am ET · US trade balance - Jan 7, 2027 · 9:30am EST · 60 minutes after the scheduled 8:30 AM ET US trade balance| 4 | 2027-01-07T14:30
-- Economics | KXJOBLESSCLAIMS-27JAN07 | Initial jobless claims for the week ending January 2, 2027 - For the week ending Jan 2, 2027| 1 | 2027-01-07T14:59
+- Economics | KXJOBLESSCLAIMS-27JAN07 | Initial jobless claims for the week ending January 2, 2027 - For the week ending Jan 2, 2027| 2 | 2027-01-07T14:59
+- Entertainment | KXYTVIEWSW-YOU27JAN03 | NBA YoungBoy: Highest daily view count (December 28, 2026 - January 3, 2027) - NBA YoungBoy: December 28, 2026 - January 3, 2027| 1 | 2027-01-07T15:00
+- Entertainment | KXYTVIEWSW-YE27JAN03 | Kanye West: Highest daily view count (December 28, 2026 - January 3, 2027) - Kanye West: December 28, 2026 - January 3, 2027| 3 | 2027-01-07T15:00
+- Entertainment | KXYTVIEWSW-WEE27JAN03 | The Weeknd: Highest daily view count (December 28, 2026 - January 3, 2027) - The Weeknd: December 28, 2026 - January 3, 2027| 7 | 2027-01-07T15:00
 - Economics | KXEMPLOYMENTCOMBO-26DEC | December 2026 Employment Combo · U3 & NFP - For Dec 2026| 10 | 2027-01-08T13:29
 - Financials | KX5YRRATEEVENT-08JAN270845 | US 5Y Treasury yield at 8:45am ET · US payrolls - Jan 8, 2027 at 8:45am ET| 2 | 2027-01-08T13:45
 - Financials | KX30YRRATEEVENT-08JAN270845 | US 30Y Treasury yield at 8:45am ET · US payrolls - Jan 8, 2027 at 8:45am ET| 1 | 2027-01-08T13:45
@@ -217,8 +203,10 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Economics | KXPAYROLLS-26DEC | Jobs numbers in Dec 2026? - In Dec 2026| 13 | 2027-01-08T15:00
 - Economics | KXU3MAX-27 | How high will unemployment get in 2026? - Before 2027| 14 | 2027-01-08T15:00
 - Science and Technology | KXRKLBCOUNT-27JAN01 | How many launches will Rocket Lab have before 2027? - after June 29, 2026 at 4:00pm ET and before Jan 1, 2027| 1 | 2027-01-08T15:00
-- Politics | KXCHIPEXPORTLAW-26NOV | When will chip export restrictions become U.S. law? - Chip export restrictions| 3 | 2027-01-08T15:00
+- Politics | KXCHIPEXPORTLAW-26NOV | When will chip export restrictions become U.S. law? - Chip export restrictions| 4 | 2027-01-08T15:00
+- Politics | KXAPRPOTUS-27JAN08 | Trump's approval rating on Jan 8, 2027? - On Jan 8, 2027| 6 | 2027-01-08T16:00
 - Economics | KXTRUEV-27JAN01 | EV commodity prices on Jan 1, 2027 - Jan 1, 2027| 1 | 2027-01-09T04:59
+- Economics | KXTXERCOTPEAKD-27JAN02 | Texas ERCOT peak electricity demand on Jan 1, 2027 - January 1, 2027| 1 | 2027-01-09T05:56
 - Economics | KXWENBACONATOR-27JAN02 | Wendy's Baconator price in December - December 2026| 6 | 2027-01-09T06:30
 - Economics | KXTBCRUNCHWRAP-27JAN02 | Taco Bell Crunchwrap Supreme price in December - December 2026| 7 | 2027-01-09T06:30
 - Economics | KXSBUXSAR-27JAN02 | Starbucks Grande Strawberry Açaí Refresher price in December - December 2026| 4 | 2027-01-09T06:30
@@ -229,26 +217,27 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Economics | KXCHIPBURRITO-27JAN02 | Chipotle Chicken Burrito price in December - December 2026| 5 | 2027-01-09T06:30
 - Economics | KXCFACHICKSAND-27JAN02 | Chick-fil-A Chicken Sandwich price in December - December 2026| 7 | 2027-01-09T06:30
 - Economics | KXBKDWHOPPER-27JAN02 | Burger King Double Whopper price in December - December 2026| 6 | 2027-01-09T06:30
+- Economics | KXDIESELD-27JAN02 | Diesel prices tomorrow - January 2, 2027| 9 | 2027-01-09T08:30
 - Elections | KXKYGOVRUN-27 | Who will run for Kentucky Governor in 2027? - Before Jan 9, 2027| 6 | 2027-01-09T15:00
 - Politics | KXEOWEEK-26DEC26 | How many Executive Orders will Trump sign this week? (12/20 - 12/26) - Dec 20, 2026 to Dec 26, 2026| 4 | 2027-01-09T15:00
+- Politics | KXTRUMPNOMNUM-27JAN03 | How many nominations will Trump send to the Senate this week? (1/3-1/9) - 1/3-1/9| 3 | 2027-01-10T05:00
 - Economics | KXNYCRENTSY-26 | New York City rent increase in 20​26 - In December| 6 | 2027-01-10T15:00
 - Economics | KXBANKRUPTCY-26 | How many companies will go bankrupt this year? - In 2026| 12 | 2027-01-10T15:00
-- Economics | KXIDCPIYOY-27JAN03 | Indonesia inflation rate YoY for December - December 2026| 8 | 2027-01-11T04:00
 - Financials | KXAIAPPARRAY-10JAN27 | AI app downloads array index in December 2026 - December 2026| 8 | 2027-01-11T04:59
 - Financials | KXTEENARRAY-10JAN27 | Carbon Arc Teen Apparel Array level in December 2026 - December 2026| 8 | 2027-01-11T04:59
 - Financials | KXSTREAMARRAY-10JAN27 | Streaming app downloads array index in December 2026 - December 2026| 7 | 2027-01-11T04:59
-- Financials | KXSODAARRAY-10JAN27 | Carbon Arc Soda Brands Array level in December 2026 - December 2026| 6 | 2027-01-11T04:59
-- Financials | KXRIDEARRAY-10JAN27 | Rideshare app downloads array index in December 2026 - December 2026| 14 | 2027-01-11T04:59
+- Financials | KXSODAARRAY-10JAN27 | Carbon Arc Soda Brands Array level in December 2026 - December 2026| 7 | 2027-01-11T04:59
+- Financials | KXRIDEARRAY-10JAN27 | Rideshare app downloads array index in December 2026 - December 2026| 15 | 2027-01-11T04:59
 - Financials | KXNICOTINEARRAY-10JAN27 | Carbon Arc Nicotine Products Array level in December 2026 - December 2026| 10 | 2027-01-11T04:59
 - Financials | KXFASTARRAY-10JAN27 | Carbon Arc Quick Service Restaurants Array level in December 2026 - December 2026| 10 | 2027-01-11T04:59
 - Financials | KXENERGYARRAY-10JAN27 | Carbon Arc Energy Drinks Array level in December 2026 - December 2026| 8 | 2027-01-11T04:59
-- Financials | KXDELIVARRAY-10JAN27 | Delivery app downloads array index in December 2026 - December 2026| 7 | 2027-01-11T04:59
+- Financials | KXDELIVARRAY-10JAN27 | Delivery app downloads array index in December 2026 - December 2026| 8 | 2027-01-11T04:59
 - Financials | KXCOFFEEARRAY-10JAN27 | Coffee chain foot traffic array index in December 2026 - December 2026| 6 | 2027-01-11T04:59
 - Financials | KXCELEBTTSARRAY-10JAN27 | Celebrity Beauty TikTok Shop Array index in December 2026 - December 2026| 10 | 2027-01-11T04:59
 - Financials | KXBIGBOXARRAY-10JAN27 | Carbon Arc Big Box Array level in December 2026 - December 2026| 4 | 2027-01-11T04:59
 - Financials | KXBEERARRAY-10JAN27 | Carbon Arc Light Beers Array level in December 2026 - December 2026| 8 | 2027-01-11T04:59
 - Science and Technology | KXTOKENUSE-27JAN04 | OpenRouter token usage in Dec 28, 2026–Jan 3, 2027 - Dec 28, 2026–Jan 3, 2027| 18 | 2027-01-11T06:30
-- Economics | KXDIESELW-27JAN04 | Diesel prices this week - January 4, 2027| 17 | 2027-01-11T08:30
+- Economics | KXTRCPIYOY-27JAN04 | Turkey inflation rate YoY in December - December 2026| 4 | 2027-01-11T07:00
 - Economics | KXMEXREMITM-27JAN04 | Mexico total remittance inflows for November - November 2026| 4 | 2027-01-11T15:00
 - Politics | KXCHEUNGOUT-26DEC | When will Steven Cheung depart as White House Communications Director? - Before Apr 1, 2027| 3 | 2027-01-11T15:00
 - Politics | KXUSCHINAOILDEAL-28 | Will the US and China agree to ship US crude for refining? - Before Jan 1, 2028| 1 | 2027-01-11T15:00
@@ -256,8 +245,6 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Economics | KXEFFR-27JAN04 | Fed Funds (EFFR) at end of Q4 2026 - December 31, 2026| 5 | 2027-01-11T15:30
 - Economics | KXDATACENTCON-27JAN04 | US private data center construction spending in November - November 2026| 6 | 2027-01-11T16:30
 - Economics | KXTGAW-27JAN04 | US Treasury cash balance as of January 1, 2027 - January 1, 2027| 3 | 2027-01-11T22:30
-- Economics | KXPHCPIYOY-27JAN04 | Philippines inflation rate YoY for December - December 2026| 2 | 2027-01-12T01:00
-- Economics | KXUE-GER26DEC | Germany unemployment rate in December - Germany UE Dec 2026| 10 | 2027-01-12T08:54
 - Economics | KXUKBEVSHARE-27JAN05 | UK electric car market share in December - December 2026| 2 | 2027-01-12T09:00
 - Economics | KXUKMORTAPP-27JAN05 | UK mortgage approvals for house purchases in November - November 2026| 2 | 2027-01-12T09:30
 - Economics | KXBRAZILINF-25DEC | What will inflation in Brazil be in Dec 2026? - In Dec 2026| 1 | 2027-01-12T11:59
@@ -267,9 +254,9 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Economics | KXEDMHOME-27JAN05 | Edmonton home price below C$440K in 2026? - In 2026| 1 | 2027-01-12T15:00
 - Politics | KXGRASSLEYRESIGN-26NOV | Will Chuck Grassley resign before Rob Sand takes office? - Before Sand takes office| 1 | 2027-01-12T15:00
 - Financials | KX10YRRATEEVENT-12JAN271315 | US 10Y Treasury yield at 1:15pm ET · 10Y note auction - Jan 12, 2027 at 1:15pm ET| 4 | 2027-01-12T18:15
+- Politics | KXSUEZWEEKLY-27JAN10 | Traffic through the Suez Canal? (1/4 - 1/10) - 1/4 - 1/10| 1 | 2027-01-12T21:00
 - Economics | KXUSHOMEINVENT-27JAN05 | US active housing listings in December - December 2026| 7 | 2027-01-13T01:00
 - Economics | KXPHUNEMP-27JAN05 | Philippines unemployment rate in November - November 2026| 1 | 2027-01-13T01:00
-- Economics | KXEAHICPYOY-27JAN06 | Euro Area inflation rate YoY for December - December 2026| 7 | 2027-01-13T10:00
 - Economics | KXILTOURIST-27JAN06 | Israel tourist arrivals in December - December 2026| 3 | 2027-01-13T11:00
 - Economics | KXMXAUTOSALES-27JAN06 | Mexico new vehicle sales in December - December 2026| 3 | 2027-01-13T12:00
 - Economics | KXARVEHPROD-27JAN06 | Argentina vehicle production in December - December 2026| 3 | 2027-01-13T12:00
@@ -278,8 +265,13 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Financials | KX30YRRATEEVENT-13JAN270845 | US 30Y Treasury yield at 8:45am ET · US CPI - Jan 13, 2027 at 8:45am ET| 3 | 2027-01-13T13:45
 - Financials | KX2YRRATEEVENT-13JAN270845 | US 2Y Treasury yield at 8:45am ET · US CPI - Jan 13, 2027 at 8:45am ET| 3 | 2027-01-13T13:45
 - Financials | KX10YRRATEEVENT-13JAN270845 | US 10Y Treasury yield at 8:45am ET · US CPI - Jan 13, 2027 at 8:45am ET| 4 | 2027-01-13T13:45
+- Economics | KXCBDPOLAND-27JAN13 | Poland rate decision in January - Jan 13, 2027 meeting| 5 | 2027-01-13T14:00
+- Economics | KXCPINDEX-27JAN13 | CPI-U index in December - December 2026| 12 | 2027-01-13T14:00
 - Financials | KXUSDJPYEVENT-13JAN270930 | USD/JPY at 9:30am ET · US CPI - Jan 13, 2027 at 9:30am ET| 6 | 2027-01-13T14:30
 - Financials | KXGBPUSDEVENT-13JAN270930 | GBP/USD at 9:30am ET · US CPI - Jan 13, 2027 at 9:30am ET| 2 | 2027-01-13T14:30
+- Economics | KXECONPATH-26 | State of the economy at the end of 2026 - In Dec 2026| 4 | 2027-01-13T14:55
+- Economics | KXCPI-26DEC | CPI in December - In Dec 2026| 13 | 2027-01-13T14:56
+- Economics | KXLCPIMAXYOY-27 | How high will inflation get this year? - In 2026| 6 | 2027-01-13T15:00
 - Financials | KX30YRRATEEVENT-13JAN271315 | US 30Y Treasury yield at 1:15pm ET · 30Y bond auction - Jan 13, 2027 at 1:15pm ET| 9 | 2027-01-13T18:15
 - Politics | KXHEGSETHSENTESTIFY-27JAN14 | Will Pete Hegseth testify before the Senate on Jan 12, 2027? - Jan 12, 2027| 1 | 2027-01-14T05:00
 - Financials | KX2YRRATEEVENT-14JAN270845 | US 2Y Treasury yield at 8:45am ET · US PPI - Jan 14, 2027 at 8:45am ET| 1 | 2027-01-14T13:45
@@ -287,8 +279,12 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Financials | KXUSDJPYEVENT-15JAN270930 | USD/JPY at 9:30am ET · US retail sales - Jan 15, 2027 at 9:30am ET| 2 | 2027-01-15T14:30
 - Elections | KXPRESRUNFIRSTD-28 | When will the first listed Democrat announce a 2028 presidential run? - 2028 Democratic presidential nomination| 1 | 2027-01-15T15:00
 - Elections | KXGOVFORMNZ-27MAR | When will a new government be formed in New Zealand? - After the 2026 election| 2 | 2027-01-15T15:00
+- Science and Technology | KXGPT-SOL63 | When will OpenAI release Sol 6.3+? - Sol 6.3 or greater| 2 | 2027-01-15T15:00
 - Science and Technology | KXGROK-GROK48 | When will SpaceX release Grok 4.8+? - Grok 4.8 or greater| 1 | 2027-01-15T15:00
+- Politics | KXPRESSSECNEXTBRIEF-27 | When will the White House press secretary hold the next briefing? - Before Feb 1, 2027| 2 | 2027-01-15T15:00
 - Financials | KXFEAR-27JAN08 | Fear & Greed Index on Jan 8, 2027? - On Jan 8, 2027| 5 | 2027-01-15T21:00
+- Politics | KXEOWEEK-27JAN02 | How many Executive Orders will Trump sign this week? (12/27 - 1/2) - Dec 27, 2026 to Jan 2, 2027| 4 | 2027-01-16T15:00
+- Politics | KXVOTETRUMPIMPEACH-26DEC | When will the House vote on impeaching Trump? - Before Jul 1, 2027| 2 | 2027-01-16T15:00
 - Mentions | KXMENTIONEARNAIR-27JAN05 | What will AAR Corp. say during their next earnings call? - On Jan 5, 2027| 8 | 2027-01-19T15:00
 - Financials | KXMEMHOME-31DEC26 | Memphis, TN home values in December - December 2026| 4 | 2027-01-20T04:59
 - Crypto | KXBTCEVENT-20JAN270300 | Bitcoin at 3:00am ET · UK CPI - Jan 20, 2027 · 3:00am EST · 60 minutes after the scheduled 2:00 AM ET UK CPI| 1 | 2027-01-20T08:00
@@ -296,8 +292,11 @@ Full rules for each market are in data/candidates.json. No prices here on purpos
 - Elections | KXCLOSESTGOVERNOR-27JAN20 | Closest Governor race in 2026? - Before Jan 20, 2027| 1 | 2027-01-20T15:00
 - Financials | KXUSDJPYEVENT-22JAN270300 | USD/JPY at 3:00am ET · BOJ decision - Jan 22, 2027 at 3:00am ET| 2 | 2027-01-22T08:00
 - Elections | KXFEIJOOPM-27APR01 | When will Alberto Núñez Feijóo become the next Prime Minister of Spain? - Before Apr 1, 2027| 2 | 2027-01-22T15:00
+- Science and Technology | KXCLAUDE-FABLE53 | When will Anthropic release Fable 5.3+? - Fable 5.3 or higher| 2 | 2027-01-22T15:00
 - Science and Technology | KXSPACEXSTARSHIP-17 | SpaceX Starship 17th launch? - SpaceX Starship (17th launch)| 1 | 2027-01-22T15:00
+- Politics | KXUNSGRECOMMEND-27 | When will the Security Council recommend a UN Secretary-General? - Before Feb 1, 2027| 1 | 2027-01-22T15:00
 - Financials | KXFEAR-27JAN15 | Fear & Greed Index on Jan 15, 2027? - On Jan 15, 2027| 4 | 2027-01-22T21:00
+- Companies | KXAPLDEARN-Q22027 | When will Applied Digital release its Q2 2027 earnings? - Q2 FY2027| 5 | 2027-01-23T04:59
 - Financials | KXCOMPANYACTIONMERGER-27 | When will Tesla and SpaceX merge? - Corporate announcement| 1 | 2027-01-23T15:00
 - Elections | KXGREECENOCONFVOTE-28 | Will the Greek Parliament hold a no-confidence vote? - Before Jan 1, 2028| 1 | 2027-01-25T15:00
 - Crypto | KXBTCEVENT-27JAN270930 | Bitcoin at 9:30am ET · US durable goods and trade - Jan 27, 2027 · 9:30am EST · 60 minutes after the scheduled 8:30 AM ET release of US durable goods and advance trade| 1 | 2027-01-27T14:30

@@ -121,24 +121,48 @@
     "rules": "If the third-most total seats in the Victorian Legislative Assembly are held by Victorian Socialists following the 2026 Victorian state election, then the market resolves to Yes."
   },
   "KXSPAINTURNOUT-26NOV29-28000000": {
-    "status": "active",
-    "checked_at": "2026-12-22T19:42:09Z",
-    "close_time": "2027-01-01T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-01T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2027-01-01T18:55:57Z",
+    "title": "Will at least 28,000,000 ballots be cast in Spain\u2019s November 29, 2026 general election?",
+    "yes_means": "At least 28,000,000",
+    "rules": "If at least 28,000,000 valid and null ballots are cast in the November 29, 2026 Spanish general election for the Congress of Deputies, then the market resolves to Yes."
   },
   "KXSPAINTURNOUT-26NOV29-28500000": {
-    "status": "active",
-    "checked_at": "2026-12-22T19:42:09Z",
-    "close_time": "2027-01-01T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-01T15:00:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2027-01-01T18:55:57Z",
+    "title": "Will at least 28,500,000 ballots be cast in Spain\u2019s November 29, 2026 general election?",
+    "yes_means": "At least 28,500,000",
+    "rules": "If at least 28,500,000 valid and null ballots are cast in the November 29, 2026 Spanish general election for the Congress of Deputies, then the market resolves to Yes."
   },
   "KXSPAINTURNOUT-26NOV29-29000000": {
-    "status": "active",
-    "checked_at": "2026-12-22T19:42:09Z",
-    "close_time": "2027-01-01T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-01T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2027-01-01T18:55:57Z",
+    "title": "Will at least 29,000,000 ballots be cast in Spain\u2019s November 29, 2026 general election?",
+    "yes_means": "At least 29,000,000",
+    "rules": "If at least 29,000,000 valid and null ballots are cast in the November 29, 2026 Spanish general election for the Congress of Deputies, then the market resolves to Yes."
   },
   "KXSPAINTURNOUT-26NOV29-29500000": {
-    "status": "active",
-    "checked_at": "2026-12-22T19:42:09Z",
-    "close_time": "2027-01-01T15:00:00Z"
+    "status": "finalized",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-01T15:00:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2027-01-01T18:55:57Z",
+    "title": "Will at least 29,500,000 ballots be cast in Spain\u2019s November 29, 2026 general election?",
+    "yes_means": "At least 29,500,000",
+    "rules": "If at least 29,500,000 valid and null ballots are cast in the November 29, 2026 Spanish general election for the Congress of Deputies, then the market resolves to Yes."
   },
   "KXRT-VIO-30": {
     "status": "finalized",
@@ -4906,7 +4930,7 @@
   },
   "KXMEASLES-26-11000": {
     "status": "closed",
-    "checked_at": "2027-01-01T11:18:22Z",
+    "checked_at": "2027-01-01T18:55:57Z",
     "close_time": "2027-01-01T04:59:00Z"
   },
   "KXSCFI-26DEC25-B2249.995": {
@@ -7896,59 +7920,125 @@
     "close_time": "2027-01-07T15:00:00Z"
   },
   "KXAAAGASD-27JAN01-3.3300": {
-    "status": "closed",
-    "checked_at": "2027-01-01T11:18:22Z",
-    "close_time": "2027-01-01T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-01T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2027-01-01T18:55:57Z",
+    "title": "Will average **gas prices** be above $3.3300?",
+    "yes_means": "Above $3.3300",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3300 on Jan 1, 2027 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-27JAN01-3.3350": {
-    "status": "closed",
-    "checked_at": "2027-01-01T11:18:22Z",
-    "close_time": "2027-01-01T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-01T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2027-01-01T18:55:57Z",
+    "title": "Will average **gas prices** be above $3.3350?",
+    "yes_means": "Above $3.3350",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3350 on Jan 1, 2027 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-27JAN01-3.3400": {
-    "status": "closed",
-    "checked_at": "2027-01-01T11:18:22Z",
-    "close_time": "2027-01-01T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-01T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2027-01-01T18:55:57Z",
+    "title": "Will average **gas prices** be above $3.3400?",
+    "yes_means": "Above $3.3400",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3400 on Jan 1, 2027 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-27JAN01-3.3450": {
-    "status": "closed",
-    "checked_at": "2027-01-01T11:18:22Z",
-    "close_time": "2027-01-01T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-01T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2027-01-01T18:55:57Z",
+    "title": "Will average **gas prices** be above $3.3450?",
+    "yes_means": "Above $3.3450",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3450 on Jan 1, 2027 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-27JAN01-3.3500": {
-    "status": "closed",
-    "checked_at": "2027-01-01T11:18:22Z",
-    "close_time": "2027-01-01T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-01T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2027-01-01T18:55:57Z",
+    "title": "Will average **gas prices** be above $3.3500?",
+    "yes_means": "Above $3.3500",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3500 on Jan 1, 2027 according to AAA, then the market resolves to Yes."
   },
   "KXAAAGASD-27JAN01-3.3550": {
-    "status": "closed",
-    "checked_at": "2027-01-01T11:18:22Z",
-    "close_time": "2027-01-01T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-01T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2027-01-01T18:55:57Z",
+    "title": "Will average **gas prices** be above $3.3550?",
+    "yes_means": "Above $3.3550",
+    "rules": "If average regular gas prices for United States are strictly greater than $3.3550 on Jan 1, 2027 according to AAA, then the market resolves to Yes."
   },
   "KXDIESELD-27JAN01-T4.840": {
-    "status": "closed",
-    "checked_at": "2027-01-01T11:18:22Z",
-    "close_time": "2027-01-01T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-01T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2027-01-01T18:55:57Z",
+    "title": "Will Diesel Price on January 1, 2027 be above $4.840?",
+    "yes_means": "Above $4.840",
+    "rules": "If the Diesel Price on January 1, 2027 is above $4.840, then the market resolves to Yes."
   },
   "KXDIESELD-27JAN01-T4.845": {
-    "status": "closed",
-    "checked_at": "2027-01-01T11:18:22Z",
-    "close_time": "2027-01-01T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-01T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2027-01-01T18:55:57Z",
+    "title": "Will Diesel Price on January 1, 2027 be above $4.845?",
+    "yes_means": "Above $4.845",
+    "rules": "If the Diesel Price on January 1, 2027 is above $4.845, then the market resolves to Yes."
   },
   "KXDIESELD-27JAN01-T4.850": {
-    "status": "closed",
-    "checked_at": "2027-01-01T11:18:22Z",
-    "close_time": "2027-01-01T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-01T04:59:00Z",
+    "final": true,
+    "result": "yes",
+    "settled_seen_at": "2027-01-01T18:55:57Z",
+    "title": "Will Diesel Price on January 1, 2027 be above $4.850?",
+    "yes_means": "Above $4.850",
+    "rules": "If the Diesel Price on January 1, 2027 is above $4.850, then the market resolves to Yes."
   },
   "KXDIESELD-27JAN01-T4.860": {
-    "status": "closed",
-    "checked_at": "2027-01-01T11:18:22Z",
-    "close_time": "2027-01-01T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-01T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2027-01-01T18:55:57Z",
+    "title": "Will Diesel Price on January 1, 2027 be above $4.860?",
+    "yes_means": "Above $4.860",
+    "rules": "If the Diesel Price on January 1, 2027 is above $4.860, then the market resolves to Yes."
   },
   "KXDIESELD-27JAN01-T4.865": {
-    "status": "closed",
-    "checked_at": "2027-01-01T11:18:22Z",
-    "close_time": "2027-01-01T04:59:00Z"
+    "status": "finalized",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-01T04:59:00Z",
+    "final": true,
+    "result": "no",
+    "settled_seen_at": "2027-01-01T18:55:57Z",
+    "title": "Will Diesel Price on January 1, 2027 be above $4.865?",
+    "yes_means": "Above $4.865",
+    "rules": "If the Diesel Price on January 1, 2027 is above $4.865, then the market resolves to Yes."
   },
   "KXAAAGASWNJ-27JAN04-3.3200": {
     "status": "active",
@@ -8059,5 +8149,240 @@
     "status": "active",
     "checked_at": "2026-12-31T18:54:14Z",
     "close_time": "2027-01-08T13:29:00Z"
+  },
+  "KXDIESELW-27JAN04-T4.70": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T4.72": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T4.74": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T4.76": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T4.78": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T4.80": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T4.82": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T4.84": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T4.86": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T4.88": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T4.90": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T4.92": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T4.94": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T4.96": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T4.98": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T5.00": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXDIESELW-27JAN04-T5.02": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXIDCPIYOY-27JAN03-T2.70": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T03:59:00Z"
+  },
+  "KXIDCPIYOY-27JAN03-T2.80": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T03:59:00Z"
+  },
+  "KXIDCPIYOY-27JAN03-T2.90": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T03:59:00Z"
+  },
+  "KXIDCPIYOY-27JAN03-T3.10": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T03:59:00Z"
+  },
+  "KXIDCPIYOY-27JAN03-T3.20": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T03:59:00Z"
+  },
+  "KXIDCPIYOY-27JAN03-T3.30": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T03:59:00Z"
+  },
+  "KXIDCPIYOY-27JAN03-T3.40": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T03:59:00Z"
+  },
+  "KXIDCPIYOY-27JAN03-T3.50": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T03:59:00Z"
+  },
+  "KXBWAYATTENDANCEW-27JAN03-A360000": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXBWAYATTENDANCEW-27JAN03-A370000": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXBWAYATTENDANCEW-27JAN03-A380000": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-04T04:59:00Z"
+  },
+  "KXPHCPIYOY-27JAN04-T6.6": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-05T00:59:00Z"
+  },
+  "KXPHCPIYOY-27JAN04-T6.8": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-05T00:59:00Z"
+  },
+  "KXUE-GER26DEC-5.9": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-05T08:54:00Z"
+  },
+  "KXUE-GER26DEC-6.0": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-05T08:54:00Z"
+  },
+  "KXUE-GER26DEC-6.1": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-05T08:54:00Z"
+  },
+  "KXUE-GER26DEC-6.2": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-05T08:54:00Z"
+  },
+  "KXUE-GER26DEC-6.3": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-05T08:54:00Z"
+  },
+  "KXUE-GER26DEC-6.4": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-05T08:54:00Z"
+  },
+  "KXUE-GER26DEC-6.5": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-05T08:54:00Z"
+  },
+  "KXUE-GER26DEC-6.6": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-05T08:54:00Z"
+  },
+  "KXUE-GER26DEC-6.7": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-05T08:54:00Z"
+  },
+  "KXUE-GER26DEC-6.8": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-05T08:54:00Z"
+  },
+  "KXEAHICPYOY-27JAN06-T3.2": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-06T09:59:00Z"
+  },
+  "KXEAHICPYOY-27JAN06-T3.3": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-06T09:59:00Z"
+  },
+  "KXEAHICPYOY-27JAN06-T3.5": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-06T09:59:00Z"
+  },
+  "KXEAHICPYOY-27JAN06-T3.6": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-06T09:59:00Z"
+  },
+  "KXEAHICPYOY-27JAN06-T3.7": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-06T09:59:00Z"
+  },
+  "KXEAHICPYOY-27JAN06-T3.8": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-06T09:59:00Z"
+  },
+  "KXEAHICPYOY-27JAN06-T3.9": {
+    "status": "active",
+    "checked_at": "2027-01-01T18:55:57Z",
+    "close_time": "2027-01-06T09:59:00Z"
   }
 }
