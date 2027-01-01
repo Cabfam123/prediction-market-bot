@@ -1,0 +1,759 @@
+{
+  "made_at": "2027-01-01T18:55:23Z",
+  "instructions_version": "v1",
+  "candidates_generated_at": "2027-01-01T11:18:22Z",
+  "dry_run": false,
+  "forecasts": [
+    {
+      "event_ticker": "KXCBDISRAEL-27JAN04",
+      "market_ticker": "KXCBDISRAEL-27JAN04-HOLD",
+      "prob_yes": 0.87,
+      "confidence": "medium",
+      "reasoning": "Rate 3.25%; Nov 23 hold was unanimous after a >7% shekel slide. Nov CPI -0.2% m/m, 1.4% y/y (~0.5% ex-housing) argues for a cut, but the shekel is near 3.34-3.40/$ (weakest in months), Governor Yaron resigned Dec 27 (stays to March) and the shekel fell 1.6% on the news, the Fed and ECB hiked in December, the 2027 budget is unresolved and Jan utility/tax price rises are coming. Mizrahi (Menachem) and economist Nisan Avraham expect a hold; no one quoted expects a cut. BoI did surprise with a cut in Jan 2026, so a small cut tail remains. Hike very unlikely.",
+      "key_sources": [
+        "https://en.globes.co.il/en/article-shekel-weakens-sharply-after-boi-governor-quits-1001569241",
+        "https://www.jpost.com/business-and-innovation/banking-and-finance/article-918418",
+        "http://www.jpost.com/business-and-innovation/banking-and-finance/article-918369"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDISRAEL-27JAN04",
+      "market_ticker": "KXCBDISRAEL-27JAN04-C25",
+      "prob_yes": 0.11,
+      "confidence": "medium",
+      "reasoning": "Rate 3.25%; Nov 23 hold was unanimous after a >7% shekel slide. Nov CPI -0.2% m/m, 1.4% y/y (~0.5% ex-housing) argues for a cut, but the shekel is near 3.34-3.40/$ (weakest in months), Governor Yaron resigned Dec 27 (stays to March) and the shekel fell 1.6% on the news, the Fed and ECB hiked in December, the 2027 budget is unresolved and Jan utility/tax price rises are coming. Mizrahi (Menachem) and economist Nisan Avraham expect a hold; no one quoted expects a cut. BoI did surprise with a cut in Jan 2026, so a small cut tail remains. Hike very unlikely.",
+      "key_sources": [
+        "https://en.globes.co.il/en/article-shekel-weakens-sharply-after-boi-governor-quits-1001569241",
+        "https://www.jpost.com/business-and-innovation/banking-and-finance/article-918418",
+        "http://www.jpost.com/business-and-innovation/banking-and-finance/article-918369"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDISRAEL-27JAN04",
+      "market_ticker": "KXCBDISRAEL-27JAN04-C25P",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "Rate 3.25%; Nov 23 hold was unanimous after a >7% shekel slide. Nov CPI -0.2% m/m, 1.4% y/y (~0.5% ex-housing) argues for a cut, but the shekel is near 3.34-3.40/$ (weakest in months), Governor Yaron resigned Dec 27 (stays to March) and the shekel fell 1.6% on the news, the Fed and ECB hiked in December, the 2027 budget is unresolved and Jan utility/tax price rises are coming. Mizrahi (Menachem) and economist Nisan Avraham expect a hold; no one quoted expects a cut. BoI did surprise with a cut in Jan 2026, so a small cut tail remains. Hike very unlikely.",
+      "key_sources": [
+        "https://en.globes.co.il/en/article-shekel-weakens-sharply-after-boi-governor-quits-1001569241",
+        "https://www.jpost.com/business-and-innovation/banking-and-finance/article-918418",
+        "http://www.jpost.com/business-and-innovation/banking-and-finance/article-918369"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXCBDISRAEL-27JAN04",
+      "market_ticker": "KXCBDISRAEL-27JAN04-H25",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "Rate 3.25%; Nov 23 hold was unanimous after a >7% shekel slide. Nov CPI -0.2% m/m, 1.4% y/y (~0.5% ex-housing) argues for a cut, but the shekel is near 3.34-3.40/$ (weakest in months), Governor Yaron resigned Dec 27 (stays to March) and the shekel fell 1.6% on the news, the Fed and ECB hiked in December, the 2027 budget is unresolved and Jan utility/tax price rises are coming. Mizrahi (Menachem) and economist Nisan Avraham expect a hold; no one quoted expects a cut. BoI did surprise with a cut in Jan 2026, so a small cut tail remains. Hike very unlikely.",
+      "key_sources": [
+        "https://en.globes.co.il/en/article-shekel-weakens-sharply-after-boi-governor-quits-1001569241",
+        "https://www.jpost.com/business-and-innovation/banking-and-finance/article-918418",
+        "http://www.jpost.com/business-and-innovation/banking-and-finance/article-918369"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T4.70",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T4.72",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T4.74",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T4.76",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T4.78",
+      "prob_yes": 0.91,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T4.80",
+      "prob_yes": 0.73,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T4.82",
+      "prob_yes": 0.47,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T4.84",
+      "prob_yes": 0.24,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T4.86",
+      "prob_yes": 0.1,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T4.88",
+      "prob_yes": 0.05,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T4.90",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T4.92",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T4.94",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T4.96",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T4.98",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T5.00",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXDIESELW-27JAN04",
+      "market_ticker": "KXDIESELW-27JAN04-T5.02",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "AAA national diesel $4.8532 on Jan 1 (Dec 31 4.877, week ago 4.973, month ago 5.616). Daily moves since Dec 24: -1.5,-2.3,-3.8,-0.5,+0.6,-0.9,-2.7,-2.4c; EIA weekly fell 7.8c to 4.708. Retail margins still fat after the $6.53 Sept peak, so the slide should continue, but WTI +5.9% and diesel futures ~+4.5% on Dec 31 (reports of new US strikes on Iran) raise rack costs and should slow it. Model for the Jan 4 reading (3 more days): 85% N(4.814, 2.7c) + 15% upside N(4.855, 4c) for a faster pass-through or weekend escalation.",
+      "key_sources": [
+        "https://www.gasprices.aaa.com",
+        "https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026",
+        "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXIDCPIYOY-27JAN03",
+      "market_ticker": "KXIDCPIYOY-27JAN03-T2.70",
+      "prob_yes": 0.65,
+      "confidence": "low",
+      "reasoning": "Nov 2026 CPI 3.01% y/y, -0.04% m/m. Dec y/y = Nov y/y adjusted by Dec 2026 m/m vs Dec 2025 m/m of 0.64%, a high base (non-subsidised fuel +5%, airfares +17%, bird's-eye chilli +60%, gold +4.7%). Dec 2026: Pertamax unchanged on Dec 1; gold jewellery falling for a 3rd month; chilli, shallot, egg, sugar and rice rising (chilli above reference prices in 55-63% of regions) plus holiday airfares and a weak rupiah. Est. Dec m/m ~0.40-0.50% -> y/y ~2.78% (sd ~0.2). INDEF's 3.2% call needs m/m ~0.8%, which looks high without fuel hikes.",
+      "key_sources": [
+        "https://www.bi.go.id/en/iru/highlight-news/Pages/CPI-Inflation-in-November-2026-Remains-Under-Control.aspx",
+        "https://ekonomi.bisnis.com/read/20260105/9/1941595/bps-catat-inflasi-desember-membengkak-tembus-064",
+        "https://ekonomi.bisnis.com/read/20261228/12/2032459/bps-ungkap-harga-beras-dan-cabai-naik-menjelang-tahun-baru-2027",
+        "https://nasional.kontan.co.id/news/inflasi-indonesia-akhir-2026-diramal-capai-32-harga-pangan-berpotensi-tembus-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXIDCPIYOY-27JAN03",
+      "market_ticker": "KXIDCPIYOY-27JAN03-T2.80",
+      "prob_yes": 0.45,
+      "confidence": "low",
+      "reasoning": "Nov 2026 CPI 3.01% y/y, -0.04% m/m. Dec y/y = Nov y/y adjusted by Dec 2026 m/m vs Dec 2025 m/m of 0.64%, a high base (non-subsidised fuel +5%, airfares +17%, bird's-eye chilli +60%, gold +4.7%). Dec 2026: Pertamax unchanged on Dec 1; gold jewellery falling for a 3rd month; chilli, shallot, egg, sugar and rice rising (chilli above reference prices in 55-63% of regions) plus holiday airfares and a weak rupiah. Est. Dec m/m ~0.40-0.50% -> y/y ~2.78% (sd ~0.2). INDEF's 3.2% call needs m/m ~0.8%, which looks high without fuel hikes.",
+      "key_sources": [
+        "https://www.bi.go.id/en/iru/highlight-news/Pages/CPI-Inflation-in-November-2026-Remains-Under-Control.aspx",
+        "https://ekonomi.bisnis.com/read/20260105/9/1941595/bps-catat-inflasi-desember-membengkak-tembus-064",
+        "https://ekonomi.bisnis.com/read/20261228/12/2032459/bps-ungkap-harga-beras-dan-cabai-naik-menjelang-tahun-baru-2027",
+        "https://nasional.kontan.co.id/news/inflasi-indonesia-akhir-2026-diramal-capai-32-harga-pangan-berpotensi-tembus-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXIDCPIYOY-27JAN03",
+      "market_ticker": "KXIDCPIYOY-27JAN03-T2.90",
+      "prob_yes": 0.27,
+      "confidence": "low",
+      "reasoning": "Nov 2026 CPI 3.01% y/y, -0.04% m/m. Dec y/y = Nov y/y adjusted by Dec 2026 m/m vs Dec 2025 m/m of 0.64%, a high base (non-subsidised fuel +5%, airfares +17%, bird's-eye chilli +60%, gold +4.7%). Dec 2026: Pertamax unchanged on Dec 1; gold jewellery falling for a 3rd month; chilli, shallot, egg, sugar and rice rising (chilli above reference prices in 55-63% of regions) plus holiday airfares and a weak rupiah. Est. Dec m/m ~0.40-0.50% -> y/y ~2.78% (sd ~0.2). INDEF's 3.2% call needs m/m ~0.8%, which looks high without fuel hikes.",
+      "key_sources": [
+        "https://www.bi.go.id/en/iru/highlight-news/Pages/CPI-Inflation-in-November-2026-Remains-Under-Control.aspx",
+        "https://ekonomi.bisnis.com/read/20260105/9/1941595/bps-catat-inflasi-desember-membengkak-tembus-064",
+        "https://ekonomi.bisnis.com/read/20261228/12/2032459/bps-ungkap-harga-beras-dan-cabai-naik-menjelang-tahun-baru-2027",
+        "https://nasional.kontan.co.id/news/inflasi-indonesia-akhir-2026-diramal-capai-32-harga-pangan-berpotensi-tembus-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXIDCPIYOY-27JAN03",
+      "market_ticker": "KXIDCPIYOY-27JAN03-T3.10",
+      "prob_yes": 0.05,
+      "confidence": "low",
+      "reasoning": "Nov 2026 CPI 3.01% y/y, -0.04% m/m. Dec y/y = Nov y/y adjusted by Dec 2026 m/m vs Dec 2025 m/m of 0.64%, a high base (non-subsidised fuel +5%, airfares +17%, bird's-eye chilli +60%, gold +4.7%). Dec 2026: Pertamax unchanged on Dec 1; gold jewellery falling for a 3rd month; chilli, shallot, egg, sugar and rice rising (chilli above reference prices in 55-63% of regions) plus holiday airfares and a weak rupiah. Est. Dec m/m ~0.40-0.50% -> y/y ~2.78% (sd ~0.2). INDEF's 3.2% call needs m/m ~0.8%, which looks high without fuel hikes.",
+      "key_sources": [
+        "https://www.bi.go.id/en/iru/highlight-news/Pages/CPI-Inflation-in-November-2026-Remains-Under-Control.aspx",
+        "https://ekonomi.bisnis.com/read/20260105/9/1941595/bps-catat-inflasi-desember-membengkak-tembus-064",
+        "https://ekonomi.bisnis.com/read/20261228/12/2032459/bps-ungkap-harga-beras-dan-cabai-naik-menjelang-tahun-baru-2027",
+        "https://nasional.kontan.co.id/news/inflasi-indonesia-akhir-2026-diramal-capai-32-harga-pangan-berpotensi-tembus-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXIDCPIYOY-27JAN03",
+      "market_ticker": "KXIDCPIYOY-27JAN03-T3.20",
+      "prob_yes": 0.02,
+      "confidence": "low",
+      "reasoning": "Nov 2026 CPI 3.01% y/y, -0.04% m/m. Dec y/y = Nov y/y adjusted by Dec 2026 m/m vs Dec 2025 m/m of 0.64%, a high base (non-subsidised fuel +5%, airfares +17%, bird's-eye chilli +60%, gold +4.7%). Dec 2026: Pertamax unchanged on Dec 1; gold jewellery falling for a 3rd month; chilli, shallot, egg, sugar and rice rising (chilli above reference prices in 55-63% of regions) plus holiday airfares and a weak rupiah. Est. Dec m/m ~0.40-0.50% -> y/y ~2.78% (sd ~0.2). INDEF's 3.2% call needs m/m ~0.8%, which looks high without fuel hikes.",
+      "key_sources": [
+        "https://www.bi.go.id/en/iru/highlight-news/Pages/CPI-Inflation-in-November-2026-Remains-Under-Control.aspx",
+        "https://ekonomi.bisnis.com/read/20260105/9/1941595/bps-catat-inflasi-desember-membengkak-tembus-064",
+        "https://ekonomi.bisnis.com/read/20261228/12/2032459/bps-ungkap-harga-beras-dan-cabai-naik-menjelang-tahun-baru-2027",
+        "https://nasional.kontan.co.id/news/inflasi-indonesia-akhir-2026-diramal-capai-32-harga-pangan-berpotensi-tembus-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXIDCPIYOY-27JAN03",
+      "market_ticker": "KXIDCPIYOY-27JAN03-T3.30",
+      "prob_yes": 0.02,
+      "confidence": "low",
+      "reasoning": "Nov 2026 CPI 3.01% y/y, -0.04% m/m. Dec y/y = Nov y/y adjusted by Dec 2026 m/m vs Dec 2025 m/m of 0.64%, a high base (non-subsidised fuel +5%, airfares +17%, bird's-eye chilli +60%, gold +4.7%). Dec 2026: Pertamax unchanged on Dec 1; gold jewellery falling for a 3rd month; chilli, shallot, egg, sugar and rice rising (chilli above reference prices in 55-63% of regions) plus holiday airfares and a weak rupiah. Est. Dec m/m ~0.40-0.50% -> y/y ~2.78% (sd ~0.2). INDEF's 3.2% call needs m/m ~0.8%, which looks high without fuel hikes.",
+      "key_sources": [
+        "https://www.bi.go.id/en/iru/highlight-news/Pages/CPI-Inflation-in-November-2026-Remains-Under-Control.aspx",
+        "https://ekonomi.bisnis.com/read/20260105/9/1941595/bps-catat-inflasi-desember-membengkak-tembus-064",
+        "https://ekonomi.bisnis.com/read/20261228/12/2032459/bps-ungkap-harga-beras-dan-cabai-naik-menjelang-tahun-baru-2027",
+        "https://nasional.kontan.co.id/news/inflasi-indonesia-akhir-2026-diramal-capai-32-harga-pangan-berpotensi-tembus-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXIDCPIYOY-27JAN03",
+      "market_ticker": "KXIDCPIYOY-27JAN03-T3.40",
+      "prob_yes": 0.02,
+      "confidence": "low",
+      "reasoning": "Nov 2026 CPI 3.01% y/y, -0.04% m/m. Dec y/y = Nov y/y adjusted by Dec 2026 m/m vs Dec 2025 m/m of 0.64%, a high base (non-subsidised fuel +5%, airfares +17%, bird's-eye chilli +60%, gold +4.7%). Dec 2026: Pertamax unchanged on Dec 1; gold jewellery falling for a 3rd month; chilli, shallot, egg, sugar and rice rising (chilli above reference prices in 55-63% of regions) plus holiday airfares and a weak rupiah. Est. Dec m/m ~0.40-0.50% -> y/y ~2.78% (sd ~0.2). INDEF's 3.2% call needs m/m ~0.8%, which looks high without fuel hikes.",
+      "key_sources": [
+        "https://www.bi.go.id/en/iru/highlight-news/Pages/CPI-Inflation-in-November-2026-Remains-Under-Control.aspx",
+        "https://ekonomi.bisnis.com/read/20260105/9/1941595/bps-catat-inflasi-desember-membengkak-tembus-064",
+        "https://ekonomi.bisnis.com/read/20261228/12/2032459/bps-ungkap-harga-beras-dan-cabai-naik-menjelang-tahun-baru-2027",
+        "https://nasional.kontan.co.id/news/inflasi-indonesia-akhir-2026-diramal-capai-32-harga-pangan-berpotensi-tembus-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXIDCPIYOY-27JAN03",
+      "market_ticker": "KXIDCPIYOY-27JAN03-T3.50",
+      "prob_yes": 0.02,
+      "confidence": "low",
+      "reasoning": "Nov 2026 CPI 3.01% y/y, -0.04% m/m. Dec y/y = Nov y/y adjusted by Dec 2026 m/m vs Dec 2025 m/m of 0.64%, a high base (non-subsidised fuel +5%, airfares +17%, bird's-eye chilli +60%, gold +4.7%). Dec 2026: Pertamax unchanged on Dec 1; gold jewellery falling for a 3rd month; chilli, shallot, egg, sugar and rice rising (chilli above reference prices in 55-63% of regions) plus holiday airfares and a weak rupiah. Est. Dec m/m ~0.40-0.50% -> y/y ~2.78% (sd ~0.2). INDEF's 3.2% call needs m/m ~0.8%, which looks high without fuel hikes.",
+      "key_sources": [
+        "https://www.bi.go.id/en/iru/highlight-news/Pages/CPI-Inflation-in-November-2026-Remains-Under-Control.aspx",
+        "https://ekonomi.bisnis.com/read/20260105/9/1941595/bps-catat-inflasi-desember-membengkak-tembus-064",
+        "https://ekonomi.bisnis.com/read/20261228/12/2032459/bps-ungkap-harga-beras-dan-cabai-naik-menjelang-tahun-baru-2027",
+        "https://nasional.kontan.co.id/news/inflasi-indonesia-akhir-2026-diramal-capai-32-harga-pangan-berpotensi-tembus-6"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBWAYATTENDANCEW-27JAN03",
+      "market_ticker": "KXBWAYATTENDANCEW-27JAN03-A360000",
+      "prob_yes": 0.77,
+      "confidence": "low",
+      "reasoning": "Christmas week ending Dec 27, 2026: 341,618 attendance, 38 shows, 94% capacity, $56.3M (near record). New Year's week is the peak week; same calendar as 2015-16 (Christmas on a Friday), when attendance rose 20% to 357,718 as 17 shows added 9th performances. 2025-26 rise was only +2.8% (313,513 vs 304,997), but that calendar had the holiday inside both weeks. Six, & Juliet and Stranger Things close Jan 3 (final-week demand); no big show closes before. Est: +4-6% performances and ~97-98% capacity -> ~368k, sd ~11k.",
+      "key_sources": [
+        "https://www.infobae.com/entretenimiento/2026/12/30/hamilton-lidero-la-mejor-semana-navidena-de-broadway-desde-2018-con-entradas-a-usd-390-en-promedio/",
+        "https://kendavenport.com/broadway-grosses-w-e-1-4-2026/",
+        "https://broadwayleague.com/press/press-releases/best-attended-and-highest-grossing-new-years-week-ever",
+        "https://www.newyorktheatreguide.com/news-features/broadway-shows-closing-soon"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBWAYATTENDANCEW-27JAN03",
+      "market_ticker": "KXBWAYATTENDANCEW-27JAN03-A370000",
+      "prob_yes": 0.43,
+      "confidence": "low",
+      "reasoning": "Christmas week ending Dec 27, 2026: 341,618 attendance, 38 shows, 94% capacity, $56.3M (near record). New Year's week is the peak week; same calendar as 2015-16 (Christmas on a Friday), when attendance rose 20% to 357,718 as 17 shows added 9th performances. 2025-26 rise was only +2.8% (313,513 vs 304,997), but that calendar had the holiday inside both weeks. Six, & Juliet and Stranger Things close Jan 3 (final-week demand); no big show closes before. Est: +4-6% performances and ~97-98% capacity -> ~368k, sd ~11k.",
+      "key_sources": [
+        "https://www.infobae.com/entretenimiento/2026/12/30/hamilton-lidero-la-mejor-semana-navidena-de-broadway-desde-2018-con-entradas-a-usd-390-en-promedio/",
+        "https://kendavenport.com/broadway-grosses-w-e-1-4-2026/",
+        "https://broadwayleague.com/press/press-releases/best-attended-and-highest-grossing-new-years-week-ever",
+        "https://www.newyorktheatreguide.com/news-features/broadway-shows-closing-soon"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXBWAYATTENDANCEW-27JAN03",
+      "market_ticker": "KXBWAYATTENDANCEW-27JAN03-A380000",
+      "prob_yes": 0.14,
+      "confidence": "low",
+      "reasoning": "Christmas week ending Dec 27, 2026: 341,618 attendance, 38 shows, 94% capacity, $56.3M (near record). New Year's week is the peak week; same calendar as 2015-16 (Christmas on a Friday), when attendance rose 20% to 357,718 as 17 shows added 9th performances. 2025-26 rise was only +2.8% (313,513 vs 304,997), but that calendar had the holiday inside both weeks. Six, & Juliet and Stranger Things close Jan 3 (final-week demand); no big show closes before. Est: +4-6% performances and ~97-98% capacity -> ~368k, sd ~11k.",
+      "key_sources": [
+        "https://www.infobae.com/entretenimiento/2026/12/30/hamilton-lidero-la-mejor-semana-navidena-de-broadway-desde-2018-con-entradas-a-usd-390-en-promedio/",
+        "https://kendavenport.com/broadway-grosses-w-e-1-4-2026/",
+        "https://broadwayleague.com/press/press-releases/best-attended-and-highest-grossing-new-years-week-ever",
+        "https://www.newyorktheatreguide.com/news-features/broadway-shows-closing-soon"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXISMPMI-26DEC",
+      "market_ticker": "KXISMPMI-26DEC-52",
+      "prob_yes": 0.94,
+      "confidence": "medium",
+      "reasoning": "ISM Nov 55.4 (Oct 55.5). Consensus for Dec is 55.1. December surveys mostly softer: S&P Global flash mfg 52.2 from 53.8 with output falling; Chicago PMI 53.9 from 57.4; Philly 2.3 from 6.3; Dallas -1.9 from 6.8; KC 14 from 18; Richmond flat; Empire up to 15.9. Supplier-delivery delays from the Mideast war prop up the index. Centre ~54.5 (below consensus on the regional softness), sd ~1.6 (typical monthly surprise).",
+      "key_sources": [
+        "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXISMPMI-26DEC",
+      "market_ticker": "KXISMPMI-26DEC-53",
+      "prob_yes": 0.83,
+      "confidence": "medium",
+      "reasoning": "ISM Nov 55.4 (Oct 55.5). Consensus for Dec is 55.1. December surveys mostly softer: S&P Global flash mfg 52.2 from 53.8 with output falling; Chicago PMI 53.9 from 57.4; Philly 2.3 from 6.3; Dallas -1.9 from 6.8; KC 14 from 18; Richmond flat; Empire up to 15.9. Supplier-delivery delays from the Mideast war prop up the index. Centre ~54.5 (below consensus on the regional softness), sd ~1.6 (typical monthly surprise).",
+      "key_sources": [
+        "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXISMPMI-26DEC",
+      "market_ticker": "KXISMPMI-26DEC-54",
+      "prob_yes": 0.63,
+      "confidence": "medium",
+      "reasoning": "ISM Nov 55.4 (Oct 55.5). Consensus for Dec is 55.1. December surveys mostly softer: S&P Global flash mfg 52.2 from 53.8 with output falling; Chicago PMI 53.9 from 57.4; Philly 2.3 from 6.3; Dallas -1.9 from 6.8; KC 14 from 18; Richmond flat; Empire up to 15.9. Supplier-delivery delays from the Mideast war prop up the index. Centre ~54.5 (below consensus on the regional softness), sd ~1.6 (typical monthly surprise).",
+      "key_sources": [
+        "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXISMPMI-26DEC",
+      "market_ticker": "KXISMPMI-26DEC-55",
+      "prob_yes": 0.39,
+      "confidence": "medium",
+      "reasoning": "ISM Nov 55.4 (Oct 55.5). Consensus for Dec is 55.1. December surveys mostly softer: S&P Global flash mfg 52.2 from 53.8 with output falling; Chicago PMI 53.9 from 57.4; Philly 2.3 from 6.3; Dallas -1.9 from 6.8; KC 14 from 18; Richmond flat; Empire up to 15.9. Supplier-delivery delays from the Mideast war prop up the index. Centre ~54.5 (below consensus on the regional softness), sd ~1.6 (typical monthly surprise).",
+      "key_sources": [
+        "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXISMPMI-26DEC",
+      "market_ticker": "KXISMPMI-26DEC-56",
+      "prob_yes": 0.18,
+      "confidence": "medium",
+      "reasoning": "ISM Nov 55.4 (Oct 55.5). Consensus for Dec is 55.1. December surveys mostly softer: S&P Global flash mfg 52.2 from 53.8 with output falling; Chicago PMI 53.9 from 57.4; Philly 2.3 from 6.3; Dallas -1.9 from 6.8; KC 14 from 18; Richmond flat; Empire up to 15.9. Supplier-delivery delays from the Mideast war prop up the index. Centre ~54.5 (below consensus on the regional softness), sd ~1.6 (typical monthly surprise).",
+      "key_sources": [
+        "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXISMPMI-26DEC",
+      "market_ticker": "KXISMPMI-26DEC-57",
+      "prob_yes": 0.06,
+      "confidence": "medium",
+      "reasoning": "ISM Nov 55.4 (Oct 55.5). Consensus for Dec is 55.1. December surveys mostly softer: S&P Global flash mfg 52.2 from 53.8 with output falling; Chicago PMI 53.9 from 57.4; Philly 2.3 from 6.3; Dallas -1.9 from 6.8; KC 14 from 18; Richmond flat; Empire up to 15.9. Supplier-delivery delays from the Mideast war prop up the index. Centre ~54.5 (below consensus on the regional softness), sd ~1.6 (typical monthly surprise).",
+      "key_sources": [
+        "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXISMPMI-26DEC",
+      "market_ticker": "KXISMPMI-26DEC-59",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "ISM Nov 55.4 (Oct 55.5). Consensus for Dec is 55.1. December surveys mostly softer: S&P Global flash mfg 52.2 from 53.8 with output falling; Chicago PMI 53.9 from 57.4; Philly 2.3 from 6.3; Dallas -1.9 from 6.8; KC 14 from 18; Richmond flat; Empire up to 15.9. Supplier-delivery delays from the Mideast war prop up the index. Centre ~54.5 (below consensus on the regional softness), sd ~1.6 (typical monthly surprise).",
+      "key_sources": [
+        "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPHCPIYOY-27JAN04",
+      "market_ticker": "KXPHCPIYOY-27JAN04-T6.6",
+      "prob_yes": 0.52,
+      "confidence": "medium",
+      "reasoning": "Nov 2026 CPI 7.4% (Oct peak 7.8%; Nov came in under the 7.7% consensus). BSP's month-ahead range for December is 6.1-7.1% (midpoint 6.6), citing lower pump prices and cheaper rice and vegetables, offset by higher electricity, LPG, meat and fish. Transport inflation was 16.1% in Nov and global fuel prices fell sharply in December, while Dec 2025 had fuel/LPG increases (high base). RCBC sees ~7%, with holiday demand slowing the decline; core sticky at 5.4%. Centre ~6.65%, sd ~0.35. PSA releases Jan 5.",
+      "key_sources": [
+        "https://mb.com.ph/2026/12/29/bsp-sees-december-inflation-slowing-further-on-lower-fuel-food-prices",
+        "https://www.philstar.com/opinyon/2026/12/30/2579884/inflation-likely-cooled-december",
+        "https://context.ph/2026/12/04/inflation-eases-to-7-4-in-november-as-transport-costs-slow/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXPHCPIYOY-27JAN04",
+      "market_ticker": "KXPHCPIYOY-27JAN04-T6.8",
+      "prob_yes": 0.3,
+      "confidence": "medium",
+      "reasoning": "Nov 2026 CPI 7.4% (Oct peak 7.8%; Nov came in under the 7.7% consensus). BSP's month-ahead range for December is 6.1-7.1% (midpoint 6.6), citing lower pump prices and cheaper rice and vegetables, offset by higher electricity, LPG, meat and fish. Transport inflation was 16.1% in Nov and global fuel prices fell sharply in December, while Dec 2025 had fuel/LPG increases (high base). RCBC sees ~7%, with holiday demand slowing the decline; core sticky at 5.4%. Centre ~6.65%, sd ~0.35. PSA releases Jan 5.",
+      "key_sources": [
+        "https://mb.com.ph/2026/12/29/bsp-sees-december-inflation-slowing-further-on-lower-fuel-food-prices",
+        "https://www.philstar.com/opinyon/2026/12/30/2579884/inflation-likely-cooled-december",
+        "https://context.ph/2026/12/04/inflation-eases-to-7-4-in-november-as-transport-costs-slow/"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUE-GER26DEC",
+      "market_ticker": "KXUE-GER26DEC-5.9",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "TE reports the BA seasonally adjusted rate: 6.4% in Oct and Nov 2026 (SA jobless 3.016M, 3.025M; +4k, +9k). The rate first rounded to 6.4% in July at 2.990M (June 2.984M = 6.3%), so 6.35% sits ~2.987M: base ~47.04M, Nov unrounded ~6.43%. 6.45% needs ~3.034M, i.e. a Dec rise of ~+9k (range +6k to +12k). Trend since July ~+7-10k/month, sd of monthly change ~12k -> P(6.5%+) ~0.42. Falling to 6.3% needs ~-40k (very unlikely); 6.6%+ needs ~+57k. TE forecast 6.4%.",
+      "key_sources": [
+        "https://tradingeconomics.com/germany/unemployment-rate",
+        "https://tradingeconomics.com/germany/unemployment-rate/news/571638",
+        "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUE-GER26DEC",
+      "market_ticker": "KXUE-GER26DEC-6.0",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "TE reports the BA seasonally adjusted rate: 6.4% in Oct and Nov 2026 (SA jobless 3.016M, 3.025M; +4k, +9k). The rate first rounded to 6.4% in July at 2.990M (June 2.984M = 6.3%), so 6.35% sits ~2.987M: base ~47.04M, Nov unrounded ~6.43%. 6.45% needs ~3.034M, i.e. a Dec rise of ~+9k (range +6k to +12k). Trend since July ~+7-10k/month, sd of monthly change ~12k -> P(6.5%+) ~0.42. Falling to 6.3% needs ~-40k (very unlikely); 6.6%+ needs ~+57k. TE forecast 6.4%.",
+      "key_sources": [
+        "https://tradingeconomics.com/germany/unemployment-rate",
+        "https://tradingeconomics.com/germany/unemployment-rate/news/571638",
+        "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUE-GER26DEC",
+      "market_ticker": "KXUE-GER26DEC-6.1",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "TE reports the BA seasonally adjusted rate: 6.4% in Oct and Nov 2026 (SA jobless 3.016M, 3.025M; +4k, +9k). The rate first rounded to 6.4% in July at 2.990M (June 2.984M = 6.3%), so 6.35% sits ~2.987M: base ~47.04M, Nov unrounded ~6.43%. 6.45% needs ~3.034M, i.e. a Dec rise of ~+9k (range +6k to +12k). Trend since July ~+7-10k/month, sd of monthly change ~12k -> P(6.5%+) ~0.42. Falling to 6.3% needs ~-40k (very unlikely); 6.6%+ needs ~+57k. TE forecast 6.4%.",
+      "key_sources": [
+        "https://tradingeconomics.com/germany/unemployment-rate",
+        "https://tradingeconomics.com/germany/unemployment-rate/news/571638",
+        "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUE-GER26DEC",
+      "market_ticker": "KXUE-GER26DEC-6.2",
+      "prob_yes": 0.98,
+      "confidence": "medium",
+      "reasoning": "TE reports the BA seasonally adjusted rate: 6.4% in Oct and Nov 2026 (SA jobless 3.016M, 3.025M; +4k, +9k). The rate first rounded to 6.4% in July at 2.990M (June 2.984M = 6.3%), so 6.35% sits ~2.987M: base ~47.04M, Nov unrounded ~6.43%. 6.45% needs ~3.034M, i.e. a Dec rise of ~+9k (range +6k to +12k). Trend since July ~+7-10k/month, sd of monthly change ~12k -> P(6.5%+) ~0.42. Falling to 6.3% needs ~-40k (very unlikely); 6.6%+ needs ~+57k. TE forecast 6.4%.",
+      "key_sources": [
+        "https://tradingeconomics.com/germany/unemployment-rate",
+        "https://tradingeconomics.com/germany/unemployment-rate/news/571638",
+        "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUE-GER26DEC",
+      "market_ticker": "KXUE-GER26DEC-6.3",
+      "prob_yes": 0.97,
+      "confidence": "medium",
+      "reasoning": "TE reports the BA seasonally adjusted rate: 6.4% in Oct and Nov 2026 (SA jobless 3.016M, 3.025M; +4k, +9k). The rate first rounded to 6.4% in July at 2.990M (June 2.984M = 6.3%), so 6.35% sits ~2.987M: base ~47.04M, Nov unrounded ~6.43%. 6.45% needs ~3.034M, i.e. a Dec rise of ~+9k (range +6k to +12k). Trend since July ~+7-10k/month, sd of monthly change ~12k -> P(6.5%+) ~0.42. Falling to 6.3% needs ~-40k (very unlikely); 6.6%+ needs ~+57k. TE forecast 6.4%.",
+      "key_sources": [
+        "https://tradingeconomics.com/germany/unemployment-rate",
+        "https://tradingeconomics.com/germany/unemployment-rate/news/571638",
+        "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUE-GER26DEC",
+      "market_ticker": "KXUE-GER26DEC-6.4",
+      "prob_yes": 0.42,
+      "confidence": "medium",
+      "reasoning": "TE reports the BA seasonally adjusted rate: 6.4% in Oct and Nov 2026 (SA jobless 3.016M, 3.025M; +4k, +9k). The rate first rounded to 6.4% in July at 2.990M (June 2.984M = 6.3%), so 6.35% sits ~2.987M: base ~47.04M, Nov unrounded ~6.43%. 6.45% needs ~3.034M, i.e. a Dec rise of ~+9k (range +6k to +12k). Trend since July ~+7-10k/month, sd of monthly change ~12k -> P(6.5%+) ~0.42. Falling to 6.3% needs ~-40k (very unlikely); 6.6%+ needs ~+57k. TE forecast 6.4%.",
+      "key_sources": [
+        "https://tradingeconomics.com/germany/unemployment-rate",
+        "https://tradingeconomics.com/germany/unemployment-rate/news/571638",
+        "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUE-GER26DEC",
+      "market_ticker": "KXUE-GER26DEC-6.5",
+      "prob_yes": 0.03,
+      "confidence": "medium",
+      "reasoning": "TE reports the BA seasonally adjusted rate: 6.4% in Oct and Nov 2026 (SA jobless 3.016M, 3.025M; +4k, +9k). The rate first rounded to 6.4% in July at 2.990M (June 2.984M = 6.3%), so 6.35% sits ~2.987M: base ~47.04M, Nov unrounded ~6.43%. 6.45% needs ~3.034M, i.e. a Dec rise of ~+9k (range +6k to +12k). Trend since July ~+7-10k/month, sd of monthly change ~12k -> P(6.5%+) ~0.42. Falling to 6.3% needs ~-40k (very unlikely); 6.6%+ needs ~+57k. TE forecast 6.4%.",
+      "key_sources": [
+        "https://tradingeconomics.com/germany/unemployment-rate",
+        "https://tradingeconomics.com/germany/unemployment-rate/news/571638",
+        "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUE-GER26DEC",
+      "market_ticker": "KXUE-GER26DEC-6.6",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "TE reports the BA seasonally adjusted rate: 6.4% in Oct and Nov 2026 (SA jobless 3.016M, 3.025M; +4k, +9k). The rate first rounded to 6.4% in July at 2.990M (June 2.984M = 6.3%), so 6.35% sits ~2.987M: base ~47.04M, Nov unrounded ~6.43%. 6.45% needs ~3.034M, i.e. a Dec rise of ~+9k (range +6k to +12k). Trend since July ~+7-10k/month, sd of monthly change ~12k -> P(6.5%+) ~0.42. Falling to 6.3% needs ~-40k (very unlikely); 6.6%+ needs ~+57k. TE forecast 6.4%.",
+      "key_sources": [
+        "https://tradingeconomics.com/germany/unemployment-rate",
+        "https://tradingeconomics.com/germany/unemployment-rate/news/571638",
+        "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUE-GER26DEC",
+      "market_ticker": "KXUE-GER26DEC-6.7",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "TE reports the BA seasonally adjusted rate: 6.4% in Oct and Nov 2026 (SA jobless 3.016M, 3.025M; +4k, +9k). The rate first rounded to 6.4% in July at 2.990M (June 2.984M = 6.3%), so 6.35% sits ~2.987M: base ~47.04M, Nov unrounded ~6.43%. 6.45% needs ~3.034M, i.e. a Dec rise of ~+9k (range +6k to +12k). Trend since July ~+7-10k/month, sd of monthly change ~12k -> P(6.5%+) ~0.42. Falling to 6.3% needs ~-40k (very unlikely); 6.6%+ needs ~+57k. TE forecast 6.4%.",
+      "key_sources": [
+        "https://tradingeconomics.com/germany/unemployment-rate",
+        "https://tradingeconomics.com/germany/unemployment-rate/news/571638",
+        "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXUE-GER26DEC",
+      "market_ticker": "KXUE-GER26DEC-6.8",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "TE reports the BA seasonally adjusted rate: 6.4% in Oct and Nov 2026 (SA jobless 3.016M, 3.025M; +4k, +9k). The rate first rounded to 6.4% in July at 2.990M (June 2.984M = 6.3%), so 6.35% sits ~2.987M: base ~47.04M, Nov unrounded ~6.43%. 6.45% needs ~3.034M, i.e. a Dec rise of ~+9k (range +6k to +12k). Trend since July ~+7-10k/month, sd of monthly change ~12k -> P(6.5%+) ~0.42. Falling to 6.3% needs ~-40k (very unlikely); 6.6%+ needs ~+57k. TE forecast 6.4%.",
+      "key_sources": [
+        "https://tradingeconomics.com/germany/unemployment-rate",
+        "https://tradingeconomics.com/germany/unemployment-rate/news/571638",
+        "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXEAHICPYOY-27JAN06",
+      "market_ticker": "KXEAHICPYOY-27JAN06-T3.2",
+      "prob_yes": 0.82,
+      "confidence": "medium",
+      "reasoning": "Nov 2026 HICP 3.7% (Oct 4.0%; Nov beat the 3.9% forecast to the downside), energy 17.9% y/y contributing 1.63pt. December early prints: Spain HICP 3.4% from 4.1% (consensus 3.9%) on falling fuel; Portugal HICP 3.1% from 3.4% (energy 11.8% from 14.3%). In Nov Spain fell 0.8pt and the euro area 0.3pt; a similar ratio now gives ~-0.25pt. Fuel prices fell sharply in Dec (US diesel -14% m/m), deeper than Dec 2025. Belgium national CPI edged up to 5.15%. Centre ~3.43%, sd ~0.2; Germany/France/Italy due Jan 5-6.",
+      "key_sources": [
+        "https://investinglive.com/news/spain-december-preliminary-cpi-3-5-vs-3-7-y-y-expected/",
+        "https://www.portugalresident.com/annual-inflation-falls-to-3-0-in-december-official/",
+        "https://admiralmarkets.com/analytics/traders-blog/eurozone-inflation-december-2026-flash-preview"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXEAHICPYOY-27JAN06",
+      "market_ticker": "KXEAHICPYOY-27JAN06-T3.3",
+      "prob_yes": 0.66,
+      "confidence": "medium",
+      "reasoning": "Nov 2026 HICP 3.7% (Oct 4.0%; Nov beat the 3.9% forecast to the downside), energy 17.9% y/y contributing 1.63pt. December early prints: Spain HICP 3.4% from 4.1% (consensus 3.9%) on falling fuel; Portugal HICP 3.1% from 3.4% (energy 11.8% from 14.3%). In Nov Spain fell 0.8pt and the euro area 0.3pt; a similar ratio now gives ~-0.25pt. Fuel prices fell sharply in Dec (US diesel -14% m/m), deeper than Dec 2025. Belgium national CPI edged up to 5.15%. Centre ~3.43%, sd ~0.2; Germany/France/Italy due Jan 5-6.",
+      "key_sources": [
+        "https://investinglive.com/news/spain-december-preliminary-cpi-3-5-vs-3-7-y-y-expected/",
+        "https://www.portugalresident.com/annual-inflation-falls-to-3-0-in-december-official/",
+        "https://admiralmarkets.com/analytics/traders-blog/eurozone-inflation-december-2026-flash-preview"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXEAHICPYOY-27JAN06",
+      "market_ticker": "KXEAHICPYOY-27JAN06-T3.5",
+      "prob_yes": 0.27,
+      "confidence": "medium",
+      "reasoning": "Nov 2026 HICP 3.7% (Oct 4.0%; Nov beat the 3.9% forecast to the downside), energy 17.9% y/y contributing 1.63pt. December early prints: Spain HICP 3.4% from 4.1% (consensus 3.9%) on falling fuel; Portugal HICP 3.1% from 3.4% (energy 11.8% from 14.3%). In Nov Spain fell 0.8pt and the euro area 0.3pt; a similar ratio now gives ~-0.25pt. Fuel prices fell sharply in Dec (US diesel -14% m/m), deeper than Dec 2025. Belgium national CPI edged up to 5.15%. Centre ~3.43%, sd ~0.2; Germany/France/Italy due Jan 5-6.",
+      "key_sources": [
+        "https://investinglive.com/news/spain-december-preliminary-cpi-3-5-vs-3-7-y-y-expected/",
+        "https://www.portugalresident.com/annual-inflation-falls-to-3-0-in-december-official/",
+        "https://admiralmarkets.com/analytics/traders-blog/eurozone-inflation-december-2026-flash-preview"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXEAHICPYOY-27JAN06",
+      "market_ticker": "KXEAHICPYOY-27JAN06-T3.6",
+      "prob_yes": 0.14,
+      "confidence": "medium",
+      "reasoning": "Nov 2026 HICP 3.7% (Oct 4.0%; Nov beat the 3.9% forecast to the downside), energy 17.9% y/y contributing 1.63pt. December early prints: Spain HICP 3.4% from 4.1% (consensus 3.9%) on falling fuel; Portugal HICP 3.1% from 3.4% (energy 11.8% from 14.3%). In Nov Spain fell 0.8pt and the euro area 0.3pt; a similar ratio now gives ~-0.25pt. Fuel prices fell sharply in Dec (US diesel -14% m/m), deeper than Dec 2025. Belgium national CPI edged up to 5.15%. Centre ~3.43%, sd ~0.2; Germany/France/Italy due Jan 5-6.",
+      "key_sources": [
+        "https://investinglive.com/news/spain-december-preliminary-cpi-3-5-vs-3-7-y-y-expected/",
+        "https://www.portugalresident.com/annual-inflation-falls-to-3-0-in-december-official/",
+        "https://admiralmarkets.com/analytics/traders-blog/eurozone-inflation-december-2026-flash-preview"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXEAHICPYOY-27JAN06",
+      "market_ticker": "KXEAHICPYOY-27JAN06-T3.7",
+      "prob_yes": 0.05,
+      "confidence": "medium",
+      "reasoning": "Nov 2026 HICP 3.7% (Oct 4.0%; Nov beat the 3.9% forecast to the downside), energy 17.9% y/y contributing 1.63pt. December early prints: Spain HICP 3.4% from 4.1% (consensus 3.9%) on falling fuel; Portugal HICP 3.1% from 3.4% (energy 11.8% from 14.3%). In Nov Spain fell 0.8pt and the euro area 0.3pt; a similar ratio now gives ~-0.25pt. Fuel prices fell sharply in Dec (US diesel -14% m/m), deeper than Dec 2025. Belgium national CPI edged up to 5.15%. Centre ~3.43%, sd ~0.2; Germany/France/Italy due Jan 5-6.",
+      "key_sources": [
+        "https://investinglive.com/news/spain-december-preliminary-cpi-3-5-vs-3-7-y-y-expected/",
+        "https://www.portugalresident.com/annual-inflation-falls-to-3-0-in-december-official/",
+        "https://admiralmarkets.com/analytics/traders-blog/eurozone-inflation-december-2026-flash-preview"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXEAHICPYOY-27JAN06",
+      "market_ticker": "KXEAHICPYOY-27JAN06-T3.8",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "Nov 2026 HICP 3.7% (Oct 4.0%; Nov beat the 3.9% forecast to the downside), energy 17.9% y/y contributing 1.63pt. December early prints: Spain HICP 3.4% from 4.1% (consensus 3.9%) on falling fuel; Portugal HICP 3.1% from 3.4% (energy 11.8% from 14.3%). In Nov Spain fell 0.8pt and the euro area 0.3pt; a similar ratio now gives ~-0.25pt. Fuel prices fell sharply in Dec (US diesel -14% m/m), deeper than Dec 2025. Belgium national CPI edged up to 5.15%. Centre ~3.43%, sd ~0.2; Germany/France/Italy due Jan 5-6.",
+      "key_sources": [
+        "https://investinglive.com/news/spain-december-preliminary-cpi-3-5-vs-3-7-y-y-expected/",
+        "https://www.portugalresident.com/annual-inflation-falls-to-3-0-in-december-official/",
+        "https://admiralmarkets.com/analytics/traders-blog/eurozone-inflation-december-2026-flash-preview"
+      ],
+      "saw_market_odds": false
+    },
+    {
+      "event_ticker": "KXEAHICPYOY-27JAN06",
+      "market_ticker": "KXEAHICPYOY-27JAN06-T3.9",
+      "prob_yes": 0.02,
+      "confidence": "medium",
+      "reasoning": "Nov 2026 HICP 3.7% (Oct 4.0%; Nov beat the 3.9% forecast to the downside), energy 17.9% y/y contributing 1.63pt. December early prints: Spain HICP 3.4% from 4.1% (consensus 3.9%) on falling fuel; Portugal HICP 3.1% from 3.4% (energy 11.8% from 14.3%). In Nov Spain fell 0.8pt and the euro area 0.3pt; a similar ratio now gives ~-0.25pt. Fuel prices fell sharply in Dec (US diesel -14% m/m), deeper than Dec 2025. Belgium national CPI edged up to 5.15%. Centre ~3.43%, sd ~0.2; Germany/France/Italy due Jan 5-6.",
+      "key_sources": [
+        "https://investinglive.com/news/spain-december-preliminary-cpi-3-5-vs-3-7-y-y-expected/",
+        "https://www.portugalresident.com/annual-inflation-falls-to-3-0-in-december-official/",
+        "https://admiralmarkets.com/analytics/traders-blog/eurozone-inflation-december-2026-flash-preview"
+      ],
+      "saw_market_odds": false
+    }
+  ]
+}
